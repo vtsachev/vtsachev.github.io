@@ -13,6 +13,18 @@ import {
 const { rows: curatedRows } = parseAndValidateTimezoneCsv(curatedTimezoneCsv);
 const { rows: capitalRows } = parseAndValidateTimezoneCsv(countryCapitalsCsv);
 
+// The curated CSV stores a 2-letter code in its `country` column ("IL"), while
+// the capitals CSV stores the full name ("Israel"). Without this map, a curated
+// city is only findable by its code, so "israel", "japan" and "france" all miss.
+const COUNTRY_BY_CODE = new Map(
+  capitalRows
+    .filter((row) => row.code && row.country)
+    .map((row) => [
+      String(row.code).toUpperCase(),
+      { country: row.country, region: row.region || "" },
+    ]),
+);
+
 function formatOffsetLabel(prefix, offsetMinutes) {
   const sign = offsetMinutes >= 0 ? "+" : "-";
   const absMinutes = Math.abs(offsetMinutes);
@@ -116,15 +128,23 @@ function normalizeSearchValue(value) {
 }
 
 function decorateGeo(entry) {
+  // Derive the code BEFORE country is rewritten: normalizeCountryCode("Israel")
+  // is empty, so resolving the name first would cost us the flag.
   const code = entry.code
     ? String(entry.code).toUpperCase()
     : normalizeCountryCode(entry.country);
-  const region = entry.region || regionFromTz(entry.tz);
+  const resolved = COUNTRY_BY_CODE.get(code);
+  // Keep the raw column too, so a search for "IL" still works.
+  const countryCode = normalizeCountryCode(entry.country) ? entry.country : "";
+  const country = resolved ? resolved.country : entry.country;
+  const region = entry.region || resolved?.region || regionFromTz(entry.tz);
   const isBrowsable = entry.source === "curated" || entry.source === "capital";
 
   return {
     ...entry,
     code,
+    countryCode,
+    country,
     region,
     flag: flagEmoji(code),
     isBrowsable,
@@ -133,7 +153,7 @@ function decorateGeo(entry) {
 
 function addSearchFields(entry) {
   const searchRaw =
-    `${entry.city} ${entry.country} ${entry.tz} ${entry.region || ""}`.toLowerCase();
+    `${entry.city} ${entry.country} ${entry.countryCode || ""} ${entry.code || ""} ${entry.tz} ${entry.region || ""}`.toLowerCase();
   return {
     ...entry,
     searchRaw,
