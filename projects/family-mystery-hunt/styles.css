@@ -518,3 +518,6 @@ button { cursor: pointer; }
 .prompt.prompt-leadonly { margin-bottom: 4px; }
 .prompt.prompt-leadonly .prompt-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .prompt.prompt-leadonly .prompt-lead { font-size: 16px; }
+
+/* Home: one plain how-to line under the tagline. */
+.home-head .home-how { font-size: 15px; color: var(--muted); margin-top: 6px; }

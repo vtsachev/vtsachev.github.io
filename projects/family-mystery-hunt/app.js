@@ -616,7 +616,7 @@
         var ids = {};
         it.data.cards.forEach(function (c) { ids[c.id] = 1; });
         var seen = deckState(it.meta.id).seen.filter(function (id) { return ids[id]; }).length;
-        return body(seen >= total ? ' done' : '', '#/deck/' + it.meta.id, seen + '/' + total + ' played');
+        return body(seen >= total ? ' done' : '', '#/deck/' + it.meta.id, seen + '/' + total + ' played' + (it.meta.groupBy ? ' \u00b7 by ' + it.meta.groupBy : ''));
       }
 
       var sections = h('div', { class: 'home-sections' });
@@ -630,7 +630,8 @@
       mount(
         h('header', { class: 'home-head' },
           h('h1', { text: 'Family Mystery Hunt' }),
-          h('p', { text: 'Look closely, read the clues, and name the mystery!' })),
+          h('p', { text: 'Guessing games about places and food, for a family to play together on one phone.' }),
+          h('p', { class: 'home-how', text: 'Type your guess. If you are stuck, every game has hints.' })),
         sections,
         homeFooter());
     }).catch(function () {
@@ -687,7 +688,7 @@
         var it = res.loaded[di];
         var seen = {};
         deckState(it.meta.id).seen.forEach(function (id) { seen[id] = 1; });
-        var label = it.meta.id.charAt(0).toUpperCase() + it.meta.id.slice(1);
+        var label = it.meta.title || (it.meta.id.charAt(0).toUpperCase() + it.meta.id.slice(1));
         var ul = h('ul', { class: 'credit-list' });
         p.rows.forEach(function (row) {
           var tag = label + ' #' + (row.cardIndex + 1) + (row.which === 'reveal' ? ' (answer picture)' : '');
