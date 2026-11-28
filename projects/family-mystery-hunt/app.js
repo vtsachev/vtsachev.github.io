@@ -370,6 +370,10 @@
 
   var FMH = {
     allLabelFor: allLabelFor,
+    currentRoute: currentRoute,
+    deckHref: deckHref,
+    groupHref: groupHref,
+    trackPath: trackPath,
     sectionGroups: sectionGroups,
     promptSize: promptSize,
     stageKind: stageKind,
@@ -584,12 +588,44 @@
     if (MILESTONES[n]) track('played/' + deckId + '/' + n, true);
   }
 
+  // ---- Where we are ----
+  // A game can be opened three ways: its own page (/games/state-flags/, which sets
+  // window.FMH_START and may add "#africa" for a group), an in-app link
+  // ("#/deck/flags"), or the home page.
+  function currentRoute(hash, start) {
+    hash = String(hash || '');
+    if (/^#\//.test(hash)) return hash;
+    if (start) {
+      var sub = hash.replace(/^#/, '').replace(/[^\w-]/g, '');
+      return String(start) + (sub && /^#\/deck\//.test(start) ? '/' + sub : '');
+    }
+    return '#/';
+  }
+  // Link to a game: its own page when it has one, else the in-app route.
+  function deckHref(meta) {
+    if (meta && meta.slug) return meta.slug + '/#';
+    return (meta && meta.type === 'mapgame' ? '#/map/' : '#/deck/') + (meta ? meta.id : '');
+  }
+  function groupHref(meta, slug) {
+    return meta && meta.slug ? meta.slug + '/#' + slug : '#/deck/' + meta.id + '/' + slug;
+  }
+  // The path reported to the visit counter: fixed names only.
+  function trackPath(routeStr, metas) {
+    var m = String(routeStr).match(/^#\/(deck|map)\/([\w-]+)(?:\/([\w-]+))?/);
+    if (m) {
+      var meta = (metas || []).filter(function (x) { return x.id === m[2]; })[0];
+      return '/games/' + (meta && meta.slug ? meta.slug : m[1] + '/' + m[2]) + '/' + (m[3] ? m[3].toLowerCase() : '');
+    }
+    if (String(routeStr).indexOf('#/credits') === 0) return '/games/credits';
+    return '/games/';
+  }
+
   function route() {
     clearTimers();
-    track('/games/' + ((window.location.hash || '#/').replace(/^#\/?/, '').replace(/[^\w\/-]/g, '') || 'home'), false);
     unmountMapGame();
     var token = ++routeToken;
-    var hash = window.location.hash || '#/';
+    var hash = currentRoute(window.location.hash, window.FMH_START);
+    loadDecksMeta().then(function (metas) { track(trackPath(hash, metas), false); }, function () { track(trackPath(hash, []), false); });
     var m;
     if ((m = hash.match(/^#\/deck\/([\w-]+)(?:\/([\w-]+))?/))) openDeck(m[1], m[2] ? m[2].toLowerCase() : '', token);
     else if ((m = hash.match(/^#\/map\/([\w-]+)/))) openMapGame(m[1], token);
@@ -655,14 +691,14 @@
           if (!g) return body(' unavailable', null, 'Coming soon');
           var p = { done: 0, total: 50 };
           try { var q = g.progress(); if (q && isFinite(q.done) && isFinite(q.total)) p = q; } catch (e) { /* keep zero */ }
-          return body(p.total > 0 && p.done >= p.total ? ' done' : '', '#/map/' + it.meta.id, p.done + '/' + p.total + ' named');
+          return body(p.total > 0 && p.done >= p.total ? ' done' : '', deckHref(it.meta), p.done + '/' + p.total + ' named');
         }
         if (!it.data) return body(' unavailable', null, 'Coming soon');
         var total = it.data.cards.length;
         var ids = {};
         it.data.cards.forEach(function (c) { ids[c.id] = 1; });
         var seen = deckState(it.meta.id).seen.filter(function (id) { return ids[id]; }).length;
-        return body(seen >= total ? ' done' : '', '#/deck/' + it.meta.id, seen + '/' + total + ' played' + (it.meta.groupBy ? ' \u00b7 by ' + it.meta.groupBy : ''));
+        return body(seen >= total ? ' done' : '', deckHref(it.meta), seen + '/' + total + ' played' + (it.meta.groupBy ? ' \u00b7 by ' + it.meta.groupBy : ''));
       }
 
       var sections = h('div', { class: 'home-sections' });
@@ -830,7 +866,7 @@
     var seenIds = deckState(meta.id).seen;
     function chooseCard(slug, emoji, name, cards) {
       var p = groupProgress(cards, seenIds);
-      return h('a', { class: 'deck-card' + (p.done ? ' done' : ''), href: '#/deck/' + meta.id + '/' + slug },
+      return h('a', { class: 'deck-card' + (p.done ? ' done' : ''), href: groupHref(meta, slug) },
         h('span', { class: 'emoji', 'aria-hidden': 'true', text: emoji }),
         h('h2', { text: name }),
         h('p', { class: 'progress', text: (p.done ? '\u2713 ' : '') + p.seen + '/' + p.total + ' played' }));
@@ -1017,7 +1053,7 @@
     r.streak = h('span', { class: 'pill-stat', title: 'Cards in a row without peeking' });
     r.count = h('span', { class: 'pill-stat', text: Math.min(seenCount() + 1, total) + '/' + total });
     var header = h('header', { class: 'play-head' },
-      h('a', { class: 'back-btn', href: run.grouped ? '#/deck/' + meta.id : '#/', text: run.grouped ? '← Back' : '← Decks' }),
+      h('a', { class: 'back-btn', href: run.grouped ? deckHref(meta) : '#/', text: run.grouped ? '← Back' : '← Decks' }),
       h('span', { class: 'title', text: run.grouped ? run.groupName : meta.title }),
       r.streak, r.count);
 
@@ -1372,7 +1408,7 @@
     });
     var actions = h('div', { class: 'actions' }, again);
     if (run.grouped) {
-      actions.appendChild(h('a', { class: 'btn secondary big', href: '#/deck/' + run.meta.id, text: 'Choose another ' + run.meta.groupBy }));
+      actions.appendChild(h('a', { class: 'btn secondary big', href: deckHref(run.meta), text: 'Choose another ' + run.meta.groupBy }));
       actions.appendChild(h('a', { class: 'link-btn', href: '#/', text: 'All decks' }));
     } else {
       actions.appendChild(h('a', { class: 'btn secondary big', href: '#/', text: 'Choose another deck' }));
