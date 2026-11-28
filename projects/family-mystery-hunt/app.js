@@ -1,5 +1,5 @@
 /*
- * Family Mystery Hunt: engine.
+ * Family Guessing Games: engine.
  *
  * One IIFE. The pure helpers (normalize, isCorrect, typeahead, makeChoices, ...)
  * work in node and are exported as FMH (module.exports in node, window.FMH in
@@ -162,10 +162,10 @@
     return hit || titleCase(String(raw).replace(/[\s.,!?;:]+$/, '')).slice(0, 30);
   }
 
-  var PRAISE_WON = ['You got it!', "That's correct!", 'Nailed it!', 'Great detective work!', 'Brilliant!',
-    'Yes! Well spotted!', 'Super sleuth!', 'Right on!', 'Boom! Correct!', 'Awesome guess!',
-    'You cracked it!', 'Mystery solved!', 'Exactly right!', 'Sharp eyes!'];
-  var PRAISE_REVEALED = ['Now you know!', 'Tricky one!', 'Good try!', 'That was a tough one!', 'Mystery revealed!'];
+  var PRAISE_WON = ['You got it!', "That's correct!", 'Nailed it!', 'Well done!', 'Brilliant!',
+    'Yes! Well spotted!', 'Good thinking!', 'Right on!', 'Boom! Correct!', 'Awesome guess!',
+    'You cracked it!', 'Correct!', 'Exactly right!', 'Sharp eyes!'];
+  var PRAISE_REVEALED = ['Now you know!', 'Tricky one!', 'Good try!', 'That was a tough one!', 'Here it is!'];
   function pick(list) { return list[Math.floor(Math.random() * list.length)]; }
 
   function starsFor(usedChoices, extraShown) {
@@ -629,8 +629,8 @@
       });
       mount(
         h('header', { class: 'home-head' },
-          h('h1', { text: 'Family Mystery Hunt' }),
-          h('p', { text: 'Guessing games about places and food, for a family to play together on one phone.' }),
+          h('h1', { text: 'Family Guessing Games' }),
+          h('p', { text: 'Name states, countries and foods. Play together on one phone.' }),
           h('p', { class: 'home-how', text: 'Type your guess. If you are stuck, every game has hints.' })),
         sections,
         homeFooter());
@@ -1200,7 +1200,7 @@
       if (shown === 'map') line = creditLine('Map', mapCredit);
       else if (shown === 'reveal') line = creditLine('Picture', card.revealCredit || card.credit);
       else if (shown === 'image') line = creditLine('Picture', card.credit);
-      var next = h('button', { class: 'btn big', type: 'button', text: isLast ? 'See results →' : 'Next Mystery →' });
+      var next = h('button', { class: 'btn big', type: 'button', text: isLast ? 'See results →' : 'Next card →' });
       next.addEventListener('click', function () {
         run.idx += 1;
         if (run.idx >= run.queue.length) renderSummary(); else startCard();
