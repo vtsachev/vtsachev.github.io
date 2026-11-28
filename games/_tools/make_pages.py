@@ -86,7 +86,7 @@ def app_ld(name, desc, url):
             'applicationCategory': 'EducationalApplication', 'applicationSubCategory': 'Quiz game', 'operatingSystem': 'Any (web browser)',
             'inLanguage': 'en', 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
             'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 7}, 'dateModified': TODAY.isoformat(),
-            'image': SITE + '/games/share.png', 'isPartOf': {'@type': 'WebSite', 'name': NAME, 'url': SITE + '/games/'}}
+            'image': SITE + '/games/share-card.png', 'isPartOf': {'@type': 'WebSite', 'name': NAME, 'url': SITE + '/games/'}}
 
 def faq_ld(faq):
     return {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
@@ -108,7 +108,10 @@ PAGE = '''<!DOCTYPE html>
 <meta property="og:title" content="{title} · {name}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{site}/games/share.png">
+<meta property="og:image" content="{site}/games/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Four pictures to guess: a state flag, a country flag, a capital city and a food growing on its plant.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#4f3df0">
 <base href="/games/">
