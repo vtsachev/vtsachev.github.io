@@ -5,37 +5,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Founding Story",
-    "text": "A local ruler founded this city in 1614 and built a mosque, a trading center and a bathhouse first."
+    "hook": "Bunker Museum",
+    "text": "Two huge underground bunkers here were turned into a history museum and a contemporary art gallery."
    },
    {
-    "hook": "Middle Capital",
-    "text": "Lawmakers chose it as capital in 1920, and it lies in the middle of the country, ringed by mountains."
+    "hook": "Mountain Backdrop",
+    "text": "This city sits on a plain ringed by hills, with Mount Dajti rising to the east and often snowy in winter."
    },
    {
     "hook": "Rainbow Blocks",
-    "text": "Plain gray apartment blocks here were repainted in bright colors like orange, yellow and green."
+    "text": "Plain gray apartment blocks here were repainted in bold, bright colors as part of a mayor's makeover plan in the 2000s."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with T, ends with A, and has six letters."
+    "hook": "Sounds Like",
+    "text": "It sounds like 'tee-RAH-nah', and the name shows up in Venetian papers from the 1350s."
    },
    {
-    "hook": "Sounds Like",
-    "text": "It sounds like 'tee-RAH-nah'."
+    "hook": "Letter Count",
+    "text": "It starts with T, ends with A, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Durres",
    "Shkoder",
    "Vlore",
-   "Podgorica",
-   "Skopje",
-   "Pristina"
+   "Elbasan",
+   "Korce"
   ],
-  "funFact": "A concrete pyramid in Tirana was rebuilt in 2023 so visitors can climb steps up its sides, and part of its roof works as a slide.",
+  "rival": "Durres",
+  "funFact": "The concrete pyramid in Tirana opened in 1988 as a museum, then reopened in 2023 as a youth tech center with steps anyone can climb up its sloping sides.",
   "otherCities": [
    "Durres",
    "Shkoder",
@@ -50,37 +51,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Old Parliament",
-    "text": "A stone house built around 1580 was home to the country's parliament from 1702 until 2011."
+    "hook": "Fortified Manor",
+    "text": "A stone house with corner turrets, built around 1580, held the country's parliament from 1702 until 2011."
    },
    {
-    "hook": "Mountain Language",
-    "text": "The only official language of this mountain country is Catalan, also spoken in parts of Spain, France and Italy."
+    "hook": "Melting Clock",
+    "text": "A sculpture by Salvador Dalí with a melting clock stands in a plaza in this mountain city."
    },
    {
     "hook": "Top Of Europe",
-    "text": "At about 3,350 feet above sea level, this is the highest capital city in Europe."
+    "text": "At about 3,356 feet above sea level, this is the highest capital city in Europe."
    }
   ],
   "nameHints": [
    {
-    "hook": "Twin Name",
-    "text": "The city and the country share the same name, with a few more words added."
+    "hook": "Town Word",
+    "text": "The last two words are Catalan for 'the town', added to tell it apart from the whole country."
    },
    {
-    "hook": "Old Town",
-    "text": "The extra words from the Catalan language mean 'the old', so it is the old town."
+    "hook": "Letter Count",
+    "text": "It has three words, starts with A, and has fourteen letters in all.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Escaldes-Engordany",
    "Encamp",
    "Sant Julia de Loria",
-   "Barcelona",
    "Toulouse",
    "Madrid"
   ],
-  "funFact": "A bronze sculpture by Salvador Dali, a melting clock about 16 feet tall, stands in a square in Andorra la Vella.",
+  "rival": "Escaldes-Engordany",
+  "funFact": "This capital has no train station, and its nearest airport is across the border in Spain, but a heliport in the city center runs helicopter flights.",
   "otherCities": [
    "Escaldes-Engordany",
    "Encamp"
@@ -92,37 +94,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Dream Doctor",
-    "text": "A doctor who studied dreams lived in the same apartment here from 1891 until 1938, and it is now a museum."
+    "hook": "Living Room Cafes",
+    "text": "Coffee houses here, treated by locals like living rooms, date back to a first café that opened in 1685."
    },
    {
-    "hook": "Teenage Baker",
-    "text": "A famous chocolate cake with apricot jam is said to have been invented here in 1832 by a 16-year-old apprentice."
+    "hook": "Apricot Cake",
+    "text": "A moist chocolate cake with a layer of apricot jam, created at a hotel here, is a world-famous treat."
    },
    {
-    "hook": "Giant Wheel",
-    "text": "A giant Ferris wheel from 1897 in an amusement park here was the tallest one still standing from 1920 until 1985."
+    "hook": "Composer Magnet",
+    "text": "Beethoven, Haydn and Brahms all moved here to work, and its famous orchestra plays an annual New Year's Concert."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with V and has six letters."
+    "hook": "Roman Name",
+    "text": "The Romans called this place Vindobona, a Celtic name meaning 'white place' or 'place of Vindos'."
    },
    {
-    "hook": "Crayon Twist",
-    "text": "Change the first letter of the crayon color 'sienna' and you get this city."
+    "hook": "Letter Count",
+    "text": "It starts with V, ends with A, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Salzburg",
-   "Innsbruck",
    "Graz",
-   "Budapest",
-   "Prague",
-   "Bern"
+   "Linz",
+   "Innsbruck",
+   "Klagenfurt"
   ],
-  "funFact": "Vienna's Spanish Riding School, open since the 1500s, is the oldest of its kind and trains white Lipizzaner horses to dance.",
+  "rival": "Salzburg",
+  "funFact": "In 2019 runner Eliud Kipchoge ran 26.2 miles in under two hours along a chestnut-lined avenue in this city's Prater park, in a special event.",
   "otherCities": [
    "Salzburg",
    "Innsbruck",
@@ -135,37 +138,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Highest Hill",
-    "text": "The highest point in the whole country is a hill only about 1,130 feet tall, a short drive west of this city."
+    "hook": "Tractor Factory",
+    "text": "A factory here has built tractors since 1946, and its tractors are said to be the world's most sold."
+   },
+   {
+    "hook": "Grand Avenues",
+    "text": "The old center was replaced in the 1940s and 1950s by grand buildings, broad avenues and wide squares."
    },
    {
     "hook": "Diamond Library",
-    "text": "A library here has the shape of a rhombicuboctahedron, a solid with 26 faces, and it glows in colors at night."
-   },
-   {
-    "hook": "Tractor Town",
-    "text": "A factory here has built farm tractors since 1946, and most of them are sold to other countries."
+    "text": "A library shaped like a solid with 26 faces rises 241 feet here and has an observation deck on its roof."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with M and has five letters."
+    "hook": "Trading Post",
+    "text": "Its name may come from a small river called Menka, or from an old word for bartering at a marketplace."
    },
    {
-    "hook": "One Vowel",
-    "text": "It has only one vowel, the letter I, and it ends with SK."
+    "hook": "Letter Count",
+    "text": "It starts with M, ends with SK, and has five letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Brest",
    "Gomel",
+   "Grodno",
    "Vitebsk",
-   "Vilnius",
-   "Riga",
-   "Kyiv"
+   "Mogilev"
   ],
-  "funFact": "The company that made the hit online game World of Tanks was founded in Minsk in 1998.",
+  "rival": "Brest",
+  "funFact": "Minsk Arena hosted the 2014 ice hockey world championship and holds the only indoor speed skating rink in the whole country.",
   "otherCities": [
    "Brest",
    "Gomel",
@@ -178,37 +182,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Two Languages",
-    "text": "Road signs here use two languages, French and Dutch, even though the city sits inside a Dutch-speaking region."
+    "hook": "Comic Walls",
+    "text": "Walls here are painted with big murals of comic heroes like Tintin and the Smurfs, forming a Comic Book Route."
    },
    {
-    "hook": "Comic Capital",
-    "text": "Hergé, the artist who created Tintin, was born in a district of this city, and comic murals decorate its walls."
+    "hook": "Flower Carpet",
+    "text": "In August a giant carpet made of flowers covers the grand historic main square of this city."
    },
    {
-    "hook": "Giant Crystal",
-    "text": "A building made of nine steel-covered balls shows an iron crystal magnified 165 billion times, built for the 1958 world's fair."
+    "hook": "Shiny Spheres",
+    "text": "A 335-foot building made of nine steel spheres shows an iron crystal magnified 165 billion times."
    }
   ],
   "nameHints": [
    {
-    "hook": "Cabbage Cousin",
-    "text": "A tiny green vegetable that looks like a mini cabbage is named after this city."
+    "hook": "Marsh Home",
+    "text": "Its name is thought to come from Old Dutch words meaning 'settlement in the marsh'."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with B, ends with S, and has eight letters."
+    "text": "It starts with B, ends with S, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Antwerp",
    "Bruges",
    "Ghent",
-   "Amsterdam",
-   "Paris",
-   "Luxembourg"
+   "Liege",
+   "Charleroi"
   ],
-  "funFact": "A tiny statue of a boy beside a fountain here has a wardrobe of around one thousand costumes, now shown in its own museum.",
+  "rival": "Antwerp",
+  "funFact": "A tiny statue of a boy beside a fountain here has a wardrobe of around 1,000 costumes, now shown in its own museum.",
   "otherCities": [
    "Antwerp",
    "Bruges",
@@ -221,37 +226,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
+    "hook": "Flatbread Sausages",
+    "text": "The classic street food here is grilled minced beef and mutton, tucked into a soft flatbread called somun."
+   },
+   {
     "hook": "Four Faiths",
     "text": "A mosque, a synagogue, a Catholic church and an Orthodox church all stand in the same neighborhood here."
    },
    {
     "hook": "Winter Games",
-    "text": "This city hosted the 1984 Winter Olympics, and ski mountains rise right at the edge of town."
-   },
-   {
-    "hook": "Early Tram",
-    "text": "A tram line pulled by horses opened here on New Year's Day in 1885, and electric trams followed in 1895."
+    "text": "This city hosted the 1984 Winter Olympics, and forested mountains surround it on every side."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with S, ends with O, and has eight letters."
+    "hook": "Palace Word",
+    "text": "Its name starts from the Turkish word 'saray', meaning palace, and may mean 'city of the palace'."
    },
    {
-    "hook": "Girl's Name",
-    "text": "The first four letters spell the name 'Sara', and then it ends in 'jevo'."
+    "hook": "Letter Count",
+    "text": "It starts with S, ends with O, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Mostar",
    "Banja Luka",
    "Tuzla",
-   "Zagreb",
-   "Belgrade",
-   "Podgorica"
+   "Zenica",
+   "Bijeljina"
   ],
-  "funFact": "Bosnia's Vjetrenica cave blasts cold air from its entrance in summer and holds more than 200 animal species, about 37 first discovered there.",
+  "rival": "Mostar",
+  "funFact": "This city had trams in 1885, before Vienna did, because Austria-Hungary used it as a testing ground for new inventions.",
   "otherCities": [
    "Mostar",
    "Banja Luka",
@@ -264,37 +270,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "City Motto",
-    "text": "Its city motto means 'ever growing, never aging', and in ancient times the town was called Serdica."
+    "hook": "Mineral Springs",
+    "text": "This city has 49 mineral and thermal springs, and a Central Mineral Baths building stands downtown."
    },
    {
     "hook": "Mountain Backyard",
-    "text": "Vitosha, a mountain with ski slopes, rises right beside the city, which sits in a valley at its foot."
+    "text": "Vitosha, a mountain popular for weekend escapes, rises beside the city, which sits in a valley at its northern foot."
    },
    {
     "hook": "Gold Dome",
-    "text": "A cathedral with a gold-plated dome holds about 5,000 people and is among the ten largest Orthodox churches."
+    "text": "A cathedral with a gold-plated dome 148 feet high and a 174-foot bell tower can hold 10,000 people."
    }
   ],
   "nameHints": [
    {
-    "hook": "Wisdom Word",
-    "text": "Its name comes from an old word meaning 'wisdom'."
+    "hook": "Wisdom Church",
+    "text": "It is named after a church, Saint Sophia, whose name comes from the Greek word for 'wisdom'."
    },
    {
-    "hook": "Girl's Name",
-    "text": "It is also a popular girl's name, starts with S, and has five letters."
+    "hook": "Letter Count",
+    "text": "It is also a popular girl's name, starts with S, and has five letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Plovdiv",
    "Varna",
    "Burgas",
-   "Bucharest",
-   "Athens",
-   "Belgrade"
+   "Ruse",
+   "Stara Zagora"
   ],
-  "funFact": "Ruins of the old Roman town of Serdica, including streets and a church, can be seen inside a Sofia metro station.",
+  "rival": "Plovdiv",
+  "funFact": "A volleyball exhibition tournament held in Sofia convinced the International Olympic Committee to make volleyball an Olympic sport, in 1957.",
   "otherCities": [
    "Plovdiv",
    "Varna",
@@ -307,37 +314,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Pencil Inventor",
-    "text": "Inventor Slavoljub Penkala lived here and developed the mechanical pencil in 1906 and the first solid-ink fountain pen in 1907."
+    "hook": "Heartbreak Museum",
+    "text": "A museum here is filled with mementos of past relationships, and it was the first private museum in its country."
    },
    {
-    "hook": "Tie Souvenirs",
-    "text": "The word 'cravat' for a necktie comes from the name of this country's people, and ties are a favorite souvenir."
+    "hook": "Patterned Roof",
+    "text": "A church roof in the hilltop old town is tiled in bright patterns showing coats of arms, and a funicular climbs there."
    },
    {
-    "hook": "Mountain And River",
-    "text": "The city sits beside the Sava River, with a forested mountain called Medvednica rising right behind it."
+    "hook": "Winter Market",
+    "text": "This city's Christmas market was named the best in Europe three years in a row, from 2015 to 2017."
    }
   ],
   "nameHints": [
    {
-    "hook": "Alphabet End",
-    "text": "It starts with the very last letter of the alphabet."
+    "hook": "Hill Word",
+    "text": "Its name probably comes from an old word for 'hill' or 'embankment', and its old German name was Agram."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with Z, ends with B, and has six letters."
+    "text": "It starts with Z, the last letter of the alphabet, ends with B, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Split",
    "Dubrovnik",
    "Rijeka",
-   "Ljubljana",
-   "Budapest",
-   "Sarajevo"
+   "Pula",
+   "Osijek"
   ],
-  "funFact": "A cannon on an old tower here has fired every day at noon since January 1, 1877.",
+  "rival": "Split",
+  "funFact": "A cannon on an old tower here first fired on New Year's Day in 1877, and it still fires at noon each day as a signal for church bell ringers.",
   "otherCities": [
    "Split",
    "Dubrovnik",
@@ -352,37 +360,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Old Gate",
-    "text": "A grand gate built in 1567 as the main entrance through the old city walls is now a cultural center."
+    "hook": "Record Heat",
+    "text": "Summers here are long, hot and dry, and in 2020 the temperature hit 115 degrees, an island record."
    },
    {
     "hook": "Star Walls",
-    "text": "Venetian builders gave the old city star-shaped walls with eleven pointed bastions."
+    "text": "Venetian builders gave the old city star-shaped walls with eleven pointed bastions and three gates."
    },
    {
-    "hook": "Middle Island",
-    "text": "It sits inland on the third-largest island in the Mediterranean Sea, on a flat plain between two mountain ranges."
+    "hook": "Shopping Street",
+    "text": "A street about 0.6 miles long in the walled center is the historic main shopping street, with boutiques and art cafés nearby."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with N, ends with A, and has seven letters."
+    "hook": "Swapped Letter",
+    "text": "Locals start its name with an L instead of an N, a swap that may come from how people spoke."
    },
    {
     "hook": "Sounds Like",
-    "text": "It sounds like 'nick-oh-SEE-ah'."
+    "text": "It sounds like 'nick-oh-SEE-ah', starts with N, and has seven letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Limassol",
    "Larnaca",
    "Paphos",
-   "Athens",
-   "Beirut",
-   "Valletta"
+   "Famagusta",
+   "Kyrenia"
   ],
-  "funFact": "About 9,500 years ago a cat and a person were buried side by side in a farming village on Cyprus, early evidence of people keeping cats.",
+  "rival": "Limassol",
+  "funFact": "The earliest known written mention of this city is on a clay prism from about 672 BC, where it is recorded under the name Lidir.",
   "otherCities": [
    "Limassol",
    "Larnaca",
@@ -395,37 +404,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Robot Word",
-    "text": "The play that gave the world the word 'robot' was written in 1920 by an author who lived in this city."
+    "hook": "Hundred Spires",
+    "text": "Its nickname counts a hundred spires, but an official estimate today says there are about 500 towers and steeples."
+   },
+   {
+    "hook": "Golden Rooster",
+    "text": "A medieval astronomical clock on the Old Town Hall, first mentioned in 1410, has Apostle figures and a golden rooster."
    },
    {
     "hook": "Record Castle",
-    "text": "A hilltop castle here is called the largest ancient castle in the world by the Guinness record book."
-   },
-   {
-    "hook": "Moving Clock",
-    "text": "An astronomical clock from 1410 is the oldest of its kind still working, and little statues parade past its windows."
+    "text": "A castle complex here, about 1,870 feet long, is listed by Guinness as the largest ancient castle in the world."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with P and has six letters."
+    "hook": "Threshold Legend",
+    "text": "A legend says its name comes from an old local word meaning 'threshold'."
    },
    {
-    "hook": "Rhymes With",
-    "text": "It rhymes with the word 'vague'."
+    "hook": "Letter Count",
+    "text": "It starts with P, ends with E, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Brno",
-   "Ostrava",
    "Plzen",
-   "Vienna",
-   "Bratislava",
-   "Berlin"
+   "Ostrava",
+   "Liberec",
+   "Olomouc"
   ],
-  "funFact": "A building by the river is nicknamed Fred and Ginger because it looks like two dancers, after a famous movie dance duo.",
+  "rival": "Brno",
+  "funFact": "A riverside office building here is nicknamed Fred and Ginger after two movie dancers, with a stone tower topped by a metal head and a glass tower.",
   "otherCities": [
    "Brno",
    "Ostrava",
@@ -438,37 +448,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Ramp Tower",
-    "text": "A tower from the 1600s has a spiral ramp instead of stairs, and a Russian tsar once rode a horse up it."
+    "hook": "Bike Kingdom",
+    "text": "Bikes outnumber people here, and about 250 miles of bike lanes, some with their own traffic signals, are kept apart from cars."
    },
    {
-    "hook": "Bridge To Sweden",
-    "text": "A road-and-rail link made of a bridge, an artificial island and a tunnel crosses the sea from here to Sweden."
+    "hook": "Painted Harbor",
+    "text": "A 17th-century waterfront here is lined with brightly colored townhouses, making it the city's postcard view."
    },
    {
-    "hook": "Fairy Tale Author",
-    "text": "Hans Christian Andersen, who wrote The Little Mermaid and The Ugly Duckling, lived and died in this city."
+    "hook": "Garden Rides",
+    "text": "A garden amusement park from 1843, the third oldest in the world, sits in the city center near the central station."
    }
   ],
   "nameHints": [
    {
     "hook": "Merchant Harbor",
-    "text": "Its name means 'merchants' harbor' in the local language, so it began as a trading port."
+    "text": "Its name means 'merchants' harbor' in the old local language, so it began as a trading port."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with C, ends with N, and has ten letters."
+    "text": "It starts with C, ends with N, and has ten letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Aarhus",
    "Odense",
    "Aalborg",
-   "Stockholm",
-   "Oslo",
-   "Berlin"
+   "Esbjerg",
+   "Randers"
   ],
-  "funFact": "Walt Disney visited Copenhagen's Tivoli Gardens, which opened in 1843, and it is said to have helped inspire Disneyland.",
+  "rival": "Aarhus",
+  "funFact": "The chemical element hafnium is named after Hafnia, the old Latin name for this city, which comes from a word meaning 'harbor'.",
   "otherCities": [
    "Aarhus",
    "Odense",
@@ -481,37 +492,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Old Pharmacy",
-    "text": "A pharmacy on the old town square has been open in the same house since the early 1400s, among Europe's oldest."
+    "hook": "Almond Figures",
+    "text": "Marzipan has been made here since the Middle Ages, and its candy figures were once supplied to Russia's imperial family."
    },
    {
-    "hook": "Online Country",
-    "text": "People in this country can vote, sign papers and pay taxes online, and Skype was born in this city."
+    "hook": "Mass Choir",
+    "text": "Every five years more than 30,000 singers gather at a huge outdoor song festival ground here, a UNESCO treasure."
    },
    {
-    "hook": "Across The Gulf",
-    "text": "Ferries cross the Gulf of Finland to another capital city only about 50 miles away."
+    "hook": "Medieval Core",
+    "text": "A medieval lower town around a town hall square is among Europe's best preserved, with a castle hill above it."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with T, ends with double N, and has seven letters."
-   },
-   {
     "hook": "Old Castle",
     "text": "Its name may come from old words meaning 'Danish castle'."
+   },
+   {
+    "hook": "Letter Count",
+    "text": "It starts with T, ends with double N, and has seven letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Tartu",
-   "Parnu",
    "Narva",
-   "Riga",
-   "Helsinki",
-   "Vilnius"
+   "Parnu",
+   "Kohtla-Jarve",
+   "Viljandi"
   ],
-  "funFact": "Tallinn's Kiek in de Kok tower has a name meaning 'peek into the kitchen', since people said you could see into nearby kitchens.",
+  "rival": "Tartu",
+  "funFact": "Tallinn's Kiek in de Kök tower has a name meaning 'peek into the kitchen', since people said you could see into nearby kitchens.",
   "otherCities": [
    "Tartu",
    "Parnu",
@@ -524,37 +536,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Linux Home",
-    "text": "A student at a university here wrote the first version of Linux in 1991, software now used all over the world."
-   },
-   {
-    "hook": "Long Days",
-    "text": "In June the sun stays up for almost 19 hours here, but in December daylight lasts under six hours."
+    "hook": "Chocolate Cafe",
+    "text": "The first café of a famous chocolate maker opened here in 1891, and the city now has several hundred cafés."
    },
    {
     "hook": "Rock Church",
-    "text": "A church was cut into a huge block of solid granite, and daylight pours in through its copper dome."
+    "text": "A church is built straight into granite bedrock, with a copper-lined dome and a ring of skylights letting daylight in."
+   },
+   {
+    "hook": "White City",
+    "text": "A big white cathedral finished in 1852 towers over a square in the city nicknamed the White City of the North."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with H, ends with I, and has eight letters."
+    "hook": "Rapids Name",
+    "text": "Its name may refer to the rapids, the narrow, rushing part of a river, at the mouth of a nearby river."
    },
    {
-    "hook": "Hidden Word",
-    "text": "Look closely and you will find the word 'sink' hidden inside this name."
+    "hook": "Letter Count",
+    "text": "It starts with H, ends with I, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Espoo",
    "Tampere",
    "Turku",
-   "Stockholm",
-   "Oslo",
-   "Tallinn"
+   "Espoo",
+   "Oulu",
+   "Vantaa"
   ],
-  "funFact": "Tove Jansson, who created the Moomin trolls, was born and grew up in this city.",
+  "rival": "Tampere",
+  "funFact": "This city had more than 120 public saunas in the 1940s, fewer than ten by the early 1980s, and now they are making a comeback.",
   "otherCities": [
    "Espoo",
    "Tampere",
@@ -567,37 +580,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Liberty's Workshop",
-    "text": "The Statue of Liberty was built in a workshop in this city and shipped in crates across the ocean."
-   },
-   {
-    "hook": "Point Zero",
-    "text": "A bronze star in the pavement outside a famous cathedral marks where all road distances in the country are measured from."
+    "hook": "Made To Order",
+    "text": "Hand-made clothes sewn to order for private clients, called haute couture, are a specialty here, home to Dior and Chanel."
    },
    {
     "hook": "Glass Pyramid",
-    "text": "A glass pyramid marks the entrance to the world's most visited art museum, home of the Mona Lisa."
+    "text": "A glass pyramid leads into the world's most visited museum, which holds the Mona Lisa."
+   },
+   {
+    "hook": "Iron Giant",
+    "text": "An iron tower 1,083 feet tall, as high as an 81-story building, was the world's tallest human-made structure when it was built."
    }
   ],
   "nameHints": [
    {
-    "hook": "Greek Prince",
-    "text": "It shares its name with a prince of Troy in old Greek myths."
+    "hook": "Tribe Name",
+    "text": "A Gallic tribe from the Iron Age gave this city its name, and the Romans called the town Lutetia."
    },
    {
-    "hook": "Sounds Like",
-    "text": "It starts with P, has five letters, and sounds like 'pair' plus 'is'."
+    "hook": "Letter Count",
+    "text": "It starts with P, has five letters, and sounds a bit like 'pair' plus 'is'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Marseille",
    "Lyon",
    "Nice",
-   "Brussels",
-   "Bern",
-   "Madrid"
+   "Bordeaux",
+   "Toulouse"
   ],
-  "funFact": "The iron tower here grows up to six inches taller on hot summer days, because metal stretches in the heat.",
+  "rival": "Marseille",
+  "funFact": "This city got its nickname, the City of Light, in the 1700s because of its role in education and science during the Age of Enlightenment.",
   "otherCities": [
    "Marseille",
    "Lyon",
@@ -610,37 +624,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Electric Firsts",
-    "text": "The world's first electric tram line opened in this city in 1881."
+    "hook": "Street Food Icons",
+    "text": "The currywurst, a sliced sausage dish, and the modern doner kebab were both invented in this city."
    },
    {
     "hook": "Museum Island",
-    "text": "Five great museums stand together on an island in the Spree river here, and the group is a World Heritage Site."
+    "text": "Five museums built between 1830 and 1930 share an island in the river here, and the group is a World Heritage Site."
    },
    {
-    "hook": "City And State",
-    "text": "This capital is also its own state, one of three city-states in the country."
+    "hook": "Tall Tower",
+    "text": "A TV tower from 1969 rises 1,207 feet and shows the city from an observation floor at 669 feet."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with B, ends with N, and has six letters."
+    "hook": "Swampy Start",
+    "text": "Its name may be related to an old Slavic word meaning 'swamp'."
    },
    {
-    "hook": "Songwriter",
-    "text": "The man who wrote the song 'White Christmas' had this word as his last name."
+    "hook": "Letter Count",
+    "text": "It starts with B, ends with N, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Munich",
    "Hamburg",
-   "Frankfurt",
    "Cologne",
-   "Vienna",
-   "Prague"
+   "Frankfurt",
+   "Stuttgart"
   ],
-  "funFact": "Berlin has more than 900 bridges, more than twice as many as Venice, which has about 400.",
+  "rival": "Munich",
+  "funFact": "Berlin has 979 bridges crossing its inner-city waterways, more than twice as many as Venice, which has 438.",
   "otherCities": [
    "Munich",
    "Hamburg",
@@ -653,37 +668,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Voting Began",
-    "text": "Citizens here first voted directly on laws about 2,500 years ago, an idea called democracy."
-   },
-   {
-    "hook": "Curved Temple",
-    "text": "A famous temple on the hill has no truly straight lines, because its steps and floor bulge slightly upward."
+    "hook": "Antiquities Museum",
+    "text": "A national museum in the center holds the world's largest collection of ancient Greek antiquities."
    },
    {
     "hook": "Marble Stadium",
-    "text": "A stadium here built entirely of marble is the only one like it in the world."
+    "text": "A stadium built entirely of marble, the only one like it in the world, hosted the first modern Olympics in 1896."
+   },
+   {
+    "hook": "Bulging Platform",
+    "text": "A famous temple on the hill above the city has a base that bulges upward about 4 inches in the middle."
    }
   ],
   "nameHints": [
    {
-    "hook": "Goddess Name",
-    "text": "It is named after Athena, the ancient goddess of wisdom."
+    "hook": "Olive Contest",
+    "text": "In an old myth, the goddess Athena won this city by giving its people the first olive tree."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with A, ends with S, and has six letters."
+    "text": "It starts with A, ends with S, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Thessaloniki",
+   "Patras",
    "Heraklion",
-   "Sparta",
-   "Sofia",
-   "Skopje",
-   "Tirana"
+   "Rhodes",
+   "Sparta"
   ],
-  "funFact": "In 1896 the first modern Olympic marathon ran about 25 miles from the town of Marathon to this city.",
+  "rival": "Thessaloniki",
+  "funFact": "Democracy began in this city in 508 BC under a leader named Cleisthenes, so the idea is about 2,500 years old.",
   "otherCities": [
    "Thessaloniki",
    "Heraklion",
@@ -697,36 +713,37 @@
   "cityClues": [
    {
     "hook": "Chain Bridge",
-    "text": "The first permanent bridge across the Danube in this city opened in 1849 and is guarded by stone lions."
+    "text": "Opened in 1849, a chain bridge was the first permanent crossing of the Danube here, linking the city's hilly and flat halves."
    },
    {
     "hook": "Hot Springs",
     "text": "More than 100 natural hot springs bubble up under this capital, and people have soaked in them since Roman times."
    },
    {
-    "hook": "Puzzle Cube",
-    "text": "A professor here made the Rubik's Cube in 1974 to help his students understand 3D shapes."
+    "hook": "Giant Parliament",
+    "text": "A grand 19th-century parliament building here is the third largest in the world."
    }
   ],
   "nameHints": [
    {
-    "hook": "Two Towns",
-    "text": "Its name joins the names of two old towns that once sat on opposite banks of the same river."
+    "hook": "Joined Towns",
+    "text": "In 1873 three separate towns on both banks of a big river were joined, and the name blends two of them."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with B, ends with T, and has eight letters."
+    "text": "It starts with B, ends with T, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Debrecen",
    "Szeged",
    "Pecs",
-   "Vienna",
-   "Bratislava",
-   "Belgrade"
+   "Miskolc",
+   "Gyor"
   ],
-  "funFact": "In 1896 this city opened the first underground railway on the European continent, and its yellow line still runs.",
+  "rival": "Debrecen",
+  "funFact": "In 1896 this city opened the first underground transit line on the European continent, and it is still in use today.",
   "otherCities": [
    "Debrecen",
    "Szeged",
@@ -741,37 +758,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Chess Match",
-    "text": "In 1972 two chess champions, Bobby Fischer and Boris Spassky, played a world championship match here."
+    "hook": "Top Of World",
+    "text": "At 64 degrees north, this is the world's northernmost capital of a sovereign state."
+   },
+   {
+    "hook": "Volcano Heating",
+    "text": "Volcanic heat warms every building here, and hot water under busy center streets melts the snow."
    },
    {
     "hook": "Church Rocket",
-    "text": "A church shaped like basalt rock columns stands 244 feet tall and is the largest church in the country."
-   },
-   {
-    "hook": "Top Of World",
-    "text": "At 64 degrees north, this is the world's northernmost capital of an independent country."
+    "text": "A church 244 feet tall has a curved spire styled after basalt rock columns, and a lift to a viewing deck."
    }
   ],
   "nameHints": [
    {
     "hook": "Smoky Bay",
-    "text": "Its name means 'smoky bay', named for steam rising from hot springs."
+    "text": "Its name means 'smoky bay', said to be inspired by steam rising from hot springs."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with R, ends with K, and has nine letters."
+    "text": "It starts with R, ends with K, and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Akureyri",
+   "Kopavogur",
+   "Hafnarfjordur",
    "Keflavik",
-   "Selfoss",
-   "Oslo",
-   "Dublin",
-   "Copenhagen"
+   "Selfoss"
   ],
-  "funFact": "A tiny hot dog stand in Reykjavik, open since 1937, got world famous after Bill Clinton visited in 2004 and ordered his with mustard only.",
+  "rival": "Akureyri",
+  "funFact": "In 1972 two chess champions, Bobby Fischer and Boris Spassky, played the world championship match in this city.",
   "otherCities": [
    "Akureyri",
    "Keflavik"
@@ -783,37 +801,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Story Authors",
-    "text": "The authors of Dracula and Gulliver's Travels were both born in this city."
+    "hook": "Steel Needle",
+    "text": "A stainless steel spire, 398 feet tall and finished in 2003, rises on a main street and is lit at its top."
    },
    {
     "hook": "Deer Park",
-    "text": "A wall about seven miles long encloses a park of 1,750 acres here, home to a herd of wild fallow deer."
+    "text": "A wall about 10 miles long encloses a park of 1,750 acres here, home to a herd of wild fallow deer."
    },
    {
     "hook": "Painted Book",
-    "text": "A beautifully painted book called the Book of Kells, about 1,200 years old, is kept in a college here."
+    "text": "A beautifully painted book called the Book of Kells, about 1,200 years old, is kept in a college library here."
    }
   ],
   "nameHints": [
    {
     "hook": "Black Pool",
-    "text": "Its name comes from an old word meaning 'black pool'."
+    "text": "Its name means 'black pool', after a dark tidal pool behind the castle where two rivers met."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with D, ends with N, and has six letters."
+    "text": "It starts with D, ends with N, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Cork",
    "Galway",
    "Limerick",
-   "Belfast",
-   "Edinburgh",
-   "London"
+   "Waterford",
+   "Kilkenny"
   ],
-  "funFact": "Slats, the first lion to roar in the MGM movie logo, was born at Dublin Zoo in 1919.",
+  "rival": "Cork",
+  "funFact": "Three Nobel Prize winning writers, Yeats, Shaw and Beckett, came from this city, which UNESCO named a City of Literature in 2010.",
   "otherCities": [
    "Cork",
    "Galway",
@@ -826,37 +845,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Country Inside",
-    "text": "A whole separate country, the smallest in the world, sits inside this city."
+    "hook": "Cheese And Pepper",
+    "text": "Two typical dishes here are spaghetti alla carbonara and cacio e pepe, whose name means 'cheese and pepper'."
    },
    {
-    "hook": "Concrete Record",
-    "text": "The dome of its Pantheon is still the biggest unreinforced concrete dome in the world, built almost 2,000 years ago."
+    "hook": "Sky Window",
+    "text": "An ancient temple here has a round opening to the sky, and its dome is still the largest unreinforced concrete dome ever."
    },
    {
-    "hook": "Wishing Fountain",
-    "text": "In 2016, visitors tossed about 1.4 million euros in coins into one huge fountain here, and it went to charity."
+    "hook": "Giant Arena",
+    "text": "The largest standing amphitheatre in the world, finished in AD 80, once held crowds averaging about 65,000."
    }
   ],
   "nameHints": [
    {
     "hook": "Twin Founder",
-    "text": "It is said to be named after Romulus, one of those twin brothers."
+    "text": "A legend says it was named for its founder Romulus, one of twin brothers raised by a wolf."
    },
    {
     "hook": "Rhymes With",
-    "text": "It has four letters, starts with R, and rhymes with 'home' and 'foam'."
+    "text": "It has four letters, starts with R, and rhymes with 'home' and 'foam'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Milan",
+   "Naples",
    "Venice",
    "Florence",
-   "Naples",
-   "Vienna",
-   "Ljubljana"
+   "Turin"
   ],
-  "funFact": "Around 2,500 free drinking fountains here are nicknamed 'big noses' because of their curved spouts.",
+  "rival": "Milan",
+  "funFact": "A whole separate country, the smallest in the world, sits inside this city, the only example of a country within a city.",
   "otherCities": [
    "Milan",
    "Venice",
@@ -872,37 +892,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Roman Neighbor",
-    "text": "The ruins of Ulpiana, an ancient city later renamed for a Byzantine emperor, lie about six miles away."
+    "hook": "Rescued Bears",
+    "text": "Brown bears once kept in restaurant cages now live in big enclosures at a sanctuary about 14 miles from this city."
+   },
+   {
+    "hook": "Throne Goddess",
+    "text": "An ancient figure called the Goddess on the Throne, one of the country's most precious artifacts, is this city's symbol."
    },
    {
     "hook": "Ninety-Nine Domes",
-    "text": "A library here has 99 white domes and is wrapped in a metal net."
-   },
-   {
-    "hook": "Youngest People",
-    "text": "It is the capital of the country with the youngest population in Europe, where the typical person is about 32."
+    "text": "A library here, opened in 1982, has 99 domes of different sizes and is wrapped in a metal fishing net."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with P, ends with A, and has eight letters."
+    "hook": "Ford Stone",
+    "text": "Nobody is sure where its name comes from, but one idea says it means 'ford-stone' in an old local language."
    },
    {
-    "hook": "Clean Word",
-    "text": "It sounds like the word 'pristine', which means perfectly clean, with an A on the end."
+    "hook": "Sounds Like",
+    "text": "It sounds like 'pristine', which means perfectly clean, starts with P, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Prizren",
    "Peja",
    "Gjakova",
-   "Skopje",
-   "Tirana",
-   "Podgorica"
+   "Ferizaj",
+   "Gjilan"
   ],
-  "funFact": "Pop star Rita Ora was born in Pristina in 1990. Her family moved to London when she was a baby, and she grew up in Notting Hill.",
+  "rival": "Prizren",
+  "funFact": "This city's Sunny Hill Festival, the biggest in the country, draws over 100,000 music fans, with acts like Dua Lipa, Miley Cyrus and Calvin Harris.",
   "otherCities": [
    "Prizren",
    "Peja",
@@ -916,36 +937,37 @@
   "cityClues": [
    {
     "hook": "Giant Organ",
-    "text": "A church organ here with 6,718 pipes was the biggest in the world when it opened in 1884."
-   },
-   {
-    "hook": "Swirly Buildings",
-    "text": "It holds one of the largest collections of Art Nouveau buildings in the world, covered in swirls, flowers and stone faces."
+    "text": "A cathedral here has a pipe organ with 6,718 pipes, built in the 1880s and still played."
    },
    {
     "hook": "Airship Market",
-    "text": "Five old airship hangars were turned into a huge market that is part of a World Heritage Site."
+    "text": "A huge food market fills five old airship hangars, five of only nine such hangars left in the world."
+   },
+   {
+    "hook": "Swirly Buildings",
+    "text": "At least 800 Art Nouveau buildings stand here, one of the largest collections in the world, built in a boom around 1900."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It has four letters and starts with R."
+    "hook": "Warehouse Bank",
+    "text": "Its name may come from a local word for the warehouses lining a riverbank, since the city grew as a trading port."
    },
    {
     "hook": "Sounds Like",
-    "text": "It sounds like 'REE-guh'."
+    "text": "It sounds like 'REE-guh', starts with R, and has four letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Daugavpils",
-   "Liepaja",
    "Jurmala",
-   "Tallinn",
-   "Vilnius",
-   "Helsinki"
+   "Liepaja",
+   "Jelgava",
+   "Ventspils"
   ],
-  "funFact": "Legend says a merchant refused by the Great Guild put copper cats on a roof and turned their tails toward the guild house.",
+  "rival": "Daugavpils",
+  "funFact": "Two copper cats with arched backs sit on a 1909 house here, and legend says the owner, refused by a guild, aimed their tails at its guildhouse.",
   "otherCities": [
    "Daugavpils",
    "Liepaja",
@@ -958,37 +980,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Two Borders",
-    "text": "This is one of only two countries in the world where you must cross two borders to reach the sea."
+    "hook": "Wooden Bridge",
+    "text": "The last wooden bridge across the Rhine leading into the country, over a century old, connects here to the far bank."
    },
    {
-    "hook": "Prince's Castle",
-    "text": "A castle on a hill above the town is home to the country's prince, and visitors cannot go inside."
+    "hook": "Black Box",
+    "text": "A modern art museum here, finished in 2000, is a black box of tinted concrete and black basalt stone."
    },
    {
-    "hook": "Neighbor's Money",
-    "text": "Shops here use the Swiss franc, even though the country is not part of its neighbor Switzerland."
+    "hook": "Hilltop Castle",
+    "text": "A castle on a steep hill in town can be seen from almost anywhere and is home to the prince."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with V and has five letters."
+    "hook": "Water Channel",
+    "text": "Its name goes back through an old Alpine word to the Latin for 'aqueduct', a channel that carries water."
    },
    {
     "hook": "Sounds Like",
-    "text": "It sounds like 'fah-DOOTS' and ends with the letter Z."
+    "text": "It sounds like 'fah-DOOTS', starts with V, ends with Z, and has five letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Schaan",
    "Balzers",
    "Triesen",
-   "Bern",
-   "Vienna",
-   "Zurich"
+   "Innsbruck",
+   "Salzburg"
   ],
-  "funFact": "This country disbanded its army of 80 men in 1868 and has not had one since.",
+  "rival": "Schaan",
+  "funFact": "This is the only capital of a European state that is legally a village, since it lacks official town status, and it has no airport.",
   "otherCities": [
    "Schaan",
    "Balzers",
@@ -1001,36 +1024,37 @@
   "capitalAliases": [],
   "cityClues": [
    {
+    "hook": "Trumpeting Angel",
+    "text": "A bohemian artists' district across the river has a statue of an angel blowing a trumpet as a symbol of artistic freedom."
+   },
+   {
     "hook": "Iron Wolf",
     "text": "A ruler named Gediminas dreamed of an iron wolf howling on a hill, and he built a castle there."
    },
    {
-    "hook": "Napoleon's Wish",
-    "text": "Legend says Napoleon wanted to carry a lovely brick church here back to Paris in the palm of his hand."
-   },
-   {
-    "hook": "Gate Of Dawn",
-    "text": "The only surviving gate of the old city wall holds a chapel with a famous painting of Mary."
+    "hook": "Old Town",
+    "text": "Its huge old town, a World Heritage Site since 1994, is full of Baroque churches and one of Europe's best preserved."
    }
   ],
   "nameHints": [
    {
     "hook": "River Name",
-    "text": "It is named after a small river that flows through it."
+    "text": "Its name comes from a small river whose old name meant ripple."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with V, ends with S, and has eight letters."
+    "text": "It has seven letters, starts with V, and ends with S.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Kaunas",
    "Klaipeda",
    "Siauliai",
-   "Riga",
-   "Tallinn",
-   "Minsk"
+   "Panevezys",
+   "Alytus"
   ],
+  "rival": "Kaunas",
   "funFact": "The world's first bronze memorial to rock star Frank Zappa was put up in Vilnius in 1995.",
   "otherCities": [
    "Kaunas",
@@ -1046,26 +1070,27 @@
   ],
   "cityClues": [
    {
-    "hook": "Grand Duchy",
-    "text": "It is the capital of the world's only grand duchy, a country ruled by a grand duke."
-   },
-   {
     "hook": "Rock Tunnels",
     "text": "Spanish builders began carving tunnels into the cliffs under this fortress town in 1644, and about 10 miles still survive."
    },
    {
-    "hook": "Three Languages",
-    "text": "Many people here speak three languages every day: French, German and a local one of their own."
+    "hook": "Deep Gorges",
+    "text": "Tall bridges cross gorges about 230 feet deep, linking the old upper town to the river-level Grund district."
+   },
+   {
+    "hook": "EU Offices",
+    "text": "The European Union's top court, its investment bank and its statistics office all have their seats here."
    }
   ],
   "nameHints": [
    {
-    "hook": "Same Name",
-    "text": "The city and the country share the same name."
+    "hook": "Little Castle",
+    "text": "Its name comes from an old word for a 'small castle' built on a rock about a thousand years ago."
    },
    {
-    "hook": "Little Castle",
-    "text": "Its old name meant 'little castle', and it starts with L."
+    "hook": "Letter Count",
+    "text": "It starts with L, ends with G, and has ten letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
@@ -1073,10 +1098,10 @@
    "Differdange",
    "Dudelange",
    "Brussels",
-   "Paris",
-   "Berlin"
+   "Paris"
   ],
-  "funFact": "Since 2020 this country has made all buses, trains and trams free for everyone, a first in the world.",
+  "rival": "Esch-sur-Alzette",
+  "funFact": "Foreigners make up about seven in ten residents of Luxembourg City, from roughly 160 nationalities.",
   "otherCities": [
    "Esch-sur-Alzette"
   ]
@@ -1087,37 +1112,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Whole City Listed",
-    "text": "The whole city has been a World Heritage Site since 1980, with 320 monuments packed inside it."
+    "hook": "Old Theater",
+    "text": "A theater built in just ten months in 1731 is still in use and is one of the oldest working in Europe."
    },
    {
-    "hook": "Arabic Roots",
-    "text": "The local language grew from Arabic but is written in Latin letters, and it is an official language of the European Union."
+    "hook": "Walled Peninsula",
+    "text": "About 320 monuments are packed into a walled peninsula between two harbors, in an area smaller than a quarter square mile."
    },
    {
-    "hook": "Smallest Capital",
-    "text": "At about a quarter of a square mile, it is the smallest capital in the European Union."
+    "hook": "Signed Masterpiece",
+    "text": "A grand church here holds the largest painting by Caravaggio and the only one he ever signed."
    }
   ],
   "nameHints": [
    {
     "hook": "Leader's Name",
-    "text": "It is named after Jean de Valette, the leader of the knights who built the city."
+    "text": "It honors the leader who defended the island in 1565, but he died before it was finished."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with V, ends with A, and has eight letters."
+    "text": "It starts with V, ends with A, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
+   "Birkirkara",
    "Sliema",
    "Mdina",
-   "Birgu",
-   "Rome",
-   "Tunis",
-   "Tripoli"
+   "Palermo",
+   "Rome"
   ],
-  "funFact": "A church in Valletta holds a giant painting by Caravaggio, the only one he ever signed.",
+  "rival": "Birkirkara",
+  "funFact": "Valletta was named Europe's sunniest city in 2016, with about 3,000 hours of sunshine a year.",
   "otherCities": [
    "Sliema",
    "Mdina",
@@ -1137,32 +1163,33 @@
     "text": "The great Russian poet Alexander Pushkin lived here for a few years in the 1820s, and his house is now a museum."
    },
    {
-    "hook": "Cannon Bell",
-    "text": "A white stone arch finished in 1840 once held a huge bell made from the copper of captured cannons."
+    "hook": "White Stone",
+    "text": "Its nickname is the city of white stone, and many people still shop at big open-air bazaars."
    },
    {
-    "hook": "Monastery Village",
-    "text": "Founded in 1436 as a tiny village around a monastery, it is now home to nearly a third of the country's people."
+    "hook": "Cathedral And Arch",
+    "text": "A cathedral from the 1830s and a triumphal arch finished in 1840 are among the best-known sights downtown."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with C, ends with U, and has eight letters."
+    "hook": "Spring Name",
+    "text": "Its name may come from words for 'spring' and 'new', because it grew up around a small spring."
    },
    {
-    "hook": "Sounds Like",
-    "text": "It sounds like 'kish-ee-NOW'."
+    "hook": "Letter Count",
+    "text": "It starts with C, ends with U, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
+   "Tiraspol",
    "Balti",
+   "Bender",
    "Cahul",
-   "Orhei",
-   "Bucharest",
-   "Kyiv",
-   "Iasi"
+   "Soroca"
   ],
+  "rival": "Tiraspol",
   "funFact": "The 2003 hit behind the Numa Numa video craze, Dragostea din tei, was sung by the band O-Zone, which formed in Chisinau.",
   "otherCities": [
    "Balti",
@@ -1177,12 +1204,12 @@
   ],
   "cityClues": [
    {
-    "hook": "Hollywood Princess",
-    "text": "A Hollywood movie star married the prince here in 1956 and became a princess."
-   },
-   {
     "hook": "Ocean Explorer",
     "text": "The famous ocean explorer Jacques Cousteau ran the ocean museum here for over thirty years."
+   },
+   {
+    "hook": "Rocky Old Town",
+    "text": "The old town sits on a rocky promontory called the Rock, and the prince's palace stands on top of it."
    },
    {
     "hook": "Street Race",
@@ -1191,12 +1218,13 @@
   ],
   "nameHints": [
    {
-    "hook": "Same Name",
-    "text": "The city and the country share the same name."
+    "hook": "Solitary One",
+    "text": "Ancient Greeks called the rocky spot 'Monoikos', which means 'the solitary one'."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with M, ends with O, and has six letters."
+    "text": "It starts with M, ends with O, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
@@ -1207,7 +1235,8 @@
    "Paris",
    "Rome"
   ],
-  "funFact": "About one fifth of Monaco's land was built out into the sea since the 1960s, using fill to make new neighborhoods.",
+  "rival": "Nice",
+  "funFact": "Hollywood actress Grace Kelly married Prince Rainier here in 1956 and became a princess.",
   "otherCities": []
  },
  {
@@ -1218,36 +1247,37 @@
   ],
   "cityClues": [
    {
-    "hook": "Pelican Lake",
-    "text": "The biggest lake in Southern Europe, home to rare Dalmatian pelicans, lies about 15 miles from this city."
-   },
-   {
     "hook": "Two Rivers",
-    "text": "Where the Ribnica and Moraca rivers join here, mountain foothills meet a flat plain."
+    "text": "Two rivers meet here, and one has carved a canyon about 65 feet deep through the middle of town."
    },
    {
     "hook": "Cable Bridge",
     "text": "A cable-stayed bridge opened here in 2005 has one tilted tower rising about 187 feet above the river."
+   },
+   {
+    "hook": "Huge Cathedral",
+    "text": "A big cathedral dedicated to the Resurrection of Christ took twenty years to build and was finished in 2013."
    }
   ],
   "nameHints": [
    {
     "hook": "Little Hill",
-    "text": "Its name means 'below the little hill' in the local language."
+    "text": "Its name means 'under the hill' in the local language, after a hill beside the town."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with P, ends with A, and has nine letters."
+    "text": "It starts with P, ends with A, and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Kotor",
    "Budva",
+   "Niksic",
    "Bar",
-   "Belgrade",
-   "Sarajevo",
-   "Tirana"
+   "Herceg Novi"
   ],
+  "rival": "Kotor",
   "funFact": "Podgorica gets about 65 inches of rain a year, more than any other capital in Europe.",
   "otherCities": [
    "Kotor",
@@ -1267,12 +1297,12 @@
     "text": "The royal palace on the main square stands on 13,659 wooden poles driven deep into soft ground."
    },
    {
-    "hook": "Seat Elsewhere",
-    "text": "It is the official capital, yet the government meets in a different city."
-   },
-   {
     "hook": "Painter's Collection",
     "text": "One museum here has the world's largest collection of paintings and drawings by Van Gogh."
+   },
+   {
+    "hook": "Ring Of Canals",
+    "text": "Narrow gabled houses from the 1600s line a ring of canals, a World Heritage Site since 2010, crossed by over 1,200 bridges."
    }
   ],
   "nameHints": [
@@ -1282,17 +1312,18 @@
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with A, ends with 'dam', and has nine letters."
+    "text": "It starts with A, ends with 'dam', and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Rotterdam",
    "Utrecht",
    "Eindhoven",
-   "Brussels",
-   "Berlin",
-   "Antwerp"
+   "Groningen",
+   "Maastricht"
   ],
+  "rival": "Rotterdam",
   "funFact": "Around 12,000 bicycles are fished out of Amsterdam's canals every year, and Guinness World Records lists it as a record.",
   "otherCities": [
    "Rotterdam",
@@ -1306,12 +1337,12 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Emperor's Birthplace",
-    "text": "A Byzantine emperor who built the great church of Hagia Sophia was born in a town close to here."
-   },
-   {
     "hook": "Mother Teresa",
     "text": "A memorial house opened in 2009 honors the girl born here in 1910 who became Saint Teresa of Calcutta."
+   },
+   {
+    "hook": "Mountain Cross",
+    "text": "A cable car climbs a mountain about 3,500 feet high behind the city, and a huge cross stands at the top."
    },
    {
     "hook": "Stone Bridge",
@@ -1320,22 +1351,23 @@
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with S, ends with E, and has six letters."
+    "hook": "Roman Roots",
+    "text": "It grew from a Roman town called Scupi, mentioned by the Greek writer Ptolemy around the year 150."
    },
    {
-    "hook": "Sounds Like",
-    "text": "It sounds like 'SKOP-yeh'."
+    "hook": "Letter Count",
+    "text": "It starts with S, ends with E, and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Ohrid",
    "Bitola",
+   "Kumanovo",
    "Tetovo",
-   "Sofia",
-   "Tirana",
-   "Belgrade"
+   "Prilep"
   ],
+  "rival": "Ohrid",
   "funFact": "The old railway station clock in Skopje is stopped at 17 minutes past five, the moment a big earthquake struck in 1963. The building is now a museum.",
   "otherCities": [
    "Ohrid",
@@ -1353,8 +1385,8 @@
     "text": "A museum here holds the Kon-Tiki, a balsa-wood raft that sailed across the Pacific Ocean in 1947."
    },
    {
-    "hook": "New Name",
-    "text": "Named in honor of a Danish king in 1624, it kept his name for 300 years."
+    "hook": "Sculpture Park",
+    "text": "A big park here is home to a huge outdoor collection of sculptures by Gustav Vigeland."
    },
    {
     "hook": "Ski Jump",
@@ -1363,23 +1395,24 @@
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts and ends with the letter O and has four letters."
+    "hook": "King's Name",
+    "text": "In 1624 a Danish king renamed it after himself, and that name stayed in use until 1925."
    },
    {
-    "hook": "Sounds Like",
-    "text": "It sounds like 'OZ-low'."
+    "hook": "Letter Count",
+    "text": "It starts and ends with the letter O and has four letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Bergen",
    "Trondheim",
    "Stavanger",
-   "Stockholm",
-   "Copenhagen",
-   "Helsinki"
+   "Tromso",
+   "Kristiansand"
   ],
-  "funFact": "The aerosol spray can was invented by Erik Rotheim, a Norwegian engineer born in Oslo, who applied for his patent in 1926.",
+  "rival": "Bergen",
+  "funFact": "Inside the city limits are 40 islands and 343 lakes, and about two thirds of the land is protected forest, hills and lakes.",
   "otherCities": [
    "Bergen",
    "Trondheim",
@@ -1392,12 +1425,12 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Court Moved",
-    "text": "In 1596 a king moved the capital and royal court here from Krakow."
+    "hook": "Palace Tower",
+    "text": "A 777-foot palace tower, shaped partly like New York's Empire State Building, rises over the downtown skyline."
    },
    {
-    "hook": "Two Nobel Prizes",
-    "text": "Marie Curie, the first person to win two Nobel Prizes, was born in this city."
+    "hook": "Rebuilt Old Town",
+    "text": "Its colorful old town, rebuilt from the ground up in the 1900s, has been a World Heritage Site since 1980."
    },
    {
     "hook": "Sword Mermaid",
@@ -1406,22 +1439,23 @@
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with W and has six letters."
+    "hook": "Legend Of Names",
+    "text": "A legend ties its name to a fisherman called Wars and a mermaid called Sawa."
    },
    {
     "hook": "Hidden Words",
-    "text": "The first three letters spell 'war' and the last three letters spell 'saw'."
+    "text": "It has six letters, and the first three spell 'war' while the last three spell 'saw'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Krakow",
-   "Gdansk",
+   "Lodz",
    "Wroclaw",
-   "Berlin",
-   "Prague",
-   "Vilnius"
+   "Poznan",
+   "Gdansk"
   ],
+  "rival": "Krakow",
   "funFact": "The heart of the composer Frederic Chopin is kept inside a pillar of a church in this city.",
   "otherCities": [
    "Krakow",
@@ -1439,33 +1473,34 @@
     "text": "Of all the mainland capitals in Europe, this one lies farthest west, where a river meets the Atlantic Ocean."
    },
    {
-    "hook": "Sea Route",
-    "text": "The explorer Vasco da Gama sailed from here in 1497 on the first sea voyage from Europe to India."
+    "hook": "River Tower",
+    "text": "A carved 16th century tower stands by the water near a grand monastery, and both are World Heritage Sites."
    },
    {
-    "hook": "Long Bridge",
-    "text": "A bridge over the Tagus River here is the longest in the European Union, over 10 miles long with its viaducts."
+    "hook": "Custard Tarts",
+    "text": "A famous bakery here has sold creamy custard tarts since 1837 and still keeps its recipe secret."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with L and has six letters."
+    "hook": "Ulysses Legend",
+    "text": "A legend says the hero Ulysses founded it, though nobody knows where the name really comes from."
    },
    {
     "hook": "Sounds Like",
-    "text": "It sounds like the name Liz followed by 'bun'."
+    "text": "It has six letters and sounds like the name Liz followed by 'bun'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Porto",
-   "Faro",
    "Coimbra",
-   "Madrid",
-   "Seville",
-   "Barcelona"
+   "Braga",
+   "Faro",
+   "Funchal"
   ],
-  "funFact": "A bakery in the Belem district has sold custard tarts since 1837 and still keeps its recipe secret.",
+  "rival": "Porto",
+  "funFact": "Saint Anthony, often called Anthony of Padua, was born here, and every June 13 the city celebrates him with a holiday.",
   "otherCities": [
    "Porto",
    "Faro",
@@ -1478,36 +1513,37 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "First Mention",
-    "text": "The city first appears in writing in 1459, in a paper signed by Prince Vlad, whose name inspired Count Dracula."
-   },
-   {
-    "hook": "Palace Giant",
-    "text": "A giant palace with about 1,000 rooms is among the largest buildings on Earth."
+    "hook": "Village Museum",
+    "text": "A big lakeside park holds an open-air museum of old village houses brought from all over the country."
    },
    {
     "hook": "Little Paris",
     "text": "Wide boulevards and a triumphal arch earned it the nickname Little Paris."
+   },
+   {
+    "hook": "Palace Giant",
+    "text": "A giant palace with about 1,000 rooms is among the largest buildings on Earth."
    }
   ],
   "nameHints": [
    {
     "hook": "Shepherd Story",
-    "text": "A story says a shepherd named Bucur founded it, and his name sounds like 'joy'."
+    "text": "Tradition says a legendary shepherd named Bucur founded it, a name linked to a word meaning 'joy'."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with B, ends with T, and has nine letters."
+    "text": "It starts with B, ends with T, and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Cluj-Napoca",
    "Timisoara",
-   "Brasov",
-   "Sofia",
-   "Budapest",
-   "Chisinau"
+   "Iasi",
+   "Constanta",
+   "Brasov"
   ],
+  "rival": "Cluj-Napoca",
   "funFact": "This city says it was the first in the world lit by oil lamps, in 1857, using oil refined nearby.",
   "otherCities": [
    "Cluj-Napoca",
@@ -1521,37 +1557,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Block Game",
-    "text": "The puzzle game Tetris, where falling blocks must fit together, was invented in this city in 1984."
+    "hook": "Palace Stations",
+    "text": "Its subway is the busiest in Europe, and many stations are decorated like underground palaces."
    },
    {
-    "hook": "Huge Bell",
-    "text": "The largest bell in the world, which cracked before it was ever rung, is on display here."
+    "hook": "Ballet Home",
+    "text": "A grand columned theater here is home to one of the world's best-known ballet companies."
    },
    {
-    "hook": "Biggest City",
-    "text": "It is the most populous city in Europe, built along a winding river."
+    "hook": "Onion Domes",
+    "text": "A cathedral on the main square has swirling, colorful onion domes, and each one is decorated differently."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with M and has six letters."
+    "hook": "River Name",
+    "text": "It is probably named after its river, whose name may come from a word meaning 'wet' or 'marshy'."
    },
    {
     "hook": "Hidden Animal",
-    "text": "The last three letters spell an animal that says moo."
+    "text": "It has six letters, and the last three spell an animal that says moo.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "St. Petersburg",
-   "Kazan",
    "Novosibirsk",
-   "Kyiv",
-   "Minsk",
-   "Helsinki"
+   "Kazan",
+   "Yekaterinburg",
+   "Sochi"
   ],
-  "funFact": "In the old local language, the word for red also meant beautiful, so the famous red square once meant Beautiful Square.",
+  "rival": "St. Petersburg",
+  "funFact": "The block-stacking puzzle game Tetris was invented in Moscow in 1984 and went on to sell around the world.",
   "otherCities": [
    "St. Petersburg",
    "Kazan",
@@ -1564,37 +1601,39 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Two Leaders",
-    "text": "Two leaders called Captains Regent share power as heads of state, and they are chosen every six months."
+    "hook": "Cable Car",
+    "text": "A cable car makes a two-minute ride down to the lower town, and cars are banned from much of the center."
    },
    {
     "hook": "Crossbow Contests",
-    "text": "Each September 3, crossbow teams in 1300s costume compete in a contest here, and the country keeps a crossbow corps."
+    "text": "Teams in medieval costume compete in a yearly crossbow contest on these hilltop streets."
    },
    {
     "hook": "Three Towers",
-    "text": "Three old stone towers stand on three peaks of a rocky mountain, and they appear on a flag."
+    "text": "Three old stone towers, built in the 11th, 13th and 14th centuries, stand along the ridge of a rocky mountain."
    }
   ],
   "nameHints": [
    {
-    "hook": "Same Name",
-    "text": "The city and the country share the same name."
+    "hook": "Stonecutter Saint",
+    "text": "It honors a saint called Marinus, said to have been a stonecutter who founded it around the year 301."
    },
    {
-    "hook": "Stonecutter Saint",
-    "text": "It is named after Saint Marinus, who is said to have been a stonecutter."
+    "hook": "Two Words",
+    "text": "It is two words of three and six letters, nine letters in all, starting with S and M.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Rimini",
-   "Ravenna",
    "Bologna",
+   "Ravenna",
    "Florence",
    "Rome",
    "Venice"
   ],
-  "funFact": "Its written laws from the year 1600 are said to be the oldest constitution still in use anywhere.",
+  "rival": "Rimini",
+  "funFact": "About 3 million people visit each year, yet only around 4,100 live here, so each resident is outnumbered by hundreds of visitors.",
   "otherCities": []
  },
  {
@@ -1603,12 +1642,12 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Tennis Stars",
-    "text": "Tennis star Novak Djokovic is from this city, which also produced champions Ana Ivanovic and Jelena Jankovic."
-   },
-   {
     "hook": "Glowing Ashes",
     "text": "A museum here keeps the ashes of the inventor Nikola Tesla in a golden glowing ball."
+   },
+   {
+    "hook": "Giant Church",
+    "text": "One of the largest Orthodox churches in the world, topped with a huge white dome, was built here in the 1900s."
    },
    {
     "hook": "Two Rivers",
@@ -1622,18 +1661,19 @@
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with B, ends with E, and has eight letters."
+    "text": "It starts with B, ends with E, and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Novi Sad",
    "Nis",
    "Kragujevac",
-   "Zagreb",
-   "Sarajevo",
-   "Budapest"
+   "Subotica",
+   "Pancevo"
   ],
-  "funFact": "Just outside Belgrade is Vinca, a village about 7,000 years old, where pottery with strange symbols was found that some call the oldest writing.",
+  "rival": "Novi Sad",
+  "funFact": "Near this city lies Vinca, home to a culture about 7,000 years old whose pottery carries strange symbols some call the oldest writing.",
   "otherCities": [
    "Novi Sad",
    "Nis",
@@ -1646,37 +1686,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Royal Crowns",
-    "text": "From 1536 to 1783 this city was the capital of the Kingdom of Hungary, and eleven kings were crowned here."
+    "hook": "Coronation City",
+    "text": "From 1536 to 1783 eleven kings were crowned in its cathedral, earning it the nickname Coronation City."
    },
    {
-    "hook": "Car Country",
-    "text": "The country builds more cars per person than any other in the world, and a big Volkswagen plant sits here."
+    "hook": "Flying Saucer",
+    "text": "A famous bridge over the Danube carries a flying-saucer-shaped lookout on top of its single tall tower."
    },
    {
-    "hook": "Close Neighbors",
-    "text": "Another capital city lies only about 31 miles away, the closest pair of capitals in Europe."
+    "hook": "Hilltop Castle",
+    "text": "A big castle with four corner towers stands on a hill above the Danube and the old town."
    }
   ],
   "nameHints": [
    {
-    "hook": "Naughty Start",
-    "text": "The first four letters spell a word you might call a pesky little sibling."
+    "hook": "Many Names",
+    "text": "For centuries it was also called Pressburg in German and Pozsony in Hungarian, and its present name dates from 1919."
    },
    {
-    "hook": "Hot Rock",
-    "text": "It ends with 'lava', the hot melted rock that comes out of a volcano."
+    "hook": "Hidden Words",
+    "text": "It has ten letters, starts with the word for a pesky child, 'brat', and ends with 'lava', like volcano rock.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Kosice",
+   "Presov",
    "Zilina",
    "Nitra",
-   "Vienna",
-   "Budapest",
-   "Prague"
+   "Banska Bystrica"
   ],
-  "funFact": "After World War One, Slovak Americans suggested renaming Bratislava Wilson City after United States President Woodrow Wilson.",
+  "rival": "Kosice",
+  "funFact": "A six-year-old Mozart performed in this city in 1762, when it was still known by its German name, Pressburg.",
   "otherCities": [
    "Kosice",
    "Zilina"
@@ -1692,32 +1733,33 @@
     "text": "The oldest wooden wheel ever found, about 5,000 years old, was dug up in marshes just outside this city."
    },
    {
-    "hook": "Dragon Legend",
-    "text": "Legend says the hero Jason slew a monster in the marsh here, and a dragon is now the city's symbol."
+    "hook": "Dragon Bridge",
+    "text": "A bridge over the river is guarded by dragon statues, because a dragon is the symbol of this city."
    },
    {
-    "hook": "Green Capital",
-    "text": "It won the European Green Capital award for 2016, and cars are banned from its old center."
+    "hook": "Castle Funicular",
+    "text": "A castle on a hill above the old center is reached by a funicular railway added in 2006."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with L, ends with A, and has nine letters."
+    "hook": "Beloved Word",
+    "text": "Its name may come from a Slavic word meaning 'to love' or 'beloved'."
    },
    {
-    "hook": "Beloved Word",
-    "text": "It sounds like 'LYOOB-lyah-nah' and may be linked to a word meaning 'beloved'."
+    "hook": "Letter Count",
+    "text": "It starts with L, ends with A, and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Maribor",
-   "Celje",
    "Koper",
-   "Zagreb",
-   "Vienna",
-   "Trieste"
+   "Celje",
+   "Kranj",
+   "Novo Mesto"
   ],
+  "rival": "Maribor",
   "funFact": "Ljubljana's river is called the river of seven names, because it vanishes underground several times and returns under a new name each time.",
   "otherCities": [
    "Maribor",
@@ -1735,32 +1777,33 @@
     "text": "An ancient Egyptian temple, moved stone by stone from the Nile, now stands in a park here."
    },
    {
-    "hook": "Don Quixote",
-    "text": "The author of Don Quixote, Miguel de Cervantes, spent his last years here and is buried in a convent."
+    "hook": "Art Avenue",
+    "text": "Three great art museums line one grand tree-lined avenue, in an area that is a World Heritage site."
    },
    {
-    "hook": "Court Moved",
-    "text": "In 1561 the king made it his permanent home, near the middle of the country, and it became the capital."
+    "hook": "Royal Park",
+    "text": "A royal park founded in 1631 covers about 340 acres and is the most visited place in the city."
    }
   ],
   "nameHints": [
    {
-    "hook": "Letter Count",
-    "text": "It starts with M and has six letters."
+    "hook": "Water Stream",
+    "text": "Its name may come from an old Latin word for a stream of water, or an Arabic word for a spring."
    },
    {
     "hook": "Hidden Word",
-    "text": "Its first three letters spell a word that means angry or crazy."
+    "text": "It has six letters, and the first three spell a word that means angry or crazy.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Barcelona",
-   "Seville",
    "Valencia",
-   "Bilbao",
-   "Lisbon",
-   "Toledo"
+   "Seville",
+   "Zaragoza",
+   "Bilbao"
   ],
+  "rival": "Barcelona",
   "funFact": "Guinness World Records lists Madrid's Sobrino de Botin, open since 1725 and known for roast suckling pig, as the oldest restaurant in the world.",
   "otherCities": [
    "Barcelona",
@@ -1783,7 +1826,7 @@
    },
    {
     "hook": "Island City",
-    "text": "It is built on islands where a lake meets the Baltic Sea, with a huge chain of islands just offshore."
+    "text": "It is built on 14 islands where a big lake meets the Baltic Sea, with a vast chain of islands just offshore."
    }
   ],
   "nameHints": [
@@ -1793,17 +1836,18 @@
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with S, has nine letters, and begins with the word 'stock'."
+    "text": "It starts with S and has nine letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Gothenburg",
    "Malmo",
    "Uppsala",
-   "Oslo",
-   "Copenhagen",
-   "Helsinki"
+   "Vasteras",
+   "Orebro"
   ],
+  "rival": "Gothenburg",
   "funFact": "Water in central Stockholm is so clean that people dive and fish downtown, and trout and salmon spawn there.",
   "otherCities": [
    "Gothenburg",
@@ -1817,16 +1861,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Federal City",
-    "text": "Officially it is not called a capital at all, but the 'federal city'."
+    "hook": "Onion Market",
+    "text": "Each November the old streets host a festive market devoted entirely to onions."
+   },
+   {
+    "hook": "Covered Walkways",
+    "text": "About four miles of covered arcades line the old streets, making one of the longest covered shopping walks in Europe."
    },
    {
     "hook": "Clock Tower",
     "text": "A medieval clock tower here puts on a show of moving figures four minutes before every hour."
-   },
-   {
-    "hook": "River Loop",
-    "text": "A clear, fast river loops almost all the way around the old town, and people float down it in summer."
    }
   ],
   "nameHints": [
@@ -1836,7 +1880,8 @@
    },
    {
     "hook": "Sounds Like",
-    "text": "It has four letters, starts with B, and sounds like the word 'burn'."
+    "text": "It has four letters, starts with B, and sounds like the word 'burn'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
@@ -1844,9 +1889,9 @@
    "Geneva",
    "Basel",
    "Lausanne",
-   "Vienna",
-   "Vaduz"
+   "Lucerne"
   ],
+  "rival": "Zurich",
   "funFact": "Albert Einstein lived in a flat here from 1903 to 1905, the year he published papers that changed science.",
   "otherCities": [
    "Zurich",
@@ -1862,16 +1907,16 @@
   ],
   "cityClues": [
    {
-    "hook": "Helicopter Pioneer",
-    "text": "Igor Sikorsky, who pioneered the helicopter, was born in this city in 1889."
-   },
-   {
     "hook": "Deep Station",
     "text": "One subway station here is about 346 feet underground, among the deepest in the world."
    },
    {
-    "hook": "Queen Of France",
-    "text": "A princess from this city, Anne, became queen of France in 1051 after marrying King Henry I."
+    "hook": "Cave Monastery",
+    "text": "A famous monastery complex on a hillside above the river has golden domes and underground caves."
+   },
+   {
+    "hook": "Hills And Beaches",
+    "text": "Wooded hills rise above a wide river here, and the city has 16 developed beaches along the water."
    }
   ],
   "nameHints": [
@@ -1881,17 +1926,18 @@
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with K, ends with V, and has four letters."
+    "text": "It starts with K, ends with V, and has four letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Kharkiv",
    "Odesa",
+   "Kharkiv",
    "Lviv",
-   "Minsk",
-   "Chisinau",
-   "Warsaw"
+   "Dnipro",
+   "Zaporizhzhia"
   ],
+  "rival": "Odesa",
   "funFact": "Kyiv cake, made of nut meringue and buttercream, has been baked in the city since 1956 and even has its own patent.",
   "otherCities": [
    "Kharkiv",
@@ -1905,36 +1951,37 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Flood Gates",
-    "text": "Giant steel gates across the river, finished in 1982, protect this city from tidal surges."
+    "hook": "Zero Longitude",
+    "text": "The line marking zero degrees of longitude, where east meets west, runs through an old observatory here."
    },
    {
     "hook": "Oldest Subway",
     "text": "The world's oldest underground railway runs here, and it opened in 1863."
    },
    {
-    "hook": "Zero Longitude",
-    "text": "The line marking zero degrees of longitude, where east meets west, runs through an old observatory here."
+    "hook": "Lifting Bridge",
+    "text": "A famous bridge with two stone towers lifts its middle section to let tall boats pass."
    }
   ],
   "nameHints": [
    {
-    "hook": "Dog Author",
-    "text": "The author of 'The Call of the Wild', a story about a dog, had this as his last name."
+    "hook": "Roman Name",
+    "text": "Romans wrote it as 'Londinium', a name that may come from an older Celtic word."
    },
    {
     "hook": "Letter Count",
-    "text": "It starts with L, ends with 'don', and has six letters."
+    "text": "It starts with L, ends with 'don', and has six letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Manchester",
-   "Liverpool",
+   "Birmingham",
    "Edinburgh",
    "Glasgow",
-   "Dublin",
-   "Paris"
+   "Liverpool"
   ],
+  "rival": "Manchester",
   "funFact": "Big Ben is really the nickname of the giant bell inside the clock tower, not of the tower itself.",
   "otherCities": [
    "Manchester",
@@ -1948,8 +1995,8 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Space Watchers",
-    "text": "This tiny country runs its own astronomy observatory, and it operates a telescope in Arizona."
+    "hook": "Egyptian Obelisk",
+    "text": "A tall obelisk brought from Egypt in Roman times stands in the great oval square, moved to its spot in 1586."
    },
    {
     "hook": "Striped Guards",
@@ -1962,12 +2009,13 @@
   ],
   "nameHints": [
    {
-    "hook": "Same Name",
-    "text": "The city and the country share the same name, and it is two words."
+    "hook": "Hill Name",
+    "text": "Its name comes from a hill that was named after an old Etruscan settlement."
    },
    {
-    "hook": "Hill Name",
-    "text": "Its first word comes from the name of a hill in Rome, and it starts with V."
+    "hook": "Two Words",
+    "text": "It is two words, starting with V and C, with eleven letters in all.",
+    "letters": true
    }
   ],
   "cityDistractors": [
@@ -1978,6 +2026,7 @@
    "Naples",
    "Turin"
   ],
+  "rival": "Rome",
   "funFact": "This country's bank has cash machines that can give instructions in Latin, a language almost nobody speaks every day.",
   "otherCities": []
  }

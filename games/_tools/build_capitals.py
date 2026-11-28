@@ -11,8 +11,9 @@ def _license_url(lic):
     if l in('cc0','cc0 1.0'): return 'https://creativecommons.org/publicdomain/zero/1.0/'
     mm=re.match(r'cc (by(?:-sa)?) (\d\.\d)',l)
     return 'https://creativecommons.org/licenses/%s/%s/'%(mm.group(1),mm.group(2)) if mm else None
-def city_block(m,reverse):
-    """reverse=True is the deck where the place is the answer: a rank naming the place waits for the reveal."""
+def city_block(m,reverse,cap=''):
+    """reverse=True is the deck where the place is the answer: a rank naming the place waits for the reveal.
+    In the forward deck the rank waits too when it names the capital (a city that shares its country's name)."""
     stats=[]
     for st in m['stats']:
         v=st['value']
@@ -21,7 +22,7 @@ def city_block(m,reverse):
             v=', '.join(sorted(parts,key=lambda x:('U.S.' in x or 'United States' in x)))
             v=v.replace('the United States','the U.S.')
         row={'label':st['label'],'value':v}
-        if reverse and st['label']=='Rank': row['hide']=True
+        if st['label']=='Rank' and (reverse or (cap and strip(cap).lower() in strip(v).lower())): row['hide']=True
         stats.append(row)
     cr=m['credit']
     return {'image':m['image'],'imageAvif':m['imageAvif'],'alt':m['imageAlt'],'stats':stats,'wikiUrl':m['wikiUrl'],
@@ -79,9 +80,11 @@ canon={nk(c['capital']):c['capital'] for c in src}
 for c in src:
     c['cityDistractors']=[canon.get(nk(x),x) for x in c['cityDistractors']]
     c['otherCities']=[canon.get(nk(x),x) for x in c.get('otherCities',[])]
+    if c.get('rival'): c['rival']=canon.get(nk(c['rival']),c['rival'])
 for i,c in enumerate(src,1):
     b=base[c['place']]; cap=c['capital']; al=c.get('capitalAliases',[])
-    assert len(c['cityClues'])==3 and len(c['nameHints'])==2 and len(set(c['cityDistractors']))==6, c['place']
+    assert len(c['cityClues'])==3 and len(c['nameHints'])==2 and 3<=len(set(c['cityDistractors']))==len(c['cityDistractors'])<=6, c['place']
+    assert c.get('rival') in c['cityDistractors'], (c['place'],'rival must be one of cityDistractors')
     for x in c['cityClues']+c['nameHints']:
         if len(x['text'].split())>22 or len(x['hook'].split())>3: problems.append((c['place'],'len',x['hook']))
     lowcap={strip(z).lower() for z in [cap]+al}
@@ -93,7 +96,7 @@ for i,c in enumerate(src,1):
     if l2: problems.append((c['place'],'clue leaks place',l2))
     if l3: problems.append((c['place'],'hint leaks capital',l3))
     cities|={cap}|set(c['cityDistractors'])|set(c.get('otherCities',[]))
-    f={"id":"%s_%03d"%(fwd_id,i),"answer":cap,"acceptedAliases":al,"plausibleDistractors":c['cityDistractors'],
+    f={"id":"%s_%03d"%(fwd_id,i),"answer":cap,"acceptedAliases":al,"plausibleDistractors":c['cityDistractors'],"rival":c['rival'],
        "prompt":{"lead":"What is the capital of","name":c['place'],"tail":"?"},
        "starterClues":c['cityClues'],"extraClues":c['nameHints'],"funFact":c['funFact'],"credit":None,"revealCredit":None}
     r={"id":"%s_%03d"%(rev_id,i),"answer":c['place'],"acceptedAliases":b.get('acceptedAliases',[]),"plausibleDistractors":b['plausibleDistractors'],
@@ -101,7 +104,7 @@ for i,c in enumerate(src,1):
        "starterClues":c['cityClues'],"extraClues":pick_extras(b,c),"funFact":c['funFact'],"credit":None,"revealCredit":None}
     m=MEDIA.get('%s:%s'%(which,c['place']))
     if m:
-        f['city']=city_block(m,False); r['city']=city_block(m,True)
+        f['city']=city_block(m,False,cap); r['city']=city_block(m,True)
     if which=='us':
         st=rid[c['place']]
         f.update(image=None,revealImage=None,map={"highlight":st,"star":st,"revealHighlight":st,"revealLabel":cap})

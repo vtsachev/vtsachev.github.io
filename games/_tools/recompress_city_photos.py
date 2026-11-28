@@ -44,7 +44,7 @@ def main():
             sys.exit(f"{key}: source not in cache ({m['credit']['title']})")
         im = Image.open(src)
         im.load()
-        avif, webp, qa, qw = F.encode_city_photo(im, F.CROP_VBIAS.get(key, 0.5))
+        avif, webp, qa, qw = F.encode_city_photo(im, F.CROP_VBIAS.get(key, 0.5), F.CROP_HBIAS.get(key, 0.5))
         slug = os.path.basename(m["image"])[len("city_"):-len(".webp")]
         with open(os.path.join(F.GAMES, m["image"]), "wb") as fh:
             fh.write(webp)

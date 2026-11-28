@@ -20,26 +20,26 @@
    },
    "starterClues": [
     {
+     "hook": "Lightning Route",
+     "text": "In 1886 this city launched a streetcar system so early to use electricity that it was nicknamed the Lightning Route."
+    },
+    {
      "hook": "Country Legend",
      "text": "Country singer Hank Williams, who wrote \"Your Cheatin' Heart,\" is buried in this city."
     },
     {
-     "hook": "Flying School",
-     "text": "In 1910 the Wright brothers ran the country's first civilian flying school on a farm field outside this city."
-    },
-    {
-     "hook": "Lightning Route",
-     "text": "In 1886 this city launched a streetcar system so early to use electricity that it was nicknamed the Lightning Route."
+     "hook": "Bus Boycott",
+     "text": "In December 1955 Rosa Parks was arrested on a bus here, which set off a famous bus boycott."
     }
    ],
    "extraClues": [
     {
-     "hook": "Bus Hero",
-     "text": "In 1955 Rosa Parks refused to give up her bus seat in this state's capital, sparking a famous bus boycott."
-    },
-    {
      "hook": "Sweet Home",
      "text": "A famous rock song calls this state \"Sweet Home\"."
+    },
+    {
+     "hook": "Yellow Wings",
+     "text": "The state bird is a woodpecker called the yellowhammer, which flashes bright yellow under its wings."
     }
    ],
    "funFact": "F. Scott Fitzgerald met his future wife Zelda here in 1918, and the house where they lived is now a museum about them.",
@@ -111,8 +111,8 @@
    },
    "starterClues": [
     {
-     "hook": "Gold Strike",
-     "text": "A gold find in a creek valley in 1880 started this city, which became its state's capital in 1906."
+     "hook": "Rainy Days",
+     "text": "Rain falls here on about 230 days a year, feeding a rainforest below mountains up to 4,000 feet high."
     },
     {
      "hook": "River Of Ice",
@@ -133,7 +133,7 @@
      "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
     }
    ],
-   "funFact": "In 1917 the sea flooded a huge gold mine on Douglas Island by Juneau, and eyewitnesses saw a 200 foot geyser of saltwater shoot from its main shaft.",
+   "funFact": "On April 1, 2016, this city temporarily renamed itself UNO in a promotion with the toy company Mattel.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -197,16 +197,16 @@
    },
    "starterClues": [
     {
-     "hook": "Ancient Canals",
-     "text": "Farmers dug new canals here in the 1860s, following ditches the Hohokam people had dug centuries earlier."
+     "hook": "Spring Training",
+     "text": "Baseball teams hold spring training here, and star Willie Mays was among the players who came in the 1960s."
     },
     {
-     "hook": "Record Heat",
-     "text": "In 1990 the temperature here hit 122 degrees, so hot that some airplanes were grounded."
+     "hook": "Ringed By Peaks",
+     "text": "Mountains such as Camelback and South Mountain surround this desert valley, nicknamed the Valley of the Sun."
     },
     {
-     "hook": "Biggest Capital",
-     "text": "More than a million and a half people live here, more than in any other state capital."
+     "hook": "Hot Desert",
+     "text": "About 111 days a year reach 100 degrees here, and summer dust storms called haboobs roll through."
     }
    ],
    "extraClues": [
@@ -219,7 +219,7 @@
      "text": "A famous canyon more than a mile deep, carved by a mighty river, stretches across this state."
     }
    ],
-   "funFact": "The Musical Instrument Museum here is the largest of its kind in the world, with instruments from nearly 200 countries.",
+   "funFact": "The only thriving population of wild rosy-faced lovebirds in the United States lives in this desert city.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -288,8 +288,8 @@
    },
    "starterClues": [
     {
-     "hook": "Cows And Goats",
-     "text": "A charity based here sends farm animals like cows, goats and chickens to families around the world."
+     "hook": "Big Medal",
+     "text": "A race held here each March is known for giving finishers the world's largest marathon medal."
     },
     {
      "hook": "Library Bridge",
@@ -302,15 +302,15 @@
    ],
    "extraClues": [
     {
-     "hook": "Rice Bowl",
-     "text": "It grows nearly half of all the rice in the United States."
+     "hook": "Finders Keepers",
+     "text": "At one state park here you can dig for real diamonds and keep any you find."
     },
     {
-     "hook": "Giant Store",
-     "text": "Walmart, the biggest store chain in the world, started in a small town here."
+     "hook": "Rice Bowl",
+     "text": "It grows nearly half of all the rice in the United States."
     }
    ],
-   "funFact": "Near Murfreesboro, Arkansas, a state park lets visitors dig for diamonds and keep every gemstone they find. More than 75,000 diamonds have been found there.",
+   "funFact": "In the 1820s some people tried to rename this city Arkopolis, but the old name stuck.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -379,16 +379,16 @@
    },
    "starterClues": [
     {
+     "hook": "River Meeting",
+     "text": "Two rivers meet here, and a cool breeze from the bay takes the edge off hot summer days."
+    },
+    {
+     "hook": "Farm To Fork",
+     "text": "A water tower here calls this America's Farm to Fork Capital, and a yearly festival celebrates local farm food."
+    },
+    {
      "hook": "Rails Go East",
      "text": "In 1863 workers here began laying the first tracks of the railroad that would link the country coast to coast."
-    },
-    {
-     "hook": "Miners' Supply Stop",
-     "text": "Gold was found at a sawmill not far east in 1848, and this city became the supply stop for miners."
-    },
-    {
-     "hook": "Pony Express Finish",
-     "text": "Riders on fast horses carried mail across the country and ended their long trail in this city."
     }
    ],
    "extraClues": [
@@ -470,12 +470,12 @@
    },
    "starterClues": [
     {
-     "hook": "Gold Camp",
-     "text": "Gold seekers started this city in 1858 where a creek meets a river, at the foot of the Rocky Mountains."
-    },
-    {
      "hook": "Coin Factory",
      "text": "One of the country's coin factories is here, and coins it makes are stamped with a small letter D."
+    },
+    {
+     "hook": "Red Rock Stage",
+     "text": "An outdoor concert theater here is set among giant slabs of red rock."
     },
     {
      "hook": "Mile High",
@@ -565,8 +565,8 @@
      "text": "A story says a huge oak tree here once hid an important paper from the king's men."
     },
     {
-     "hook": "First Bikes",
-     "text": "In 1878 a sewing machine factory here built the first Columbia bicycles, with huge front wheels, for the Pope company."
+     "hook": "Insurance Hub",
+     "text": "Big insurance companies have offices here, which earned this city the nickname Insurance Capital of the World."
     },
     {
      "hook": "Famous Author",
@@ -651,12 +651,12 @@
      "text": "The central town square here, called the Green, comes from a plan made by William Penn in 1683."
     },
     {
-     "hook": "Tavern Vote",
-     "text": "A tavern here hosted the vote in 1787 that made its state the first to approve the Constitution."
+     "hook": "Wiggly Dessert",
+     "text": "The wiggly gelatin dessert Jell-O has been made at a factory here since 1964."
     },
     {
-     "hook": "Record Maker",
-     "text": "Eldridge Johnson, who built the company that sold the Victrola record player, grew up in this city."
+     "hook": "Race Weekend",
+     "text": "A speedway here hosts a NASCAR race weekend that draws about 65,000 fans, and a big summer music festival."
     }
    ],
    "extraClues": [
@@ -733,16 +733,16 @@
    },
    "starterClues": [
     {
-     "hook": "Halfway Pick",
-     "text": "In 1824 this spot was picked as capital because it lay about halfway between two older, rival towns."
-    },
-    {
-     "hook": "Movie Spring",
-     "text": "Scenes of the 1954 movie Creature from the Black Lagoon were filmed in a huge, deep spring near here."
+     "hook": "Canopy Roads",
+     "text": "Nine official roads here are covered by the arching branches of huge live oak trees."
     },
     {
      "hook": "Candy Stripes",
      "text": "The old capitol here has red-and-white candy-striped awnings, and a tall new capitol tower rises right behind it."
+    },
+    {
+     "hook": "College Town",
+     "text": "More than 70,000 students attend schools here, and football weekends take over this college town."
     }
    ],
    "extraClues": [
@@ -824,8 +824,8 @@
    },
    "starterClues": [
     {
-     "hook": "Terminus",
-     "text": "Railroad lines met here, and the spot was first called Terminus, which means the end of the line."
+     "hook": "Trail Loop",
+     "text": "A 22-mile loop of trail and transit, lined with art, circles this city."
     },
     {
      "hook": "Fizzy Drink",
@@ -846,7 +846,7 @@
      "text": "A 1986 state law says only sweet onions grown in a set area around the town of Vidalia may carry that name."
     }
    ],
-   "funFact": "More than seventy streets in this city have the word Peachtree in their names.",
+   "funFact": "This big city has the densest tree cover of any major U.S. city, which is why it is nicknamed the City in a Forest.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -915,16 +915,16 @@
    },
    "starterClues": [
     {
-     "hook": "Diamond Head",
-     "text": "A crater here got its English name when sailors found sparkling crystals on its slopes and thought they were diamonds."
-    },
-    {
      "hook": "Royal Lights",
      "text": "A royal palace here had electric lights in 1887, four years before the White House did."
     },
     {
-     "hook": "Tiny Guitar",
-     "text": "The ukulele, a small guitar-like instrument, was first made here in the 1880s by woodworkers from Portugal's Madeira islands."
+     "hook": "Diamond Head",
+     "text": "A crater here got its English name when sailors found sparkling crystals on its slopes and thought they were diamonds."
+    },
+    {
+     "hook": "Beach District",
+     "text": "A famous beach district between a canal and the Pacific holds most of this island's hotel rooms."
     }
    ],
    "extraClues": [
@@ -937,7 +937,7 @@
      "text": "It is the only U.S. state made up entirely of islands."
     }
    ],
-   "funFact": "In 2017 Honolulu became the first major U.S. city to ban looking at a phone while crossing the street.",
+   "funFact": "This is the most remote major U.S. city, about 2,350 miles from the nearest point on the mainland.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -997,16 +997,16 @@
    },
    "starterClues": [
     {
+     "hook": "Underground Heat",
+     "text": "Hot water from deep underground has warmed buildings here since 1892, making it a pioneer of this kind of heating."
+    },
+    {
      "hook": "Basque Block",
      "text": "A downtown block here honors one of the country's biggest Basque communities, with a museum, a pelota court and traditional food."
     },
     {
-     "hook": "Falcon Rescue",
-     "text": "A group based here helped bring peregrine falcons back from the edge of extinction and still breeds rare birds of prey."
-    },
-    {
-     "hook": "Underground Heat",
-     "text": "Hot water from deep underground has warmed buildings here since 1892, making it a pioneer of this kind of heating."
+     "hook": "Blue Field",
+     "text": "Fans cheer at a football stadium here that has a bright blue field instead of green."
     }
    ],
    "extraClues": [
@@ -1088,8 +1088,8 @@
    },
    "starterClues": [
     {
-     "hook": "Long Nine",
-     "text": "A group of very tall lawmakers called the Long Nine, including young Abraham Lincoln, helped move the state capital here."
+     "hook": "Famous Architect",
+     "text": "A house built from 1902 to 1904 here was designed by the architect Frank Lloyd Wright, and the state owns it now."
     },
     {
      "hook": "Horseshoe Lunch",
@@ -1110,7 +1110,7 @@
      "text": "Abraham Lincoln lived here before he became president, and the license plates say 'Land of Lincoln'."
     }
    ],
-   "funFact": "The Cozy Dog, a battered hot dog on a stick, went on sale in Springfield in 1946. Its first name was Crusty Cur, until the inventor's wife objected.",
+   "funFact": "A 1993 state resolution named this city the Chilli Capital of the Civilized World, spelling chili with two L's.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1179,7 +1179,7 @@
     },
     {
      "hook": "Circle Plan",
-     "text": "A man who helped plan Washington, D.C. laid out this city's streets in 1821, spreading out from a big circle."
+     "text": "A one mile square of streets spreads out from a big circle with a monument 284 feet tall in the middle."
     },
     {
      "hook": "Speedway",
@@ -1265,16 +1265,16 @@
    },
    "starterClues": [
     {
+     "hook": "Two Rivers",
+     "text": "Two rivers meet right beside downtown here, and one is named for a furry animal with a ringed tail."
+    },
+    {
      "hook": "Food Prize",
      "text": "The World Food Prize, often called the Nobel Prize for food and farming, is given out here each year."
     },
     {
-     "hook": "Ancient Site",
-     "text": "In 2010 workers digging for a new plant here found a 7,000-year-old site with old house remains and over 6,000 artifacts."
-    },
-    {
-     "hook": "Two Rivers",
-     "text": "Two rivers meet right beside downtown here, and one is named for a furry animal with a ringed tail."
+     "hook": "Golden Dome",
+     "text": "A state capitol here has a gold leaf dome 275 feet tall, with four smaller domes around it."
     }
    ],
    "extraClues": [
@@ -1287,7 +1287,7 @@
      "text": "Pigs outnumber people here by about seven to one."
     }
    ],
-   "funFact": "The state capitol here is the only one in the country with five domes, and its main dome is covered in gold leaf.",
+   "funFact": "About 4 miles of skywalk link downtown buildings above the streets, a system that took shape in the 1980s.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1360,12 +1360,12 @@
      "text": "A famous railroad named in a 1940s movie song kept its general offices here for many years."
     },
     {
-     "hook": "Shoe Chain",
-     "text": "Two cousins started the Payless shoe chain here in 1956, with budget stores where shoppers picked out their own shoes."
+     "hook": "Limestone Capitol",
+     "text": "The state capitol here took about 37 years to build from local limestone and holds large murals."
     },
     {
-     "hook": "Climb The Dome",
-     "text": "Visitors can climb 296 steps up inside the capitol dome and step out onto a high balcony."
+     "hook": "Landmark School",
+     "text": "A former school here, tied to a famous Supreme Court case about segregated schools, is now a national historic site."
     }
    ],
    "extraClues": [
@@ -1378,7 +1378,7 @@
      "text": "In The Wizard of Oz, a tornado carries Dorothy and Toto away from their farm in this state."
     }
    ],
-   "funFact": "In 2010 the mayor temporarily renamed this city after a famous search engine to try to win a contest.",
+   "funFact": "In March 2010 the mayor renamed this city Google for a month to win Google's fiber internet, and Google joked back by renaming itself Topeka.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1447,8 +1447,8 @@
    },
    "starterClues": [
     {
-     "hook": "Capital Contest",
-     "text": "In 1792 this small town beat bigger rivals to become capital by offering a log house and building supplies."
+     "hook": "Singing Bridge",
+     "text": "Five bridges cross the river downtown here, and the one built in 1893 is known as the Singing Bridge."
     },
     {
      "hook": "Pioneer Grave",
@@ -1469,7 +1469,7 @@
      "text": "Colonel Sanders began serving chicken meals at a roadside gas station in the small town of Corbin in 1930."
     }
    ],
-   "funFact": "Kentucky's governor lives in a mansion in Frankfort, built in 1914 and styled after the Petit Trianon, a small palace at Versailles in France.",
+   "funFact": "The only Frank Lloyd Wright design in Kentucky is a house here, the Jesse R. Zeigler House, built in 1909.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1533,16 +1533,16 @@
    },
    "starterClues": [
     {
-     "hook": "Castle Capitol",
-     "text": "The old capitol here looks like a medieval castle on a bluff, with a roof of colored stained glass."
-    },
-    {
      "hook": "Ocean Ships",
      "text": "Huge ocean ships can sail up a mighty river this far, about 230 miles from the sea, to reach the port here."
     },
     {
-     "hook": "Tallest Capitol",
-     "text": "The capitol building here is the tallest state capitol in the country, with a tower of 450 feet."
+     "hook": "Castle Capitol",
+     "text": "The old capitol here looks like a medieval castle on a bluff, with a roof of colored stained glass."
+    },
+    {
+     "hook": "Tiger Town",
+     "text": "About one in five people here is a student at a big state university, and its football stadium is named for tigers."
     }
    ],
    "extraClues": [
@@ -1632,8 +1632,8 @@
      "text": "A fort first built in 1754 from wooden logs still stands beside the river here."
     },
     {
-     "hook": "Free River",
-     "text": "In 1999 the government removed a dam here against its owner's wishes, so salmon and sturgeon could swim upstream again."
+     "hook": "Power Falls",
+     "text": "Falls on the river here drop 15 feet right where the tide ends, and once powered sawmills."
     }
    ],
    "extraClues": [
@@ -1646,7 +1646,7 @@
      "text": "It is the only state that touches exactly one other state."
     }
    ],
-   "funFact": "West Quoddy Head near Lubec, Maine, is the easternmost point of land in the lower 48 states.",
+   "funFact": "This is the easternmost state capital in the country, and it was picked in 1827 over Portland, Brunswick and Hallowell.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1710,16 +1710,16 @@
    },
    "starterClues": [
     {
+     "hook": "Ego Alley",
+     "text": "Boat owners cruise slowly up a narrow harbor waterway here called Ego Alley, hoping people will notice their boats."
+    },
+    {
      "hook": "Nail-Free Dome",
      "text": "The state house here has the largest wooden dome in the country built without nails."
     },
     {
-     "hook": "Nation's Capital",
-     "text": "For about nine months in 1783 and 1784, this small city served as the capital of the whole country."
-    },
-    {
-     "hook": "Ego Alley",
-     "text": "Boat owners cruise slowly up a narrow harbor waterway here called Ego Alley, hoping people will notice their boats."
+     "hook": "Navy Town",
+     "text": "About 4,500 future Navy officers study at a famous academy right beside this city."
     }
    ],
    "extraClues": [
@@ -1732,7 +1732,7 @@
      "text": "This small East Coast state wraps around Washington, D.C., on three sides."
     }
    ],
-   "funFact": "Each year, students at the naval school here climb a greased stone pillar to swap a hat on top.",
+   "funFact": "This city hosts the world's largest in-water sailboat show each year, and locals also call it Crabtown on the Bay.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -1796,8 +1796,8 @@
    },
    "starterClues": [
     {
-     "hook": "Oldest School",
-     "text": "A school founded here in 1635 is the oldest public school in the country, and it is still teaching."
+     "hook": "Bean Dish",
+     "text": "Beans baked with molasses grew out of this city's Caribbean trade, and the dish gave it a nickname."
     },
     {
      "hook": "First Subway",
@@ -1895,8 +1895,8 @@
      "text": "The longest river in this state, about 250 miles, flows through the middle of this city."
     },
     {
-     "hook": "Old Cars",
-     "text": "Famous cars were built here by a man named Olds, and his factory made this a car town."
+     "hook": "Car Pioneers",
+     "text": "In 1897 a man named Olds started a car company here, and a neighborhood called REO Town carries his later brand."
     }
    ],
    "extraClues": [
@@ -1995,7 +1995,7 @@
      "text": "The license plates say 'Land of 10,000 Lakes', and there are really more than eleven thousand."
     }
    ],
-   "funFact": "Before it got its present name in 1841, this settlement was called Pig's Eye, after a tavern keeper's nickname.",
+   "funFact": "Before a missionary built a chapel in 1841, the settlement was widely called Pig's Eye, after the nickname of a fur trader named Pierre Parrant.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2060,16 +2060,16 @@
    },
    "starterClues": [
     {
-     "hook": "Buried Volcano",
-     "text": "An extinct volcano lies nearly 3,000 feet under this city, and it has been quiet for over 65 million years."
-    },
-    {
      "hook": "Lung Transplant",
      "text": "In 1963 doctors here performed the world's first human lung transplant."
     },
     {
-     "hook": "Golden Eagle",
-     "text": "A gold-covered eagle with a 15-foot wingspan perches on top of the capitol dome here."
+     "hook": "Buried Volcano",
+     "text": "An extinct volcano lies about 2,900 feet under this city, which is the only state capital with one."
+    },
+    {
+     "hook": "City With Soul",
+     "text": "This city's slogan is The City with Soul, and a record label based here since 1968 releases blues, gospel and soul."
     }
    ],
    "extraClues": [
@@ -2147,16 +2147,16 @@
    },
    "starterClues": [
     {
-     "hook": "Giant Doors",
-     "text": "The bronze front doors of the capitol here are each 13 by 18 feet, the biggest cast since Roman times."
+     "hook": "Land Grant",
+     "text": "A public land grant university here, founded in 1866, is one of the country's historically Black colleges."
     },
     {
-     "hook": "Lightning Strike",
-     "text": "In 1911 lightning struck the old capitol dome here and burned the building down, so a bigger one was built."
+     "hook": "Small Capital",
+     "text": "Only about 43,000 people live here, which makes this one of the least populous state capitals in the country."
     },
     {
-     "hook": "Rail Trail",
-     "text": "A famous trail, the longest of its kind in the country at about 240 miles, follows an old railroad track near here."
+     "hook": "Domed Capitol",
+     "text": "A monumental domed capitol rises from a bluff above the river here, and its 1924 dedication was marked with a parade."
     }
    ],
    "extraClues": [
@@ -2233,16 +2233,16 @@
    },
    "starterClues": [
     {
-     "hook": "Two Oceans",
-     "text": "The Continental Divide, where rain runs toward different oceans, crosses the mountains about fifteen miles west of this city."
+     "hook": "Canyon Cruise",
+     "text": "A 105-minute boat cruise through a Missouri River canyon called the Gates of the Mountains starts about 20 minutes north of here."
     },
     {
-     "hook": "Rocky Gates",
-     "text": "Cliffs 1,200 feet tall on the Missouri River, 20 miles north, were named the Gates of the Rocky Mountains in 1805."
+     "hook": "Gulch Guardian",
+     "text": "A wooden fire watch tower from the 1800s, called the Guardian of the Gulch, overlooks downtown and is this city's official symbol."
     },
     {
-     "hook": "Last Chance",
-     "text": "Four prospectors struck gold in 1864 in Last Chance Gulch, and the city's main walking street still follows that gulch."
+     "hook": "Gold Millionaires",
+     "text": "Gold struck in 1864 made about 50 millionaires here by 1888, and their money built grand Victorian homes."
     }
    ],
    "extraClues": [
@@ -2255,7 +2255,7 @@
      "text": "It is nicknamed the Treasure State, and Glacier National Park lies along its border with Canada."
     }
    ],
-   "funFact": "Gold made this capital so rich that about fifty millionaires lived here by 1888, and they built fancy Victorian mansions.",
+   "funFact": "In 1870 an expedition left from here to explore the Yellowstone area, and one member, Nathaniel Langford, later became the park's first superintendent.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2319,16 +2319,16 @@
    },
    "starterClues": [
     {
-     "hook": "Flight Lessons",
-     "text": "Charles Lindbergh, who later flew across the Atlantic alone, took his first airplane ride and flying lessons here in 1922."
+     "hook": "Garden Terraces",
+     "text": "A garden finished in 1931 and called Sunken Gardens has a waterfall, fish ponds and terraces of flowers."
     },
     {
-     "hook": "Prairie Tower",
-     "text": "Its capitol tower, completed in 1932, is the second tallest of any state capitol and rises above flat farmland."
+     "hook": "Tower Deck",
+     "text": "An Art Deco capitol finished in 1932 is the nation's second tallest, with a 14th-floor deck over the whole city."
     },
     {
-     "hook": "One Chamber",
-     "text": "This is the only state capital where lawmakers sit in one chamber instead of two, a change made in 1937."
+     "hook": "Sea Of Red",
+     "text": "On football Saturdays a stadium holding over 90,000 fans in a Sea of Red becomes the state's third-largest city."
     }
    ],
    "extraClues": [
@@ -2341,7 +2341,7 @@
      "text": "Its name comes from a Native American word meaning 'flat water', after a wide, shallow river."
     }
    ],
-   "funFact": "A tiny, endangered tiger beetle lives only in the salty marshes around Lincoln, and yearly counts of adults have never topped about 800.",
+   "funFact": "When it was chosen as the state capital in 1867, this village was called Lancaster and had only about 30 residents.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2405,16 +2405,16 @@
    },
    "starterClues": [
     {
-     "hook": "Lake Border",
-     "text": "This capital's borders reach west into the middle of a huge, clear mountain lake that sits on a state line."
+     "hook": "Wheel Inventor",
+     "text": "One old house here was the home of George Washington Gale Ferris Jr., who invented the Ferris wheel."
     },
     {
-     "hook": "Silver Coins",
-     "text": "A U.S. Mint here made silver and gold coins from 1870 to 1893, using metal from mines fifteen miles away."
+     "hook": "Tahoe Border",
+     "text": "Its borders stretch west over the mountains into the middle of Lake Tahoe, where the state line runs through the water."
     },
     {
-     "hook": "No County",
-     "text": "In 1969 this city and its county merged into one, so it sits inside no county at all."
+     "hook": "Coin Mint",
+     "text": "Gold and silver coins marked CC were struck at a U.S. Mint branch here from 1870 to 1893, now a museum."
     }
    ],
    "extraClues": [
@@ -2427,7 +2427,7 @@
      "text": "Its biggest city, Las Vegas, glows with so many lights that astronauts can spot it from space."
     }
    ],
-   "funFact": "In 1897 a championship boxing match in Carson City was filmed from start to finish. At over 90 minutes, it became the first feature-length film ever made.",
+   "funFact": "The founder, Abraham Curry, left a 10-acre plot in the middle of town for a capitol before anyone knew it would be a capital.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2491,16 +2491,16 @@
    },
    "starterClues": [
     {
-     "hook": "Teacher Astronaut",
-     "text": "A teacher at the high school here was picked by NASA to be the first teacher in space."
+     "hook": "Space Teacher",
+     "text": "A planetarium museum honors a local high school teacher who was part of a space shuttle crew."
     },
     {
-     "hook": "President's Home",
-     "text": "The only U.S. president from this state, Franklin Pierce, made his home here and is buried in a cemetery in town."
+     "hook": "Old Chambers",
+     "text": "The state house, finished around 1819, is the oldest where lawmakers still meet in their original chambers."
     },
     {
-     "hook": "Wild West Wagons",
-     "text": "Famous stagecoaches built here carried passengers across the Wild West in the 1800s."
+     "hook": "Famous Stagecoaches",
+     "text": "A company here built the famous stagecoaches used across the American West in the 1800s."
     }
    ],
    "extraClues": [
@@ -2513,7 +2513,7 @@
      "text": "It has the shortest ocean coastline of any coastal state, only about eighteen miles."
     }
    ],
-   "funFact": "Granite from Concord's quarries was used to build the Library of Congress in Washington, D.C.",
+   "funFact": "Granite quarried in this city was used to build the Library of Congress in Washington, D.C., as well as its own state house.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2577,16 +2577,16 @@
    },
    "starterClues": [
     {
-     "hook": "Bridge Cables",
-     "text": "Steel wire rope made in a factory here was used for the cables of the Brooklyn Bridge."
+     "hook": "Olmsted Park",
+     "text": "A park here was designed by Frederick Law Olmsted, who also planned New York's Central Park."
     },
     {
-     "hook": "Capital Briefly",
-     "text": "For about two months in 1784, this city served as the capital of the whole United States."
+     "hook": "Pottery Town",
+     "text": "Scores of pottery makers earned it the nickname Staffordshire of America, and Lenox made White House china here."
     },
     {
      "hook": "Bridge Sign",
-     "text": "A bridge here carries a huge sign saying that the world takes what this city makes."
+     "text": "A huge neon sign on a river bridge has said since 1935 that the world takes what this city makes."
     }
    ],
    "extraClues": [
@@ -2599,7 +2599,7 @@
      "text": "No other state packs in more people per square mile than this one."
     }
    ],
-   "funFact": "The first professional basketball game was played here in 1896. Each player earned 15 dollars, and tickets cost a quarter.",
+   "funFact": "Wire rope made at a factory here supplied the cables for the Brooklyn Bridge, the George Washington Bridge and the Golden Gate Bridge.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2668,16 +2668,16 @@
    },
    "starterClues": [
     {
-     "hook": "Old Palace",
-     "text": "The Palace of the Governors here, begun around 1610, is called the oldest public building in continuous use in America."
+     "hook": "Porch Market",
+     "text": "Artists sell their work under the covered front of a 17th-century adobe palace on the central plaza."
     },
     {
-     "hook": "Trail's End",
-     "text": "For almost sixty years, wagon traders from Missouri ended a months-long trail journey at this city's central plaza."
+     "hook": "Adobe Style",
+     "text": "Since 1912 buildings here have followed an earth-toned adobe style, with rough wooden beams poking out through the walls."
     },
     {
-     "hook": "Highest Capital",
-     "text": "At about seven thousand feet above sea level, this is the highest state capital in the United States."
+     "hook": "Gallery Road",
+     "text": "More than 250 art galleries, many along one road east of the plaza, draw collectors from around the world."
     }
    ],
    "extraClues": [
@@ -2690,7 +2690,7 @@
      "text": "Every October, hundreds of hot air balloons rise together over Albuquerque in what is billed as the world's largest balloon festival."
     }
    ],
-   "funFact": "Every year since 1924 a 50-foot puppet named Zozobra, a word for worry, is set on fire here to burn away everyone's gloom.",
+   "funFact": "Each year at the Fiestas, a 50-foot puppet called Zozobra, or Old Man Gloom, is burned to send everyone's worries away.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2759,16 +2759,16 @@
    },
    "starterClues": [
     {
-     "hook": "Dutch Fort",
-     "text": "Dutch traders built Fort Orange here in 1624, and this is the longest continuously chartered city in the United States."
+     "hook": "Rivers Meet",
+     "text": "This city sits on the Hudson River, about ten miles south of where the Mohawk River flows into it."
     },
     {
-     "hook": "Long Build",
-     "text": "Its huge stone capitol took 32 years to build and cost 25 million dollars, the most expensive government building of its time."
+     "hook": "Tulip Time",
+     "text": "Each May thousands of tulips bloom in a downtown park, and tens of thousands come to its tulip festival."
     },
     {
-     "hook": "Canal's End",
-     "text": "The original Erie Canal ended at this city, letting boats carry goods from the Great Lakes toward the sea."
+     "hook": "Plaza Towers",
+     "text": "A modern complex of government buildings finished in 1978 has a tall tower with a free viewing deck on the 42nd floor."
     }
    ],
    "extraClues": [
@@ -2781,7 +2781,7 @@
      "text": "The Statue of Liberty stands in the harbor of its biggest city, nicknamed the Big Apple."
     }
    ],
-   "funFact": "In 1807 Robert Fulton's steamboat made the 150-mile trip from New York City to Albany in about 32 hours, starting the first successful steamboat service.",
+   "funFact": "The state capitol took 32 years to build and cost 25 million dollars, making it the most expensive government building of its time.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2845,16 +2845,16 @@
    },
    "starterClues": [
     {
-     "hook": "Science Triangle",
-     "text": "This city is one point of the Research Triangle, named for three universities, with a big science park opened nearby in 1959."
-    },
-    {
-     "hook": "President's Birth",
-     "text": "Andrew Johnson, the 17th president, was born here in 1808 in an inn's kitchen, close to where the capitol stands."
+     "hook": "Globe Museum",
+     "text": "A free science museum downtown has a three-story multimedia globe and a 10,000-gallon aquarium."
     },
     {
      "hook": "Oak Streets",
-     "text": "Oak trees line its streets and give it the nickname City of Oaks."
+     "text": "Oak trees line its streets, earning it the nickname City of Oaks."
+    },
+    {
+     "hook": "Triangle Hub",
+     "text": "It is the largest city in the Research Triangle, a high-tech and biotech center built around three big universities."
     }
    ],
    "extraClues": [
@@ -2867,7 +2867,7 @@
      "text": "People here are nicknamed Tar Heels, after the pine tar and pitch that were once the state's big products."
     }
    ],
-   "funFact": "On New Year's Eve a 10-foot, 1,250-pound copper acorn is lowered here instead of a ball.",
+   "funFact": "No town stood here before 1792. It was planned and built from scratch as a state capital, with a grid of streets around a central square.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -2936,29 +2936,29 @@
    },
    "starterClues": [
     {
-     "hook": "Winter Fort",
-     "text": "At Fort Mandan, about 35 miles north of here, Lewis and Clark spent the winter of 1804 and hired Sacagawea."
+     "hook": "Earthlodge Village",
+     "text": "The remains of a large Mandan earth-lodge village, lived in for almost 300 years until 1781, lie seven miles from town."
     },
     {
-     "hook": "Rail Pause",
-     "text": "The railroad stopped here for nearly ten years until a bridge over the Missouri River opened in 1882."
+     "hook": "Riverboat Port",
+     "text": "A riverboat named for two famous explorers cruises the Missouri River from this city's port."
     },
     {
      "hook": "Prairie Skyscraper",
-     "text": "A 19-story, 242-foot capitol tower rises over the flat grassy plains here."
+     "text": "A 19-story Art Deco capitol, 242 feet tall, is the tallest building in its state and rises over the plains."
     }
    ],
    "extraClues": [
     {
-     "hook": "Peace Garden",
-     "text": "A 2,300-acre garden on its Canadian border celebrates lasting peace between the two countries."
+     "hook": "Explorers' Winter",
+     "text": "Lewis and Clark spent the winter of 1804 at Fort Mandan here, where they met Sacagawea."
     },
     {
-     "hook": "Cowboy President",
-     "text": "Teddy Roosevelt was a cowboy here before he became president, and a national park here is named for him."
+     "hook": "Peace Garden",
+     "text": "A 2,300-acre garden on its Canadian border celebrates lasting peace between the two countries."
     }
    ],
-   "funFact": "Mr. Bubble bubble bath was first made in 1961 by Harold Schafer of Bismarck, who wanted a bubble bath that kids could afford.",
+   "funFact": "In February 2007, residents broke the record for the most snow angels made in one place.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3028,15 +3028,15 @@
    "starterClues": [
     {
      "hook": "Painting Garden",
-     "text": "Hedges clipped into life-size people, a dog and boats copy a famous painting by Georges Seurat in one park here."
+     "text": "Hedges clipped into people and boats copy a famous painting by Georges Seurat in a downtown park."
     },
     {
-     "hook": "Copy Machine",
-     "text": "Scientists at a research lab here helped turn an inventor's idea into the first photocopier machines, which led to Xerox."
+     "hook": "Square Pizza",
+     "text": "Pizza here has a thin crust, slightly sweet sauce, cheese out to the very edge, and is cut into squares."
     },
     {
-     "hook": "First Wendy's",
-     "text": "Dave Thomas opened the very first Wendy's hamburger restaurant here in 1969, named for his daughter."
+     "hook": "Game Day",
+     "text": "Sellout crowds of more than 100,000 fans fill a giant stadium here to cheer on the Buckeyes football team."
     }
    ],
    "extraClues": [
@@ -3049,7 +3049,7 @@
      "text": "The white circle with the red middle is also a giant letter: the first and last letter of this state's name."
     }
    ],
-   "funFact": "Colo, the first gorilla born in a zoo, was born here in 1956 and lived to be 60 years old.",
+   "funFact": "The explorer never visited this area, nobody knows for sure why it got his name, and it may be the largest city in the world named for him.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3118,16 +3118,16 @@
    },
    "starterClues": [
     {
+     "hook": "Glass Tower",
+     "text": "A downtown art museum holds the world's largest collection of work by one glass artist, including a 55-foot glass tower."
+    },
+    {
      "hook": "Oil On Lawn",
-     "text": "Oil wells have pumped on the grounds of the state capitol here after oil was found beneath the city in 1928."
+     "text": "Oil wells pump on the grounds of the state capitol, and one is drilled right under the building."
     },
     {
-     "hook": "Shopping Cart",
-     "text": "Sylvan Goldman introduced the very first shopping cart at his grocery stores here in 1937."
-    },
-    {
-     "hook": "Land Race",
-     "text": "In 1889 thousands raced in on horses and wagons to claim land, and a town appeared in a single day."
+     "hook": "Sky Sound",
+     "text": "A pro basketball team named for a loud sky sound moved here from Seattle in 2008 and plays downtown."
     }
    ],
    "extraClues": [
@@ -3140,7 +3140,7 @@
      "text": "On a map it is shaped like a cooking pan with a long handle, sitting right on top of Texas."
     }
    ],
-   "funFact": "The world's first parking meter was installed here on July 16, 1935, and parking cost a nickel for one hour.",
+   "funFact": "The world's first installed parking meter went up on a street here on July 16, 1935, at the request of a local lawyer and newspaper publisher.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3209,16 +3209,16 @@
    },
    "starterClues": [
     {
+     "hook": "Woolen Mill",
+     "text": "A working 1800s woolen mill, now part of a downtown history museum, shows how wool cloth was made."
+    },
+    {
      "hook": "Cherry Nickname",
-     "text": "Flowering cherry trees line its streets, and it earned the nickname Cherry City from its once-famous cherry orchards."
+     "text": "Cherry orchards gave it the nickname Cherry City, and a cherry festival with a cherry queen began in 1903."
     },
     {
-     "hook": "First Settlement",
-     "text": "A Methodist mission founded in 1840 just north of here became the first permanent American settlement in the area."
-    },
-    {
-     "hook": "Northbound River",
-     "text": "The wide river through this city flows north to join the Columbia River."
+     "hook": "Golden Pioneer",
+     "text": "The 1938 capitol is crowned by a pioneer statue covered in gold leaf, and summer tours climb up to see it."
     }
    ],
    "extraClues": [
@@ -3231,7 +3231,7 @@
      "text": "Since a 1967 law, every mile of its Pacific coastline belongs to the public, free for anyone to walk."
     }
    ],
-   "funFact": "Almost all hazelnuts grown in the United States come from Oregon's Willamette Valley, the valley that Salem sits in the middle of.",
+   "funFact": "The 45th parallel, the line halfway between the North Pole and the Equator, runs through this city.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3300,16 +3300,16 @@
    },
    "starterClues": [
     {
-     "hook": "Tile Floor",
-     "text": "The capitol's floor holds hundreds of handmade tile mosaics showing the state's story, made by artist Henry Mercer."
+     "hook": "Oldest Market",
+     "text": "A market on Broad Street is one of the oldest continuously operating farmers markets in the United States."
     },
     {
      "hook": "Farm Show",
-     "text": "The largest indoor farm show in the United States has been held here every January since 1917."
+     "text": "The largest indoor farm show in the United States is held in a huge exhibit center here."
     },
     {
-     "hook": "Candy Lights",
-     "text": "A short drive east is a famous chocolate town with streetlights shaped like candy kisses."
+     "hook": "Capitol Dome",
+     "text": "A 272-foot dome copying St. Peter's in Rome tops the capitol, whose floor tiles show the state's history and animals."
     }
    ],
    "extraClues": [
@@ -3386,8 +3386,8 @@
    },
    "starterClues": [
     {
-     "hook": "Spooky Writer",
-     "text": "H. P. Lovecraft, who wrote famous spooky and strange stories, was born here and lived most of his life here."
+     "hook": "Coffee Shops",
+     "text": "It has more coffee and doughnut shops per person than any other city in the country."
     },
     {
      "hook": "Marble Dome",
@@ -3395,20 +3395,20 @@
     },
     {
      "hook": "River Fires",
-     "text": "On many summer evenings, 86 fires burn in metal baskets over the downtown rivers in an art show begun in 1994."
+     "text": "On summer evenings about 100 bonfires blaze just above the surface of three downtown rivers, with music playing."
     }
    ],
    "extraClues": [
     {
-     "hook": "Oldest Synagogue",
-     "text": "The oldest synagogue building in the United States, finished in 1763, stands in the port city of Newport here."
-    },
-    {
      "hook": "Smallest State",
      "text": "It is the smallest state of all, and you can drive across it in about an hour."
+    },
+    {
+     "hook": "Coffee Milk",
+     "text": "The official state drink is coffee milk, made by stirring sweet coffee syrup into cold milk."
     }
    ],
-   "funFact": "The Arcade here, built in 1828 in an ancient Greek style, is called the first enclosed shopping mall in the United States.",
+   "funFact": "The Westminster Arcade here is the oldest enclosed shopping mall in the United States, and its East Side has the country's largest connected area of historic registered buildings.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3477,16 +3477,16 @@
    },
    "starterClues": [
     {
-     "hook": "Flashing Forest",
-     "text": "A national park of old bottomland forest lies near here, and every spring its fireflies flash together in rhythm."
+     "hook": "Puppet Theater",
+     "text": "The only free-standing theater in the nation devoted entirely to puppets on strings is here."
     },
     {
      "hook": "Three Rivers",
      "text": "Two rivers, the Broad and the Saluda, join here to form a third, the Congaree, at a rocky fall line."
     },
     {
-     "hook": "Electric Mill",
-     "text": "A cloth mill that opened here in 1894 was the first in the world to run completely on electricity."
+     "hook": "Stadium Crowd",
+     "text": "More than 77,000 fans fill a stadium here on football Saturdays to cheer on the Gamecocks."
     }
    ],
    "extraClues": [
@@ -3499,7 +3499,7 @@
      "text": "America's oldest museum, founded in 1773, is still going strong in Charleston, a port city here."
     }
    ],
-   "funFact": "Fort Jackson in Columbia trains about half of all the new soldiers who join the US Army each year.",
+   "funFact": "Locals often shorten the name to 'Cola', which gave the city its nickname, Soda City.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3568,12 +3568,12 @@
    },
    "starterClues": [
     {
-     "hook": "Buried Plate",
-     "text": "In 1913 children found a lead plate on a bluff nearby that French explorers had buried in 1743."
+     "hook": "River Bluffs",
+     "text": "It sits on rough bluffs above the Missouri River, facing an old fur trading post across the water."
     },
     {
-     "hook": "Giant Dam",
-     "text": "Just north of this city, a giant earthen dam holds back a lake about 230 miles long."
+     "hook": "Giant Reservoir",
+     "text": "A few miles away is one of the world's largest man-made lakes, built for flood control and popular for fishing."
     },
     {
      "hook": "Tiny Capital",
@@ -3590,7 +3590,7 @@
      "text": "A building here is decorated every year with giant pictures made from thousands of ears of corn."
     }
    ],
-   "funFact": "This is the only state capital with no freeway at all, and the nearest Interstate highway is 34 miles away.",
+   "funFact": "In 2015 online voters picked this tiny capital for the top Boardwalk spot in a Monopoly edition, ahead of New York, Los Angeles, Chicago and Boston.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3654,16 +3654,16 @@
    },
    "starterClues": [
     {
-     "hook": "Jubilee Singers",
-     "text": "Singers from a college here toured Europe in the 1870s, sang for Queen Victoria and raised money for the school's first building."
-    },
-    {
      "hook": "Greek Copy",
-     "text": "A full-size copy of the Parthenon of ancient Athens stands here and holds a gold-covered Athena statue 42 feet tall."
+     "text": "A full-size copy of the ancient Parthenon of Athens stands in a park here."
     },
     {
-     "hook": "Radio Stage",
-     "text": "The world's longest-running live music radio show has been broadcast from here every week since 1925."
+     "hook": "Hot Chicken",
+     "text": "Spicy fried chicken is the local specialty, and this city has been called the Hot Chicken Capital."
+    },
+    {
+     "hook": "Opry Stage",
+     "text": "Record labels, guitar makers and the Grand Ole Opry have made this the home of country music."
     }
    ],
    "extraClues": [
@@ -3676,7 +3676,7 @@
      "text": "People here are called Volunteers, a nickname from soldiers who eagerly signed up to fight in wars long ago."
     }
    ],
-   "funFact": "Family legend says Nashville hot chicken began as a girlfriend's spicy revenge on Thornton Prince, who loved it so much he opened a restaurant.",
+   "funFact": "In 1873 Queen Victoria heard the Fisk Jubilee Singers perform and reportedly said they must come from a musical city.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3745,16 +3745,16 @@
    },
    "starterClues": [
     {
-     "hook": "Dorm Business",
-     "text": "Michael Dell started a computer company in his college dorm room here in 1984."
-    },
-    {
-     "hook": "Paid In Land",
-     "text": "The pink granite capitol was paid for with three million acres of Panhandle land, and it opened in 1888."
+     "hook": "Weird Slogan",
+     "text": "Bumper stickers and T-shirts here carry a famous slogan urging everyone to keep the place weird."
     },
     {
      "hook": "Bat Show",
      "text": "More than a million bats fly out from under a bridge here at sunset to hunt for bugs."
+    },
+    {
+     "hook": "Music Capital",
+     "text": "More music venues per person than any other U.S. city earned it the title Live Music Capital of the World."
     }
    ],
    "extraClues": [
@@ -3767,7 +3767,7 @@
      "text": "The single white star on the flag gave this state its famous nickname, the Lone Star State."
     }
    ],
-   "funFact": "A natural pool fed by underground springs here covers about three acres and stays 68 to 70 degrees all year.",
+   "funFact": "Barton Springs Pool is the nation's largest natural swimming pool in a city, and its spring water stays between about 68 and 72 degrees all year.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3836,16 +3836,16 @@
    },
    "starterClues": [
     {
-     "hook": "Wide Streets",
-     "text": "The streets here are 132 feet wide, so a team of oxen and a wagon could turn around."
+     "hook": "Giant Blocks",
+     "text": "Streets 132 feet wide and blocks 660 feet square make a grid with the largest blocks in the United States."
     },
     {
-     "hook": "Briny Sea",
-     "text": "A huge nearby saltwater body, the biggest of its kind in the Western Hemisphere, is so briny that swimmers float easily."
+     "hook": "Olympic Host",
+     "text": "The 2002 Winter Olympics were held here, the Olympic cauldron stays in a park, and the Games return in 2034."
     },
     {
-     "hook": "Olympic Snow",
-     "text": "The Winter Olympics came here in 2002, and ski slopes are only a short drive away."
+     "hook": "Famous Choir",
+     "text": "A famous choir founded in 1847 sings in a historic hall called the Tabernacle, on Temple Square."
     }
    ],
    "extraClues": [
@@ -3854,11 +3854,11 @@
      "text": "The first railroad across America was finished here in 1869, when a golden spike joined the last two tracks."
     },
     {
-     "hook": "Stone Rainbows",
-     "text": "One national park here holds more than two thousand natural sandstone arches."
+     "hook": "Floating Lake",
+     "text": "Parts of a huge lake here turn pink, and its water is saltier than the ocean, so swimmers float with no effort."
     }
    ],
-   "funFact": "A giant copper mine near this city is a hole about 2.5 miles wide and three-quarters of a mile deep.",
+   "funFact": "In 1979 the college basketball final here matched Magic Johnson against Larry Bird for the first time, and it is the most-watched college basketball game in history.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -3927,16 +3927,16 @@
    },
    "starterClues": [
     {
-     "hook": "Granite Giant",
-     "text": "A nearby city, Barre, has the world's largest deep-hole granite quarry, a short drive from this capital."
+     "hook": "Tower View",
+     "text": "A 50-foot tower in a park on the highest point in town gives views over the whole capital."
     },
     {
-     "hook": "Tiny Capital",
-     "text": "This is the smallest state capital in America, with fewer than nine thousand people."
+     "hook": "Golden Dome",
+     "text": "A golden-domed state house, open for free tours, is the most notable building in this capital."
     },
     {
-     "hook": "No Burgers",
-     "text": "It is the only state capital in the country without a McDonald's restaurant."
+     "hook": "Smallest Capital",
+     "text": "It is the smallest state capital in the country, and the only one without a McDonald's restaurant."
     }
    ],
    "extraClues": [
@@ -3949,7 +3949,7 @@
      "text": "It is the only New England state with no ocean coastline."
     }
    ],
-   "funFact": "Since 2002, red paper hearts have appeared on downtown windows overnight each Valentine's Day, and the secret Valentine Phantom has never been unmasked.",
+   "funFact": "Each February 14, downtown storefronts and public buildings wake up covered in red hearts, a tradition called the Valentine Phantom that began in the 1990s.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -4013,16 +4013,16 @@
    },
    "starterClues": [
     {
-     "hook": "Bank Pioneer",
-     "text": "Maggie Walker, the first Black woman to start a bank in the United States, opened it here in 1903."
-    },
-    {
-     "hook": "Downtown Rapids",
-     "text": "A river drops 105 feet over seven miles here, so wild rapids roar through the middle of downtown."
+     "hook": "Street Murals",
+     "text": "More than 100 murals by artists from around the world cover walls across this city."
     },
     {
      "hook": "Jefferson Design",
-     "text": "Thomas Jefferson designed the state capitol here, copying an ancient Roman temple in France."
+     "text": "Thomas Jefferson helped design the state capitol here, the second-oldest statehouse still in use."
+    },
+    {
+     "hook": "Downtown Rapids",
+     "text": "It is the only city in the United States with Class IV rapids, so rafters can ride whitewater downtown."
     }
    ],
    "extraClues": [
@@ -4035,7 +4035,7 @@
      "text": "Thomas Jefferson's hilltop home, Monticello, is pictured on the back of the nickel."
     }
    ],
-   "funFact": "Richmond native Arthur Ashe is the only Black man to win singles titles at the US Open, Australian Open and Wimbledon.",
+   "funFact": "Edgar Allan Poe grew up in this city, and the city's oldest stone house is now a museum about his life and writings.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -4104,16 +4104,16 @@
    },
    "starterClues": [
     {
-     "hook": "Giant Clams",
-     "text": "Geoducks, giant clams that can live for more than a century, burrow deep in the mud of the saltwater inlet here."
+     "hook": "Artesian Well",
+     "text": "Water that flows up from underground has long supplied this town, and a free-flowing well still runs in a downtown park."
     },
     {
      "hook": "Sound's End",
-     "text": "It sits at the very bottom tip of a long, winding saltwater inlet called Puget Sound."
+     "text": "A boardwalk almost a mile long runs along the southernmost tip of Puget Sound, next to a farmers market."
     },
     {
-     "hook": "Tall Dome",
-     "text": "The capitol's stone dome rises 287 feet, which the state says is the tallest masonry dome in North America."
+     "hook": "Dome Weight",
+     "text": "The capitol's huge masonry dome is held in place by its own weight, with no bolts or fasteners."
     }
    ],
    "extraClues": [
@@ -4126,7 +4126,7 @@
      "text": "It is the only state named after a president, and its biggest city is Seattle."
     }
    ],
-   "funFact": "A tiny oyster, the only kind native to the West Coast, is named after this city.",
+   "funFact": "Kurt Cobain of Nirvana lived here for several years and wrote most songs on the album Nevermind while he did.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -4195,16 +4195,16 @@
    },
    "starterClues": [
     {
-     "hook": "Salt Furnace",
-     "text": "As a boy, educator Booker T. Washington worked in a salt furnace in a town just up the river from here."
+     "hook": "Salt Wells",
+     "text": "Wells drilled along the river from 1806 began a salt industry, and a local salt works still gives tours."
     },
     {
      "hook": "Two Rivers",
-     "text": "The Elk River joins the wide Kanawha River right in this city, in a valley ringed by green hills."
+     "text": "The Elk River joins the Kanawha River right in this city, in a steep valley ringed by green hills."
     },
     {
-     "hook": "Biggest Here",
-     "text": "This is the biggest city in its state, yet it has fewer than fifty thousand people."
+     "hook": "Golden Dome",
+     "text": "The capitol's dome is covered in 23-karat gold leaf and is called the largest state capitol dome in the country."
     }
    ],
    "extraClues": [
@@ -4217,7 +4217,7 @@
      "text": "A famous song calls it 'almost heaven' and asks the country roads to take me home."
     }
    ],
-   "funFact": "The airport here sits on a flat plateau made by leveling three mountaintops, moving about 9 million cubic yards of earth and rock.",
+   "funFact": "An NPR live-music show called Mountain Stage began in this city in 1983 and records its episodes at a theater on the capitol grounds.",
    "credit": null,
    "revealCredit": null,
    "city": {
@@ -4286,12 +4286,12 @@
    },
    "starterClues": [
     {
-     "hook": "Signer Streets",
-     "text": "Streets around the central square were named for the people who signed the U.S. Constitution."
+     "hook": "Sunburst Chairs",
+     "text": "Chairs with a sunburst design on a lakeside campus terrace have become a symbol of this city."
     },
     {
-     "hook": "Wright's Design",
-     "text": "A lakeside convention center here opened in 1997 using a design Frank Lloyd Wright drew in 1938."
+     "hook": "Saturday Market",
+     "text": "On summer Saturdays the country's largest producer-only farmers' market circles the capitol square."
     },
     {
      "hook": "Between Lakes",
@@ -4377,16 +4377,16 @@
    },
    "starterClues": [
     {
-     "hook": "Magic City",
-     "text": "This railroad town began in 1867 and had over 4,000 people within months, earning the nickname Magic City of the Plains."
+     "hook": "Giant Boots",
+     "text": "Seven larger-than-life boots covered in art are scattered around town, and visitors hunt for them with a pamphlet."
     },
     {
      "hook": "Big Boy",
-     "text": "A Big Boy, among the largest steam locomotives ever built, sits in a park here, weighing about 1.2 million pounds."
+     "text": "A coal-fired Big Boy locomotive, one of only eight still on display in the country, sits in a park here."
     },
     {
-     "hook": "High Capital",
-     "text": "Only one state capital sits higher above sea level than this city, at about six thousand feet."
+     "hook": "Rodeo Week",
+     "text": "Every July since 1897, the world's largest outdoor rodeo has filled this town with bull riders, parades and pancake breakfasts."
     }
    ],
    "extraClues": [
@@ -4399,7 +4399,7 @@
      "text": "In 1925 Nellie Tayloe Ross took office here as the first woman governor in United States history."
     }
    ],
-   "funFact": "Cheyenne Frontier Days, held since 1897, is billed as the world's largest outdoor rodeo and is nicknamed the Daddy of 'Em All.",
+   "funFact": "The first train arrived in November 1867, only a few months after the town was planned, and fast growth earned it the nickname Magic City of the Plains.",
    "credit": null,
    "revealCredit": null,
    "city": {

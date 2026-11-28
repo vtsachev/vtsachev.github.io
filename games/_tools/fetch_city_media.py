@@ -506,27 +506,37 @@ CROP_VBIAS = {
     "us:New Hampshire": 0.20,
     "world:Canada": 0.03,
     "world:United States": 0.17,
+    "world:Zambia": 0.0,   # tower-top antennas touch the top of the source; nothing above to include
+    "world:Yemen": 0.0,    # minaret tip
+    "world:Mali": 0.20,    # statue top
+}
+
+# key -> horizontal crop position as a fraction of the spare width (0 = left edge, 0.5 = centre, default).
+# Only for wide sources where the centred crop cut off the subject.
+CROP_HBIAS = {
+    "world:Singapore": 0.17,  # Marina Bay Sands towers (source is a 3.8:1 panorama)
+    "world:Denmark": 0.12,    # green church dome
 }
 
 
-def crop_16x10(im, vbias=0.5):
-    """Centre-crop to exactly 16:10, resize to BOX_W x BOX_H with Lanczos; never upscale (a smaller crop keeps its size)."""
+def crop_16x10(im, vbias=0.5, hbias=0.5):
+    """Crop to exactly 16:10 (centred unless vbias/hbias say otherwise), resize to BOX_W x BOX_H with Lanczos; never upscale (a smaller crop keeps its size)."""
     W, H = im.size
     h = min(H, W * 5 // 8)
     h -= h % 5
     w = h * 8 // 5
-    left, top = (W - w) // 2, round((H - h) * vbias)
+    left, top = int((W - w) * hbias), round((H - h) * vbias)
     im = im.crop((left, top, left + w, top + h))
     if w > BOX_W:
         im = im.resize((BOX_W, BOX_H), Image.LANCZOS)
     return im
 
 
-def encode_city_photo(im, vbias=0.5):
+def encode_city_photo(im, vbias=0.5, hbias=0.5):
     """Return (avif_bytes, webp_bytes, avif_quality, webp_quality) for a PIL image, no metadata."""
     if im.mode != "RGB":
         im = im.convert("RGB")
-    im = crop_16x10(im, vbias)
+    im = crop_16x10(im, vbias, hbias)
     out = []
     for fmt, quals, cap, kw in (("AVIF", AVIF_QUALITIES, AVIF_CAP, {"speed": 4}),
                                 ("WEBP", WEBP_QUALITIES, WEBP_CAP, {"method": 6})):
@@ -1271,7 +1281,7 @@ def main():
         raw = http_get(url, "img", IMG_SLEEP, binary=True)
         im = Image.open(io.BytesIO(raw))
         im.load()
-        avif, data, _qa, _qw = encode_city_photo(im, CROP_VBIAS.get(key, 0.5))
+        avif, data, _qa, _qw = encode_city_photo(im, CROP_VBIAS.get(key, 0.5), CROP_HBIAS.get(key, 0.5))
         rel = f"assets/images/city_{e['slug']}.webp"
         rel_avif = f"assets/images/city_{e['slug']}.avif"
         with open(os.path.join(GAMES, rel), "wb") as fh:

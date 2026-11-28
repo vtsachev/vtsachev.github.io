@@ -1,0 +1,17 @@
+{
+ "states": {
+  "deckId": "flags",
+  "output": "data/flags.json",
+  "groupField": null
+ },
+ "countries": {
+  "deckId": "countries",
+  "output": "data/countries.json",
+  "groupField": "continent"
+ },
+ "foods": {
+  "deckId": "foods",
+  "output": "data/foods.json",
+  "groupField": "kind"
+ }
+}

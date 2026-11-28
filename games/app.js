@@ -141,7 +141,9 @@
       taken[n] = 1;
       return true;
     }
-    var pool = shuffle((card.plausibleDistractors || []).filter(usable), rng).slice(0, 3);
+    // A card's rival (the tempting wrong answer, such as a state's biggest city) is always offered.
+    var pool = card.rival && usable(card.rival) ? [card.rival] : [];
+    pool = pool.concat(shuffle((card.plausibleDistractors || []).filter(usable), rng).slice(0, 3 - pool.length));
     if (pool.length < 3) {
       shuffle(dictionary || [], rng).forEach(function (d) {
         if (pool.length < 3 && usable(d)) pool.push(d);
@@ -1423,6 +1425,8 @@
         if (!cs.choiceState[i] && normalize(label) !== normalize(card.answer)) wrongActive.push(i);
       });
       var keep = wrongActive[Math.floor(Math.random() * wrongActive.length)];
+      // 50/50 leaves the rival standing when it is still in play.
+      wrongActive.forEach(function (i) { if (card.rival && normalize(cs.choices[i]) === normalize(card.rival)) keep = i; });
       wrongActive.forEach(function (i) { if (i !== keep) cs.choiceState[i] = 'dim'; });
       cs.fiftyUsed = true;
       renderChoices();
@@ -1526,6 +1530,7 @@
       if (card.funFact) facts.push(h('p', { text: card.funFact }));
       if (!cs.extraShown && card.extraClues) {
         card.extraClues.forEach(function (c) {
+          if (c.letters) return; // a spelling hint helps a guess but is not something to learn
           facts.push(h('p', {}, h('b', { text: c.hook + ': ' }), c.text));
         });
       }

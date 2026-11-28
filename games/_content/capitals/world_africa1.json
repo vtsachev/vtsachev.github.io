@@ -7,16 +7,16 @@
   ],
   "cityClues": [
    {
-    "hook": "Nobel Student",
-    "text": "Writer Albert Camus, who won the Nobel Prize in Literature in 1957, studied philosophy at this city's university."
+    "hook": "Cable Car Basilica",
+    "text": "A hillside church finished in 1872, in Roman and Byzantine style, overlooks the sea, and a cable car climbs to it."
+   },
+   {
+    "hook": "The White City",
+    "text": "Nicknamed \"the White\" for its whitewashed buildings, this city curves around a wide bay with hills rising behind it."
    },
    {
     "hook": "Hillside Maze",
     "text": "A hillside old town called the Casbah, full of winding stairways above the Mediterranean, is a UNESCO World Heritage Site."
-   },
-   {
-    "hook": "Biggest Neighbor",
-    "text": "This Mediterranean capital belongs to the largest country in all of Africa."
    }
   ],
   "nameHints": [
@@ -26,17 +26,18 @@
    },
    {
     "hook": "First Letters",
-    "text": "It starts with the same three letters as the country, and it has seven letters in all."
+    "text": "It starts with the same three letters as the country, and it has seven letters in all.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Oran",
    "Constantine",
-   "Tunis",
-   "Rabat",
-   "Tripoli",
-   "Casablanca"
+   "Annaba",
+   "Blida",
+   "Setif"
   ],
+  "rival": "Oran",
   "funFact": "The Great Mosque here, opened in 2019, has the world's tallest minaret at 869 feet and is the third-largest mosque in the world.",
   "otherCities": [
    "Oran",
@@ -50,37 +51,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "River Money",
-    "text": "Just south of this city the Kwanza River meets the ocean, and the country's money is named after that river."
+    "hook": "Blue And White",
+    "text": "Pale blue and white minibus taxis called candongueiros, built for 12 but often carrying 15 or more, are how locals get around."
    },
    {
-    "hook": "Old Fort",
-    "text": "A fort founded in 1576, the year the city began, now holds the Armed Forces Museum."
+    "hook": "Old Fortress",
+    "text": "The best preserved of this port city's old Portuguese forts has ornate wall tiles that tell the city's history."
    },
    {
-    "hook": "Biggest Portuguese",
-    "text": "More people live here than in any other capital where Portuguese is spoken, including Lisbon and Brasilia."
+    "hook": "Ilha Curve",
+    "text": "A sandy peninsula curls around the bay, lined with beaches and restaurants, beside a waterfront road called the Marginal."
    }
   ],
   "nameHints": [
    {
-    "hook": "Panda Rhyme",
-    "text": "The ending of its name sounds like 'panda', and the start sounds like 'loo'."
+    "hook": "Old Spelling",
+    "text": "It began in 1576 as a settlement named for a saint, and the old spelling swapped its first U for an O."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with L, has six letters, and is said 'loo-AN-dah'."
+    "text": "It starts with L, has six letters, and is said 'loo-AN-dah'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Huambo",
-   "Lubumbashi",
-   "Windhoek",
-   "Lusaka",
-   "Kinshasa",
-   "Brazzaville"
+   "Lobito",
+   "Benguela",
+   "Lubango",
+   "Cabinda"
   ],
-  "funFact": "Luanda was ranked the world's most expensive city for foreign workers in 2010, and it has topped that list in several later years.",
+  "rival": "Huambo",
+  "funFact": "After import tariffs rose in 2014, a half-liter tub of supermarket vanilla ice cream here was reported to cost 31 dollars, in one of the priciest cities in the world.",
   "otherCities": [
    "Huambo",
    "Lobito",
@@ -95,37 +97,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Brazilian Returnees",
-    "text": "Families returning from Brazil in the 1800s brought Brazilian-style buildings and foods that are still part of life here."
+    "hook": "Jingling Staff",
+    "text": "A local music style is played on a stick hung with jingling metal rings, said to come from a king's staff."
    },
    {
     "hook": "Royal Palace",
-    "text": "King Toffa's old palace here is now a museum and is on UNESCO's tentative list for World Heritage."
+    "text": "King Toffa's old palace is now a museum showing how royalty lived, and it is on UNESCO's tentative World Heritage list."
    },
    {
-    "hook": "Official Capital",
-    "text": "This lagoon town is the official capital, but most of the government works in a bigger port city 19 miles west."
+    "hook": "Brazilian Mosque",
+    "text": "A colorful 19th-century building in Brazilian style, built as a church, now serves as a mosque in this lagoon city."
    }
   ],
   "nameHints": [
    {
     "hook": "New Harbor",
-    "text": "In Portuguese it means 'New Port', named because ships came here to trade."
+    "text": "In Portuguese its name means 'New Port', given in 1730 by a Portuguese trader who thought it resembled a port back home."
    },
    {
     "hook": "Hyphen Clue",
-    "text": "It starts with P and has a hyphen, splitting it into a five-letter word and a four-letter word."
+    "text": "It starts with P and has a hyphen, splitting it into a five-letter word and a four-letter word.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Lagos",
-   "Accra",
-   "Lome",
-   "Abuja",
-   "Niamey",
-   "Ouagadougou"
+   "Abomey-Calavi",
+   "Parakou",
+   "Djougou",
+   "Bohicon",
+   "Natitingou"
   ],
-  "funFact": "A temple here is built like a giant termite mound, about 33 feet tall, based on a legend of a nine-headed monster that rose from one.",
+  "rival": "Abomey-Calavi",
+  "funFact": "A voodoo temple here is a 33-foot tower built to look like a termite mound, because the god it honors is said to have risen from one.",
   "otherCities": [
    "Parakou",
    "Abomey",
@@ -138,36 +141,37 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Sorting Giant",
-    "text": "The world's largest rough-diamond sorting building, able to sort up to 45 million carats a year, stands in this city."
+    "hook": "Sunlit Sorting",
+    "text": "A downtown building where diamonds are sorted and valued has windows designed to let in soft, indirect sunlight."
    },
    {
-    "hook": "Borrowed Capital",
-    "text": "Until 1965 the land was governed from Mafeking, a town in another country, before this brand-new capital took over."
+    "hook": "Baboon Hill",
+    "text": "A hill on the edge of town, about 4,200 feet high, gives wide views, and hikers are warned about baboons."
    },
    {
-    "hook": "Far Corner",
-    "text": "It sits in the far southeast corner of a landlocked country, only about nine miles from the South African border."
+    "hook": "Built From Scratch",
+    "text": "Building started on this garden-city capital in 1964, with walkways and open spaces, and it now holds about 246,000 people."
    }
   ],
   "nameHints": [
    {
-    "hook": "Chief's Name",
-    "text": "It is named after a local chief who lived in the area long ago."
+    "hook": "Chief's Words",
+    "text": "It honors a Tlokwa chief, and the word itself means 'it does not fit badly'."
    },
    {
     "hook": "Sound Hint",
-    "text": "It starts with G, has eight letters, and is said 'gah-bo-ROH-nee'."
+    "text": "It starts with G, has eight letters, and is said 'gah-bo-ROH-nee'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Francistown",
-   "Windhoek",
-   "Pretoria",
-   "Harare",
-   "Lusaka",
-   "Johannesburg"
+   "Maun",
+   "Molepolole",
+   "Serowe",
+   "Kasane"
   ],
+  "rival": "Francistown",
   "funFact": "The No. 1 Ladies' Detective Agency books, about Botswana's first woman private detective, Precious Ramotswe, are set in Gaborone.",
   "otherCities": [
    "Francistown",
@@ -183,12 +187,12 @@
   ],
   "cityClues": [
    {
-    "hook": "Granite Art",
-    "text": "About 22 miles from this city, huge granite slabs have been carved by sculptors from many countries since 1989."
+    "hook": "Uneven Steeples",
+    "text": "A cathedral built by the French in the 1930s has two steeples of different heights on purpose, so it looks unfinished."
    },
    {
     "hook": "Friday Court",
-    "text": "Every Friday the ceremony of the Moro Naba, king of the Mossi people, is held at his court in this city."
+    "text": "Every Friday morning the Moro Naba, king of the Mossi people, holds a short ceremony at his court here."
    },
    {
     "hook": "Film Capital",
@@ -197,23 +201,24 @@
   ],
   "nameHints": [
    {
-    "hook": "Say It",
-    "text": "It sounds like 'wah-gah-DOO-goo', and locals often shorten it to its first five letters."
+    "hook": "Wagu Home",
+    "text": "Its name is a French spelling of an older name meaning 'home of the Wagu', the people who ruled an ancient empire."
    },
    {
     "hook": "Count Them",
-    "text": "It starts with O, has eleven letters, and 'ou' appears in it three times."
+    "text": "It starts with O, has eleven letters, and 'ou' appears in it three times.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Bobo-Dioulasso",
-   "Bamako",
-   "Niamey",
-   "Accra",
-   "Lome",
-   "Abuja"
+   "Ouahigouya",
+   "Banfora",
+   "Kaya",
+   "Fada N'Gourma"
   ],
-  "funFact": "In Tiébélé in Burkina Faso, Kassena women paint mud houses with patterns from chalk, basalt and red clay, then seal them with a varnish from néré fruit.",
+  "rival": "Bobo-Dioulasso",
+  "funFact": "A 20-foot statue of a woman pouring water from a calabash faces the railway station and welcomes travelers into the city.",
   "otherCities": [
    "Bobo-Dioulasso",
    "Koudougou"
@@ -227,37 +232,38 @@
   ],
   "cityClues": [
    {
+    "hook": "Royal Museum",
+    "text": "A museum opened in 1955 shows royal items, jewelry, pots, spears and old colonial coins."
+   },
+   {
     "hook": "Sacred Drums",
-    "text": "Sacred royal drums are kept on a hill four miles north of this city."
+    "text": "Sacred royal drums, once played at coronations, weddings and funerals, are kept at a former court four miles north."
    },
    {
-    "hook": "National Museum",
-    "text": "The country's largest public museum, full of spears, shields and woven baskets, stands in this city."
-   },
-   {
-    "hook": "Royal Capital",
-    "text": "Kings ruled their country from here until 1966, and in 2019 it became the political capital again."
+    "hook": "Highland Seat",
+    "text": "Once the seat of the country's kings, it sits on a plateau about 4,900 feet up, ringed by hills."
    }
   ],
   "nameHints": [
    {
-    "hook": "Say It",
-    "text": "Say it 'gee-TEH-gah', with the middle part sounding like the start of 'tell'."
+    "hook": "Old Spelling",
+    "text": "It was once spelled with a K at the start in place of its first letter."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with G and ends with A, and it has six letters in all."
+    "text": "It starts with G and ends with A, and it has six letters in all.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Kigali",
-   "Kampala",
-   "Dodoma",
-   "Dar es Salaam",
-   "Nairobi",
-   "Kinshasa"
+   "Ngozi",
+   "Muyinga",
+   "Rumonge",
+   "Kayanza",
+   "Ruyigi"
   ],
-  "funFact": "The Nile's most distant source is a small stream in Burundi, roughly 25 miles from Gitega and about 4,100 river miles from the sea.",
+  "rival": "Ngozi",
+  "funFact": "This town sits almost in the middle of its country, about 39 miles from Bujumbura on Lake Tanganyika and 39 miles from the Tanzanian border.",
   "otherCities": []
  },
  {
@@ -268,37 +274,38 @@
   ],
   "cityClues": [
    {
-    "hook": "Hilltop Monastery",
-    "text": "A hill called Mont Febe overlooks the city and holds a Benedictine monastery with a museum of African art."
+    "hook": "Twelve Pillars",
+    "text": "A modern basilica has a roof held up by 12 pillars for the apostles, and its styles borrow from many peoples' art."
    },
    {
-    "hook": "Palace Museum",
-    "text": "The country's national museum, with masks and beaded royal thrones, fills a former presidential palace here."
+    "hook": "Monastery Museum",
+    "text": "A former Benedictine monastery here holds an art museum of masks, bronze and woodwork."
    },
    {
-    "hook": "Capital Since 1922",
-    "text": "It became the capital in 1922 under French rule, and today only a coastal port city has more people."
+    "hook": "Seven Hills",
+    "text": "Called the city on seven hills, it sits about 2,500 feet up, surrounded by hills and swamps."
    }
   ],
   "nameHints": [
    {
-    "hook": "Say It",
-    "text": "Say it 'yown-DAY', and notice it starts with Y, a very rare first letter for a capital."
+    "hook": "Ewondo Name",
+    "text": "It began as a German trading post, named for the local Ewondo people, whose name was once spelled Jaunde."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with Y, has seven letters counting the accent, and ends with an 'e' that sounds like 'day'."
+    "text": "It starts with Y, has seven letters, and the last one is an e with an accent that sounds like 'day'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Douala",
-   "Libreville",
-   "Abuja",
-   "Malabo",
-   "Bangui",
-   "Lagos"
+   "Garoua",
+   "Bamenda",
+   "Maroua",
+   "Bafoussam"
   ],
-  "funFact": "Roger Milla of Cameroon scored at the 1994 World Cup at age 42, setting a record as the oldest goalscorer in World Cup history.",
+  "rival": "Douala",
+  "funFact": "Despite having about 2.8 million people, the city is estimated to hold 50,000 pigs and over a million chickens, raised by residents.",
   "otherCities": [
    "Douala",
    "Garoua",
@@ -311,36 +318,37 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Old Capital Nearby",
-    "text": "It took over as capital in 1770 from nearby Cidade Velha, the first European-built town in the tropics, now a UNESCO site."
+    "hook": "Card Suits",
+    "text": "The old town's main square has a card suit marking each of its four corners, because a governor loved cards."
    },
    {
-    "hook": "Pirate Plateau",
-    "text": "Its old center stands on a flat-topped plateau, which protected it better from pirate attacks than the old capital."
+    "hook": "Plateau Town",
+    "text": "Its old center stands on a flat-topped volcanic plateau, laid out in a grid of streets lined with grand colonial buildings."
    },
    {
-    "hook": "Biggest Island",
-    "text": "It lies on the south coast of the largest island of an Atlantic island nation off West Africa."
+    "hook": "Informal Carnival",
+    "text": "Early each year a carnival here fills the streets with dances and processions that anyone can join, a bit like Brazil's."
    }
   ],
   "nameHints": [
    {
-    "hook": "Sandy Word",
-    "text": "In Portuguese, its name means a sandy place beside the sea."
+    "hook": "Beach Word",
+    "text": "Its name is the plain Portuguese word for 'beach', after the beach that gave the city its name."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with P, has five letters, and is said 'PRY-uh'."
+    "text": "It starts with P, has five letters, and is said 'PRY-uh'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Mindelo",
-   "Dakar",
-   "Banjul",
-   "Bissau",
-   "Nouakchott",
-   "Conakry"
+   "Assomada",
+   "Santa Maria",
+   "Sao Filipe",
+   "Espargos"
   ],
+  "rival": "Mindelo",
   "funFact": "Charles Darwin's famous 1832 voyage on HMS Beagle made its first stop at Praia.",
   "otherCities": [
    "Mindelo"
@@ -352,37 +360,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Magnetic Oval",
-    "text": "Deep in the rocks near this city lies a giant magnetic oval, about 430 miles by 620 miles."
+    "hook": "Mud Brick Homes",
+    "text": "Many people in the suburbs live in houses called Kodros, built of mud bricks with thatched roofs."
    },
    {
-    "hook": "Barge Port",
-    "text": "It is the country's only river port, where barges carry goods in the rainy season down to the Congo River."
+    "hook": "Craft Market",
+    "text": "An artisans' market sells woven mats and baskets, carved stools, pottery and musical instruments from across the country."
    },
    {
-    "hook": "Local Language",
-    "text": "Nine in ten people in its country speak Sango, a language that began along this river."
+    "hook": "River Rapids",
+    "text": "This city sits on the north bank of a great river just below a line of rapids, with green hills behind it."
    }
   ],
   "nameHints": [
    {
-    "hook": "Local Word",
-    "text": "Its name comes from a local word for the rapids beside the town."
+    "hook": "Rapids Word",
+    "text": "It is named after its spot on a river, which took its name from a local word for the rapids."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with 'Bang', like a loud noise, and has six letters in all."
+    "text": "It starts with 'Bang', like a loud noise, and has six letters in all.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Kinshasa",
-   "Brazzaville",
-   "Yaounde",
-   "Juba",
-   "N'Djamena",
-   "Khartoum"
+   "Berberati",
+   "Bimbo",
+   "Bambari",
+   "Bouar",
+   "Carnot"
   ],
-  "funFact": "The Aka people of the Central African Republic sing in four interweaving voices, mostly improvised, and UNESCO lists their singing as world heritage.",
+  "rival": "Berberati",
+  "funFact": "A giant oval of magnetic rock about 430 miles by 620 miles, the largest of its kind in Africa, is centered under this city.",
   "otherCities": []
  },
  {
@@ -396,16 +405,16 @@
   ],
   "cityClues": [
    {
+    "hook": "Colonial Avenue",
+    "text": "A main avenue named for a French general is lined with old colonial houses and embassies."
+   },
+   {
+    "hook": "Dry Land Market",
+    "text": "Markets here sell livestock, salt, dates and grains from across a dry region, and meat, fish and cotton are processed in town."
+   },
+   {
     "hook": "Two Rivers",
-    "text": "The Chari and Logone rivers meet beside this city, and the far bank belongs to another country."
-   },
-   {
-    "hook": "Shrinking Lake",
-    "text": "A lake about 125 miles away, once among Africa's largest, has shrunk by 90 percent and gave the country its name."
-   },
-   {
-    "hook": "Fort Beginnings",
-    "text": "Founded in 1900 as a French military post, it was named for an officer until it got a local name in 1973."
+    "text": "The Chari and Logone rivers meet beside this city, and the far bank belongs to another country, linked by a road bridge."
    }
   ],
   "nameHints": [
@@ -415,18 +424,19 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with N and an apostrophe, then D and J, has eight letters, and is said 'en-jah-MAY-nah'."
+    "text": "It starts with N and an apostrophe, then D and J, has eight letters, and is said 'en-jah-MAY-nah'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Niamey",
-   "Abuja",
-   "Khartoum",
-   "Tripoli",
-   "Bangui",
-   "Yaounde"
+   "Moundou",
+   "Sarh",
+   "Abeche",
+   "Bongor",
+   "Doba"
   ],
-  "funFact": "Toumai, a skull about 7 million years old and among the oldest human-family fossils found, was discovered in Chad and is kept in N'Djamena.",
+  "rival": "Moundou",
+  "funFact": "Toumai, a partial skull from one of the earliest known members of the human family, was found in Chad and can be seen in the National Museum here.",
   "otherCities": []
  },
  {
@@ -435,37 +445,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Volcano Neighbor",
-    "text": "One of the world's largest active volcanoes, 7,746 feet high, rises just six miles from this city."
+    "hook": "Vanilla Harbor",
+    "text": "Vanilla and essential oils leave through a small harbor here, where coral reefs make it tricky for big ships to enter."
    },
    {
-    "hook": "Old Town",
+    "hook": "Old Mosque",
     "text": "A mosque in its old town was built in 1427, about 65 years before Columbus sailed."
    },
    {
-    "hook": "Island Capital",
-    "text": "It sits on the rocky volcanic west coast of the largest island of a small Indian Ocean nation."
+    "hook": "Volcano Neighbor",
+    "text": "One of the world's largest active volcanoes, 7,746 feet high, rises six miles away and erupts about every eleven years."
    }
   ],
   "nameHints": [
    {
-    "hook": "Pasta Sound",
-    "text": "It sounds like the pasta 'macaroni' with the first part chopped off."
+    "hook": "River Word",
+    "text": "In the local language, its name means 'at the river'."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with M, ends with I, has six letters, and hides a boy's name, Ron."
+    "text": "It starts with M, ends with I, has six letters, and hides a boy's name, Ron.",
+    "letters": true
    }
   ],
   "cityDistractors": [
+   "Mutsamudu",
+   "Fomboni",
+   "Domoni",
    "Antananarivo",
-   "Port Louis",
-   "Maputo",
-   "Dar es Salaam",
-   "Mombasa",
-   "Victoria"
+   "Dar es Salaam"
   ],
-  "funFact": "Livingstone's fruit bat, also called the Comoro flying fox, lives only on two islands of the Comoros, Anjouan and Mohéli, and nowhere else on Earth.",
+  "rival": "Mutsamudu",
+  "funFact": "In 2026 UNESCO added this city's old town, along with five other old towns across the Comoros, to the World Heritage list.",
   "otherCities": []
  },
  {
@@ -474,37 +485,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
+    "hook": "Flamboyant Dressers",
+    "text": "Stylish dandies called sapeurs, who love extravagant fashion, are part of street life in this city."
+   },
+   {
     "hook": "Capital Neighbor",
-    "text": "Another country's capital stands across the river, and no bridge links the two; they are the world's closest pair of capitals."
+    "text": "Another country's capital stands across the river, about 2.5 miles away, with no bridge between them, the world's closest pair of capitals."
    },
    {
-    "hook": "Mighty Pool",
-    "text": "It sits on a wide pool in Africa's second-longest river, just above rapids that stop ships from the sea."
-   },
-   {
-    "hook": "Big French City",
-    "text": "It is the world's biggest city where French is an official language, with more people than Paris."
+    "hook": "Rumble Match",
+    "text": "In 1974 this city hosted the Rumble in the Jungle, a heavyweight boxing match between Muhammad Ali and George Foreman."
    }
   ],
   "nameHints": [
    {
-    "hook": "Family Start",
-    "text": "It starts with 'Kin', a word for family, and ends with a sound like 'shah-sah'."
+    "hook": "Salt Theory",
+    "text": "One theory says its name joins an old word for a settlement with a word for a 'bag of salt'."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with K, has eight letters, has 'sh' in the middle, and ends with 'sa'."
+    "text": "It starts with K, has eight letters, has 'sh' in the middle, and ends with 'sa'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Brazzaville",
    "Lubumbashi",
-   "Kampala",
-   "Luanda",
-   "Lusaka",
-   "Bangui"
+   "Mbuji-Mayi",
+   "Kisangani",
+   "Goma",
+   "Kananga"
   ],
-  "funFact": "Near Kinshasa, Lola ya Bonobo, 'paradise of the bonobos', shelters orphaned bonobos, apes found in the wild only in this country.",
+  "rival": "Lubumbashi",
+  "funFact": "Just outside Kinshasa, Lola ya Bonobo is the world's only sanctuary for orphaned bonobos, a kind of ape.",
   "otherCities": [
    "Lubumbashi",
    "Goma",
@@ -519,16 +531,16 @@
   ],
   "cityClues": [
    {
-    "hook": "Built From Nothing",
-    "text": "French settlers founded it in 1888 on an uninhabited stretch of coast, and a railway to the highlands made it grow."
+    "hook": "Clay Oven Fish",
+    "text": "Fresh fish is cooked over acacia wood in a traditional Yemeni clay oven at a seafood restaurant here."
    },
    {
-    "hook": "Shipping Crossroads",
-    "text": "Its harbor sits at the crossroads of one of the busiest shipping routes in the world, linking Europe and Asia."
+    "hook": "Bazaar Lanes",
+    "text": "Narrow streets of bazaars and souks mix Yemeni, French and local building styles in the old part of town."
    },
    {
-    "hook": "Neighbor's Seaport",
-    "text": "Its port handles about 95 percent of the foreign trade of Ethiopia, a huge landlocked neighbor."
+    "hook": "Harbor Hub",
+    "text": "Its busy harbor links Europe, Asia and the Horn of Africa, and about 70 percent of its activity serves Ethiopia."
    }
   ],
   "nameHints": [
@@ -538,18 +550,19 @@
    },
    {
     "hook": "Sound Clue",
-    "text": "It begins with D and J together, which sound like a single J as in 'jam'."
+    "text": "It starts with DJ, said like the J in 'jam', and has eight letters.",
+    "letters": true
    }
   ],
   "cityDistractors": [
+   "Ali Sabieh",
+   "Obock",
+   "Tadjourah",
    "Addis Ababa",
-   "Asmara",
-   "Mogadishu",
-   "Sanaa",
-   "Nairobi",
-   "Khartoum"
+   "Asmara"
   ],
-  "funFact": "Lake Assal, 75 miles west, is Africa's lowest land point at 509 feet below sea level and ten times saltier than the sea.",
+  "rival": "Ali Sabieh",
+  "funFact": "Summer highs here reach about 108 degrees and summer nights stay near 88, with barely a day in the year without sunshine.",
   "otherCities": []
  },
  {
@@ -558,12 +571,12 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Old University",
-    "text": "A mosque-university founded here in 970 competes for the title of oldest university in the world."
+    "hook": "Old Bazaar",
+    "text": "A bazaar that began in 1385 as a hotel for traders is now a maze of market lanes beside a famous mosque."
    },
    {
-    "hook": "Film Capital",
-    "text": "It has the oldest and largest film and music industry in Africa and the Arab world."
+    "hook": "Thousand Minarets",
+    "text": "Nicknamed the city of a thousand minarets, its skyline is dominated by a hilltop mosque built in the 1800s."
    },
    {
     "hook": "Pyramid Neighbor",
@@ -572,23 +585,24 @@
   ],
   "nameHints": [
    {
-    "hook": "Victory Name",
-    "text": "In Arabic, its name means 'the victorious'."
+    "hook": "The Vanquisher",
+    "text": "Its Arabic name means 'the Vanquisher', and it is said to be linked to the planet Mars rising at its founding."
    },
    {
     "hook": "Illinois Twin",
-    "text": "It starts with C, has five letters, and a small town in Illinois shares the same name."
+    "text": "It starts with C, has five letters, and a small town in Illinois shares the same name.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Alexandria",
    "Luxor",
-   "Tel Aviv",
-   "Tripoli",
-   "Khartoum",
-   "Amman"
+   "Aswan",
+   "Port Said",
+   "Sharm El Sheikh"
   ],
-  "funFact": "Cairo's metro opened in 1987 as the first in Africa and now carries over a billion riders a year.",
+  "rival": "Alexandria",
+  "funFact": "This city has its own Babylon, an old fortress whose walls shelter two churches built in the late 600s or early 700s in Coptic Cairo.",
   "otherCities": [
    "Alexandria",
    "Giza",
@@ -606,16 +620,16 @@
   ],
   "cityClues": [
    {
-    "hook": "Still Building",
-    "text": "This capital is still being built, on a site cleared in the rainforest only in the 2010s."
+    "hook": "Rain Forest Rain",
+    "text": "About 84 inches of rain fall here each year, with a wet season that lasts ten months, from September to June."
    },
    {
-    "hook": "Mainland Move",
-    "text": "In 2026 it officially replaced an island city as capital, moving the government onto the African mainland."
+    "hook": "Campus In Forest",
+    "text": "A new university campus, two glass towers and a six-lane highway rose here in the middle of rain forest."
    },
    {
-    "hook": "Spanish Spoken",
-    "text": "Spanish is an official language here, in the only country in Africa where that is true."
+    "hook": "Built For 200,000",
+    "text": "A Portuguese firm designed this planned town for up to 200,000 people on about 20,000 acres, though it is still being built."
    }
   ],
   "nameHints": [
@@ -624,19 +638,20 @@
     "text": "Its name is Spanish for 'City of Peace'."
    },
    {
-    "hook": "Three Words",
-    "text": "It has three Spanish words and starts with C, and the last word means 'peace'."
+    "hook": "Four Words",
+    "text": "It starts with C, has four words and 13 letters in all, and the last word means 'peace'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Libreville",
-   "Yaounde",
-   "Lagos",
-   "Abuja",
-   "Sao Tome",
-   "Douala"
+   "Bata",
+   "Ebebiyin",
+   "Mongomo",
+   "Evinayong",
+   "Luba"
   ],
-  "funFact": "Its golf course, university, luxury hotel and six-lane highway were finished in 2013, years before the government began moving in.",
+  "rival": "Bata",
+  "funFact": "A 380-room hotel here has its own golf course and a wellness center, and it can host conferences for up to 1,200 people.",
   "otherCities": [
    "Bata",
    "Malabo"
@@ -648,37 +663,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Plane Station",
-    "text": "A filling station built in 1938 looks like an airplane, with two 50-foot concrete wings and no pillars holding them."
+    "hook": "Airplane Station",
+    "text": "A filling station finished in 1938 looks like an airplane, with two concrete wings 49 feet long and no supports."
    },
    {
-    "hook": "High Capital",
-    "text": "At 7,628 feet it is the second-highest capital in Africa and the sixth-highest in the world."
+    "hook": "Espresso Cafes",
+    "text": "Cafes along palm-lined boulevards serve espresso and gelato, and many still use vintage Italian coffee machines."
    },
    {
-    "hook": "Little Rome",
-    "text": "In the late 1930s it was nicknamed Little Rome, because of its wide streets and Italian-style buildings."
+    "hook": "Art Deco Treasure",
+    "text": "This city of thousands of Art Deco and modernist buildings became the first modernist city in the world listed whole by UNESCO."
    }
   ],
   "nameHints": [
    {
-    "hook": "Four Villages",
-    "text": "Its name comes from a local phrase about four villages joining together long ago."
+    "hook": "Four Clans",
+    "text": "Its name comes from a phrase meaning 'the four made them unite', after four clans joined together long ago."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts and ends with A, has six letters, and is said 'ahs-MAH-rah'."
+    "text": "It starts and ends with A, has six letters, and is said 'ahs-MAH-rah'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Massawa",
-   "Addis Ababa",
-   "Khartoum",
-   "Djibouti",
-   "Mogadishu",
-   "Sanaa"
+   "Keren",
+   "Assab",
+   "Mendefera",
+   "Dekemhare"
   ],
-  "funFact": "Biniam Girmay, born in Asmara, became the first Black African to win a Tour de France stage in 2024.",
+  "rival": "Massawa",
+  "funFact": "When this city was being built it had more traffic lights than Rome did.",
   "otherCities": [
    "Massawa",
    "Keren"
@@ -692,36 +708,37 @@
   ],
   "cityClues": [
    {
-    "hook": "Oldest Mine",
-    "text": "Near this city, a hillside cave called Lion Cavern may be the oldest mine in the world, dug about 43,000 years ago."
+    "hook": "Candles And Batiks",
+    "text": "Factories around this town sell hand-made candles, and a gallery shows batiks, mohair, sculptures and pottery by local artists."
    },
    {
-    "hook": "Crossroads Start",
-    "text": "It began in 1887 where a trade route between the Transvaal and Mozambique crossed a river."
+    "hook": "Mountain Perch",
+    "text": "It sits about 4,000 feet up in the Mdzimba Mountains, beside a small river."
    },
    {
-    "hook": "Mountain Home",
-    "text": "It sits about 4,000 feet up in the Mdzimba Mountains of a tiny kingdom between South Africa and Mozambique."
+    "hook": "Executive Capital",
+    "text": "It is the biggest town in its country and the executive capital, sharing the capital's job with another place."
    }
   ],
   "nameHints": [
    {
     "hook": "Chief's Name",
-    "text": "It is named after a local chief."
+    "text": "It is named after a local chief who lived here when British settlers arrived."
    },
    {
     "hook": "Say It",
-    "text": "It is said 'em-bah-BAH-neh', starts with M, has seven letters, and has 'ba' twice."
+    "text": "It is said 'em-bah-BAH-neh', starts with M, has seven letters, and has 'ba' twice.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Manzini",
-   "Maputo",
-   "Pretoria",
-   "Johannesburg",
-   "Durban",
-   "Maseru"
+   "Piggs Peak",
+   "Nhlangano",
+   "Siteki",
+   "Matsapha"
   ],
+  "rival": "Manzini",
   "funFact": "Snow is so rare here that it has fallen only three times since 1900.",
   "otherCities": [
    "Manzini"
@@ -735,16 +752,16 @@
   ],
   "cityClues": [
    {
-    "hook": "Empress's Choice",
-    "text": "An empress chose this site in 1886 because of its hot mineral springs, then the city grew around her house."
+    "hook": "Spongy Bread",
+    "text": "People here eat a spongy flat bread called injera, made from fermented teff flour, at almost every meal."
    },
    {
-    "hook": "Highest Capital",
-    "text": "At 7,726 feet it is the highest capital in Africa and the fourth-highest in the world."
+    "hook": "Mountain Market",
+    "text": "Mountains rising to about 10,800 feet stand just north, and a craft market at their foot sells hand-woven fabrics and pots."
    },
    {
-    "hook": "Continent's Headquarters",
-    "text": "The African Union, which unites the continent's countries, has its headquarters here."
+    "hook": "Diplomatic Hub",
+    "text": "It is home to the African Union, and more than 120 embassies and international missions are based here."
    }
   ],
   "nameHints": [
@@ -754,18 +771,19 @@
    },
    {
     "hook": "Two Words",
-    "text": "It is two five-letter words, both starting with A, and the second sounds like 'AB-uh-buh'."
+    "text": "It is two five-letter words, both starting with A, and the second sounds like 'AB-uh-buh'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Nairobi",
-   "Khartoum",
-   "Djibouti",
-   "Asmara",
-   "Mogadishu",
-   "Juba"
+   "Dire Dawa",
+   "Gondar",
+   "Bahir Dar",
+   "Hawassa",
+   "Mekelle"
   ],
-  "funFact": "Lucy, a 3.2-million-year-old skeleton found in Ethiopia in 1974, is kept in a safe at the National Museum in Addis Ababa.",
+  "rival": "Dire Dawa",
+  "funFact": "Lucy, a famous early human ancestor, is preserved in the National Museum here, where locals call her Dinkinesh.",
   "otherCities": [
    "Dire Dawa",
    "Gondar",
@@ -778,37 +796,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Railway To Port",
-    "text": "A railway finished in 1986 carries manganese and tropical timber from the interior to a deep-water port beside this city."
-   },
-   {
     "hook": "Carved Columns",
-    "text": "A church here has 31 tall wooden columns carved with Bible scenes by a local artist."
+    "text": "A church here has 31 tall wooden columns carved with Bible stories by a local artist, and a mosaic on its front."
    },
    {
-    "hook": "One In Three",
-    "text": "About one in every three people in its country lives in this city."
+    "hook": "Seafront Sculptures",
+    "text": "Its seafront, where people gather daily by the Atlantic, is lined with sculptures, some 20 feet tall, looking over the beach."
+   },
+   {
+    "hook": "Biggest Market",
+    "text": "The country's largest market here has several hundred stalls selling produce, meat, fish and fabric."
    }
   ],
   "nameHints": [
    {
     "hook": "Free Town",
-    "text": "Its name is French for 'Free Town'."
+    "text": "Its name is French for 'Free Town', after freed people settled here in 1849."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with L, has ten letters, and its first five letters mean 'free' in French."
+    "text": "It starts with L, has ten letters, and its first five letters mean 'free' in French.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Port-Gentil",
-   "Yaounde",
-   "Brazzaville",
-   "Malabo",
-   "Sao Tome",
-   "Douala"
+   "Franceville",
+   "Oyem",
+   "Lambarene",
+   "Mouila"
   ],
-  "funFact": "Across the estuary from Libreville, the beaches of Pongara National Park are nesting grounds for leatherbacks, the largest turtles on Earth.",
+  "rival": "Port-Gentil",
+  "funFact": "About one in every three people in the country lives in this city, which was a trading post of 32,000 people at independence in 1960.",
   "otherCities": [
    "Port-Gentil"
   ]
@@ -820,36 +839,37 @@
   "cityClues": [
    {
     "hook": "Iron Bar Deal",
-    "text": "In 1816 a local king handed over this island for a yearly payment of 103 iron bars."
+    "text": "In 1816 a local king handed over this island to a British commander for a yearly payment of 103 iron bars."
+   },
+   {
+    "hook": "Tall Gate",
+    "text": "A 115-foot gate stands in the middle of an open square here, with a textile museum inside and views over the town."
    },
    {
     "hook": "Island Capital",
     "text": "The whole city sits on a small island where a great river meets the Atlantic, linked to land by bridges and ferries."
-   },
-   {
-    "hook": "Tiny Country",
-    "text": "It is the capital of the smallest country on mainland Africa, a thin land that follows a river."
    }
   ],
   "nameHints": [
    {
-    "hook": "Banjo Start",
-    "text": "It starts like the musical instrument 'banjo' but ends with 'ul' instead of 'o'."
+    "hook": "Rope Fibre",
+    "text": "One theory says its name comes from the Mandinka word for rope fibre, which people gathered on its island."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with B, has six letters, and is said 'BAHN-jool'."
+    "text": "It starts with B, has six letters, and is said 'BAHN-jool'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Dakar",
    "Serekunda",
-   "Bissau",
-   "Conakry",
-   "Freetown",
-   "Nouakchott"
+   "Brikama",
+   "Bakau",
+   "Farafenni",
+   "Basse"
   ],
-  "funFact": "The Gambia is one of only two countries with the word the in its official English name. The other is the Bahamas.",
+  "rival": "Serekunda",
+  "funFact": "In 1651 a duke from Courland, a Baltic land now part of Latvia, leased this island from a local king.",
   "otherCities": [
    "Serekunda"
   ]
@@ -860,37 +880,38 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Coffin Art",
-    "text": "Nearby carpenters build wild coffins shaped like fish, eagles and airplanes, a tradition of the Ga people."
-   },
-   {
-    "hook": "Zero Line",
-    "text": "The Prime Meridian, the zero line for longitude, comes ashore about 14 miles east of this city, beside a big harbor."
+    "hook": "Design Coffins",
+    "text": "Workshops here carve coffins shaped like a fish or an airplane to match a person's life, a style from the 1950s."
    },
    {
     "hook": "Three Forts",
     "text": "Three towns that grew around British, Dutch and Danish forts merged to form this city."
+   },
+   {
+    "hook": "Black Star Arch",
+    "text": "A huge black star tops an arch on a big ceremonial square beside the sports stadium, built to mark independence."
    }
   ],
   "nameHints": [
    {
     "hook": "Ants Name",
-    "text": "Its name comes from a local word meaning 'ants'."
+    "text": "Its name comes from a local word meaning 'ants', after the anthills seen in the countryside around it."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts and ends with A, has five letters, and is said 'AK-ruh'."
+    "text": "It starts and ends with A, has five letters, and is said 'AK-ruh'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Kumasi",
-   "Lome",
-   "Abidjan",
-   "Ouagadougou",
-   "Lagos",
-   "Cotonou"
+   "Tamale",
+   "Takoradi",
+   "Tema",
+   "Cape Coast"
   ],
-  "funFact": "Accra's Kantamanto market receives 15 million pieces of used clothing every week, and thousands of traders sort and resell them.",
+  "rival": "Kumasi",
+  "funFact": "In October 2022 UNESCO named this city its World Book Capital for 2023.",
   "otherCities": [
    "Kumasi",
    "Tamale",
@@ -903,16 +924,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Island Beginnings",
-    "text": "It began on tiny Tombo Island, one of the Iles de Los, which Britain gave to France in 1887."
+    "hook": "Island Hop",
+    "text": "Small islands with sandy beaches and dense forest lie a short boat ride away, reached from the fish market."
    },
    {
     "hook": "Skinny Peninsula",
-    "text": "It stretches along a peninsula 22 miles long that is as little as 650 feet wide at its tip."
+    "text": "It stretches along a peninsula 22 miles long that is as narrow as 650 feet in places."
    },
    {
     "hook": "Big Mosque",
-    "text": "A giant mosque opened in 1982, paid for by Saudi Arabia, is the largest mosque in sub-Saharan Africa."
+    "text": "A giant mosque opened in 1982 is one of the largest in sub-Saharan Africa."
    }
   ],
   "nameHints": [
@@ -922,17 +943,18 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with C, has seven letters, and ends with a 'y' that sounds like 'ee'."
+    "text": "It starts with C, has seven letters, and ends with a 'y' that sounds like 'ee'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Freetown",
-   "Dakar",
-   "Bissau",
-   "Monrovia",
-   "Bamako",
-   "Abidjan"
+   "Kankan",
+   "Nzerekore",
+   "Kindia",
+   "Labe",
+   "Kissidougou"
   ],
+  "rival": "Kankan",
   "funFact": "Conakry gets nearly 150 inches of rain a year, with more than 40 inches in each of July and August.",
   "otherCities": [
    "Kankan"
@@ -944,16 +966,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Salty Hippos",
-    "text": "Boats from this port reach the Bijagos Islands, a UNESCO biosphere reserve where hippos swim in the salty sea."
+    "hook": "Pelican Port",
+    "text": "At the little fishing port, visitors can watch pelicans and talk with fishermen while looking back at the town."
    },
    {
-    "hook": "Hero's Tomb",
-    "text": "A Portuguese fort that already stood by 1696 still holds the tomb of a national hero, Amílcar Cabral."
+    "hook": "Craft Markets",
+    "text": "Shoppers bargain for wood carvings and hand-woven textiles at street markets and the big Bandim market."
    },
    {
-    "hook": "Trading Post",
-    "text": "Portuguese traders founded it in 1687, but for centuries the Papel people's kingdom ruled the surrounding island."
+    "hook": "Old Fort",
+    "text": "An old Portuguese fort from the 1700s shelters the tomb of a national hero, along with his car."
    }
   ],
   "nameHints": [
@@ -963,18 +985,19 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with B, has six letters with a double S in the middle, and ends with 'au' said like 'ow'."
+    "text": "It starts with B, has six letters with a double S in the middle, and ends with 'au' said like 'ow'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Dakar",
-   "Conakry",
-   "Banjul",
-   "Freetown",
-   "Bamako",
-   "Nouakchott"
+   "Bafata",
+   "Gabu",
+   "Canchungo",
+   "Farim",
+   "Bolama"
   ],
-  "funFact": "Bissau's carnival parade features giant papier-mâché masks shaped like tigers, fruit and even fishing boats.",
+  "rival": "Bafata",
+  "funFact": "The river here is so deep and the land so low that ocean-going ships can sail about 50 miles upriver past the town.",
   "otherCities": []
  },
  {
@@ -985,36 +1008,37 @@
   ],
   "cityClues": [
    {
-    "hook": "Village Capital",
-    "text": "In 1950 only about 500 people lived here, but in 1983 it became the capital because it was the president's birthplace."
+    "hook": "Hometown Showpiece",
+    "text": "A village leader from 1939 later built public gardens, a foundation and a grand old palace in his small hometown."
+   },
+   {
+    "hook": "Checkers Champs",
+    "text": "In 2019 this town hosted the World Draughts Championship, a board game also called checkers, and has a tennis open."
    },
    {
     "hook": "Giant Basilica",
-    "text": "Its basilica, built in the 1980s with a dome inspired by St Peter's in Rome, is listed as the world's largest church."
-   },
-   {
-    "hook": "Crocodile Lake",
-    "text": "Sacred crocodiles live in a lake beside the presidential palace here, and a keeper feeds them each afternoon."
+    "text": "Its basilica, modeled on St. Peter's in Rome but with a higher dome, is called the world's largest Christian church."
    }
   ],
   "nameHints": [
    {
-    "hook": "Queen Name",
-    "text": "It is named after a queen, and the ending 'kro' means 'village' in a local language."
+    "hook": "Queen's Village",
+    "text": "It is named after a queen who ran the village here in 1929, and the ending 'kro' means 'town' in Baoule."
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with Y, has twelve letters, and is said 'yah-moo-SOO-kroh'."
+    "text": "It starts with Y, has twelve letters, and is said 'yah-moo-SOO-kroh'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Accra",
-   "Ouagadougou",
-   "Monrovia",
-   "Conakry",
-   "Bamako",
-   "Lome"
+   "Bouake",
+   "Daloa",
+   "San-Pedro",
+   "Korhogo",
+   "Grand-Bassam"
   ],
+  "rival": "Bouake",
   "funFact": "Yamoussoukro's airport has a runway long enough for the supersonic Concorde jet, one of only two in Africa.",
   "otherCities": [
    "Bouake"
@@ -1026,16 +1050,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Railway Swamp",
-    "text": "It began in 1899 as a swampy railway depot, chosen as a resting stop before the steep climb to the highlands."
+    "hook": "Yellow Stripe Buses",
+    "text": "Minibuses called matatus, each with a yellow stripe and a route number, carry 14 to 33 riders around this city."
+   },
+   {
+    "hook": "Elephant Orphans",
+    "text": "Orphaned elephants are raised at a sanctuary near the city's national park until they can survive in the wild."
    },
    {
     "hook": "Wild Capital",
-    "text": "It is the only capital in the world with a national park inside its borders, home to lions, rhinos and giraffes."
-   },
-   {
-    "hook": "Breakfast Giraffes",
-    "text": "A famous hotel in this city's suburbs lets tall giraffes poke their heads through the windows at breakfast."
+    "text": "It is the only capital in the world with a national park inside its borders, home to large wild animals."
    }
   ],
   "nameHints": [
@@ -1045,17 +1069,18 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with N, has seven letters, and the word 'air' hides at the start."
+    "text": "It starts with N, has seven letters, and the word 'air' hides at the start.",
+    "letters": true
    }
   ],
   "cityDistractors": [
    "Mombasa",
-   "Kampala",
-   "Dodoma",
-   "Addis Ababa",
-   "Mogadishu",
-   "Juba"
+   "Kisumu",
+   "Nakuru",
+   "Eldoret",
+   "Malindi"
   ],
+  "rival": "Mombasa",
   "funFact": "Wangari Maathai, who later won the Nobel Peace Prize, led a campaign that stopped a 62-story tower from being built in Nairobi's Uhuru Park.",
   "otherCities": [
    "Mombasa",
@@ -1069,16 +1094,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
+    "hook": "Jeans And Tees",
+    "text": "Factories just south of the city stitch jeans and T-shirts sold by well-known American clothing chains."
+   },
+   {
+    "hook": "March Parade",
+    "text": "Each March colorful processions march through the city center for a national holiday."
+   },
+   {
     "hook": "Border Bridge",
     "text": "A short bridge over the Caledon River leads from this capital into South Africa, which completely surrounds its country."
-   },
-   {
-    "hook": "Highest Low Point",
-    "text": "At 5,200 feet it sits in a country whose lowest point is higher than any other country's lowest point."
-   },
-   {
-    "hook": "Police Camp",
-    "text": "It began in 1869 as a small police camp beside the river, in the foothills of the Maloti Mountains."
    }
   ],
   "nameHints": [
@@ -1088,18 +1113,19 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with M, has six letters, ends with 'ru' said 'roo', and is said 'muh-SEH-roo'."
+    "text": "It starts with M, has six letters, ends with 'ru' said 'roo', and is said 'muh-SEH-roo'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Pretoria",
-   "Johannesburg",
-   "Durban",
-   "Cape Town",
-   "Mbabane",
-   "Bloemfontein"
+   "Teyateyaneng",
+   "Maputsoe",
+   "Hlotse",
+   "Mafeteng",
+   "Mohale's Hoek"
   ],
-  "funFact": "Lesotho's Maletsunyane Falls drops 630 feet, and a lodge nearby set a Guinness record for the world's longest commercially operated abseil.",
+  "rival": "Teyateyaneng",
+  "funFact": "Its main road, Kingsway, was paved in 1947 for a visit by British royals and stayed the only paved road in the whole country until 1966.",
   "otherCities": []
  },
  {
@@ -1108,16 +1134,16 @@
   "capitalAliases": [],
   "cityClues": [
    {
-    "hook": "Rainy Record",
-    "text": "It is the wettest capital city in the world, with about 182 inches of rain in an average year."
+    "hook": "Rooftop Sunset",
+    "text": "An abandoned luxury hotel, fenced and guarded, lets visitors pay a small fee to watch the sunset from its roof."
    },
    {
     "hook": "Cape Harbor",
     "text": "It stands on a narrow cape between the Atlantic Ocean and a marshy river whose mouth forms a big natural harbor."
    },
    {
-    "hook": "Settlers' Landing",
-    "text": "Settlers from the United States founded it in 1822, and its first name was Christopolis."
+    "hook": "Rainy Record",
+    "text": "It is the wettest capital city in the world, with about 182 inches of rain in an average year."
    }
   ],
   "nameHints": [
@@ -1127,18 +1153,19 @@
    },
    {
     "hook": "Letter Clue",
-    "text": "It starts with the same five letters as that president's last name, has eight letters, and ends with 'via'."
+    "text": "It starts with the same five letters as that president's last name, has eight letters, and ends with 'via'.",
+    "letters": true
    }
   ],
   "cityDistractors": [
-   "Freetown",
-   "Conakry",
-   "Abidjan",
-   "Accra",
-   "Dakar",
-   "Yamoussoukro"
+   "Gbarnga",
+   "Buchanan",
+   "Kakata",
+   "Ganta",
+   "Harper"
   ],
-  "funFact": "Not far from Monrovia, the Harbel rubber plantation, opened in 1926, is the world's largest rubber farm in one piece.",
+  "rival": "Gbarnga",
+  "funFact": "Between ten and fifteen percent of the world's merchant ships list Monrovia as their home port.",
   "otherCities": []
  }
 ]
