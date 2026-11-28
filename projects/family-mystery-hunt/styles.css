@@ -521,3 +521,7 @@ button { cursor: pointer; }
 
 /* Home: one plain how-to line under the tagline. */
 .home-head .home-how { font-size: 15px; color: var(--muted); margin-top: 6px; }
+
+/* A state drawn on its own: outline only, so its place on the map is not given away. */
+.map-outline .map-region.is-outline { fill: #c7d4e4; stroke: var(--ink); stroke-width: 2.5px; stroke-linejoin: round; }
+.map-outline .map-star-shape { stroke-width: 1.5px; }

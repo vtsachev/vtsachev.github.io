@@ -373,6 +373,7 @@
     capitalXY: capitalXY,
     ringFor: ringFor,
     labelPlacement: labelPlacement,
+    outlineView: outlineView,
     creditPlan: creditPlan,
     freshStreaks: freshStreaks,
     slugify: slugify,
@@ -870,7 +871,48 @@
    * spec: {highlight, star, revealHighlight, revealLabel}; the answer never appears
    * in the markup until `revealed` is true.
    */
+  // View box that frames one outline (w by h map units), padded, for the 16:10 stage.
+  // Returns {viewBox, star}: star is the star's outer radius in map units, sized to be
+  // about 11px on a phone-sized stage whatever the state's size or shape.
+  function outlineView(w, hgt) {
+    w = Math.max(Number(w) || 0, 1); hgt = Math.max(Number(hgt) || 0, 1);
+    var pad = Math.max(w, hgt) * 0.1;
+    var vw = w + pad * 2, vh = hgt + pad * 2;
+    var scale = Math.min(358 / vw, 224 / vh);       // px per map unit at phone size
+    return { viewBox: [round1(-pad), round1(-pad), round1(vw), round1(vh)].join(' '), star: round1(11 / scale) };
+  }
+
+  // One state drawn alone, north up, in detail (no neighbours, no hint of where it sits in
+  // the country), with a star on its capital. Used while guessing; the full map appears
+  // with the answer. Outlines come from mapData.outlines: {ID: {w, h, d, star: [x, y]}}.
+  function buildOutlineSvg(mapData, spec) {
+    var o = mapData.outlines && mapData.outlines[spec.outline];
+    if (!o || !o.d) return null;
+    var view = outlineView(o.w, o.h);
+    var svg = svgEl('svg', {
+      'class': 'us-map map-outline', viewBox: view.viewBox, role: 'img', focusable: 'false',
+      preserveAspectRatio: 'xMidYMid meet',
+      'aria-label': 'Outline of one state with a star on its capital'
+    });
+    svg.appendChild(svgEl('path', { 'class': 'map-region is-outline', d: o.d, 'vector-effect': 'non-scaling-stroke' }));
+    if (spec.star && o.star) {
+      var sg = svgEl('g', { 'class': 'map-star', transform: 'translate(' + o.star[0] + ' ' + o.star[1] + ')' });
+      sg.appendChild(svgEl('polygon', { 'class': 'map-star-shape', 'vector-effect': 'non-scaling-stroke',
+        points: starPoints(0, 0, view.star, round1(view.star * 0.42)) }));
+      svg.appendChild(sg);
+    }
+    return svg;
+  }
+
   function buildMapSvg(mapData, spec, revealed) {
+    var hideStar = false;
+    if (spec.outline && !revealed) {
+      var alone = buildOutlineSvg(mapData, spec);
+      if (alone) return alone;
+      // No outline data (an old cached map file): never fall back to a star on the country
+      // map, which would give the state away. Show the plain map until the answer.
+      hideStar = true;
+    }
     var vb = String(mapData.viewBox || '0 0 960 600');
     var parts = vb.split(/\s+/).map(Number);
     var W = parts[2] || 960, H = parts[3] || 600;
@@ -910,7 +952,7 @@
 
     // The star sits on the capital. A card whose answer is the capital has no
     // star until the reveal, which shows it together with the capital's name.
-    var starId = spec.star || (revealed && spec.revealLabel ? (spec.revealHighlight || spec.highlight) : null);
+    var starId = hideStar ? null : (spec.star || (revealed && spec.revealLabel ? (spec.revealHighlight || spec.highlight) : null));
     var xy = starId ? capitalXY(mapData, starId) : null;
     if (xy) {
       var sg = svgEl('g', { 'class': 'map-star' + (revealed ? ' is-done' : ''), transform: 'translate(' + xy[0] + ' ' + xy[1] + ')' });
