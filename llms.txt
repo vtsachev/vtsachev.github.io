@@ -1,0 +1,24 @@
+# Family Guessing Games
+
+> Free guessing games for families: name U.S. states and world countries from a map, a flag or a capital, and name foods from how they grow. For families with kids about 7 to 9, on one phone. Free, no sign-up, no ads.
+
+Each game shows a picture or a name and asks for one answer. Cards have three starter clues, two extra clues and a fun fact. Players type a guess; hints are two more clues, four choices, or revealing the answer. The site is static, free, has no accounts and no ads.
+
+## Games
+
+- [State Map](https://tsachev.us/games/state-map/): See a blank map. Name all 50 states. Type a state or tap one on the map until all 50 are filled in.
+- [State Flags](https://tsachev.us/games/state-flags/): See a flag. Name the state. All 50 U.S. state flags, with clues about each state.
+- [State Capitals](https://tsachev.us/games/state-capitals/): See a state. Name its capital. All 50 U.S. states, with clues about each capital city.
+- [States by Capital](https://tsachev.us/games/states-by-capital/): See a capital city. Name its state. All 50 U.S. state capitals, with the state shown as an outline.
+- [Country Flags](https://tsachev.us/games/country-flags/): See a flag. Name the country. Flags of 197 countries, playable by continent, with clues about each country.
+- [Country Capitals](https://tsachev.us/games/country-capitals/): See a country. Name its capital. 197 countries, playable by continent, with clues about each capital city.
+- [Countries by Capital](https://tsachev.us/games/countries-by-capital/): See a capital city. Name its country. 197 capital cities, playable by continent, with clues about each country.
+- [How Foods Grow](https://tsachev.us/games/how-foods-grow/): See a food growing. Name the food. Photos of foods on the plant, from chocolate to pineapple, with clues about how each one grows.
+
+## Details
+
+- Audience: families with kids about 7 to 9, played together on one phone; also usable by older kids and adults.
+- Cost: free. No sign-up, no ads. Progress is stored only in the browser.
+- Photos and flags: Wikimedia Commons, credited at https://tsachev.us/games/#/credits
+- Home: https://tsachev.us/games/
+- Updated: 2026-11-27
