@@ -96,7 +96,7 @@
      "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
     }
    ],
-   "funFact": "This capital is the second-largest city in the United States by area, bigger than the whole state of Delaware.",
+   "funFact": "In 1917 the sea flooded a huge gold mine on Douglas Island by Juneau, and eyewitnesses saw a 200 foot geyser of saltwater shoot from its main shaft.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -196,15 +196,15 @@
    ],
    "extraClues": [
     {
-     "hook": "Finders Keepers",
-     "text": "At one state park here you can dig for real diamonds and keep any you find."
-    },
-    {
      "hook": "Rice Bowl",
      "text": "It grows nearly half of all the rice in the United States."
+    },
+    {
+     "hook": "Giant Store",
+     "text": "Walmart, the biggest store chain in the world, started in a small town here."
     }
    ],
-   "funFact": "General Douglas MacArthur was born here in 1880, in an arsenal building that is now a military history museum.",
+   "funFact": "Near Murfreesboro, Arkansas, a state park lets visitors dig for diamonds and keep every gemstone they find. More than 75,000 diamonds have been found there.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -312,7 +312,7 @@
      "text": "The big red letter wrapped around the golden sun is the first letter of this state's name."
     }
    ],
-   "funFact": "Its airport covers about 53 square miles, roughly twice the size of Manhattan, and its roof looks like snowy mountain peaks.",
+   "funFact": "Denver was awarded the 1976 Winter Olympics, but Colorado voters refused to pay for them, so the Games went to Austria instead.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -366,7 +366,7 @@
      "text": "Yale, in New Haven, awarded the first three PhD degrees in North America in 1861."
     }
    ],
-   "funFact": "A newspaper that began here in 1764 says it is the oldest in the country still being printed.",
+   "funFact": "The American School for the Deaf opened in Hartford in 1817, and students mixed French signs with village signs from places like Martha's Vineyard, creating American Sign Language.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -582,7 +582,7 @@
      "text": "It is the only U.S. state made up entirely of islands."
     }
    ],
-   "funFact": "Duke Kahanamoku, who won Olympic swimming gold and helped spread surfing around the world, was born here in 1890.",
+   "funFact": "In 2017 Honolulu became the first major U.S. city to ban looking at a phone while crossing the street.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -690,7 +690,7 @@
      "text": "Abraham Lincoln lived here before he became president, and the license plates say 'Land of Lincoln'."
     }
    ],
-   "funFact": "Frank Lloyd Wright designed the Dana-Thomas House here in 1902, and it still has many of the furnishings he designed for it.",
+   "funFact": "The Cozy Dog, a battered hot dog on a stick, went on sale in Springfield in 1946. Its first name was Crusty Cur, until the inventor's wife objected.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -906,7 +906,7 @@
      "text": "Colonel Sanders began serving chicken meals at a roadside gas station in the small town of Corbin in 1930."
     }
    ],
-   "funFact": "A working clock built from living flowers sits on the capitol lawn here, so the time is told by blossoms.",
+   "funFact": "Kentucky's governor lives in a mansion in Frankfort, built in 1914 and styled after the Petit Trianon, a small palace at Versailles in France.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1014,7 +1014,7 @@
      "text": "It is the only state that touches exactly one other state."
     }
    ],
-   "funFact": "Before it was Augusta, this spot was called Cushnoc, a Native word meaning head of the tide.",
+   "funFact": "West Quoddy Head near Lubec, Maine, is the easternmost point of land in the lower 48 states.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1284,7 +1284,7 @@
      "text": "Its name has four S's, four I's and two P's, and it shares that name with a mighty river."
     }
    ],
-   "funFact": "Pulitzer Prize author Eudora Welty called one house here home for over seventy years, and visitors can tour it.",
+   "funFact": "Pine-Sol, the pine scented cleaner, was invented in Jackson in 1929 by a man named Harry Cole.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1338,7 +1338,7 @@
      "text": "In 1860 riders on fast horses set off from St. Joseph here, starting the Pony Express mail route to California."
     }
    ],
-   "funFact": "Inside the capitol here, a huge 1936 mural by the painter Thomas Hart Benton shows scenes from the state's history.",
+   "funFact": "Lawmakers once proposed calling Missouri's capital Missouriopolis before settling on the name it has now.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1446,7 +1446,7 @@
      "text": "Its name comes from a Native American word meaning 'flat water', after a wide, shallow river."
     }
    ],
-   "funFact": "A museum here shows Archie, billed as the largest mounted mammoth skeleton on display anywhere, standing over fourteen feet tall.",
+   "funFact": "A tiny, endangered tiger beetle lives only in the salty marshes around Lincoln, and yearly counts of adults have never topped about 800.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1500,7 +1500,7 @@
      "text": "Its biggest city, Las Vegas, glows with so many lights that astronauts can spot it from space."
     }
    ],
-   "funFact": "A steam locomotive named Inyo, built in 1875 for a railroad that served the silver mines, now lives in the state railroad museum here.",
+   "funFact": "In 1897 a championship boxing match in Carson City was filmed from start to finish. At over 90 minutes, it became the first feature-length film ever made.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1554,7 +1554,7 @@
      "text": "It has the shortest ocean coastline of any coastal state, only about eighteen miles."
     }
    ],
-   "funFact": "The state house here, finished in 1819, is the oldest capitol in the nation where lawmakers still meet in the original rooms.",
+   "funFact": "Granite from Concord's quarries was used to build the Library of Congress in Washington, D.C.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1608,7 +1608,7 @@
      "text": "No other state packs in more people per square mile than this one."
     }
    ],
-   "funFact": "Fine china from Lenox, a company that began in this city, has been served at the White House for several presidents.",
+   "funFact": "The first professional basketball game was played here in 1896. Each player earned 15 dollars, and tickets cost a quarter.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1662,7 +1662,7 @@
      "text": "Every October, hundreds of hot air balloons rise together over Albuquerque in what is billed as the world's largest balloon festival."
     }
    ],
-   "funFact": "Santa Fe is the oldest state capital in the United States, and it is older than Boston.",
+   "funFact": "Every year since 1924 a 50-foot puppet named Zozobra, a word for worry, is set on fire here to burn away everyone's gloom.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1716,7 +1716,7 @@
      "text": "The Statue of Liberty stands in the harbor of its biggest city, nicknamed the Big Apple."
     }
    ],
-   "funFact": "A concert hall here called the Egg really is shaped like a giant egg, and it stands on a huge plaza.",
+   "funFact": "In 1807 Robert Fulton's steamboat made the 150-mile trip from New York City to Albany in about 32 hours, starting the first successful steamboat service.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1824,7 +1824,7 @@
      "text": "Teddy Roosevelt was a cowboy here before he became president, and a national park here is named for him."
     }
    ],
-   "funFact": "In 1879 the first tornado ever recorded in North Dakota smashed a steamship into the river bank near this capital.",
+   "funFact": "Mr. Bubble bubble bath was first made in 1961 by Harold Schafer of Bismarck, who wanted a bubble bath that kids could afford.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1932,7 +1932,7 @@
      "text": "On a map it is shaped like a cooking pan with a long handle, sitting right on top of Texas."
     }
    ],
-   "funFact": "The state capitol was finished in 1917 without its planned dome because of cost, and the dome was finally added in 2002.",
+   "funFact": "The world's first parking meter was installed here on July 16, 1935, and parking cost a nickel for one hour.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -1986,7 +1986,7 @@
      "text": "Since a 1967 law, every mile of its Pacific coastline belongs to the public, free for anyone to walk."
     }
    ],
-   "funFact": "Waldo Park here is a single giant sequoia tree, and it is called one of the smallest city parks in the world.",
+   "funFact": "Almost all hazelnuts grown in the United States come from Oregon's Willamette Valley, the valley that Salem sits in the middle of.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2040,7 +2040,7 @@
      "text": "The Declaration of Independence and the Constitution were both signed in one brick hall in its biggest city."
     }
    ],
-   "funFact": "The dome of the capitol here, finished in 1906, was modeled on St. Peter's Basilica in Rome.",
+   "funFact": "Just north of the city, the Rockville Bridge, finished in 1902, is the longest stone arch railroad bridge ever built, at 3,820 feet.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2148,7 +2148,7 @@
      "text": "America's oldest museum, founded in 1773, is still going strong in Charleston, a port city here."
     }
    ],
-   "funFact": "Locals shorten this city's name to Cola, which gave it the nickname Soda City.",
+   "funFact": "Fort Jackson in Columbia trains about half of all the new soldiers who join the US Army each year.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2256,7 +2256,7 @@
      "text": "People here are called Volunteers, a nickname from soldiers who eagerly signed up to fight in wars long ago."
     }
    ],
-   "funFact": "A skyscraper here with two tall spires on top is nicknamed the Batman Building because it looks like the hero's mask.",
+   "funFact": "Family legend says Nashville hot chicken began as a girlfriend's spicy revenge on Thornton Prince, who loved it so much he opened a restaurant.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2418,7 +2418,7 @@
      "text": "It is the only New England state with no ocean coastline."
     }
    ],
-   "funFact": "The state house here has a gold-leaf dome topped by a wooden statue of Ceres, the Roman goddess of farming.",
+   "funFact": "Since 2002, red paper hearts have appeared on downtown windows overnight each Valentine's Day, and the secret Valentine Phantom has never been unmasked.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2472,7 +2472,7 @@
      "text": "Thomas Jefferson's hilltop home, Monticello, is pictured on the back of the nickel."
     }
    ],
-   "funFact": "Edgar Allan Poe, who wrote 'The Raven', grew up in this city with a foster family and later edited a magazine here.",
+   "funFact": "Richmond native Arthur Ashe is the only Black man to win singles titles at the US Open, Australian Open and Wimbledon.",
    "credit": null,
    "revealCredit": null,
    "image": null,
@@ -2580,7 +2580,7 @@
      "text": "A famous song calls it 'almost heaven' and asks the country roads to take me home."
     }
    ],
-   "funFact": "The gold dome here is covered in real gold leaf and stands five feet higher than the dome on the U.S. Capitol.",
+   "funFact": "The airport here sits on a flat plateau made by leveling three mountaintops, moving about 9 million cubic yards of earth and rock.",
    "credit": null,
    "revealCredit": null,
    "image": null,
