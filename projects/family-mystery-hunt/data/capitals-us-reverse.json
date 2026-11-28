@@ -48,6 +48,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "AL",
     "revealHighlight": "AL",
@@ -101,6 +102,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "AK",
     "revealHighlight": "AK",
@@ -154,6 +156,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "AZ",
     "revealHighlight": "AZ",
@@ -207,6 +210,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "AR",
     "revealHighlight": "AR",
@@ -260,6 +264,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "CA",
     "revealHighlight": "CA",
@@ -313,6 +318,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "CO",
     "revealHighlight": "CO",
@@ -366,6 +372,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "CT",
     "revealHighlight": "CT",
@@ -419,6 +426,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "DE",
     "revealHighlight": "DE",
@@ -472,6 +480,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "FL",
     "revealHighlight": "FL",
@@ -525,6 +534,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "GA",
     "revealHighlight": "GA",
@@ -578,6 +588,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "HI",
     "revealHighlight": "HI",
@@ -631,6 +642,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "ID",
     "revealHighlight": "ID",
@@ -684,6 +696,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "IL",
     "revealHighlight": "IL",
@@ -737,6 +750,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "IN",
     "revealHighlight": "IN",
@@ -790,6 +804,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "IA",
     "revealHighlight": "IA",
@@ -843,6 +858,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "KS",
     "revealHighlight": "KS",
@@ -896,6 +912,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "KY",
     "revealHighlight": "KY",
@@ -949,6 +966,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "LA",
     "revealHighlight": "LA",
@@ -1002,6 +1020,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "ME",
     "revealHighlight": "ME",
@@ -1055,6 +1074,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MD",
     "revealHighlight": "MD",
@@ -1108,6 +1128,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MA",
     "revealHighlight": "MA",
@@ -1161,6 +1182,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MI",
     "revealHighlight": "MI",
@@ -1214,6 +1236,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MN",
     "revealHighlight": "MN",
@@ -1267,6 +1290,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MS",
     "revealHighlight": "MS",
@@ -1320,6 +1344,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MO",
     "revealHighlight": "MO",
@@ -1373,6 +1398,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "MT",
     "revealHighlight": "MT",
@@ -1426,6 +1452,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NE",
     "revealHighlight": "NE",
@@ -1479,6 +1506,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NV",
     "revealHighlight": "NV",
@@ -1532,6 +1560,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NH",
     "revealHighlight": "NH",
@@ -1585,6 +1614,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NJ",
     "revealHighlight": "NJ",
@@ -1638,6 +1668,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NM",
     "revealHighlight": "NM",
@@ -1691,6 +1722,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NY",
     "revealHighlight": "NY",
@@ -1744,6 +1776,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "NC",
     "revealHighlight": "NC",
@@ -1797,6 +1830,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "ND",
     "revealHighlight": "ND",
@@ -1850,6 +1884,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "OH",
     "revealHighlight": "OH",
@@ -1903,6 +1938,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "OK",
     "revealHighlight": "OK",
@@ -1956,6 +1992,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "OR",
     "revealHighlight": "OR",
@@ -2009,6 +2046,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "PA",
     "revealHighlight": "PA",
@@ -2062,6 +2100,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "RI",
     "revealHighlight": "RI",
@@ -2115,6 +2154,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "SC",
     "revealHighlight": "SC",
@@ -2168,6 +2208,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "SD",
     "revealHighlight": "SD",
@@ -2221,6 +2262,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "TN",
     "revealHighlight": "TN",
@@ -2274,6 +2316,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "TX",
     "revealHighlight": "TX",
@@ -2327,6 +2370,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "UT",
     "revealHighlight": "UT",
@@ -2380,6 +2424,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "VT",
     "revealHighlight": "VT",
@@ -2433,6 +2478,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "VA",
     "revealHighlight": "VA",
@@ -2486,6 +2532,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "WA",
     "revealHighlight": "WA",
@@ -2539,6 +2586,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "WV",
     "revealHighlight": "WV",
@@ -2592,6 +2640,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "WI",
     "revealHighlight": "WI",
@@ -2645,6 +2694,7 @@
    "image": null,
    "revealImage": null,
    "map": {
+    "hideUntilReveal": true,
     "highlight": null,
     "star": "WY",
     "revealHighlight": "WY",

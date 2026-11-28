@@ -271,7 +271,9 @@
   // Which kind of stage a card gets: its picture, the map, or big text.
   function stageKind(card) {
     if (card && card.image) return 'image';
-    if (card && card.map) return 'map';
+    // A map marked hideUntilReveal would give the answer away (a star on the capital shows
+    // which state it is), so the card plays as a text card and the map appears with the answer.
+    if (card && card.map && !card.map.hideUntilReveal) return 'map';
     return 'text';
   }
 
@@ -951,6 +953,7 @@
     // The stage is always the same 16:10 box: a picture, the map, or big text.
     var stageType = stageKind(card);
     var spec = card.map || {};
+    var mapOnReveal = !!(card.map && card.map.hideUntilReveal);
     r.prompt = card.prompt && card.prompt.name ? promptBanner(card.prompt) : null;
     // Text-only cards show the name large inside the stage, so the banner keeps only its lead
     // (the name stays in the DOM for screen readers, visually hidden).
@@ -983,6 +986,8 @@
         drawMap(cs.over);
       }, stageFallback);
     } else {
+      // Fetch the map now so it is ready the moment the answer is shown.
+      if (mapOnReveal) fetchMap().then(function (d) { r.mapData = d; }, function () { /* shown without a map */ });
       r.stage.appendChild(h('div', { class: 'stage-name size-' + promptSize(card.prompt && card.prompt.name),
         'aria-hidden': 'true', text: ((card.prompt && card.prompt.name) || '') + ((card.prompt && card.prompt.tail) || '?') }));
     }
@@ -1165,6 +1170,13 @@
       } else if (stageType === 'map') {
         shown = 'map';
         drawMap(true);
+      } else if (mapOnReveal) {
+        // Now the answer is out, show where it is: the state filled in and its capital starred.
+        shown = 'map';
+        r.stage.classList.remove('stage-text');
+        r.stage.classList.add('stage-map');
+        if (r.mapData) drawMap(true);
+        else fetchMap().then(function (d) { r.mapData = d; drawMap(true); }, stageFallback);
       } else if (card.revealImage) {
         r.stage.replaceChildren(stageImg(card.revealImage, card.revealAlt || ''));
         shown = 'reveal';
