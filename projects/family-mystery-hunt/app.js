@@ -103,15 +103,18 @@
     limit = limit || 4;
     var skip = {};
     (tried || []).forEach(function (t) { skip[normalizeCore(t)] = 1; });
-    var tiers = [[], [], []];
+    // Tier order: the exact name, then names starting with the text, then names with a word
+    // starting with it, then names containing it. Typing a full name always shows it first.
+    var tiers = [[], [], []], exact = [];
     (dictionary || []).forEach(function (entry) {
       var n = normalizeCore(entry);
       if (skip[n]) return;
-      if (n.indexOf(q) === 0) tiers[0].push(entry);
+      if (n === q) exact.push(entry);
+      else if (n.indexOf(q) === 0) tiers[0].push(entry);
       else if (n.split(' ').some(function (w) { return w.indexOf(q) === 0; })) tiers[1].push(entry);
       else if (n.indexOf(q) !== -1) tiers[2].push(entry);
     });
-    return tiers[0].concat(tiers[1], tiers[2]).slice(0, limit);
+    return exact.concat(tiers[0], tiers[1], tiers[2]).slice(0, limit);
   }
 
   function shuffle(arr, rng) {

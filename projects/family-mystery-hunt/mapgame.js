@@ -10,6 +10,7 @@
   'use strict';
 
   var STORAGE_KEY = 'fmh:map:v1';
+  var PENDING_MS = 900;   // pause before a whole-but-extendable name is accepted
 
   /* =====================================================================
    * NAMES
@@ -131,6 +132,11 @@
   function suggest(text, named) {
     var q = normalize(text);
     if (letterCount(q) < 3) return null;
+    // A complete name always gets its chip, even when it is also the start of another
+    // region's name ("Washington" vs "Washington, D.C."): nothing is given away, because
+    // the player has typed the whole thing.
+    var whole = exactId(q);
+    if (whole && !(named && named[whole])) return whole;
     var hit = null;
     for (var i = 0; i < INDEX.length; i++) {
       if (INDEX[i].norm.indexOf(q) === 0) {
@@ -154,6 +160,22 @@
       if (e.id !== id && e.norm !== q && e.norm.indexOf(q) === 0) return null;
     }
     return id;
+  }
+
+  // A complete, not-yet-named name that autoAccept() holds back because a longer name starts
+  // with it ("washington" / "washington dc"). The screen accepts it after a short pause in
+  // typing, so it fills in like every other state while "Washington DC" can still be typed.
+  function pendingExact(text, named) {
+    var q = normalize(text);
+    if (!q) return null;
+    var id = exactId(q);
+    if (!id || (named && named[id])) return null;
+    return autoAccept(text, named) ? null : id;
+  }
+
+  // Every accepted spelling, for tests: [{id, name}] with normalized names.
+  function allNames() {
+    return INDEX.map(function (e) { return { id: e.id, name: e.norm }; });
   }
 
   // Exact match, or a typo within the main game's tolerance
@@ -957,11 +979,22 @@
       renderChips();
     }
 
+    var pendingTimer = 0;
     function onInput() {
       renderChips();
+      if (pendingTimer) { root.clearTimeout(pendingTimer); pendingTimer = 0; }
       var v = refs.input.value;
       var a = autoAccept(v, st.regions);
-      if (a && (!selected || a === selected)) submitText(v, true);
+      if (a && (!selected || a === selected)) { submitText(v, true); return; }
+      // "Washington": a whole name that could still grow into "Washington DC". Accept it
+      // once the player stops typing for a moment.
+      var p = pendingExact(v, st.regions);
+      if (p && (!selected || p === selected)) {
+        pendingTimer = later(function () {
+          pendingTimer = 0;
+          if (refs.input.value === v && pendingExact(v, st.regions) === p) submitText(v, true);
+        }, PENDING_MS);
+      }
     }
 
     function onFocusInput() {
@@ -1259,7 +1292,7 @@
       STATE_NAMES: STATE_NAMES, STATE_IDS: STATE_IDS, BONUS_IDS: BONUS_IDS,
       TERRITORY_IDS: TERRITORY_IDS, BONUS_NAMES: BONUS_NAMES, NE_SMALL: NE_SMALL,
       normalize: normalize, levenshtein: levenshtein, displayName: displayName,
-      suggest: suggest, autoAccept: autoAccept, resolve: resolve,
+      suggest: suggest, autoAccept: autoAccept, resolve: resolve, pendingExact: pendingExact, allNames: allNames,
       choiceOptions: choiceOptions, stars: stars, summarize: summarize, pillText: pillText,
       assignColors: assignColors, sanitize: sanitize, freshState: freshState,
       api: api
