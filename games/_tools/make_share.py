@@ -11,7 +11,7 @@ BG, INK, MUTED, PRIMARY, LINE = '#fff6e9', '#1c1b3a', '#4a4868', '#4f3ff0', '#1c
 TILES = [('assets/images/flag_002.webp', 'Which state?'),
          ('assets/images/country_026.webp', 'Which country?'),
          ('assets/images/city_world_spain.webp', 'Which capital?'),
-         ('assets/images/food_009.webp', 'Which food?')]
+         ('assets/images/food_012.webp', 'Which food?')]
 
 
 def font(size, bold=False):
@@ -45,6 +45,6 @@ for i, (path, label) in enumerate(TILES):
 d.text((60, 548), 'tsachev.us/games', font=font(32, True), fill=PRIMARY)
 d.text((60 + d.textlength('tsachev.us/games', font=font(32, True)), 548),
        '   Free, no sign-up, no ads', font=font(32), fill=MUTED)
-out = os.path.join(GAMES, 'share-card.png')
+out = os.path.join(GAMES, 'share-card-2.png')
 card.save(out, optimize=True)
 print(out, os.path.getsize(out))
