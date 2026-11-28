@@ -541,3 +541,21 @@ button { cursor: pointer; }
 .about > summary { cursor: pointer; list-style-position: outside; margin-left: 18px; }
 .about > summary h2 { display: inline; }
 .about[open] > summary { margin-bottom: 8px; }
+
+/* Capital cards: map, city photo and key stats share the stage, switched by tabs or a swipe. */
+.stage-box { position: relative; }
+.stage-photo img { object-fit: cover; }
+.photo-by { position: absolute; right: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 2px 7px; border-radius: 8px;
+  background: rgba(0, 0, 0, .55); color: #fff; font-size: 10px; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stage-stats { display: grid; align-items: center; padding: 10px 16px; background: var(--surface); }
+.stage[hidden] { display: none; }
+.city-stats { margin: 0; display: grid; gap: 6px; width: 100%; }
+.city-stat { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 5px; border-bottom: 1px solid rgba(0, 0, 0, .08); }
+.city-stat:last-child { border-bottom: 0; padding-bottom: 0; }
+.city-stat dt { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .4px; color: var(--muted); flex: none; }
+.city-stat dd { margin: 0; font-size: 16px; font-weight: 700; color: var(--ink); text-align: right; }
+.city-stat.waits dd { font-weight: 400; font-style: italic; color: var(--muted); font-size: 14px; }
+.stage-tabs { display: flex; justify-content: center; gap: 6px; margin: 8px 0 2px; }
+.stage-tab { border: 2px solid var(--line); background: transparent; color: var(--muted); font: inherit; font-size: 14px; font-weight: 700;
+  padding: 5px 14px; border-radius: 999px; cursor: pointer; min-height: 34px; }
+.stage-tab.on { background: var(--primary); border-color: var(--primary); color: #fff; }

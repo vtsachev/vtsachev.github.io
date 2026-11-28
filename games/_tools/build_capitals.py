@@ -4,6 +4,30 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 ROOT=os.path.dirname(HERE)+"/"
 which=sys.argv[1]  # us | world
 GEN={'south','north','united','great','republic','islands','saint','democratic','state','city','east','west','central','coast','federated','states','union','kingdom','port','fort','lake','little','rock','salt','santa','town','washington','york','jersey','mexico','hampshire','carolina','dakota','virginia','island','rhode','guinea','equatorial','principe','tome','arab','emirates','african','faso','lanka','leone','sierra','rica','costa','salvador','zealand','papua','korea','africa','arabia','saudi','timor','verde','cape','ivory','marino','vatican','herzegovina','bosnia','macedonia','czech','dominican','kitts','nevis','lucia','vincent','grenadines','antigua','barbuda','trinidad','tobago','marshall','solomon','congo','sudan'}
+# City photo and stats (collected by fetch_city_media.py), attached to both decks of a capital.
+MEDIA=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','_content','capitals','city_media.json'),encoding='utf-8'))
+def _license_url(lic):
+    l=lic.lower().strip()
+    if l in('cc0','cc0 1.0'): return 'https://creativecommons.org/publicdomain/zero/1.0/'
+    mm=re.match(r'cc (by(?:-sa)?) (\d\.\d)',l)
+    return 'https://creativecommons.org/licenses/%s/%s/'%(mm.group(1),mm.group(2)) if mm else None
+def city_block(m,reverse):
+    """reverse=True is the deck where the place is the answer: a rank naming the place waits for the reveal."""
+    stats=[]
+    for st in m['stats']:
+        v=st['value']
+        if st['label']=='Rank':
+            parts=[x.strip() for x in v.split(',') if 'North America' not in x]
+            v=', '.join(sorted(parts,key=lambda x:('U.S.' in x or 'United States' in x)))
+            v=v.replace('the United States','the U.S.')
+        row={'label':st['label'],'value':v}
+        if reverse and st['label']=='Rank': row['hide']=True
+        stats.append(row)
+    cr=m['credit']
+    return {'image':m['image'],'alt':m['imageAlt'],'stats':stats,'wikiUrl':m['wikiUrl'],
+            'credit':{'title':cr['title'].replace('File:','').rsplit('.',1)[0],'author':cr['author'],'license':cr['license'],
+                      'licenseUrl':_license_url(cr['license']),'sourceUrl':cr['source'],'changes':'Resized and converted to WebP'}}
+
 def strip(s): return ''.join(ch for ch in unicodedata.normalize('NFD',s) if unicodedata.category(ch)!='Mn')
 def words(names,gen=True):
     out=set()
@@ -75,6 +99,9 @@ for i,c in enumerate(src,1):
     r={"id":"%s_%03d"%(rev_id,i),"answer":c['place'],"acceptedAliases":b.get('acceptedAliases',[]),"plausibleDistractors":b['plausibleDistractors'],
        "prompt":{"lead":"Which %s has the capital"%place_word,"name":cap,"tail":"?"},
        "starterClues":c['cityClues'],"extraClues":pick_extras(b,c),"funFact":c['funFact'],"credit":None,"revealCredit":None}
+    m=MEDIA.get('%s:%s'%(which,c['place']))
+    if m:
+        f['city']=city_block(m,False); r['city']=city_block(m,True)
     if which=='us':
         st=rid[c['place']]
         f.update(image=None,revealImage=None,map={"highlight":st,"star":st,"revealHighlight":st,"revealLabel":cap})

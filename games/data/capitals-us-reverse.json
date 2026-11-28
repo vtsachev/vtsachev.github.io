@@ -45,6 +45,42 @@
    "funFact": "F. Scott Fitzgerald met his future wife Zelda here in 1918, and the house where they lived is now a museum about them.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_alabama.webp",
+    "alt": "Aerial view of a downtown with mid-rise towers beside a wide river",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1817"
+     },
+     {
+      "label": "Area",
+      "value": "162 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "200,603 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "240 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "3rd in Alabama, 133rd in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
+    "credit": {
+     "title": "Aerial view of Montgomery, Alabama LCCN2011646683",
+     "author": "Carol M. Highsmith",
+     "license": "Public domain",
+     "licenseUrl": null,
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Montgomery,_Alabama_LCCN2011646683.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -99,6 +135,37 @@
    "funFact": "In 1917 the sea flooded a huge gold mine on Douglas Island by Juneau, and eyewitnesses saw a 200 foot geyser of saltwater shoot from its main shaft.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_alaska.webp",
+    "alt": "Cruise ship in a blue harbor beneath forested mountains, with a small town along the shore",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1881"
+     },
+     {
+      "label": "Area",
+      "value": "3,255 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "32,255 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "33 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "credit": {
+     "title": "Queen Elizabeth (ship, 2010) in Juneau, Alaska 2024-08-15 (cropped)",
+     "author": "Ifly6",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_(ship,_2010)_in_Juneau,_Alaska_2024-08-15_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -153,6 +220,42 @@
    "funFact": "The Musical Instrument Museum here is the largest of its kind in the world, with instruments from nearly 200 countries.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_arizona.webp",
+    "alt": "Aerial view of downtown towers with desert mountains in the distance",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1867"
+     },
+     {
+      "label": "Area",
+      "value": "519 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "1,608,139 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,086 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Arizona, 5th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+    "credit": {
+     "title": "Downtown Phoenix Aerial Looking Northeast",
+     "author": "DPPed",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Phoenix_Aerial_Looking_Northeast.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -207,6 +310,42 @@
    "funFact": "Near Murfreesboro, Arkansas, a state park lets visitors dig for diamonds and keep every gemstone they find. More than 75,000 diamonds have been found there.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_arkansas.webp",
+    "alt": "Aerial view of downtown towers beside a river under a blue sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1821"
+     },
+     {
+      "label": "Area",
+      "value": "123 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "202,591 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "279 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "121st in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Little_Rock,_Arkansas",
+    "credit": {
+     "title": "Little Rock, Arkansas skyline",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Rock,_Arkansas_skyline.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -261,6 +400,42 @@
    "funFact": "After the great flood of 1862, this city spent years raising its downtown streets with dirt, so old first floors became basements.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_california.webp",
+    "alt": "Golden vertical-lift bridge across a river with a downtown skyline behind it",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1848"
+     },
+     {
+      "label": "Area",
+      "value": "101 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "524,943 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "26 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "6th in California, 35th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sacramento,_California",
+    "credit": {
+     "title": "Sacramento, CA skyline (cropped)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacramento,_CA_skyline_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -315,6 +490,42 @@
    "funFact": "Denver was awarded the 1976 Winter Olympics, but Colorado voters refused to pay for them, so the Games went to Austria instead.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_colorado.webp",
+    "alt": "Downtown skyline with snowy mountains on the horizon above a green park",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1858"
+     },
+     {
+      "label": "Area",
+      "value": "155 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "715,522 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "5,280 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Colorado, 19th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Denver",
+    "credit": {
+     "title": "Denver, Colorado skyline (cropped 3x5)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -369,6 +580,37 @@
    "funFact": "The American School for the Deaf opened in Hartford in 1817, and students mixed French signs with village signs from places like Martha's Vineyard, creating American Sign Language.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_connecticut.webp",
+    "alt": "Skyline of tall buildings among autumn-colored trees under a cloudy sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1635"
+     },
+     {
+      "label": "Area",
+      "value": "18 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "121,054 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "30 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Hartford,_Connecticut",
+    "credit": {
+     "title": "Hartford, CT skyline (cropped)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hartford,_CT_skyline_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -423,6 +665,37 @@
    "funFact": "This is the only state capital whose fire department is made up of volunteers.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_delaware.webp",
+    "alt": "Tree-lined main street with brick storefronts and parked cars",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1683"
+     },
+     {
+      "label": "Area",
+      "value": "24 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "40,191 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "30 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dover,_Delaware",
+    "credit": {
+     "title": "Dover Delaware",
+     "author": "Tim Kiser (w:User:Malepheasant)",
+     "license": "CC BY-SA 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dover_Delaware.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -477,6 +750,42 @@
    "funFact": "Spanish explorers camped near here in the winter of 1539 and are often said to have held the first Christmas in the continental United States.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_florida.webp",
+    "alt": "Low-rise government buildings among green treetops seen from above",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1824"
+     },
+     {
+      "label": "Area",
+      "value": "105 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "196,169 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "125 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "121st in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+    "credit": {
+     "title": "Downtown Tallahassee 2023",
+     "author": "Urbantallahassee",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Tallahassee_2023.png",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -531,6 +840,42 @@
    "funFact": "More than seventy streets in this city have the word Peachtree in their names.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_georgia.webp",
+    "alt": "Dense skyline of glass towers in midtown seen from above",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1837"
+     },
+     {
+      "label": "Area",
+      "value": "136 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "498,715 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,050 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Georgia, 36th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Atlanta",
+    "credit": {
+     "title": "A2ATL20250614-0721 (cropped)",
+     "author": "AtlChampion",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -585,6 +930,33 @@
    "funFact": "In 2017 Honolulu became the first major U.S. city to ban looking at a phone while crossing the street.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_hawaii.webp",
+    "alt": "Beachfront high-rises along a blue coastline below a green hillside",
+    "stats": [
+     {
+      "label": "Area",
+      "value": "68 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "350,964 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "16 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Honolulu",
+    "credit": {
+     "title": "2022 Views from Diamond Head 02",
+     "author": "Farragutful",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -639,6 +1011,42 @@
    "funFact": "In 1967 Jack Simplot of this city shook hands on a deal to supply frozen french fries to McDonald's.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_idaho.webp",
+    "alt": "Downtown buildings at the end of a tree-lined avenue below golden foothills",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1863"
+     },
+     {
+      "label": "Area",
+      "value": "85 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "235,684 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "2,704 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Idaho, 95th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Boise,_Idaho",
+    "credit": {
+     "title": "Boise, Idaho",
+     "author": "Jyoni Shuler",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boise,_Idaho.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -693,6 +1101,37 @@
    "funFact": "The Cozy Dog, a battered hot dog on a stick, went on sale in Springfield in 1946. Its first name was Crusty Cur, until the inventor's wife objected.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_illinois.webp",
+    "alt": "Stone building with a red dome on a downtown street corner",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1821"
+     },
+     {
+      "label": "Area",
+      "value": "67 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "114,394 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "600 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Springfield,_Illinois",
+    "credit": {
+     "title": "Old Illinois State Capitol, Adams Street, Springfield, IL - 53330437646 (cropped)",
+     "author": "w_lemay",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Illinois_State_Capitol,_Adams_Street,_Springfield,_IL_-_53330437646_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -747,6 +1186,42 @@
    "funFact": "One of the first insulin medicines for people with diabetes was made here by a drug company starting in 1923.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_indiana.webp",
+    "alt": "Downtown towers and a sports arena seen from above",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1821"
+     },
+     {
+      "label": "Area",
+      "value": "368 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "887,642 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "718 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Indiana, 16th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Indianapolis",
+    "credit": {
+     "title": "Indianapolis-1872529 1920 (cropped)",
+     "author": "Carol M. Highsmith",
+     "license": "Public domain",
+     "licenseUrl": null,
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indianapolis-1872529_1920_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -801,6 +1276,42 @@
    "funFact": "The state capitol here is the only one in the country with five domes, and its main dome is covered in gold leaf.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_iowa.webp",
+    "alt": "Skyline of glass towers beyond a river and a bridge on a snowy day",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1843"
+     },
+     {
+      "label": "Area",
+      "value": "91 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "214,133 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "794 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Iowa, 114th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "credit": {
+     "title": "Morning Skyline - Des Moines, Iowa - Winter on the Des Moines River (24805016620) (cropped)",
+     "author": "Tony Webster from Minneapolis, Minnesota, United States",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morning_Skyline_-_Des_Moines,_Iowa_-_Winter_on_the_Des_Moines_River_(24805016620)_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -855,6 +1366,42 @@
    "funFact": "In 2010 the mayor temporarily renamed this city after a famous search engine to try to win a contest.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_kansas.webp",
+    "alt": "Distant downtown buildings rising above a wide band of green treetops",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1854"
+     },
+     {
+      "label": "Area",
+      "value": "63 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "126,587 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "938 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "5th in Kansas, 222nd in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Topeka,_Kansas",
+    "credit": {
+     "title": "Topeka, Kansas",
+     "author": "Dylan Edwards Kswx29",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Topeka,_Kansas.JPG",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -909,6 +1456,37 @@
    "funFact": "Kentucky's governor lives in a mansion in Frankfort, built in 1914 and styled after the Petit Trianon, a small palace at Versailles in France.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_kentucky.webp",
+    "alt": "Domed stone capitol building behind bare trees under a cloudy sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1786"
+     },
+     {
+      "label": "Area",
+      "value": "15 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "28,602 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "505 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Frankfort,_Kentucky",
+    "credit": {
+     "title": "U.S. Route 60 Frankfort, KY (23892062134) (cropped)",
+     "author": "Mobilus In Mobili",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Route_60_Frankfort,_KY_(23892062134)_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -963,6 +1541,42 @@
    "funFact": "Each step up the capitol here is carved with a state's name, in the order the states joined the country.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_louisiana.webp",
+    "alt": "Distant downtown towers behind a stadium rooftop, with a tall radio mast",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1699"
+     },
+     {
+      "label": "Area",
+      "value": "89 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "227,470 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "46 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "108th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",
+    "credit": {
+     "title": "Downtown Baton Rouge, Louisiana from Tiger Stadium (LSU)",
+     "author": "Spatms",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana_from_Tiger_Stadium_(LSU).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1017,6 +1631,37 @@
    "funFact": "West Quoddy Head near Lubec, Maine, is the easternmost point of land in the lower 48 states.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_maine.webp",
+    "alt": "Aerial view of a river town with a bridge crossing the water",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1754"
+     },
+     {
+      "label": "Area",
+      "value": "58 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "18,899 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "174 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Augusta,_Maine",
+    "credit": {
+     "title": "Augusta, Maine downtown",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Augusta,_Maine_downtown.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1071,6 +1716,37 @@
    "funFact": "Each year, students at the naval school here climb a greased stone pillar to swap a hat on top.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_maryland.webp",
+    "alt": "Brick-paved street lined with shops and a church steeple at the end",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1649"
+     },
+     {
+      "label": "Area",
+      "value": "8.1 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "40,812 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "43 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Annapolis,_Maryland",
+    "credit": {
+     "title": "Some Annapolis commercial strip",
+     "author": "Flickr user: high limitzz https://www.flickr.com/people/highlimitstudio/",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Some_Annapolis_commercial_strip.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1125,6 +1801,42 @@
    "funFact": "Cows once grazed in the oldest public park in the country, right in the middle of this city.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_massachusetts.webp",
+    "alt": "Waterfront skyline of towers across a harbor with a small boat",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1625"
+     },
+     {
+      "label": "Area",
+      "value": "90 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "675,647 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "46 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Massachusetts, 25th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Boston",
+    "credit": {
+     "title": "Boston - panoramio (23)",
+     "author": "rokker",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_-_panoramio_(23).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1179,6 +1891,37 @@
    "funFact": "Basketball star Magic Johnson grew up in this city, and a newspaper writer gave him his nickname when he was 15.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_michigan.webp",
+    "alt": "Low skyline with a central tower stretching along the horizon beneath clouds",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1835"
+     },
+     {
+      "label": "Area",
+      "value": "40 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "112,644 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "853 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Lansing,_Michigan",
+    "credit": {
+     "title": "Lansing Skyline 2022",
+     "author": "WeaponizingArchitecture",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lansing_Skyline_2022.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1233,6 +1976,38 @@
    "funFact": "Before it got its present name in 1841, this settlement was called Pig's Eye, after a tavern keeper's nickname.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_minnesota.webp",
+    "alt": "Skyline of tall buildings beyond a highway bridge and a river",
+    "stats": [
+     {
+      "label": "Area",
+      "value": "56 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "311,527 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "824 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in Minnesota, 68th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota",
+    "credit": {
+     "title": "Saint Paul, Minnesota (cropped) (cropped102)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Minnesota_(cropped)_(cropped102).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1287,6 +2062,38 @@
    "funFact": "Pine-Sol, the pine scented cleaner, was invented in Jackson in 1929 by a man named Harry Cole.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_mississippi.webp",
+    "alt": "Government buildings and treetops stretching toward the horizon",
+    "stats": [
+     {
+      "label": "Area",
+      "value": "114 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "153,701 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "361 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "200th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
+    "credit": {
+     "title": "JacksonMS Downtown Panorama",
+     "author": "chmeredith from Jackson, MS, USA",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JacksonMS_Downtown_Panorama.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1341,6 +2148,37 @@
    "funFact": "Lawmakers once proposed calling Missouri's capital Missouriopolis before settling on the name it has now.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_missouri.webp",
+    "alt": "Stone capitol with a tall dome and a columned entrance under puffy clouds",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1821"
+     },
+     {
+      "label": "Area",
+      "value": "38 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "43,228 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "630 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jefferson_City,_Missouri",
+    "credit": {
+     "title": "MissouriCapitol",
+     "author": "RebelAt of English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MissouriCapitol.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1395,6 +2233,37 @@
    "funFact": "Gold made this capital so rich that about fifty millionaires lived here by 1888, and they built fancy Victorian mansions.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_montana.webp",
+    "alt": "Hilltop houses in a valley with distant mountains and a wide sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1864"
+     },
+     {
+      "label": "Area",
+      "value": "17 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "32,091 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "3,996 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Helena,_Montana",
+    "credit": {
+     "title": "Helena Montana 2006",
+     "author": "RTC at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helena_Montana_2006.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1449,6 +2318,37 @@
    "funFact": "A tiny, endangered tiger beetle lives only in the salty marshes around Lincoln, and yearly counts of adults have never topped about 800.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_nebraska.webp",
+    "alt": "Aerial view of downtown streets with a tall, slender tower topped by a dome",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1856"
+     },
+     {
+      "label": "Area",
+      "value": "104 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "291,082 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,201 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska",
+    "credit": {
+     "title": "Lincoln, Nebraska skyline",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lincoln,_Nebraska_skyline.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1503,6 +2403,37 @@
    "funFact": "In 1897 a championship boxing match in Carson City was filmed from start to finish. At over 90 minutes, it became the first feature-length film ever made.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_nevada.webp",
+    "alt": "Aerial view of city blocks with a desert mountain on the horizon",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1858"
+     },
+     {
+      "label": "Area",
+      "value": "157 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "58,639 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "4,682 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Carson_City,_Nevada",
+    "credit": {
+     "title": "Skyline of Carson City, NV",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Carson_City,_NV.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1557,6 +2488,37 @@
    "funFact": "Granite from Concord's quarries was used to build the Library of Congress in Washington, D.C.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_new_hampshire.webp",
+    "alt": "White stone statehouse with a gold dome and flags under a deep blue sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1659"
+     },
+     {
+      "label": "Area",
+      "value": "67 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "43,976 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "272 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Concord,_New_Hampshire",
+    "credit": {
+     "title": "New Hampshire State House 6",
+     "author": "AlexiusHoratius",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Hampshire_State_House_6.JPG",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1611,6 +2573,42 @@
    "funFact": "The first professional basketball game was played here in 1896. Each player earned 15 dollars, and tickets cost a quarter.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_new_jersey.webp",
+    "alt": "Aerial view of a river bend with low downtown buildings and trees",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1719"
+     },
+     {
+      "label": "Area",
+      "value": "8.2 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "90,871 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "59 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "10th in New Jersey, 383rd in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Trenton,_New_Jersey",
+    "credit": {
+     "title": "Trenton, New Jersey (cropped)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trenton,_New_Jersey_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1665,6 +2663,42 @@
    "funFact": "Every year since 1924 a 50-foot puppet named Zozobra, a word for worry, is set on fire here to burn away everyone's gloom.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_new_mexico.webp",
+    "alt": "Long adobe building with a covered porch and people walking along it",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1610"
+     },
+     {
+      "label": "Area",
+      "value": "52 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "87,505 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "6,998 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "4th in New Mexico",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "credit": {
+     "title": "Santa Fe 2 (15528352405) (cropped)",
+     "author": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1719,6 +2753,37 @@
    "funFact": "In 1807 Robert Fulton's steamboat made the 150-mile trip from New York City to Albany in about 32 hours, starting the first successful steamboat service.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_new_york.webp",
+    "alt": "Aerial view of downtown towers beside a wide river",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1614"
+     },
+     {
+      "label": "Area",
+      "value": "22 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "101,698 (2025)"
+     },
+     {
+      "label": "Elevation",
+      "value": "148 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Albany,_New_York",
+    "credit": {
+     "title": "Albany, New York",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany,_New_York.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1773,6 +2838,42 @@
    "funFact": "On New Year's Eve a 10-foot, 1,250-pound copper acorn is lowered here instead of a ball.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_north_carolina.webp",
+    "alt": "Sunlit downtown skyline with green parkland in the foreground",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1792"
+     },
+     {
+      "label": "Area",
+      "value": "150 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "467,665 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "331 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in North Carolina, 39th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Raleigh,_North_Carolina",
+    "credit": {
+     "title": "Raleigh Skyline",
+     "author": "Abhiram Juvvadi",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raleigh_Skyline.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1827,6 +2928,42 @@
    "funFact": "Mr. Bubble bubble bath was first made in 1961 by Harold Schafer of Bismarck, who wanted a bubble bath that kids could afford.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_north_dakota.webp",
+    "alt": "Aerial view of a grid of downtown streets and low buildings",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1872"
+     },
+     {
+      "label": "Area",
+      "value": "36 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "73,622 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,745 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in North Dakota, 486th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota",
+    "credit": {
+     "title": "Bismarck, North Dakota aerial view",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bismarck,_North_Dakota_aerial_view.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1881,6 +3018,42 @@
    "funFact": "Colo, the first gorilla born in a zoo, was born here in 1956 and lived to be 60 years old.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_ohio.webp",
+    "alt": "Skyline of towers beside a river with a long bridge",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1812"
+     },
+     {
+      "label": "Area",
+      "value": "226 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "905,748 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "791 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Ohio, 14th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Columbus,_Ohio",
+    "credit": {
+     "title": "Downtown Columbus View from Main St Bridge - edit1",
+     "author": "Paul Wasneski",
+     "license": "Public domain",
+     "licenseUrl": null,
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Columbus_View_from_Main_St_Bridge_-_edit1.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1935,6 +3108,42 @@
    "funFact": "The world's first parking meter was installed here on July 16, 1935, and parking cost a nickel for one hour.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_oklahoma.webp",
+    "alt": "Skyline with a tall blue-glass tower above a convention center roof",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1889"
+     },
+     {
+      "label": "Area",
+      "value": "621 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "681,054 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,198 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Oklahoma, 21st in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Oklahoma_City",
+    "credit": {
+     "title": "Oklahoma City skyline from drone",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oklahoma_City_skyline_from_drone.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -1989,6 +3198,42 @@
    "funFact": "Almost all hazelnuts grown in the United States come from Oregon's Willamette Valley, the valley that Salem sits in the middle of.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_oregon.webp",
+    "alt": "Downtown rooftops and a church spire among leafy trees seen from above",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1842"
+     },
+     {
+      "label": "Area",
+      "value": "50 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "175,535 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "177 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in Oregon, 148th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Salem,_Oregon",
+    "credit": {
+     "title": "Salem Oregon downtown",
+     "author": "M.O. Stevens",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salem_Oregon_downtown.JPG",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2043,6 +3288,37 @@
    "funFact": "Just north of the city, the Rockville Bridge, finished in 1902, is the longest stone arch railroad bridge ever built, at 3,820 feet.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_pennsylvania.webp",
+    "alt": "Low skyline along a wide river under a partly cloudy sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "c. 1719"
+     },
+     {
+      "label": "Area",
+      "value": "12 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "50,099 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "335 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Harrisburg,_Pennsylvania",
+    "credit": {
+     "title": "Harrisburg, PA Skyline 2021",
+     "author": "Jeffrey Hayes",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrisburg,_PA_Skyline_2021.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2097,6 +3373,42 @@
    "funFact": "The Arcade here, built in 1828 in an ancient Greek style, is called the first enclosed shopping mall in the United States.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_rhode_island.webp",
+    "alt": "Skyline across a river with a teal arched pedestrian bridge",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1636"
+     },
+     {
+      "label": "Area",
+      "value": "21 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "190,934 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "10 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "133rd in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
+    "credit": {
+     "title": "Providence RI skyline",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_RI_skyline.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2151,6 +3463,42 @@
    "funFact": "Fort Jackson in Columbia trains about half of all the new soldiers who join the US Army each year.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_south_carolina.webp",
+    "alt": "Downtown buildings behind a park of autumn-colored trees",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1787"
+     },
+     {
+      "label": "Area",
+      "value": "141 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "136,632 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "276 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in South Carolina, 205th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "credit": {
+     "title": "Fall skyline of Columbia SC from Arsenal Hill",
+     "author": "Akhenaton06",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_skyline_of_Columbia_SC_from_Arsenal_Hill.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2205,6 +3553,37 @@
    "funFact": "This is the only state capital with no freeway at all, and the nearest Interstate highway is 34 miles away.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_south_dakota.webp",
+    "alt": "Main street with old brick storefronts and parked cars",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1880"
+     },
+     {
+      "label": "Area",
+      "value": "13 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "14,091 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "1,700 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Pierre,_South_Dakota",
+    "credit": {
+     "title": "Pierre, South Dakota (2022) (cropped)",
+     "author": "WeaponizingArchitecture",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierre,_South_Dakota_(2022)_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2259,6 +3638,42 @@
    "funFact": "Family legend says Nashville hot chicken began as a girlfriend's spicy revenge on Thornton Prince, who loved it so much he opened a restaurant.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_tennessee.webp",
+    "alt": "Skyline behind a river with an old iron bridge and green trees",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1779"
+     },
+     {
+      "label": "Area",
+      "value": "526 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "689,447 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "554 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Tennessee, 20th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
+    "credit": {
+     "title": "Nashville from Cumberland River September 2026 005",
+     "author": "King of Hearts",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nashville_from_Cumberland_River_September_2026_005.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2313,6 +3728,42 @@
    "funFact": "A natural pool fed by underground springs here covers about three acres and stays 68 to 70 degrees all year.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_texas.webp",
+    "alt": "Downtown towers beside a bend of a calm blue river",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1835"
+     },
+     {
+      "label": "Area",
+      "value": "327 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "961,855 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "607 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "5th in Texas, 12th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "credit": {
+     "title": "Skyline of Austin, Texas (cropped)",
+     "author": "Quintin Soloviev",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2367,6 +3818,42 @@
    "funFact": "A giant copper mine near this city is a hole about 2.5 miles wide and three-quarters of a mile deep.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_utah.webp",
+    "alt": "Downtown skyline beneath snow-capped mountains",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1857"
+     },
+     {
+      "label": "Area",
+      "value": "111 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "199,723 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "4,265 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in Utah, 111th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Salt_Lake_City",
+    "credit": {
+     "title": "SLC Skyline 2024",
+     "author": "Invictus323",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SLC_Skyline_2024.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2421,6 +3908,37 @@
    "funFact": "Since 2002, red paper hearts have appeared on downtown windows overnight each Valentine's Day, and the secret Valentine Phantom has never been unmasked.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_vermont.webp",
+    "alt": "White-columned statehouse with a gold dome in front of a forested hill",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1787"
+     },
+     {
+      "label": "Area",
+      "value": "10 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "8,074 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "528 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Montpelier,_Vermont",
+    "credit": {
+     "title": "2022-04 Vermont State House 01",
+     "author": "Farragutful",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-04_Vermont_State_House_01.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2475,6 +3993,42 @@
    "funFact": "Richmond native Arthur Ashe is the only Black man to win singles titles at the US Open, Australian Open and Wimbledon.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_virginia.webp",
+    "alt": "Downtown towers behind a brick building and green treetops",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1737"
+     },
+     {
+      "label": "Area",
+      "value": "63 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "226,610 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "213 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "4th in Virginia, 99th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
+    "credit": {
+     "title": "A downtown view of Richmond, VA",
+     "author": "Bruce Emmerling",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_downtown_view_of_Richmond,_VA.jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2529,6 +4083,42 @@
    "funFact": "A tiny oyster, the only kind native to the West Coast, is named after this city.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_washington.webp",
+    "alt": "Calm lake with a tree-lined shore and a few distant buildings",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1850"
+     },
+     {
+      "label": "Area",
+      "value": "20 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "55,605 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "95 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "24th in Washington, 718th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Olympia,_Washington",
+    "credit": {
+     "title": "Capitol Lake, Olympia, Washington, July 20, 2025 (cropped)",
+     "author": "OceanLoop",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_Lake,_Olympia,_Washington,_July_20,_2025_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2583,6 +4173,42 @@
    "funFact": "The airport here sits on a flat plateau made by leveling three mountaintops, moving about 9 million cubic yards of earth and rock.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_west_virginia.webp",
+    "alt": "Downtown buildings along a river with a wooded bluff behind",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1788"
+     },
+     {
+      "label": "Area",
+      "value": "33 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "48,864 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "597 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "1st in West Virginia, 863rd in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Charleston,_West_Virginia",
+    "credit": {
+     "title": "Charleston, West Virginia (2023)",
+     "author": "WeaponizingArchitecture",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charleston,_West_Virginia_(2023).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2637,6 +4263,42 @@
    "funFact": "This city's official bird is the plastic flamingo, chosen to honor a 1979 prank when students planted 1,008 of them on a hill.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_wisconsin.webp",
+    "alt": "Aerial view of a lakeshore with boat piers and buildings on a narrow strip of land",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1836"
+     },
+     {
+      "label": "Area",
+      "value": "102 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "269,840 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "873 ft"
+     },
+     {
+      "label": "Rank",
+      "value": "2nd in Wisconsin, 77th in the U.S.",
+      "hide": true
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Madison,_Wisconsin",
+    "credit": {
+     "title": "Aerial View of Campus, with Helen C. White Hall in foreground (14070186173)",
+     "author": "college.library",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Campus,_with_Helen_C._White_Hall_in_foreground_(14070186173).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {
@@ -2691,6 +4353,37 @@
    "funFact": "Cheyenne Frontier Days, held since 1897, is billed as the world's largest outdoor rodeo and is nicknamed the Daddy of 'Em All.",
    "credit": null,
    "revealCredit": null,
+   "city": {
+    "image": "assets/images/city_us_wyoming.webp",
+    "alt": "Low-rise downtown and tree-lined streets under a blue sky",
+    "stats": [
+     {
+      "label": "Founded",
+      "value": "1867"
+     },
+     {
+      "label": "Area",
+      "value": "32 sq mi"
+     },
+     {
+      "label": "Population",
+      "value": "65,132 (2020)"
+     },
+     {
+      "label": "Elevation",
+      "value": "6,086 ft"
+     }
+    ],
+    "wikiUrl": "https://en.wikipedia.org/wiki/Cheyenne,_Wyoming",
+    "credit": {
+     "title": "CheyenneWyoming (cropped)",
+     "author": "Vasiliymeshko",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CheyenneWyoming_(cropped).jpg",
+     "changes": "Resized and converted to WebP"
+    }
+   },
    "image": null,
    "revealImage": null,
    "map": {

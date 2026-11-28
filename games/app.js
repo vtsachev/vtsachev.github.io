@@ -346,7 +346,7 @@
       var mine = [];
       (it.cards || []).forEach(function (card, i) {
         if (card && card.map && !card.image) usesMap = true;
-        [['image', card && card.credit], ['reveal', card && card.revealCredit]].forEach(function (p) {
+        [['image', card && card.credit], ['reveal', card && card.revealCredit], ['city', card && card.city && card.city.credit]].forEach(function (p) {
           var c = p[1];
           if (!c) return;
           var key = creditKey(c);
@@ -773,7 +773,7 @@
         var label = it.meta.title || (it.meta.id.charAt(0).toUpperCase() + it.meta.id.slice(1));
         var ul = h('ul', { class: 'credit-list' });
         p.rows.forEach(function (row) {
-          var tag = label + ' #' + (row.cardIndex + 1) + (row.which === 'reveal' ? ' (answer picture)' : '');
+          var tag = label + ' #' + (row.cardIndex + 1) + (row.which === 'reveal' ? ' (answer picture)' : row.which === 'city' ? ' (city photo)' : '');
           creditRow(ul, tag, row.credit, !!seen[row.cardId]);
         });
         if (p.dupCount) {
@@ -1099,6 +1099,70 @@
         'aria-hidden': 'true', text: ((card.prompt && card.prompt.name) || '') + ((card.prompt && card.prompt.tail) || '?') }));
     }
 
+    // Capital cards can swap the stage for a photo of the city or a card of its key facts.
+    r.stageBox = r.stage;
+    r.showPane = function () {};
+    r.unhideStats = function () {};
+    if (card.city) {
+      var city = card.city, panes = [r.stage], tabs = [], loaded = false, current = 0;
+      var photo = h('div', { class: 'stage stage-photo', hidden: true });
+      var statRows = h('dl', { class: 'city-stats' });
+      var statsPane = h('div', { class: 'stage stage-stats', hidden: true }, statRows);
+      var drawStats = function (all) {
+        statRows.replaceChildren();
+        (city.stats || []).forEach(function (st) {
+          var waits = st.hide && !all;
+          statRows.appendChild(h('div', { class: 'city-stat' + (waits ? ' waits' : '') },
+            h('dt', { text: st.label }), h('dd', { text: waits ? 'Shown with the answer' : st.value })));
+        });
+      };
+      drawStats(cs.over);
+      r.unhideStats = function () { drawStats(true); };
+      panes.push(photo, statsPane);
+      var names = [stageType === 'map' ? 'Map' : (stageType === 'image' ? 'Picture' : 'Name'), 'Photo', 'Stats'];
+      var tabRow = h('div', { class: 'stage-tabs', role: 'tablist', 'aria-label': 'What to show' });
+      r.showPane = function (i, byUser) {
+        i = Math.max(0, Math.min(panes.length - 1, i));
+        if (i === 1 && !loaded) {
+          loaded = true;
+          var im = h('img', { src: city.image, alt: city.alt || 'Photo of the city', decoding: 'async' });
+          im.addEventListener('error', function () {
+            photo.replaceChildren(h('div', { class: 'img-fallback', text: 'The photo did not load.' }));
+          });
+          photo.appendChild(im);
+          var cr = city.credit;
+          if (cr) photo.appendChild(h('span', { class: 'photo-by', text: 'Photo: ' + (cr.author || 'Unknown') + ' · ' + (cr.license || '') }));
+        }
+        if (byUser && i !== current && i > 0) track('city/' + meta.id + '/' + (i === 1 ? 'photo' : 'stats'), true);
+        current = i;
+        panes.forEach(function (pn, k) { pn.hidden = k !== i; });
+        tabs.forEach(function (t, k) {
+          t.classList.toggle('on', k === i);
+          t.setAttribute('aria-selected', k === i ? 'true' : 'false');
+        });
+      };
+      names.forEach(function (nm, i) {
+        var t = h('button', { class: 'stage-tab' + (i === 0 ? ' on' : ''), type: 'button', role: 'tab',
+          'aria-selected': i === 0 ? 'true' : 'false', text: nm });
+        t.addEventListener('click', function () { r.showPane(i, true); });
+        tabs.push(t); tabRow.appendChild(t);
+      });
+      r.firstTab = tabs[0];
+      r.stageBox = h('div', { class: 'stage-box' }, r.stage, photo, statsPane, tabRow);
+      // Swipe left or right on the stage to move between the three views.
+      var sx = null, sy = null;
+      r.stageBox.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1 || (e.target.closest && e.target.closest('.stage-tabs'))) { sx = null; return; }
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+      }, { passive: true });
+      r.stageBox.addEventListener('touchend', function (e) {
+        if (sx === null) return;
+        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        sx = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) r.showPane(current + (dx < 0 ? 1 : -1), true);
+      }, { passive: true });
+    }
+
     r.clues = h('ol', { class: 'clues' });
     card.starterClues.forEach(function (c) { r.clues.appendChild(clueItem(c, false, false)); });
 
@@ -1134,7 +1198,7 @@
 
     r.result = h('section', { class: 'result', hidden: true });
 
-    mount(header, r.prompt, r.stage,
+    mount(header, r.prompt, r.stageBox,
       h('h2', { class: 'section-label', text: 'CLUES' }), r.clues,
       r.tried, r.playArea, r.lifelines, r.revealWrap, r.result);
 
@@ -1291,6 +1355,10 @@
       }
       r.count.textContent = Math.min(seenCount(), total) + '/' + total;
       updateStreak();
+      // The answer is out: go back to the first view (now the map) and show any held-back stat.
+      r.unhideStats();
+      if (r.firstTab && shown === 'map') r.firstTab.textContent = 'Map';
+      r.showPane(0);
 
       r.playArea.hidden = true;
       r.lifelines.hidden = true;
@@ -1347,7 +1415,7 @@
       try { head.focus({ preventScroll: true }); } catch (e) { /* old browsers */ }
       // Show the result right under the (reveal) picture, above the clues,
       // and jump back up so the zoomed-out picture and the answer are both in view.
-      r.stage.insertAdjacentElement('afterend', r.result);
+      r.stageBox.insertAdjacentElement('afterend', r.result);
       window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
     }
 
