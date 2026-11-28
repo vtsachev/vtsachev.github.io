@@ -1,0 +1,2543 @@
+{
+  "id": "countries",
+  "cards": [
+    {
+      "id": "country_001",
+      "answer": "Argentina",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Uruguay",
+        "Greece",
+        "Honduras",
+        "El Salvador",
+        "Nicaragua",
+        "Guatemala"
+      ],
+      "image": "assets/images/country_001.webp",
+      "revealImage": null,
+      "imageAlt": "Three horizontal stripes, light blue, white, light blue, with a golden smiling sun with rays in the middle",
+      "starterClues": [
+        {
+          "hook": "Silver Name",
+          "text": "This country's name comes from a word meaning 'land of silver'."
+        },
+        {
+          "hook": "Giant Dino",
+          "text": "Bones of one of the biggest dinosaurs ever found, a giant plant-eater, were dug up here."
+        },
+        {
+          "hook": "Fancy Footwork",
+          "text": "A dramatic dance called the tango was born here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Soccer Star",
+          "text": "Lionel Messi grew up here, and its team in sky blue and white stripes has won three World Cups."
+        },
+        {
+          "hook": "Long and Tall",
+          "text": "It is the long country at the bottom of South America, with the tallest mountain in the Americas."
+        }
+      ],
+      "funFact": "The sun on Argentina's flag is called the Sun of May, and if you look closely it has a face.",
+      "credit": {
+        "title": "Flag of Argentina",
+        "author": "Manuel Belgrano",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_002",
+      "answer": "Australia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New Zealand",
+        "United Kingdom",
+        "Fiji",
+        "Papua New Guinea",
+        "Samoa",
+        "Tuvalu"
+      ],
+      "image": "assets/images/country_002.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with a small red, white and blue crossed-lines corner, one large seven-pointed star and five smaller stars",
+      "starterClues": [
+        {
+          "hook": "Egg-Laying Mammals",
+          "text": "The platypus and the echidna, the only mammals that lay eggs, live here."
+        },
+        {
+          "hook": "Sleepy Climbers",
+          "text": "Fuzzy gray animals here sleep up to 20 hours a day in trees and eat only eucalyptus leaves."
+        },
+        {
+          "hook": "Biggest Reef",
+          "text": "The largest coral reef in the world lies off its coast."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Jellybean Baby",
+          "text": "A newborn kangaroo here is about as small as a jellybean."
+        },
+        {
+          "hook": "Down Under",
+          "text": "It is a country and a continent at once, nicknamed the Land Down Under."
+        }
+      ],
+      "funFact": "The big star under the Union Jack has seven points, and the five stars on the right are the Southern Cross.",
+      "credit": {
+        "title": "Flag of Australia (converted)",
+        "author": "Unknown (vector graphics image by Ian Fieggen; minor code changes by uploader)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_003",
+      "answer": "Bhutan",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Nepal",
+        "Sri Lanka",
+        "Mongolia",
+        "Myanmar",
+        "Bangladesh",
+        "Laos"
+      ],
+      "image": "assets/images/country_003.webp",
+      "revealImage": null,
+      "imageAlt": "Flag split diagonally into yellow and orange halves, with a white dragon across the middle holding jewels",
+      "starterClues": [
+        {
+          "hook": "Happiness Counts",
+          "text": "This small mountain kingdom measures its success by how happy its people are."
+        },
+        {
+          "hook": "Chili Cheese",
+          "text": "The national dish is a spicy stew made of chili peppers and cheese."
+        },
+        {
+          "hook": "Bullseye",
+          "text": "The national sport is archery, and teams sing and dance when someone hits the target."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Thunder Dragon",
+          "text": "Its people call it the Land of the Thunder Dragon."
+        },
+        {
+          "hook": "Mountain Neighbors",
+          "text": "It sits high in the Himalayas, squeezed between India and China."
+        }
+      ],
+      "funFact": "The dragon on the flag is named Druk. It holds jewels in its claws to stand for the country's wealth.",
+      "credit": {
+        "title": "Flag of Bhutan",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_004",
+      "answer": "Brazil",
+      "acceptedAliases": [
+        "brasil"
+      ],
+      "plausibleDistractors": [
+        "Portugal",
+        "Argentina",
+        "Colombia",
+        "Bolivia",
+        "Jamaica",
+        "Mexico"
+      ],
+      "image": "assets/images/country_004.webp",
+      "revealImage": null,
+      "imageAlt": "Green flag with a yellow diamond holding a blue globe dotted with stars and a white curved band of writing",
+      "starterClues": [
+        {
+          "hook": "Toothy Fish",
+          "text": "Piranhas swim in its rivers, and their name means 'fish with teeth'."
+        },
+        {
+          "hook": "Giant Snakes",
+          "text": "Anacondas, some of the biggest snakes in the world, live in its swamps."
+        },
+        {
+          "hook": "Soccer Kings",
+          "text": "Its national soccer team has won the World Cup five times, more than any other country."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Carnival",
+          "text": "Every year its city of Rio holds a giant carnival with samba dancers and parade floats."
+        },
+        {
+          "hook": "Rainforest Giant",
+          "text": "Most of the Amazon rainforest is here, in the biggest country in South America."
+        }
+      ],
+      "funFact": "The stars on Brazil's flag show the night sky over Rio, and the words mean 'Order and Progress'.",
+      "credit": {
+        "title": "Flag of Brazil",
+        "author": "Raimundo Teixeira Mendes",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_005",
+      "answer": "Bulgaria",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Hungary",
+        "Italy",
+        "Russia",
+        "Romania",
+        "Serbia",
+        "Lithuania"
+      ],
+      "image": "assets/images/country_005.webp",
+      "revealImage": null,
+      "imageAlt": "Three horizontal stripes in white, green and red, with no symbols",
+      "starterClues": [
+        {
+          "hook": "Rose Valley",
+          "text": "A valley here grows so many roses that their oil goes into perfumes all over the world."
+        },
+        {
+          "hook": "Yes Means No",
+          "text": "People here nod their heads to say no and shake them from side to side to say yes."
+        },
+        {
+          "hook": "Alphabet Makers",
+          "text": "The Cyrillic alphabet, now used by hundreds of millions of people, was created here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Famous Yogurt",
+          "text": "Its yogurt is so famous that the tiny bacteria that make it are named after this country."
+        },
+        {
+          "hook": "Black Sea",
+          "text": "It sits on the Black Sea, just above Greece and Turkey."
+        }
+      ],
+      "funFact": "Bulgaria is one of the oldest countries in Europe and has kept the same name since the year 681.",
+      "credit": {
+        "title": "Flag of Bulgaria",
+        "author": "SKopp",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_006",
+      "answer": "Canada",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Peru",
+        "Austria",
+        "Lebanon",
+        "Denmark",
+        "Switzerland",
+        "Japan"
+      ],
+      "image": "assets/images/country_006.webp",
+      "revealImage": null,
+      "imageAlt": "Red bars on both sides of a white square holding a red maple leaf with eleven points",
+      "starterClues": [
+        {
+          "hook": "Frozen Frogs",
+          "text": "Some frogs here freeze solid in winter and hop away when they thaw in spring."
+        },
+        {
+          "hook": "Polar Bear Town",
+          "text": "A town here is called the polar bear capital of the world."
+        },
+        {
+          "hook": "Hoop Inventor",
+          "text": "The man who invented basketball was born here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Hockey and Syrup",
+          "text": "People here love ice hockey, and the country makes most of the world's maple syrup."
+        },
+        {
+          "hook": "Big Neighbor",
+          "text": "It is the second biggest country in the world, right above the United States."
+        }
+      ],
+      "funFact": "Canada's maple leaf flag is younger than many grandparents. It first flew in 1965.",
+      "credit": {
+        "title": "Flag of Canada (Pantone)",
+        "author": "Original: George F. G. Stanley; SVG rewrite by MapGrid",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_007",
+      "answer": "Chile",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Cuba",
+        "Argentina",
+        "Peru",
+        "Bolivia",
+        "Panama",
+        "Liberia"
+      ],
+      "image": "assets/images/country_007.webp",
+      "revealImage": null,
+      "imageAlt": "A blue square with one white star in the top corner beside a white stripe, over a wide red stripe",
+      "starterClues": [
+        {
+          "hook": "Stone Heads",
+          "text": "A faraway island that belongs to this country has about 900 giant stone heads."
+        },
+        {
+          "hook": "Driest Desert",
+          "text": "One of the driest deserts in the world is here, and some parts go years without rain."
+        },
+        {
+          "hook": "Star Watching",
+          "text": "Its desert skies are so clear that many of the world's biggest telescopes are built here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Skinny Shape",
+          "text": "It is the longest, skinniest country in the world."
+        },
+        {
+          "hook": "Spicy Name",
+          "text": "Its name sounds just like a spicy pepper, and it runs down the west side of South America."
+        }
+      ],
+      "funFact": "Chile's flag is called 'La Estrella Solitaria', the Lone Star. It is older than the Texas flag that looks like it.",
+      "credit": {
+        "title": "Flag of Chile",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_008",
+      "answer": "China",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Vietnam",
+        "Japan",
+        "Turkey",
+        "Morocco",
+        "North Korea",
+        "Mongolia"
+      ],
+      "image": "assets/images/country_008.webp",
+      "revealImage": null,
+      "imageAlt": "Bright red flag with one large yellow star and four smaller yellow stars arcing beside it in the upper corner",
+      "starterClues": [
+        {
+          "hook": "Clever Inventions",
+          "text": "Paper, the compass and fireworks were all invented here long ago."
+        },
+        {
+          "hook": "Clay Army",
+          "text": "Thousands of life-size clay soldiers were buried here to guard an emperor's tomb."
+        },
+        {
+          "hook": "Bamboo Munchers",
+          "text": "Wild giant pandas live only here, and they eat bamboo for about 12 hours a day."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Dragon Dance",
+          "text": "People here welcome the Lunar New Year with dragon dances, red envelopes and firecrackers."
+        },
+        {
+          "hook": "Longest Wall",
+          "text": "A wall thousands of miles long was built here to keep out invaders."
+        }
+      ],
+      "funFact": "Red is thought to be a lucky color in China, which is why it fills the flag and the New Year decorations.",
+      "credit": {
+        "title": "Flag of the People's Republic of China",
+        "author": "Zeng Liansong",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_009",
+      "answer": "Colombia",
+      "acceptedAliases": [
+        "columbia"
+      ],
+      "plausibleDistractors": [
+        "Ecuador",
+        "Venezuela",
+        "Romania",
+        "Chad",
+        "Armenia",
+        "Bolivia"
+      ],
+      "image": "assets/images/country_009.webp",
+      "revealImage": null,
+      "imageAlt": "Three horizontal stripes: a wide yellow one on top, then blue, then red, with no symbols",
+      "starterClues": [
+        {
+          "hook": "Green Gems",
+          "text": "More emeralds come from here than from any other country."
+        },
+        {
+          "hook": "Rainbow River",
+          "text": "A river here turns red, yellow, green, blue and black, and is called the river of five colors."
+        },
+        {
+          "hook": "Tallest Palms",
+          "text": "The tallest palm trees in the world grow here, as high as a 20-story building."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Coffee Mountains",
+          "text": "Its mountain farms grow some of the most famous coffee in the world."
+        },
+        {
+          "hook": "Magic Family",
+          "text": "The Disney movie Encanto is set here, at the top of South America."
+        }
+      ],
+      "funFact": "The yellow on Colombia's flag stands for gold, the blue for its two oceans, and the red for the people who won its freedom.",
+      "credit": {
+        "title": "Flag of Colombia",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_010",
+      "answer": "Costa Rica",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Thailand",
+        "Panama",
+        "Nicaragua",
+        "Cuba",
+        "Honduras",
+        "Dominican Republic"
+      ],
+      "image": "assets/images/country_010.webp",
+      "revealImage": null,
+      "imageAlt": "Five horizontal stripes of blue, white, red, white and blue, with the red stripe thickest in the middle",
+      "starterClues": [
+        {
+          "hook": "Slow Climbers",
+          "text": "Sloths hang from the trees all over this small rainforest country."
+        },
+        {
+          "hook": "Turtle Beach",
+          "text": "On some of its beaches, tens of thousands of sea turtles crawl ashore in one day to lay eggs."
+        },
+        {
+          "hook": "No Army",
+          "text": "This peaceful country got rid of its army in 1948."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pure Life",
+          "text": "People here greet each other with 'pura vida', which means 'pure life'."
+        },
+        {
+          "hook": "Rich Coast",
+          "text": "Its name means 'rich coast' in Spanish, and it sits in Central America between Nicaragua and Panama."
+        }
+      ],
+      "funFact": "Costa Rica is tiny, but it is home to about one in twenty of all the kinds of animals and plants on Earth.",
+      "credit": {
+        "title": "Flag of Costa Rica",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_011",
+      "answer": "Cuba",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Chile",
+        "Panama",
+        "Costa Rica",
+        "Dominican Republic",
+        "Jamaica",
+        "Haiti"
+      ],
+      "image": "assets/images/country_011.webp",
+      "revealImage": null,
+      "imageAlt": "Five blue and white stripes with a red triangle on the left holding one white star",
+      "starterClues": [
+        {
+          "hook": "Tiniest Bird",
+          "text": "The smallest bird in the world, a hummingbird not much bigger than a bee, lives only here."
+        },
+        {
+          "hook": "Old Cars",
+          "text": "Its streets are full of colorful American cars from the 1950s that still run."
+        },
+        {
+          "hook": "Baseball Fans",
+          "text": "Baseball is the favorite sport on this island."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Biggest Island",
+          "text": "It is the biggest island in the Caribbean, and its capital is Havana."
+        },
+        {
+          "hook": "Close Neighbor",
+          "text": "It lies only about 90 miles from the tip of Florida."
+        }
+      ],
+      "funFact": "The three blue stripes on Cuba's flag stand for the island's three old regions, and the star is called the Lone Star.",
+      "credit": {
+        "title": "Flag of Cuba",
+        "author": "Miguel Teurbe Tolón and Narciso López",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_012",
+      "answer": "Denmark",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Norway",
+        "Sweden",
+        "Switzerland",
+        "Iceland",
+        "Finland",
+        "Austria"
+      ],
+      "image": "assets/images/country_012.webp",
+      "revealImage": null,
+      "imageAlt": "Red flag with a white cross whose upright bar is shifted toward the left side",
+      "starterClues": [
+        {
+          "hook": "Brick Toys",
+          "text": "LEGO bricks were invented here, and the name comes from words meaning 'play well'."
+        },
+        {
+          "hook": "Oldest Fun Park",
+          "text": "The oldest amusement park in the world is here, and it opened more than 400 years ago."
+        },
+        {
+          "hook": "Fairy Tales",
+          "text": "Hans Christian Andersen, who wrote The Little Mermaid and The Ugly Duckling, was born here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Viking Home",
+          "text": "Vikings sailed from here long ago, and its capital is Copenhagen."
+        },
+        {
+          "hook": "Above Germany",
+          "text": "It is a small country of islands and one peninsula, sticking up from the top of Germany."
+        }
+      ],
+      "funFact": "Denmark's flag, the Dannebrog, is the oldest national flag still in use. Legend says it fell from the sky in 1219.",
+      "credit": {
+        "title": "Flag of Denmark",
+        "author": "Madden and others",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP; one partly transparent bottom pixel row trimmed"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_013",
+      "answer": "Egypt",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Iraq",
+        "Syria",
+        "Yemen",
+        "Sudan",
+        "Libya",
+        "Morocco"
+      ],
+      "image": "assets/images/country_013.webp",
+      "revealImage": null,
+      "imageAlt": "Red, white and black horizontal stripes with a small golden eagle in the middle of the white stripe",
+      "starterClues": [
+        {
+          "hook": "Cat Mummies",
+          "text": "Long ago, people here made mummies not just of kings but also of cats, birds and crocodiles."
+        },
+        {
+          "hook": "Reed Paper",
+          "text": "People here invented an early kind of paper made from river reeds."
+        },
+        {
+          "hook": "Lion Body",
+          "text": "A giant stone statue here has the body of a lion and the head of a person."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Longest River",
+          "text": "The Nile, one of the longest rivers in the world, flows through its desert."
+        },
+        {
+          "hook": "Pyramids",
+          "text": "Its giant pyramids were built as tombs for kings called pharaohs."
+        }
+      ],
+      "funFact": "The golden bird on Egypt's flag is the Eagle of Saladin, named after a famous sultan.",
+      "credit": {
+        "title": "Flag of Egypt",
+        "author": "ErrrrrWhat",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_014",
+      "answer": "Ethiopia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Ghana",
+        "Senegal",
+        "Bolivia",
+        "Cameroon",
+        "Mali",
+        "Lithuania"
+      ],
+      "image": "assets/images/country_014.webp",
+      "revealImage": null,
+      "imageAlt": "Green, yellow and red horizontal stripes with a blue circle in the middle holding a yellow star with rays",
+      "starterClues": [
+        {
+          "hook": "Coffee Home",
+          "text": "Coffee first grew wild here, and legend says a goat herder noticed his goats dancing after eating the berries."
+        },
+        {
+          "hook": "Edible Plate",
+          "text": "Meals here are served on a big spongy flatbread, and you tear off pieces to scoop up the food."
+        },
+        {
+          "hook": "Thirteen Months",
+          "text": "Its calendar has thirteen months, so its year count is about seven years behind most of the world."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Famous Bones",
+          "text": "A skeleton more than three million years old, nicknamed Lucy, was found here."
+        },
+        {
+          "hook": "Mountain Capital",
+          "text": "It is a mountain country in the Horn of Africa, and its capital is Addis Ababa."
+        }
+      ],
+      "funFact": "Ethiopia's green, yellow and red inspired the flags of many other African countries.",
+      "credit": {
+        "title": "Flag of Ethiopia",
+        "author": "SKopp",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_015",
+      "answer": "France",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Netherlands",
+        "Italy",
+        "Russia",
+        "Luxembourg",
+        "Belgium",
+        "Ireland"
+      ],
+      "image": "assets/images/country_015.webp",
+      "revealImage": null,
+      "imageAlt": "Three vertical stripes of blue, white and red, with no symbols",
+      "starterClues": [
+        {
+          "hook": "Statue Gift",
+          "text": "This country gave the Statue of Liberty to the United States as a present."
+        },
+        {
+          "hook": "Bread Rules",
+          "text": "A law here says its famous long bread may contain only flour, water, salt and yeast."
+        },
+        {
+          "hook": "Bike Race",
+          "text": "The most famous bicycle race in the world circles this country every summer."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Iron Tower",
+          "text": "A giant iron tower built for a world's fair in 1889 stands in its capital."
+        },
+        {
+          "hook": "Croissants",
+          "text": "Its capital is Paris, where people buy croissants and baguettes fresh every morning."
+        }
+      ],
+      "funFact": "France's flag is called the Tricolore. Blue and red are the colors of Paris, and white was the color of the king.",
+      "credit": {
+        "title": "Flag of France",
+        "author": "Original: unknown; vector: SKopp",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_016",
+      "answer": "Germany",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Belgium",
+        "Austria",
+        "Netherlands",
+        "Uganda",
+        "Lithuania",
+        "Spain"
+      ],
+      "image": "assets/images/country_016.webp",
+      "revealImage": null,
+      "imageAlt": "Three horizontal stripes of black, red and gold, with no symbols",
+      "starterClues": [
+        {
+          "hook": "Gummy Bears",
+          "text": "Gummy bears were invented here in 1922."
+        },
+        {
+          "hook": "Printing Press",
+          "text": "The printing press that made books cheap enough for everyone was invented here around 1450."
+        },
+        {
+          "hook": "Fairy Tale Brothers",
+          "text": "The Brothers Grimm collected stories like Hansel and Gretel and Snow White here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "No Speed Limit",
+          "text": "Parts of its famous highways, called the Autobahn, have no speed limit."
+        },
+        {
+          "hook": "Pretzels",
+          "text": "Its capital is Berlin, and it is famous for pretzels, sausages and cuckoo clocks."
+        }
+      ],
+      "funFact": "Germany's black, red and gold come from the uniforms of soldiers who fought for freedom in the early 1800s.",
+      "credit": {
+        "title": "Flag of Germany",
+        "author": "SKopp, Madden and other Wikimedia Commons users",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_017",
+      "answer": "Ghana",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Ethiopia",
+        "Senegal",
+        "Cameroon",
+        "Mali",
+        "Bolivia",
+        "Guinea"
+      ],
+      "image": "assets/images/country_017.webp",
+      "revealImage": null,
+      "imageAlt": "Red, yellow and green horizontal stripes with a large black five-pointed star in the middle of the yellow stripe",
+      "starterClues": [
+        {
+          "hook": "Chocolate Beans",
+          "text": "This is one of the world's biggest growers of cocoa, the bean that chocolate is made from."
+        },
+        {
+          "hook": "Woven Colors",
+          "text": "Its weavers make a bright, striped cloth called kente."
+        },
+        {
+          "hook": "Giant Lake",
+          "text": "One of the biggest man-made lakes on Earth is here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Black Stars",
+          "text": "Its national soccer team is called the Black Stars."
+        },
+        {
+          "hook": "Gold Coast",
+          "text": "It was once called the Gold Coast, and it sits on the coast of West Africa."
+        }
+      ],
+      "funFact": "Ghana was the first country in Africa south of the Sahara to win its independence, in 1957.",
+      "credit": {
+        "title": "Flag of Ghana",
+        "author": "Theodosia Okoh",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_018",
+      "answer": "Greece",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Uruguay",
+        "Israel",
+        "Argentina",
+        "Finland",
+        "Cyprus",
+        "Honduras"
+      ],
+      "image": "assets/images/country_018.webp",
+      "revealImage": null,
+      "imageAlt": "Nine blue and white horizontal stripes with a white cross on a blue square in the top corner",
+      "starterClues": [
+        {
+          "hook": "First Olympics",
+          "text": "The very first Olympic Games were held here almost 2,800 years ago."
+        },
+        {
+          "hook": "Leaf Crowns",
+          "text": "Winners of those ancient games got crowns of olive leaves, not medals."
+        },
+        {
+          "hook": "Gods' Mountain",
+          "text": "Old stories say the god Zeus and his family lived on top of its highest mountain."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Island Hopping",
+          "text": "It has thousands of islands, many with white houses and blue roofs."
+        },
+        {
+          "hook": "Old Temple",
+          "text": "Its capital is Athens, where the ancient Parthenon temple stands on a hill."
+        }
+      ],
+      "funFact": "The nine stripes on Greece's flag are said to stand for the nine syllables of a Greek motto meaning 'Freedom or Death'.",
+      "credit": {
+        "title": "Flag of Greece",
+        "author": "Unknown author (as stated on the file page)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_019",
+      "answer": "Iceland",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Norway",
+        "Denmark",
+        "Finland",
+        "Sweden",
+        "United Kingdom",
+        "Switzerland"
+      ],
+      "image": "assets/images/country_019.webp",
+      "revealImage": null,
+      "imageAlt": "Blue flag with a red cross edged in white, its upright bar shifted toward the left side",
+      "starterClues": [
+        {
+          "hook": "Gushing Word",
+          "text": "The word 'geyser' comes from this country's language."
+        },
+        {
+          "hook": "Puffin Home",
+          "text": "More Atlantic puffins nest here than anywhere else in the world."
+        },
+        {
+          "hook": "Hot Water Power",
+          "text": "Almost all its homes are heated by hot water from deep under the ground."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Fire and Ice",
+          "text": "It is an island of volcanoes and glaciers near the Arctic Circle."
+        },
+        {
+          "hook": "Chilly Name",
+          "text": "Its name makes it sound frozen, but its neighbor Greenland is far icier."
+        }
+      ],
+      "funFact": "The colors of Iceland's flag stand for its nature: blue for the sea and sky, white for snow and ice, red for volcanoes.",
+      "credit": {
+        "title": "Flag of Iceland",
+        "author": "Original: Matthías Þórðarson; vector: Árni Dagur and Magasjukur2",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP; one partly transparent bottom pixel row trimmed"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_020",
+      "answer": "India",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Niger",
+        "Ireland",
+        "Ivory Coast",
+        "Italy",
+        "Bangladesh",
+        "Sri Lanka"
+      ],
+      "image": "assets/images/country_020.webp",
+      "revealImage": null,
+      "imageAlt": "Orange, white and green horizontal stripes with a navy blue wheel with many spokes in the middle",
+      "starterClues": [
+        {
+          "hook": "Living Bridges",
+          "text": "In its rainy hills, people grow bridges out of the living roots of trees."
+        },
+        {
+          "hook": "Game Inventors",
+          "text": "The games chess and Snakes and Ladders both began here."
+        },
+        {
+          "hook": "Tiger Land",
+          "text": "More wild tigers live here than in any other country."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Marble Wonder",
+          "text": "A white marble tomb that looks like a palace, the Taj Mahal, is here."
+        },
+        {
+          "hook": "Festival of Lights",
+          "text": "Its people celebrate Diwali, the festival of lights, and it has more people than any other country."
+        }
+      ],
+      "funFact": "The wheel in the middle of India's flag has 24 spokes and is called the Ashoka Chakra.",
+      "credit": {
+        "title": "Flag of India",
+        "author": "Government of India",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_021",
+      "answer": "Ireland",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Ivory Coast",
+        "Italy",
+        "India",
+        "Hungary",
+        "Mexico",
+        "United Kingdom"
+      ],
+      "image": "assets/images/country_021.webp",
+      "revealImage": null,
+      "imageAlt": "Three vertical stripes of green, white and orange, with no symbols",
+      "starterClues": [
+        {
+          "hook": "No Snakes",
+          "text": "There are no wild snakes anywhere on this green island."
+        },
+        {
+          "hook": "Halloween Start",
+          "text": "Halloween began here more than 2,000 years ago as a festival called Samhain."
+        },
+        {
+          "hook": "Jedi Island",
+          "text": "A rocky island off its coast was Luke Skywalker's hideout in the Star Wars movies."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Lucky Clover",
+          "text": "Its symbols are the shamrock and the leprechaun."
+        },
+        {
+          "hook": "Emerald Isle",
+          "text": "It is nicknamed the Emerald Isle, and people everywhere wear green for its St. Patrick's Day."
+        }
+      ],
+      "funFact": "On Ireland's flag, green and orange stand for two groups of people, and the white between them stands for peace.",
+      "credit": {
+        "title": "Flag of Ireland",
+        "author": "Éire",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_022",
+      "answer": "Israel",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Greece",
+        "Finland",
+        "Argentina",
+        "Honduras",
+        "Jordan",
+        "Lebanon"
+      ],
+      "image": "assets/images/country_022.webp",
+      "revealImage": null,
+      "imageAlt": "White flag with two blue horizontal stripes and a blue six-pointed star made of two triangles in the middle",
+      "starterClues": [
+        {
+          "hook": "Lowest Sea",
+          "text": "The lowest dry land on Earth is on its border, beside a sea so salty that you float."
+        },
+        {
+          "hook": "Drip by Drip",
+          "text": "Farmers here invented drip watering, which grows crops in the desert using very little water."
+        },
+        {
+          "hook": "Tiny Tomatoes",
+          "text": "Scientists here helped create the cherry tomatoes sold in stores today."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Ancient City",
+          "text": "Its ancient city of Jerusalem is holy to three religions."
+        },
+        {
+          "hook": "Hebrew",
+          "text": "Its people speak Hebrew, an ancient language that was brought back to everyday life."
+        }
+      ],
+      "funFact": "The star on Israel's flag is called the Star of David, and the blue stripes come from a traditional prayer shawl.",
+      "credit": {
+        "title": "Flag of Israel",
+        "author": "Israel Belkind and Fanny Abramovitch (original design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP; one partly transparent bottom pixel row trimmed"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_023",
+      "answer": "Italy",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Ireland",
+        "Mexico",
+        "Hungary",
+        "France",
+        "Ivory Coast",
+        "Bulgaria"
+      ],
+      "image": "assets/images/country_023.webp",
+      "revealImage": null,
+      "imageAlt": "Three vertical stripes of green, white and red, with no symbols",
+      "starterClues": [
+        {
+          "hook": "Leaning Tower",
+          "text": "A famous bell tower here has been leaning for more than 800 years."
+        },
+        {
+          "hook": "Floating City",
+          "text": "One of its cities has canals for streets, and people get around by boat."
+        },
+        {
+          "hook": "Tiny Countries",
+          "text": "Two whole tiny countries sit inside this one."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pizza and Pasta",
+          "text": "Pizza, spaghetti and gelato all come from here."
+        },
+        {
+          "hook": "Boot Shape",
+          "text": "On a map it looks like a high-heeled boot kicking a ball."
+        }
+      ],
+      "funFact": "Italy's flag is nicknamed 'il Tricolore', and some say its colors match the basil, mozzarella and tomato on a pizza.",
+      "credit": {
+        "title": "Flag of Italy",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_024",
+      "answer": "Jamaica",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Cuba",
+        "Tanzania",
+        "South Africa",
+        "Haiti",
+        "Bahamas",
+        "Barbados"
+      ],
+      "image": "assets/images/country_024.webp",
+      "revealImage": null,
+      "imageAlt": "Gold diagonal cross splitting the flag into green triangles at top and bottom and black triangles at left and right",
+      "starterClues": [
+        {
+          "hook": "Fastest Man",
+          "text": "The fastest sprinter in history, Usain Bolt, comes from this island."
+        },
+        {
+          "hook": "Glowing Water",
+          "text": "A lagoon here glows blue at night when tiny creatures in the water are disturbed."
+        },
+        {
+          "hook": "Snow Team",
+          "text": "This sunny island famously sent a bobsled team to the Winter Olympics."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Reggae Beat",
+          "text": "Reggae music and the singer Bob Marley come from here."
+        },
+        {
+          "hook": "Spicy Grill",
+          "text": "Its spicy grilled 'jerk' chicken is famous, and its capital is Kingston."
+        }
+      ],
+      "funFact": "Jamaica's flag is the only national flag in the world with no red, white or blue in it.",
+      "credit": {
+        "title": "Flag of Jamaica",
+        "author": "SKopp, edited by Zscout370, Madden and others",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_025",
+      "answer": "Japan",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Bangladesh",
+        "South Korea",
+        "China",
+        "Palau",
+        "Indonesia",
+        "Switzerland"
+      ],
+      "image": "assets/images/country_025.webp",
+      "revealImage": null,
+      "imageAlt": "White flag with one large red circle in the center",
+      "starterClues": [
+        {
+          "hook": "Instant Noodles",
+          "text": "Instant ramen noodles were invented here in 1958, and later a version for astronauts."
+        },
+        {
+          "hook": "Snow Monkeys",
+          "text": "Wild monkeys here warm up in winter by soaking in hot springs."
+        },
+        {
+          "hook": "Fast Trains",
+          "text": "Its bullet trains zoom along at about 200 miles per hour."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Game Heroes",
+          "text": "Mario, Pokémon and Hello Kitty all come from here."
+        },
+        {
+          "hook": "Rising Sun",
+          "text": "It is called the Land of the Rising Sun, and its capital is Tokyo."
+        }
+      ],
+      "funFact": "Japan's flag is called Hinomaru, which means 'circle of the sun'.",
+      "credit": {
+        "title": "Flag of Japan",
+        "author": "Various (as stated on the file page)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+        "changes": "Wikimedia 960 px PNG rendering of the SVG, downscaled to 800 px wide and saved as WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_026",
+      "answer": "Kenya",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Uganda",
+        "Tanzania",
+        "Ethiopia",
+        "South Africa",
+        "Malawi",
+        "South Sudan"
+      ],
+      "image": "assets/images/country_026.webp",
+      "revealImage": null,
+      "imageAlt": "Black, red and green stripes split by thin white lines, with a red warrior shield and spears",
+      "starterClues": [
+        {
+          "hook": "Great Journey",
+          "text": "Every year more than a million wildebeest and zebras march across its grasslands."
+        },
+        {
+          "hook": "City Safari",
+          "text": "Its capital has a national park right inside it, where lions and giraffes roam near skyscrapers."
+        },
+        {
+          "hook": "Lion Lights",
+          "text": "A boy here invented flashing lights that scare lions away from cows at night."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Fast Runners",
+          "text": "Many of the world's best marathon runners come from here."
+        },
+        {
+          "hook": "Safari Country",
+          "text": "People come here on safari, and 'safari' is a Swahili word meaning journey."
+        }
+      ],
+      "funFact": "The shield and two spears on Kenya's flag are Maasai symbols, and they stand for defending freedom.",
+      "credit": {
+        "title": "Flag of Kenya",
+        "author": "Pumbaa80",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_027",
+      "answer": "Madagascar",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Indonesia",
+        "Mozambique",
+        "Philippines",
+        "Oman",
+        "Belarus",
+        "Sri Lanka"
+      ],
+      "image": "assets/images/country_027.webp",
+      "revealImage": null,
+      "imageAlt": "A white vertical band on the left, with a red stripe above a green stripe beside it",
+      "starterClues": [
+        {
+          "hook": "Lemur Land",
+          "text": "Lemurs live wild only on this island and nowhere else on Earth."
+        },
+        {
+          "hook": "Tiny Lizard",
+          "text": "One of the smallest reptiles in the world, a chameleon that fits on a fingertip, was found here."
+        },
+        {
+          "hook": "Upside-Down Trees",
+          "text": "Giant baobab trees here look as if they were planted with their roots in the air."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Vanilla Island",
+          "text": "Much of the world's vanilla is grown here."
+        },
+        {
+          "hook": "Movie Island",
+          "text": "A cartoon movie about zoo animals who wash up on an island shares its name with this country."
+        }
+      ],
+      "funFact": "Madagascar is the fourth biggest island in the world, and about nine out of ten of its animals live nowhere else.",
+      "credit": {
+        "title": "Flag of Madagascar",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_028",
+      "answer": "Mexico",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Italy",
+        "Ireland",
+        "Hungary",
+        "Spain",
+        "Guatemala",
+        "Peru"
+      ],
+      "image": "assets/images/country_028.webp",
+      "revealImage": null,
+      "imageAlt": "Green, white and red vertical stripes, with a brown eagle holding a snake on a cactus in the white middle",
+      "starterClues": [
+        {
+          "hook": "Popcorn Start",
+          "text": "Popcorn was first made here thousands of years ago."
+        },
+        {
+          "hook": "Biggest Pyramid",
+          "text": "The biggest pyramid in the world by size is here, and most of it is hidden under a hill."
+        },
+        {
+          "hook": "Butterfly Winter",
+          "text": "Millions of monarch butterflies fly here every winter and cover the trees."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Tasty Gifts",
+          "text": "Tacos, guacamole and chocolate all come from here."
+        },
+        {
+          "hook": "Sugar Skulls",
+          "text": "Families here celebrate the Day of the Dead, and it is the neighbor just below the United States."
+        }
+      ],
+      "funFact": "The eagle eating a snake on a cactus comes from an Aztec legend about where to build their great city.",
+      "credit": {
+        "title": "Flag of Mexico",
+        "author": "Omar Alejandro Covarrubias Neri, 9 April 2006. Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel Gabino Villascán.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_029",
+      "answer": "Mongolia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "China",
+        "Kazakhstan",
+        "Bhutan",
+        "Nepal",
+        "Vietnam",
+        "Kyrgyzstan"
+      ],
+      "image": "assets/images/country_029.webp",
+      "revealImage": null,
+      "imageAlt": "Red, blue and red vertical stripes, with a golden flame, sun, moon and yin-yang symbol on the left",
+      "starterClues": [
+        {
+          "hook": "Kid Jockeys",
+          "text": "Children as young as five ride in its long-distance horse races."
+        },
+        {
+          "hook": "Wild Horses",
+          "text": "The last truly wild kind of horse on Earth roams its grasslands."
+        },
+        {
+          "hook": "Bone Games",
+          "text": "Children here play games with sheep ankle bones."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Round Tents",
+          "text": "Many families live in round felt tents called gers and move with their animals."
+        },
+        {
+          "hook": "Great Khan",
+          "text": "Genghis Khan built a giant empire from here, and it lies between Russia and China."
+        }
+      ],
+      "funFact": "The symbol on Mongolia's flag is called the Soyombo. It stacks fire, sun, moon and other shapes together.",
+      "credit": {
+        "title": "Flag of Mongolia",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_030",
+      "answer": "Morocco",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Vietnam",
+        "Turkey",
+        "Tunisia",
+        "China",
+        "Algeria",
+        "Albania"
+      ],
+      "image": "assets/images/country_030.webp",
+      "revealImage": null,
+      "imageAlt": "A plain red flag with a green five-pointed star drawn as an outline in the centre",
+      "starterClues": [
+        {
+          "hook": "Tree Goats",
+          "text": "Goats here climb right up into trees to eat the fruit."
+        },
+        {
+          "hook": "Spice Mix",
+          "text": "Cooks here blend as many as 27 spices into a single mix."
+        },
+        {
+          "hook": "Blue City",
+          "text": "One of its towns is painted almost completely blue."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Desert Edge",
+          "text": "It sits at the top corner of Africa, with the Sahara Desert on one side and the ocean on the other."
+        },
+        {
+          "hook": "Near Spain",
+          "text": "It is so close to Spain that you can see Europe across the water, and its famous city is Marrakesh."
+        }
+      ],
+      "funFact": "The green star on Morocco's flag is called the Seal of Solomon.",
+      "credit": {
+        "title": "Flag of Morocco",
+        "author": "Denelson83, Zscout370",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_031",
+      "answer": "Nepal",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Bhutan",
+        "India",
+        "Sri Lanka",
+        "Mongolia",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "image": "assets/images/country_031.webp",
+      "revealImage": null,
+      "imageAlt": "A flag shaped like two stacked triangles, crimson with a blue border, showing a white moon and a white sun",
+      "starterClues": [
+        {
+          "hook": "Red Pandas",
+          "text": "Rare red pandas live in its mountain forests."
+        },
+        {
+          "hook": "Dumplings",
+          "text": "People here love steamed dumplings called momos."
+        },
+        {
+          "hook": "Mountain Guides",
+          "text": "Its Sherpa people are famous for guiding climbers up the highest mountains."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Between Giants",
+          "text": "It is a small country squeezed between India and China."
+        },
+        {
+          "hook": "Rooftop of Earth",
+          "text": "Eight of the ten tallest mountains on Earth are here, including Mount Everest."
+        }
+      ],
+      "funFact": "Nepal's is the only national flag that is not a rectangle. Its two triangles stand for the Himalaya mountains.",
+      "credit": {
+        "title": "Flag of Nepal",
+        "author": "Drawn by Pumbaa80, Achim1999",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_032",
+      "answer": "Netherlands",
+      "acceptedAliases": [
+        "holland",
+        "the netherlands"
+      ],
+      "plausibleDistractors": [
+        "France",
+        "Luxembourg",
+        "Russia",
+        "Croatia",
+        "Paraguay",
+        "Belgium"
+      ],
+      "image": "assets/images/country_032.webp",
+      "revealImage": null,
+      "imageAlt": "Three equal horizontal stripes: red on top, white in the middle and blue at the bottom",
+      "starterClues": [
+        {
+          "hook": "Below the Sea",
+          "text": "About a quarter of this country is lower than the sea, kept dry by walls and pumps."
+        },
+        {
+          "hook": "Flower Craze",
+          "text": "About 400 years ago, a single flower bulb here could cost as much as a house."
+        },
+        {
+          "hook": "Bike Country",
+          "text": "There are more bicycles here than people."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Windmills",
+          "text": "It is famous for windmills, wooden shoes and fields of tulips."
+        },
+        {
+          "hook": "Canal Capital",
+          "text": "Its capital is Amsterdam, a city of canals, and its people are called the Dutch."
+        }
+      ],
+      "funFact": "Orange is the color of the Dutch royal family, which is why Dutch sports fans dress in orange even though it is not on the flag.",
+      "credit": {
+        "title": "Flag of the Netherlands",
+        "author": "Zscout370",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_033",
+      "answer": "New Zealand",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Australia",
+        "United Kingdom",
+        "Fiji",
+        "Samoa",
+        "Tuvalu",
+        "Papua New Guinea"
+      ],
+      "image": "assets/images/country_033.webp",
+      "revealImage": null,
+      "imageAlt": "A dark blue flag with a red, white and blue crossed-lines pattern in one corner and four red stars",
+      "starterClues": [
+        {
+          "hook": "Glowing Caves",
+          "text": "Caves here sparkle like a starry sky because of tiny glowing worms on the ceiling."
+        },
+        {
+          "hook": "Flightless Parrot",
+          "text": "The heaviest parrot in the world lives here, and it cannot fly."
+        },
+        {
+          "hook": "Long Name",
+          "text": "A hill here has a name that is 85 letters long."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Hobbit Movies",
+          "text": "The Lord of the Rings and Hobbit movies were filmed here."
+        },
+        {
+          "hook": "Kiwi Country",
+          "text": "Its people are nicknamed Kiwis, after a fuzzy bird that cannot fly, and it lies near Australia."
+        }
+      ],
+      "funFact": "The four red stars on New Zealand's flag are the Southern Cross, a group of stars seen in the southern sky.",
+      "credit": {
+        "title": "Flag of New Zealand",
+        "author": "Original: Albert Hastings Markham; vector: Zscout370, Hugh Jass and others (see file history)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_034",
+      "answer": "Nigeria",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Niger",
+        "Ireland",
+        "Ivory Coast",
+        "Italy",
+        "Pakistan",
+        "Ghana"
+      ],
+      "image": "assets/images/country_034.webp",
+      "revealImage": null,
+      "imageAlt": "Three vertical stripes: green, white, green, with no other symbols",
+      "starterClues": [
+        {
+          "hook": "Movie Makers",
+          "text": "Its film business, nicknamed Nollywood, makes more movies each year than Hollywood."
+        },
+        {
+          "hook": "Twin Town",
+          "text": "One town here has so many twins that it is called the twin capital of the world."
+        },
+        {
+          "hook": "Hot and Cold",
+          "text": "At one spring here, warm water and cold water flow side by side."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Most People",
+          "text": "More people live here than in any other country in Africa."
+        },
+        {
+          "hook": "River Name",
+          "text": "It is named after the great Niger River and sits in West Africa."
+        }
+      ],
+      "funFact": "A 23-year-old student designed Nigeria's flag in 1959. Green stands for farms and forests, and white for peace.",
+      "credit": {
+        "title": "Flag of Nigeria",
+        "author": "Jon Harald Søby.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_035",
+      "answer": "Norway",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Iceland",
+        "Denmark",
+        "Sweden",
+        "Finland",
+        "United Kingdom",
+        "Switzerland"
+      ],
+      "image": "assets/images/country_035.webp",
+      "revealImage": null,
+      "imageAlt": "A red flag with a blue cross edged in white, placed off-centre toward the left",
+      "starterClues": [
+        {
+          "hook": "Endless Day",
+          "text": "In its far north, the summer sun does not set for about four months."
+        },
+        {
+          "hook": "Deep Fjords",
+          "text": "It has more than a thousand fjords, long fingers of sea between steep cliffs."
+        },
+        {
+          "hook": "Sushi Surprise",
+          "text": "People from here taught Japan to put salmon on sushi in the 1980s."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Viking Ships",
+          "text": "Vikings sailed from here, and it is one of the best places to see the northern lights."
+        },
+        {
+          "hook": "Peace Prize",
+          "text": "The Nobel Peace Prize is handed out in its capital, Oslo."
+        }
+      ],
+      "funFact": "Norway's flag hides other flags inside it. Look closely and you can find the flags of France, the Netherlands, Poland and more.",
+      "credit": {
+        "title": "Flag of Norway",
+        "author": "Original: Fredrik Meltzer; vector: Gutten på Hemsen",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_036",
+      "answer": "Papua New Guinea",
+      "acceptedAliases": [
+        "png",
+        "papua"
+      ],
+      "plausibleDistractors": [
+        "Australia",
+        "New Zealand",
+        "Fiji",
+        "Indonesia",
+        "Samoa",
+        "Solomon Islands"
+      ],
+      "image": "assets/images/country_036.webp",
+      "revealImage": null,
+      "imageAlt": "Split diagonally: a red half with a yellow bird of paradise and a black half with five white stars",
+      "starterClues": [
+        {
+          "hook": "Many Languages",
+          "text": "People here speak more than 800 different languages, more than in any other country."
+        },
+        {
+          "hook": "Poison Bird",
+          "text": "One of the world's only poisonous birds lives here."
+        },
+        {
+          "hook": "Giant Butterfly",
+          "text": "The biggest butterfly in the world, with wings almost a foot wide, flutters through its forests."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Dancing Birds",
+          "text": "Most of the world's birds-of-paradise, famous for fancy feathers and dances, live here."
+        },
+        {
+          "hook": "Above Australia",
+          "text": "It shares a big island just above Australia."
+        }
+      ],
+      "funFact": "A 15-year-old schoolgirl, Susan Karike, designed Papua New Guinea's flag, with a bird-of-paradise and the Southern Cross.",
+      "credit": {
+        "title": "Flag of Papua New Guinea",
+        "author": "Nightstallion",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_037",
+      "answer": "Peru",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Canada",
+        "Austria",
+        "Bolivia",
+        "Chile",
+        "Ecuador",
+        "Lebanon"
+      ],
+      "image": "assets/images/country_037.webp",
+      "revealImage": null,
+      "imageAlt": "Three vertical stripes: red, white, red, with nothing else on it",
+      "starterClues": [
+        {
+          "hook": "Reed Islands",
+          "text": "People on a lake high in its mountains live on floating islands they build from reeds."
+        },
+        {
+          "hook": "Potato Home",
+          "text": "Potatoes first came from here, and farmers grow thousands of different kinds."
+        },
+        {
+          "hook": "Rainbow Mountain",
+          "text": "One of its mountains is striped in pink, yellow and turquoise."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Llama Land",
+          "text": "Llamas and alpacas roam its Andes mountains, and Paddington Bear came from here."
+        },
+        {
+          "hook": "Lost City",
+          "text": "The ancient Inca city of Machu Picchu sits on a mountaintop here."
+        }
+      ],
+      "funFact": "Legend says a general chose Peru's red and white after seeing a flock of flamingos take off.",
+      "credit": {
+        "title": "Flag of Peru",
+        "author": "David Benbennick",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_038",
+      "answer": "Philippines",
+      "acceptedAliases": [
+        "the philippines",
+        "philippine",
+        "phillipines",
+        "philipines"
+      ],
+      "plausibleDistractors": [
+        "Czech Republic",
+        "Indonesia",
+        "Malaysia",
+        "Thailand",
+        "Vietnam",
+        "Cuba"
+      ],
+      "image": "assets/images/country_038.webp",
+      "revealImage": null,
+      "imageAlt": "A blue stripe above a red stripe, with a white triangle at left holding a golden sun and three stars",
+      "starterClues": [
+        {
+          "hook": "Island Count",
+          "text": "This country is made of more than 7,000 islands."
+        },
+        {
+          "hook": "Monkey Eagle",
+          "text": "One of the biggest eagles in the world lives here and hunts monkeys."
+        },
+        {
+          "hook": "Tiny Primate",
+          "text": "A big-eyed animal called the tarsier, small enough to sit in your hand, lives here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Jeepneys",
+          "text": "People ride brightly painted buses called jeepneys."
+        },
+        {
+          "hook": "King's Name",
+          "text": "It was named after King Philip of Spain, and its capital is Manila."
+        }
+      ],
+      "funFact": "The Philippine flag is flown upside down, with the red stripe on top, when the country is at war.",
+      "credit": {
+        "title": "Flag of the Philippines",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_039",
+      "answer": "Portugal",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Spain",
+        "Italy",
+        "Brazil",
+        "Mexico",
+        "Morocco",
+        "Hungary"
+      ],
+      "image": "assets/images/country_039.webp",
+      "revealImage": null,
+      "imageAlt": "A green panel on the left and a larger red panel, with a yellow sphere and shield between",
+      "starterClues": [
+        {
+          "hook": "Cork Trees",
+          "text": "More than half of the world's cork, peeled from the bark of oak trees, comes from here."
+        },
+        {
+          "hook": "Giant Waves",
+          "text": "Surfers here ride some of the biggest waves on Earth, as tall as an eight-story building."
+        },
+        {
+          "hook": "Tile Walls",
+          "text": "Its buildings, and even subway stations, are covered in painted blue and white tiles."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Explorers",
+          "text": "Its sailors were the first Europeans to sail around Africa to India."
+        },
+        {
+          "hook": "Edge of Europe",
+          "text": "It is on the far western edge of Europe, next to Spain, and soccer star Cristiano Ronaldo is from here."
+        }
+      ],
+      "funFact": "The golden globe on Portugal's flag is a sailor's tool for finding the way by the stars, in honor of its explorers.",
+      "credit": {
+        "title": "Flag of Portugal",
+        "author": "Original: Columbano Bordalo Pinheiro (1910, generic design); vector: Vítor Luís Rodrigues and António Martins-Tuválkin (2004)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_040",
+      "answer": "Saudi Arabia",
+      "acceptedAliases": [
+        "saudi",
+        "ksa"
+      ],
+      "plausibleDistractors": [
+        "Pakistan",
+        "Iraq",
+        "United Arab Emirates",
+        "Kuwait",
+        "Jordan",
+        "Egypt"
+      ],
+      "image": "assets/images/country_040.webp",
+      "revealImage": null,
+      "imageAlt": "A deep green flag with white flowing Arabic writing at the top and a white sword underneath",
+      "starterClues": [
+        {
+          "hook": "No Rivers",
+          "text": "This big desert country has no rivers or lakes that last all year."
+        },
+        {
+          "hook": "Camel Contests",
+          "text": "Camel races and even camel beauty contests are held here."
+        },
+        {
+          "hook": "Sand Sea",
+          "text": "It has one of the biggest sand deserts on Earth, called the Empty Quarter."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Holy City",
+          "text": "Millions of Muslims travel to its city of Mecca every year."
+        },
+        {
+          "hook": "Oil Giant",
+          "text": "It covers most of a big desert peninsula and is one of the world's top oil producers."
+        }
+      ],
+      "funFact": "Saudi Arabia's flag is never flown at half-mast, because the writing on it is sacred.",
+      "credit": {
+        "title": "Flag of Saudi Arabia",
+        "author": "The Shura Council",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_041",
+      "answer": "South Africa",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Kenya",
+        "Jamaica",
+        "Tanzania",
+        "Namibia",
+        "Zimbabwe",
+        "Mozambique"
+      ],
+      "image": "assets/images/country_041.webp",
+      "revealImage": null,
+      "imageAlt": "A sideways green Y shape bordered in white, with a black triangle at left, red above and blue below",
+      "starterClues": [
+        {
+          "hook": "Three Capitals",
+          "text": "This country has three capital cities instead of one."
+        },
+        {
+          "hook": "First New Heart",
+          "text": "The first human heart transplant was done here in 1967."
+        },
+        {
+          "hook": "Beach Penguins",
+          "text": "Penguins waddle on some of its sunny beaches."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Big Five",
+          "text": "People come to see the Big Five: lions, leopards, elephants, rhinos and buffalo."
+        },
+        {
+          "hook": "Bottom Tip",
+          "text": "It is at the very bottom tip of its continent, and Nelson Mandela was its president."
+        }
+      ],
+      "funFact": "South Africa's flag has six colors, and its sideways Y shape stands for different people coming together.",
+      "credit": {
+        "title": "Flag of South Africa",
+        "author": "Flag design by Frederick Brownell, image by Wikimedia Commons users",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_042",
+      "answer": "South Korea",
+      "acceptedAliases": [
+        "korea",
+        "republic of korea"
+      ],
+      "plausibleDistractors": [
+        "Japan",
+        "North Korea",
+        "China",
+        "Mongolia",
+        "Taiwan",
+        "Thailand"
+      ],
+      "image": "assets/images/country_042.webp",
+      "revealImage": null,
+      "imageAlt": "A white flag with a red and blue swirling circle in the middle and four sets of black bars",
+      "starterClues": [
+        {
+          "hook": "Pickled Cabbage",
+          "text": "People here eat spicy pickled cabbage with almost every meal, and there are nearly 200 kinds."
+        },
+        {
+          "hook": "Mountain Walkers",
+          "text": "Most of this country is mountains, and hiking is a favorite hobby."
+        },
+        {
+          "hook": "Kick Sport",
+          "text": "The martial art taekwondo comes from here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pop Stars",
+          "text": "K-pop bands like BTS come from here."
+        },
+        {
+          "hook": "Big Brands",
+          "text": "Its capital is Seoul, and it makes Samsung phones and Hyundai and Kia cars."
+        }
+      ],
+      "funFact": "The circle on the flag shows yin and yang, opposites in balance, and the four sets of bars stand for sky, earth, water and fire.",
+      "credit": {
+        "title": "Flag of South Korea",
+        "author": "Original: Government of the Republic of Korea; vector: Great Brightstar and others",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_043",
+      "answer": "Spain",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Portugal",
+        "Mexico",
+        "Italy",
+        "Colombia",
+        "Germany",
+        "Andorra"
+      ],
+      "image": "assets/images/country_043.webp",
+      "revealImage": null,
+      "imageAlt": "Red, yellow and red horizontal stripes, with a crowned shield between two pillars on the yellow stripe at left",
+      "starterClues": [
+        {
+          "hook": "Tomato Fight",
+          "text": "Every August, a town here holds a giant food fight with thousands of squashed tomatoes."
+        },
+        {
+          "hook": "Unfinished Church",
+          "text": "A giant church here has been under construction for more than 140 years."
+        },
+        {
+          "hook": "Late Dinner",
+          "text": "People here often eat dinner at nine or ten at night."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Flamenco",
+          "text": "Flamenco dancing and a rice dish called paella come from here."
+        },
+        {
+          "hook": "World Language",
+          "text": "Its capital is Madrid, and its language is spoken across most of Latin America."
+        }
+      ],
+      "funFact": "The pillars on Spain's flag stand for the Pillars of Hercules, the rocks at the gateway to the Atlantic Ocean.",
+      "credit": {
+        "title": "Flag of Spain",
+        "author": "RelShot 263, Echando una mano; earlier version was Pedro A. Gracia Fajardo, escudo de Manual de Imagen Institucional de la Administración General del Estado",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_044",
+      "answer": "Sri Lanka",
+      "acceptedAliases": [
+        "srilanka",
+        "ceylon"
+      ],
+      "plausibleDistractors": [
+        "India",
+        "Bhutan",
+        "Nepal",
+        "Maldives",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "image": "assets/images/country_044.webp",
+      "revealImage": null,
+      "imageAlt": "A golden border around a maroon panel with a golden lion holding a sword, beside green and orange stripes",
+      "starterClues": [
+        {
+          "hook": "Cinnamon Home",
+          "text": "True cinnamon comes from the bark of a tree that first grew on this island."
+        },
+        {
+          "hook": "Whale Watching",
+          "text": "Blue whales, the biggest animals ever, swim close to its shores."
+        },
+        {
+          "hook": "Tea Hills",
+          "text": "Its green hills grow some of the world's most famous tea."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Elephant Gathering",
+          "text": "Hundreds of wild elephants gather at one of its lakes every year."
+        },
+        {
+          "hook": "Teardrop Island",
+          "text": "It is a teardrop-shaped island just off the southern tip of India."
+        }
+      ],
+      "funFact": "The lion on Sri Lanka's flag holds a sword, and the four leaves in the corners come from the sacred bo tree.",
+      "credit": {
+        "title": "Flag of Sri Lanka",
+        "author": "Original: Sri Lanka; vectorization: Zscout370, Mike Rohsopht",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_045",
+      "answer": "Sweden",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Norway",
+        "Denmark",
+        "Finland",
+        "Iceland",
+        "Ukraine",
+        "Switzerland"
+      ],
+      "image": "assets/images/country_045.webp",
+      "revealImage": null,
+      "imageAlt": "A blue flag with a yellow cross that is shifted toward the left side",
+      "starterClues": [
+        {
+          "hook": "Ice Hotel",
+          "text": "A hotel here is rebuilt out of ice and snow every winter."
+        },
+        {
+          "hook": "Stinky Fish",
+          "text": "A traditional canned fish here smells so strong that people open it outdoors."
+        },
+        {
+          "hook": "Camp Anywhere",
+          "text": "A special rule lets everyone hike and camp almost anywhere in nature."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Clever Exports",
+          "text": "IKEA furniture and the game Minecraft both come from here."
+        },
+        {
+          "hook": "Pippi's Home",
+          "text": "The Pippi Longstocking stories were written here, and its capital is Stockholm."
+        }
+      ],
+      "funFact": "Sweden's blue and yellow come from its coat of arms: three golden crowns on a blue shield.",
+      "credit": {
+        "title": "Flag of Sweden",
+        "author": "Jon Harald Søby and others.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_046",
+      "answer": "Switzerland",
+      "acceptedAliases": [
+        "swiss"
+      ],
+      "plausibleDistractors": [
+        "Denmark",
+        "Austria",
+        "Norway",
+        "Canada",
+        "Georgia",
+        "Tonga"
+      ],
+      "image": "assets/images/country_046.webp",
+      "revealImage": null,
+      "imageAlt": "A square red flag with a bold white plus-shaped cross in the middle",
+      "starterClues": [
+        {
+          "hook": "Web Inventors",
+          "text": "The World Wide Web was invented at a science lab here in 1989."
+        },
+        {
+          "hook": "Longest Stairs",
+          "text": "The longest staircase in the world, with 11,674 steps, climbs a mountain here."
+        },
+        {
+          "hook": "Four Languages",
+          "text": "It has four official languages."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Tasty Exports",
+          "text": "It is famous for cheese with holes, chocolate, watches and pocket knives."
+        },
+        {
+          "hook": "Alpine Home",
+          "text": "It is a small country high in the Alps that stays out of other countries' wars."
+        }
+      ],
+      "funFact": "Switzerland's flag is square. Only one other country, Vatican City, has a square flag.",
+      "credit": {
+        "title": "Flag of Switzerland",
+        "author": "Vector: Marc Mongenet; credits: -xfi-, Zscout370 (original unknown)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_047",
+      "answer": "Thailand",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Costa Rica",
+        "Vietnam",
+        "Malaysia",
+        "Cambodia",
+        "Laos",
+        "Indonesia"
+      ],
+      "image": "assets/images/country_047.webp",
+      "revealImage": null,
+      "imageAlt": "Five horizontal stripes: red, white, wide dark blue in the middle, white, red",
+      "starterClues": [
+        {
+          "hook": "Monkey Feast",
+          "text": "One town here throws a yearly feast of fruit just for its monkeys."
+        },
+        {
+          "hook": "Floating Markets",
+          "text": "Sellers paddle boats full of fruit and vegetables through its canals."
+        },
+        {
+          "hook": "Water Fight",
+          "text": "Its New Year is celebrated with a giant water fight all over the country."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Elephant Symbol",
+          "text": "The elephant is its national animal, and it was once called Siam."
+        },
+        {
+          "hook": "Noodle Capital",
+          "text": "Its capital is Bangkok, and its sweet and tangy fried noodles are loved around the world."
+        }
+      ],
+      "funFact": "Thailand's name means 'land of the free', and it is the only country in Southeast Asia never ruled by a European power.",
+      "credit": {
+        "title": "Flag of Thailand",
+        "author": "Zscout370",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_048",
+      "answer": "Turkey",
+      "acceptedAliases": [
+        "türkiye",
+        "turkiye"
+      ],
+      "plausibleDistractors": [
+        "Tunisia",
+        "Morocco",
+        "Pakistan",
+        "Vietnam",
+        "China",
+        "Azerbaijan"
+      ],
+      "image": "assets/images/country_048.webp",
+      "revealImage": null,
+      "imageAlt": "A bright red flag with a white crescent moon and a small white five-pointed star",
+      "starterClues": [
+        {
+          "hook": "Two Continents",
+          "text": "Its biggest city is partly in Europe and partly in Asia."
+        },
+        {
+          "hook": "Underground Cities",
+          "text": "Long ago, people here dug whole cities underground, some as deep as a 13-story building."
+        },
+        {
+          "hook": "Wooden Horse",
+          "text": "The ruins of Troy, from the story of the giant wooden horse, are here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Balloon Valley",
+          "text": "Hundreds of hot air balloons float over its rocky 'fairy chimneys' every morning."
+        },
+        {
+          "hook": "Bird Name",
+          "text": "In English it shares its name with a big bird eaten at Thanksgiving."
+        }
+      ],
+      "funFact": "The crescent moon and star on Turkey's flag are very old symbols. The flag is called 'Ay Yıldız', the moon-star.",
+      "credit": {
+        "title": "Flag of Turkey",
+        "author": "David Benbennick (original author)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_049",
+      "answer": "United Kingdom",
+      "acceptedAliases": [
+        "uk",
+        "the uk",
+        "great britain",
+        "britain",
+        "england",
+        "the united kingdom"
+      ],
+      "plausibleDistractors": [
+        "Australia",
+        "New Zealand",
+        "Ireland",
+        "Iceland",
+        "Norway",
+        "Fiji"
+      ],
+      "image": "assets/images/country_049.webp",
+      "revealImage": null,
+      "imageAlt": "A blue flag with a big white-edged red cross and thinner red diagonal crosses, all edged in white",
+      "starterClues": [
+        {
+          "hook": "Snail Races",
+          "text": "A snail racing world championship is held here every year."
+        },
+        {
+          "hook": "Oldest Subway",
+          "text": "The world's oldest underground railway opened in its capital in 1863."
+        },
+        {
+          "hook": "Sport Inventors",
+          "text": "Soccer, rugby, cricket and golf were all invented here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Lake Monster",
+          "text": "A monster called Nessie is said to live in one of its deep lakes."
+        },
+        {
+          "hook": "Royal Family",
+          "text": "It has a king, red double-decker buses and a famous clock tower nicknamed Big Ben."
+        }
+      ],
+      "funFact": "The flag is called the Union Jack. It combines the crosses of England, Scotland and Ireland.",
+      "credit": {
+        "title": "Flag of the United Kingdom",
+        "author": "Original: Acts of Union 1800; vector: Yaddah",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "country_050",
+      "answer": "Vietnam",
+      "acceptedAliases": [
+        "viet nam"
+      ],
+      "plausibleDistractors": [
+        "China",
+        "Morocco",
+        "Turkey",
+        "Thailand",
+        "Cambodia",
+        "Laos"
+      ],
+      "image": "assets/images/country_050.webp",
+      "revealImage": null,
+      "imageAlt": "A plain red flag with one large yellow five-pointed star in the middle",
+      "starterClues": [
+        {
+          "hook": "Biggest Cave",
+          "text": "The biggest cave in the world is here, with its own jungle and clouds inside."
+        },
+        {
+          "hook": "Water Puppets",
+          "text": "Puppet shows here are performed on water, with wooden puppets that seem to walk on a pond."
+        },
+        {
+          "hook": "Egg Coffee",
+          "text": "A favorite drink here is coffee topped with whipped egg."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Noodle Soup",
+          "text": "Its noodle soup, called pho, is eaten for breakfast."
+        },
+        {
+          "hook": "S Shape",
+          "text": "It is a long S-shaped country on the coast of Southeast Asia, where most people ride motorbikes."
+        }
+      ],
+      "funFact": "The five points of the star on Vietnam's flag stand for workers, farmers, soldiers, thinkers and traders.",
+      "credit": {
+        "title": "Flag of Vietnam",
+        "author": "Not stated on the file page (official national design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg",
+        "changes": "Converted Wikimedia's PNG rendering to WebP and resized to 800 px on the longest side"
+      },
+      "revealCredit": null
+    }
+  ]
+}
