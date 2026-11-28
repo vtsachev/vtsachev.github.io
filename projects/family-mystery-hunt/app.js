@@ -443,7 +443,21 @@
   var routeToken = 0;      // invalidates stale async renders
   var timers = [];         // transient timers cleared on every route change
 
+  // Data files carry the same ?v= as this script (set once in index.html), so a new release
+  // never mixes fresh code with a browser-cached game list, deck or map.
+  var ASSET_V = (function () {
+    try {
+      var src = typeof document !== 'undefined' && document.currentScript && document.currentScript.src;
+      var m = src && src.match(/[?&]v=([^&#]+)/);
+      return m ? m[1] : '';
+    } catch (e) { return ''; }
+  })();
+  function versioned(url) {
+    return ASSET_V ? url + (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + ASSET_V : url;
+  }
+
   function fetchJSON(url) {
+    url = versioned(url);
     return fetch(url).then(function (r) {
       if (!r.ok) throw new Error(url + ' ' + r.status);
       return r.json();
@@ -563,7 +577,7 @@
       window.scrollTo(0, 0);
       mapMounted = true;
       try {
-        g.mount(appEl, { homeHref: '#/', mapUrl: 'data/us-map.json', title: meta.title });
+        g.mount(appEl, { homeHref: '#/', mapUrl: versioned('data/us-map.json'), title: meta.title });
       } catch (e) {
         mapMounted = false;
         mount(errorBox('Sorry, this game could not start.'));

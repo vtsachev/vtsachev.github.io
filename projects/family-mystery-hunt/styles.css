@@ -104,7 +104,7 @@ button { cursor: pointer; }
 
 /* ---------- Home ---------- */
 .home-head { text-align: center; padding: 18px 0 14px; }
-.home-head h1 { font-size: 34px; line-height: 1.1; letter-spacing: -.5px; }
+.home-head h1 { font-size: clamp(24px, 7.6vw, 34px); line-height: 1.1; letter-spacing: -.5px; white-space: nowrap; }
 .home-head p { color: var(--muted); margin-top: 8px; font-size: 18px; }
 
 .deck-list { display: grid; gap: 14px; margin: 12px 0 18px; }
