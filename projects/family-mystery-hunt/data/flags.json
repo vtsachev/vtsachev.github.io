@@ -18,26 +18,26 @@
       "imageAlt": "Bright yellow flag with a small red sun symbol in the middle made of lines and a circle",
       "starterClues": [
         {
-          "hook": "Sun Symbol",
-          "text": "The red sun is a sacred symbol of the Zia Pueblo people, who live in this desert state in the Southwest."
+          "hook": "Real Smokey",
+          "text": "A bear cub rescued from a forest fire here grew up to be the real Smokey Bear."
         },
         {
-          "hook": "Red or Green?",
-          "text": "When you order food here, you are asked 'red or green?' to pick which spicy chile sauce you want."
+          "hook": "State Smell",
+          "text": "In 2023 this became the first state with an official smell: green chile peppers roasting."
         },
         {
-          "hook": "Speedy Bird",
-          "text": "The state bird is a long-legged roadrunner that can sprint across the desert faster than a person can run."
+          "hook": "Snowy Sand",
+          "text": "Kids sled down giant dunes of bright white sand here, in the biggest gypsum dune field in the world."
         }
       ],
       "extraClues": [
         {
-          "hook": "Not Abroad",
-          "text": "People sometimes forget this is a U.S. state, because its name sounds like the country next door."
-        },
-        {
           "hook": "Balloon Fiesta",
           "text": "Every fall, hundreds of hot air balloons float into the sky at a giant festival in Albuquerque."
+        },
+        {
+          "hook": "Not Abroad",
+          "text": "People sometimes forget this is a U.S. state, because its name sounds like the country next door."
         }
       ],
       "funFact": "The red and yellow colors come from Spain, and a 2001 survey of flag experts ranked this flag the best-looking one in North America.",
@@ -68,12 +68,12 @@
       "imageAlt": "Flag split into four boxes, two with black and gold zigzag stripes and two with red and white crosses",
       "starterClues": [
         {
-          "hook": "Capital Hugger",
-          "text": "This small East Coast state wraps around Washington, D.C., on three sides."
-        },
-        {
           "hook": "Mallet Feast",
           "text": "Families here crack steaming blue crabs covered in spicy seasoning using small wooden mallets."
+        },
+        {
+          "hook": "Layer Cake",
+          "text": "The official state dessert is a cake stacked with eight or more super-thin layers and fudge icing in between."
         },
         {
           "hook": "Anthem Fort",
@@ -82,12 +82,12 @@
       ],
       "extraClues": [
         {
-          "hook": "Giant Bay",
-          "text": "The country's biggest estuary, a huge bay full of crabs and oysters, runs right through the state."
-        },
-        {
           "hook": "Orange Bird",
           "text": "The state bird is an orange-and-black oriole, and a famous baseball team in the biggest city shares its name."
+        },
+        {
+          "hook": "Capital Hugger",
+          "text": "This small East Coast state wraps around Washington, D.C., on three sides."
         }
       ],
       "funFact": "This flag is based on the coat of arms of Lord Baltimore's family, who founded the colony in 1634.",
@@ -118,26 +118,26 @@
       "imageAlt": "Dark blue flag with eight small gold stars, seven of them in a dipper shape and one in the top corner",
       "starterClues": [
         {
+          "hook": "Hero Dogs",
+          "text": "In 1925 sled dog teams raced medicine to a snowed-in town here, and a dog named Balto led the last stretch."
+        },
+        {
+          "hook": "Costume Change",
+          "text": "The state bird changes its feathers from brown in summer to snow white in winter."
+        },
+        {
           "hook": "Midnight Sun",
           "text": "In the far north of this state the summer sun does not set for weeks, and winter stays dark."
-        },
-        {
-          "hook": "Dipper Stars",
-          "text": "Seven stars make the Big Dipper, and the eighth is the North Star, because no state is farther north."
-        },
-        {
-          "hook": "Tallest Peak",
-          "text": "The tallest mountain in North America, Denali, rises more than twenty thousand feet in this state."
         }
       ],
       "extraClues": [
         {
-          "hook": "Biggest of All",
-          "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
+          "hook": "Tallest Peak",
+          "text": "The tallest mountain in North America, Denali, rises more than twenty thousand feet in this state."
         },
         {
-          "hook": "Far Away",
-          "text": "You cannot drive here from most other states without first crossing Canada."
+          "hook": "Biggest of All",
+          "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
         }
       ],
       "funFact": "Benny Benson designed this flag at age 13 for a 1927 contest. The blue stands for the sky and the forget-me-not, the state flower.",
@@ -168,12 +168,12 @@
       "imageAlt": "A flag shaped like a long pointed pennant with a split end, showing red and white stripes and a blue triangle holding a red circle and white stars",
       "starterClues": [
         {
-          "hook": "Seventeen Stars",
-          "text": "The flag has seventeen stars because this was the seventeenth state to join the country."
-        },
-        {
           "hook": "Nutty Nickname",
           "text": "People here share a nickname with a shiny brown nut that grows on trees and looks like a deer's eye."
+        },
+        {
+          "hook": "Coaster Capital",
+          "text": "A huge amusement park on a lake here calls itself the roller coaster capital of the world."
         },
         {
           "hook": "Moon Walker",
@@ -218,22 +218,22 @@
       "imageAlt": "Dark blue flag with a gold shield-shaped seal showing a covered wagon, a ship and a sunrise, with the number 1859 below it",
       "starterClues": [
         {
+          "hook": "Surprise Rocks",
+          "text": "The state rock is the thunder egg, a plain lumpy stone that hides sparkly, colorful patterns inside."
+        },
+        {
+          "hook": "Volcano Lake",
+          "text": "The deepest lake in the United States sits here inside the bowl of an old collapsed volcano."
+        },
+        {
           "hook": "Busy Builder",
           "text": "The back of this flag shows a beaver, the animal in this state's nickname."
-        },
-        {
-          "hook": "Wagon Wheels",
-          "text": "The seal shows a covered wagon like the ones pioneers rode on a very long trail west."
-        },
-        {
-          "hook": "Rainy and Dry",
-          "text": "The western part of this state is rainy with tall evergreen forests, while the eastern part is dry desert."
         }
       ],
       "extraClues": [
         {
-          "hook": "Volcano Lake",
-          "text": "The deepest lake in the United States sits here inside the bowl of an old collapsed volcano."
+          "hook": "Wagon Wheels",
+          "text": "The seal shows a covered wagon like the ones pioneers rode on a very long trail west."
         },
         {
           "hook": "Coast Sandwich",
@@ -279,18 +279,18 @@
           "text": "In 1776 a fort built from soft palm logs soaked up British cannonballs, and that tree is on this flag."
         },
         {
-          "hook": "Beach Fun",
-          "text": "Families flock to Myrtle Beach here, a long sandy shore lined with mini golf courses."
+          "hook": "Putt-Putt Capital",
+          "text": "A beach town here has more than fifty mini golf courses and calls itself the mini golf capital of the world."
         },
         {
-          "hook": "First Shots",
-          "text": "The first shots of the Civil War were fired in 1861 at Fort Sumter in this state's harbor."
+          "hook": "Peach Surprise",
+          "text": "The state fruit is the peach, and this state grows more of them than the one called the Peach State."
         }
       ],
       "extraClues": [
         {
-          "hook": "Peach Surprise",
-          "text": "The state fruit is the peach, and this state grows more of them than the one called the Peach State."
+          "hook": "First Shots",
+          "text": "The first shots of the Civil War were fired in 1861 at Fort Sumter in this state's harbor."
         },
         {
           "hook": "Two Halves",
@@ -375,26 +375,26 @@
       "imageAlt": "Flag with a vertical blue stripe holding one big white star on the left and white and red horizontal stripes on the right",
       "starterClues": [
         {
+          "hook": "Four Twins",
+          "text": "Armadillos roam all over this state, and the mothers always have four identical babies at a time."
+        },
+        {
+          "hook": "Fizzy First",
+          "text": "The soda Dr Pepper was invented in a drugstore here in 1885."
+        },
+        {
           "hook": "Own Country",
           "text": "For almost ten years this was its own country, with its own president, before it joined the United States."
-        },
+        }
+      ],
+      "extraClues": [
         {
           "hook": "Space Calls",
           "text": "Mission control, where people talk to astronauts in space, is based in this state."
         },
         {
-          "hook": "Blue Blossoms",
-          "text": "The state flower is the bluebonnet, a blue wildflower that carpets roadsides every spring."
-        }
-      ],
-      "extraClues": [
-        {
           "hook": "Lone Star",
           "text": "The single white star on the flag gave this state its famous nickname, the Lone Star State."
-        },
-        {
-          "hook": "Old Mission",
-          "text": "In 1836 a small group of defenders held an old mission called the Alamo for thirteen days."
         }
       ],
       "funFact": "Red, white and blue stand for bravery, purity and loyalty, and the flag was first used by the Republic in 1839.",
@@ -425,12 +425,12 @@
       "imageAlt": "Flag with red and gold rays fanning out above a dark blue lower half, with a large copper-colored star in the center",
       "starterClues": [
         {
-          "hook": "Copper Star",
-          "text": "The big star in the middle is the color of copper, a metal this state mines more of than any other."
+          "hook": "Moved Bridge",
+          "text": "The real London Bridge was taken apart, shipped across the ocean and rebuilt in a desert town here."
         },
         {
-          "hook": "Mile-Deep Gap",
-          "text": "A famous canyon more than a mile deep, carved by a mighty river, stretches across this state."
+          "hook": "Space Rock",
+          "text": "About 50,000 years ago a meteor smashed into the desert here, leaving a crater almost a mile wide."
         },
         {
           "hook": "Prickly Giants",
@@ -439,8 +439,8 @@
       ],
       "extraClues": [
         {
-          "hook": "No Clock Change",
-          "text": "Most of this hot desert state never changes its clocks for daylight saving time."
+          "hook": "Mile-Deep Gap",
+          "text": "A famous canyon more than a mile deep, carved by a mighty river, stretches across this state."
         },
         {
           "hook": "Bird of Fire",
@@ -475,22 +475,22 @@
       "imageAlt": "Flag with blue, white and blue stripes and a big red letter C with a gold disk inside it",
       "starterClues": [
         {
+          "hook": "Dino Kids",
+          "text": "A class of fourth graders worked for two years to make Stegosaurus the official state fossil here."
+        },
+        {
+          "hook": "Sand Mountains",
+          "text": "The tallest sand dunes in North America are here, and the biggest is about 750 feet high."
+        },
+        {
           "hook": "Fourteeners",
           "text": "More than fifty mountain peaks here are taller than fourteen thousand feet."
-        },
-        {
-          "hook": "Box Shape",
-          "text": "On a map this western state is a plain rectangle, almost the same shape as its neighbor to the north."
-        },
-        {
-          "hook": "Mile High",
-          "text": "The capital city sits exactly one mile above sea level."
         }
       ],
       "extraClues": [
         {
-          "hook": "Hundred Years",
-          "text": "It joined the country in 1876, one hundred years after the Declaration of Independence, so it is called the Centennial State."
+          "hook": "Mile High",
+          "text": "The capital city is one mile above sea level, and a step on the capitol building marks the exact spot."
         },
         {
           "hook": "Big Letter",
@@ -582,26 +582,26 @@
       "imageAlt": "Flag with eight stripes in white, red and blue, and a small cross-patterned flag in the upper left corner",
       "starterClues": [
         {
-          "hook": "Eight Stripes",
-          "text": "The eight stripes stand for the eight main islands that make up this chain."
+          "hook": "Spam Fans",
+          "text": "People here eat more Spam than in any other state, about five cans per person every year."
+        },
+        {
+          "hook": "Royal Home",
+          "text": "The only royal palace in the United States is here, where real kings and queens once lived."
         },
         {
           "hook": "Wave Riders",
           "text": "Surfing comes from here, where people have ridden ocean waves on wooden boards for hundreds of years."
-        },
-        {
-          "hook": "Fire Mountains",
-          "text": "These islands were built by volcanoes, and some of them are still active."
         }
       ],
       "extraClues": [
         {
-          "hook": "All Islands",
-          "text": "It is the only U.S. state made up entirely of islands."
+          "hook": "Fire Mountains",
+          "text": "These islands were built by volcanoes, and some of them are still active."
         },
         {
-          "hook": "Flower Garlands",
-          "text": "People here say 'aloha' for both hello and goodbye, and greet visitors with flower garlands called leis."
+          "hook": "All Islands",
+          "text": "It is the only U.S. state made up entirely of islands."
         }
       ],
       "funFact": "Before becoming a state in 1959, it was an independent kingdom, and this flag has flown since 1845.",
@@ -632,16 +632,16 @@
       "imageAlt": "Dark blue flag with a red and white border and a large white bison with a round blue seal on its side",
       "starterClues": [
         {
-          "hook": "Cowboy Plates",
-          "text": "It is nicknamed the Cowboy State, and its license plates show a rider on a bucking horse."
-        },
-        {
           "hook": "Votes First",
           "text": "Women here were allowed to vote in 1869, long before the rest of the country."
         },
         {
-          "hook": "Geyser Park",
-          "text": "America's first national park, famous for erupting geysers, is mostly in this state."
+          "hook": "Volcano Park",
+          "text": "The world's first national park is mostly here, with geysers heated by a giant volcano hiding underneath."
+        },
+        {
+          "hook": "Cowboy Plates",
+          "text": "It is nicknamed the Cowboy State, and its license plates show a rider on a bucking horse."
         }
       ],
       "extraClues": [
@@ -689,8 +689,8 @@
       "imageAlt": "White flag with a large red X stretching from corner to corner",
       "starterClues": [
         {
-          "hook": "Rocket Builders",
-          "text": "Rockets that carried astronauts to the Moon were designed and tested in this state."
+          "hook": "Moon Rocket",
+          "text": "The giant Saturn V Moon rocket, taller than the Statue of Liberty, was developed in this southern state."
         },
         {
           "hook": "Peanut Scientist",
@@ -707,8 +707,8 @@
           "text": "In 1955 Rosa Parks refused to give up her bus seat in this state's capital, sparking a famous bus boycott."
         },
         {
-          "hook": "First Parade",
-          "text": "A port city here claims the first Mardi Gras celebration in America, back in 1703."
+          "hook": "Sweet Home",
+          "text": "A famous rock song calls this state \"Sweet Home\"."
         }
       ],
       "funFact": "A law from 1895 says the crimson bars of the cross must be at least six inches wide.",
@@ -739,22 +739,22 @@
       "imageAlt": "Flag with white mountains under a dark blue sky, a red stripe at the bottom, and a gold beehive inside a dark hexagon",
       "starterClues": [
         {
-          "hook": "Busy Bees",
-          "text": "The beehive is this state's symbol because settlers wanted to show how hard they worked together, like bees."
-        },
-        {
-          "hook": "Salty Lake",
-          "text": "A huge lake here is usually saltier than the ocean, so swimmers float on top with no effort."
+          "hook": "Pink Water",
+          "text": "Parts of a giant salty lake here turn pink, colored by tiny living things that love salt."
         },
         {
           "hook": "Stone Rainbows",
           "text": "One national park here holds more than two thousand natural sandstone arches."
+        },
+        {
+          "hook": "Busy Bees",
+          "text": "The beehive is this state's symbol because settlers wanted to show how hard they worked together, like bees."
         }
       ],
       "extraClues": [
         {
-          "hook": "Mighty Five",
-          "text": "It is home to five national parks, nicknamed the Mighty Five."
+          "hook": "Salty Lake",
+          "text": "A huge lake here is usually saltier than the ocean, so swimmers float on top with no effort."
         },
         {
           "hook": "Winter Games",
@@ -789,26 +789,26 @@
       "imageAlt": "Flag with a dark blue shape on the left holding a white eight-pointed star, and a bright light blue shape on the right",
       "starterClues": [
         {
-          "hook": "Northern Star",
-          "text": "The state motto means 'Star of the North', and the bright star on this flag stands for it."
+          "hook": "Apple Inventors",
+          "text": "The super-crunchy Honeycrisp apple was invented by scientists at this state's university."
         },
         {
           "hook": "Tiny Beginning",
           "text": "One of America's biggest rivers starts here as a little stream so small you can step across it."
         },
         {
-          "hook": "Wet Wonderland",
-          "text": "The license plates say 'Land of 10,000 Lakes', and there are really more than eleven thousand."
+          "hook": "Wolf Country",
+          "text": "More wild gray wolves live here than in any other state except one far to the north."
         }
       ],
       "extraClues": [
         {
-          "hook": "Indoor Coasters",
-          "text": "A giant mall here has an indoor theme park with roller coasters inside."
+          "hook": "Wet Wonderland",
+          "text": "The license plates say 'Land of 10,000 Lakes', and there are really more than eleven thousand."
         },
         {
-          "hook": "Giant Lumberjack",
-          "text": "Tall tales say the giant lumberjack Paul Bunyan made its many lakes with his enormous footprints."
+          "hook": "Indoor Coasters",
+          "text": "A giant mall here has an indoor theme park with roller coasters inside."
         }
       ],
       "funFact": "This flag was chosen in 2024 from thousands of designs sent in by people all over the state.",
