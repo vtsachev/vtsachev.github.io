@@ -173,10 +173,14 @@
   }
 
   // ---- Grouping (play by continent, etc.) ----
-  var GROUP_ORDER = { continent: ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'] };
+  var GROUP_ORDER = {
+    continent: ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'],
+    kind: ['Fruits', 'Vegetables and Grains', 'Nuts and Seeds', 'Spices, Sweets and Drinks']
+  };
   var GROUP_EMOJI = {
     'Africa': '\uD83C\uDF0D', 'Asia': '\uD83C\uDF0F', 'Europe': '\uD83C\uDFF0',
-    'North America': '\uD83D\uDDFD', 'South America': '\uD83C\uDF0E', 'Oceania': '\uD83C\uDFDD\uFE0F'
+    'North America': '\uD83D\uDDFD', 'South America': '\uD83C\uDF0E', 'Oceania': '\uD83C\uDFDD\uFE0F',
+    'Fruits': '\uD83C\uDF53', 'Vegetables and Grains': '\uD83C\uDF3D', 'Nuts and Seeds': '\uD83E\uDD5C', 'Spices, Sweets and Drinks': '\uD83C\uDF6B'
   };
 
   // "North America" -> "north-america"
@@ -556,8 +560,33 @@
     try { if (g && typeof g.unmount === 'function') g.unmount(); } catch (e) { /* never block navigation */ }
   }
 
+  // ---- Anonymous usage counts (GoatCounter: no cookies, no personal data) ----
+  // Only fixed names are sent: which screen, which game, how many cards. Never guesses.
+  var trackQueue = [];
+  var playCounts = {};
+  var MILESTONES = { 1: 1, 5: 1, 10: 1, 25: 1, 50: 1, 100: 1 };
+  function track(path, isEvent) {
+    var v = { path: path, title: path, event: !!isEvent };
+    try {
+      var g = window.goatcounter;
+      if (g && typeof g.count === 'function') g.count(v);
+      else if (trackQueue.length < 40) trackQueue.push(v);
+    } catch (e) { /* counting must never break the game */ }
+  }
+  window.FMHTrack = function (path) { track(String(path), true); };
+  window.FMHFlushTrack = function () {
+    var q = trackQueue; trackQueue = [];
+    q.forEach(function (v) { track(v.path, v.event); });
+  };
+  function trackCard(deckId, outcome) {
+    track('card/' + deckId + '/' + outcome, true);
+    var n = playCounts[deckId] = (playCounts[deckId] || 0) + 1;
+    if (MILESTONES[n]) track('played/' + deckId + '/' + n, true);
+  }
+
   function route() {
     clearTimers();
+    track('/games/' + ((window.location.hash || '#/').replace(/^#\/?/, '').replace(/[^\w\/-]/g, '') || 'home'), false);
     unmountMapGame();
     var token = ++routeToken;
     var hash = window.location.hash || '#/';
@@ -807,7 +836,7 @@
         h('p', { class: 'progress', text: (p.done ? '\u2713 ' : '') + p.seen + '/' + p.total + ' played' }));
     }
     var list = h('div', { class: 'deck-list' },
-      chooseCard('all', groupEmoji(''), allLabelFor(meta), data.cards));
+      chooseCard('all', meta.groupBy === 'continent' ? groupEmoji('') : (meta.emoji || groupEmoji('')), allLabelFor(meta), data.cards));
     groupsOf(data.cards, meta.groupBy).forEach(function (g) {
       list.appendChild(chooseCard(g.slug, groupEmoji(g.name), g.name, g.cards));
     });
@@ -1192,6 +1221,7 @@
       cs.over = true;
       var won = kind === 'won';
       var stars = won ? starsFor(cs.usedChoices, cs.extraShown) : 0;
+      trackCard(run.meta.id, won ? 'won-' + stars : 'shown');
       if (won) {
         session.streak += 1;
         if (session.streak > run.bestStreak) run.bestStreak = session.streak;
@@ -1319,6 +1349,7 @@
   // ---------------------------------------------------------------------
   function renderSummary() {
     clearTimers();
+    track('finished/' + run.meta.id + (run.grouped ? '/' + run.groupSlug : ''), true);
     var ds = deckState(run.meta.id);
     var earned = 0;
     run.groupCards.forEach(function (c) { earned += ds.stars[c.id] || 0; });

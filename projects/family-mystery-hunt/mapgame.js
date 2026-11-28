@@ -884,6 +884,10 @@
 
     function fill(id, status) {
       st.regions[id] = status;
+      try { // anonymous progress count: how far players get, never what they typed
+        var filledN = Object.keys(st.regions).filter(function (k) { return st.regions[k]; }).length;
+        if ({ 1: 1, 10: 1, 25: 1, 50: 1 }[filledN] && window.FMHTrack) window.FMHTrack('played/usmap/' + filledN);
+      } catch (e) { /* ignore */ }
       // Whatever was typed is finished with once a region is filled (also via 4 choices or Show me).
       if (refs.input && refs.input.value) clearInput();
       if (selected === id) {
@@ -1072,6 +1076,7 @@
 
     function finishNow() {
       clearMsg();
+      try { if (window.FMHTrack) window.FMHTrack('finished/usmap/show-rest'); } catch (e) { /* ignore */ }
       STATE_IDS.concat(BONUS_IDS).forEach(function (id) {
         if (!st.regions[id]) st.regions[id] = 'shown';
       });
