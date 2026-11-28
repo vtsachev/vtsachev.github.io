@@ -1,5 +1,4 @@
 [
   {"id":"flags","title":"U.S. State Flags","emoji":"🚩","blurb":"Which state flies this flag?","file":"data/flags.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
-  {"id":"foods","title":"Mystery Foods: How It Grows!","emoji":"🌱","blurb":"What food is growing here?","file":"data/foods.json","dictionary":"data/dict-foods.json","placeholder":"Type a food…"},
-  {"id":"candy","title":"Candy Close-Ups","emoji":"🍬","blurb":"Name the candy from way too close.","file":"data/candy.json","dictionary":"data/dict-candy.json","placeholder":"Type a candy…"}
+  {"id":"foods","title":"Mystery Foods: How It Grows!","emoji":"🌱","blurb":"What food is growing here?","file":"data/foods.json","dictionary":"data/dict-foods.json","placeholder":"Type a food…"}
 ]
