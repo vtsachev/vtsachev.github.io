@@ -1,0 +1,1153 @@
+[
+ {
+  "place": "Libya",
+  "capital": "Tripoli",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Roman Arch",
+    "text": "A marble arch built by Romans more than 1,800 years ago still stands among the lanes of the old town."
+   },
+   {
+    "hook": "Emperor's Birthplace",
+    "text": "A Roman emperor, Septimius Severus, was born in a ruined port city about 70 miles east of here."
+   },
+   {
+    "hook": "Red Castle",
+    "text": "A huge fortress called the Red Castle overlooks the harbor and holds a museum of Roman statues and mosaics."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Greek Roots",
+    "text": "Its name comes from old Greek words meaning 'three cities'."
+   },
+   {
+    "hook": "Starts With Three",
+    "text": "It begins with 'tri', the same start as 'triangle' and 'tricycle', and has 7 letters."
+   }
+  ],
+  "cityDistractors": [
+   "Benghazi",
+   "Cairo",
+   "Tunis",
+   "Algiers",
+   "Khartoum",
+   "N'Djamena"
+  ],
+  "funFact": "This city began as Oea, a trading port started by Phoenician sailors more than 2,500 years ago on the same bay.",
+  "otherCities": [
+   "Benghazi",
+   "Misrata"
+  ]
+ },
+ {
+  "place": "Madagascar",
+  "capital": "Antananarivo",
+  "capitalAliases": [
+   "Tananarive"
+  ],
+  "cityClues": [
+   {
+    "hook": "Hilltop Palace",
+    "text": "A royal palace compound called the Rova crowns the highest hill here, where kings and queens once ruled."
+   },
+   {
+    "hook": "Giant Bird Bones",
+    "text": "A park here shows a complete skeleton of the extinct elephant bird, a giant that once roamed the island."
+   },
+   {
+    "hook": "High Island Town",
+    "text": "It sits more than 4,000 feet up in the central highlands, far from the sea, on a giant island."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "City Of Thousand",
+    "text": "Its name means 'city of the thousand', and people often shorten it to 'Tana'."
+   },
+   {
+    "hook": "Long Name",
+    "text": "It starts with A, has 12 letters, and its four-letter nickname is Tana."
+   }
+  ],
+  "cityDistractors": [
+   "Toamasina",
+   "Antsirabe",
+   "Moroni",
+   "Port Louis",
+   "Maputo",
+   "Dodoma"
+  ],
+  "funFact": "The Merina kings are said to have named twelve hills around it sacred, so it is often called a city on twelve sacred hills.",
+  "otherCities": [
+   "Toamasina",
+   "Antsirabe",
+   "Mahajanga"
+  ]
+ },
+ {
+  "place": "Malawi",
+  "capital": "Lilongwe",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Capital Move",
+    "text": "The capital moved here in 1975 from Zomba, a small town in the south, to sit nearer the middle."
+   },
+   {
+    "hook": "Tobacco Floors",
+    "text": "Farmers from all over the country sell their tobacco, its biggest export, at huge auction floors in this city."
+   },
+   {
+    "hook": "Colorful Fish Lake",
+    "text": "A huge lake with hundreds of colorful fish found nowhere else lies about 70 miles to the east."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "River Name",
+    "text": "It is named after a river that flows through the city."
+   },
+   {
+    "hook": "Say Way",
+    "text": "It starts with L, has 8 letters, and ends with a sound like 'way'."
+   }
+  ],
+  "cityDistractors": [
+   "Blantyre",
+   "Zomba",
+   "Mzuzu",
+   "Lusaka",
+   "Dodoma",
+   "Maputo"
+  ],
+  "funFact": "Lilongwe has two centers: a busy Old Town, and a newer Capital Hill built for the government after 1975.",
+  "otherCities": [
+   "Blantyre",
+   "Mzuzu",
+   "Zomba"
+  ]
+ },
+ {
+  "place": "Mali",
+  "capital": "Bamako",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Blind Duo",
+    "text": "A blind married couple, Amadou and Mariam, met at a school here and became world-famous musicians."
+   },
+   {
+    "hook": "Photo Festival",
+    "text": "Every two years since 1994, this city hosts a big festival of photographs by African photographers."
+   },
+   {
+    "hook": "Desert Neighbor",
+    "text": "The legendary desert trading town of Timbuktu lies about 450 miles northeast, along the same great river."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Crocodile River",
+    "text": "Its name comes from the Bambara language and means 'crocodile river'."
+   },
+   {
+    "hook": "Sounds Like",
+    "text": "It starts with B, has 6 letters, and sounds like BAH-mah-koh."
+   }
+  ],
+  "cityDistractors": [
+   "Timbuktu",
+   "Dakar",
+   "Niamey",
+   "Conakry",
+   "Ouagadougou",
+   "Nouakchott"
+  ],
+  "funFact": "The 20-story BCEAO tower here, built to echo the mud mosques of Djenné, is the tallest building in Mali.",
+  "otherCities": [
+   "Timbuktu",
+   "Djenné",
+   "Gao"
+  ]
+ },
+ {
+  "place": "Mauritania",
+  "capital": "Nouakchott",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Built From Scratch",
+    "text": "A small fishing village was rebuilt starting in 1958 for 15,000 people; more than a million live here now."
+   },
+   {
+    "hook": "Painted Boats",
+    "text": "Brightly painted wooden boats land fresh fish on the beach here, where the Sahara meets the Atlantic Ocean."
+   },
+   {
+    "hook": "Sand Fight",
+    "text": "Drifting Sahara dunes keep creeping toward this city, so people have planted belts of trees and grasses to hold the sand back."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Place Of Winds",
+    "text": "Its name means 'place of the winds' in a Berber language."
+   },
+   {
+    "hook": "Hard Spelling",
+    "text": "It starts with N, has 10 letters, and begins with the little word 'No'."
+   }
+  ],
+  "cityDistractors": [
+   "Dakar",
+   "Bamako",
+   "Rabat",
+   "Algiers",
+   "Casablanca",
+   "Marrakesh"
+  ],
+  "funFact": "An iron-ore train up to 1.5 miles long, one of the longest in the world, crosses this country's desert to the coast.",
+  "otherCities": [
+   "Nouadhibou"
+  ]
+ },
+ {
+  "place": "Mauritius",
+  "capital": "Port Louis",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Old Racetrack",
+    "text": "The Champ de Mars, opened in 1812, is the oldest horse-racing track in the Southern Hemisphere, set below mountains."
+   },
+   {
+    "hook": "Lost Bird",
+    "text": "The dodo, a big flightless bird, lived only on this island and has been extinct since the 1600s."
+   },
+   {
+    "hook": "Thumb Peak",
+    "text": "A mountain shaped like a thumb, 2,664 feet tall, rises right behind this harbor city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Royal Name",
+    "text": "It is named after a French king who ruled in the 1700s, and its first word means a harbor for ships."
+   },
+   {
+    "hook": "Two Words",
+    "text": "It has two words: the first is a harbor for ships, and the second is a boy's name starting with L."
+   }
+  ],
+  "cityDistractors": [
+   "Antananarivo",
+   "Victoria",
+   "Moroni",
+   "Maputo",
+   "Saint-Denis",
+   "Durban"
+  ],
+  "funFact": "Port Louis has a museum for the Blue Penny, one of the most famous rare stamps in the world, printed in 1847.",
+  "otherCities": [
+   "Curepipe",
+   "Quatre Bornes"
+  ]
+ },
+ {
+  "place": "Morocco",
+  "capital": "Rabat",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Unfinished Tower",
+    "text": "A sultan began a giant tower here in 1195 to be the world's tallest minaret, but work stopped at 144 feet."
+   },
+   {
+    "hook": "Blue Lanes",
+    "text": "A seaside fortress village has narrow lanes with walls painted blue and white."
+   },
+   {
+    "hook": "Royal Tomb",
+    "text": "A white marble royal tomb with a pyramid-shaped green roof holds King Mohammed V and his two sons."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Fort Word",
+    "text": "Its name comes from an Arabic word for a fortified place, like a fort."
+   },
+   {
+    "hook": "Hidden Bat",
+    "text": "It has 5 letters, starts with R, and ends with the word 'bat'."
+   }
+  ],
+  "cityDistractors": [
+   "Casablanca",
+   "Marrakesh",
+   "Algiers",
+   "Madrid",
+   "Nouakchott",
+   "Tunis"
+  ],
+  "funFact": "Storks build huge nests on the old stone walls of Rabat's ancient Chellah ruins, and you can hear them clacking their beaks.",
+  "otherCities": [
+   "Casablanca",
+   "Marrakesh",
+   "Fez"
+  ]
+ },
+ {
+  "place": "Mozambique",
+  "capital": "Maputo",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pretty Station",
+    "text": "Its train station, with a tall dome and ironwork, is often listed among the prettiest in the world."
+   },
+   {
+    "hook": "Dance Music",
+    "text": "A lively dance music called marrabenta began in this city in the 1930s and 1940s."
+   },
+   {
+    "hook": "Iron House",
+    "text": "A house made of iron panels, shipped in pieces from Belgium in 1892, stands here, though no one ever lived in it."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "River Name",
+    "text": "It is named after a river that flows into the sea nearby."
+   },
+   {
+    "hook": "Sounds Like",
+    "text": "It starts with M, has 6 letters, and sounds like mah-POO-toh."
+   }
+  ],
+  "cityDistractors": [
+   "Beira",
+   "Nampula",
+   "Harare",
+   "Lusaka",
+   "Lilongwe",
+   "Mbabane"
+  ],
+  "funFact": "Maputo is nicknamed the City of Acacias for the flowering trees along its streets, and until 1976 it was named Lourenço Marques.",
+  "otherCities": [
+   "Beira",
+   "Nampula"
+  ]
+ },
+ {
+  "place": "Namibia",
+  "capital": "Windhoek",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Drinking Recycled",
+    "text": "Since 1968, this city has turned used water into clean drinking water, the first in the world to do it this way."
+   },
+   {
+    "hook": "Ink Palace",
+    "text": "The parliament building is nicknamed the 'Ink Palace', said to be for all the ink officials once used."
+   },
+   {
+    "hook": "Sandstone Church",
+    "text": "A pale sandstone church with a tall spire, finished in 1910, stands on a traffic island in a busy street."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Windy Corner",
+    "text": "People often say its name means 'windy corner', and it begins with a word for moving air."
+   },
+   {
+    "hook": "Wind Plus Hook",
+    "text": "It starts with W, has 8 letters, and sounds like 'wind' plus 'hook'."
+   }
+  ],
+  "cityDistractors": [
+   "Swakopmund",
+   "Walvis Bay",
+   "Gaborone",
+   "Luanda",
+   "Pretoria",
+   "Lusaka"
+  ],
+  "funFact": "Iron meteorites that fell from space long ago are on display in the pedestrian mall in the middle of Windhoek.",
+  "otherCities": [
+   "Swakopmund",
+   "Walvis Bay"
+  ]
+ },
+ {
+  "place": "Niger",
+  "capital": "Niamey",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Kennedy Bridge",
+    "text": "The main bridge across the wide river here, built in 1970, is named for a U.S. president."
+   },
+   {
+    "hook": "Last Giraffes",
+    "text": "About 40 miles away, the last big herd of West African giraffes wanders among farm fields."
+   },
+   {
+    "hook": "Lonely Tree",
+    "text": "A museum here keeps the dried remains of a famous tree that once stood alone in the Sahara Desert."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Say It",
+    "text": "Say it 'nee-AH-may', which ends with the sound of a spring month."
+   },
+   {
+    "hook": "Six Letters",
+    "text": "It starts with N, has 6 letters, and ends with the letters 'ey'."
+   }
+  ],
+  "cityDistractors": [
+   "Zinder",
+   "Agadez",
+   "Bamako",
+   "Ouagadougou",
+   "Abuja",
+   "N'Djamena"
+  ],
+  "funFact": "Niger takes its name from the great river that flows through its southwest and right through its capital, Niamey.",
+  "otherCities": [
+   "Zinder",
+   "Agadez",
+   "Maradi"
+  ]
+ },
+ {
+  "place": "Nigeria",
+  "capital": "Abuja",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Gateway Rock",
+    "text": "A giant rock nicknamed the Gateway to this city stood on the country's 100-naira banknote for years."
+   },
+   {
+    "hook": "Giant Granite",
+    "text": "A huge granite rock rises about 1,300 feet above the city, and the president's home sits at its foot."
+   },
+   {
+    "hook": "Near The Middle",
+    "text": "It was chosen as capital partly because it lies near the center, so people from every region can reach it."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Boo Inside",
+    "text": "It sounds like 'ah-BOO-jah', with a 'boo' in the middle."
+   },
+   {
+    "hook": "Five Letters",
+    "text": "It has 5 letters, starts with A, and its second and third letters are B and U."
+   }
+  ],
+  "cityDistractors": [
+   "Lagos",
+   "Kano",
+   "Ibadan",
+   "Accra",
+   "Niamey",
+   "Yaoundé"
+  ],
+  "funFact": "Abuja is a planned city: the site was chosen in 1976, and the capital moved here from Lagos in 1991.",
+  "otherCities": [
+   "Lagos",
+   "Kano",
+   "Ibadan"
+  ]
+ },
+ {
+  "place": "Republic of the Congo",
+  "capital": "Brazzaville",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Bright Roof",
+    "text": "A basilica with a bright green roof, finished in 1949, is one of the best-known buildings here."
+   },
+   {
+    "hook": "Ocean Railway",
+    "text": "A railway opened in 1934 links this city to the Atlantic port of Pointe-Noire."
+   },
+   {
+    "hook": "Music City",
+    "text": "In 2013 UNESCO named this city a City of Music, the first African member of its Creative Cities network."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Explorer Name",
+    "text": "It is named after an explorer who was born in Italy and worked for France."
+   },
+   {
+    "hook": "Starts Like Brazil",
+    "text": "It starts like 'Brazil', has 11 letters, and ends with 'ville', the French word for city."
+   }
+  ],
+  "cityDistractors": [
+   "Pointe-Noire",
+   "Kinshasa",
+   "Libreville",
+   "Luanda",
+   "Bangui",
+   "Yaoundé"
+  ],
+  "funFact": "In the Poto-Poto neighborhood of Brazzaville, painters started a famous art school in 1951, known for bright pictures of village life.",
+  "otherCities": [
+   "Pointe-Noire"
+  ]
+ },
+ {
+  "place": "Rwanda",
+  "capital": "Kigali",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "No Plastic Bags",
+    "text": "Plastic bags have been banned here since 2008, and visitors' bags are checked at the airport."
+   },
+   {
+    "hook": "Palace Hut Dome",
+    "text": "A convention center here sits under a giant transparent dome, inspired by a hut in a traditional king's palace."
+   },
+   {
+    "hook": "Misty Gorillas",
+    "text": "A few hours' drive away, families of mountain gorillas live in misty volcano forests."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Say It",
+    "text": "Say it 'kee-GAH-lee', which starts with a K and ends with an 'ee' sound."
+   },
+   {
+    "hook": "Hidden Gal",
+    "text": "It has 6 letters, starts with K, and has 'gal' hidden in the middle."
+   }
+  ],
+  "cityDistractors": [
+   "Kampala",
+   "Bujumbura",
+   "Nairobi",
+   "Dodoma",
+   "Kinshasa",
+   "Goma"
+  ],
+  "funFact": "On the last Saturday of each month, people in Kigali clean the streets and help neighbors together, a tradition called umuganda.",
+  "otherCities": [
+   "Musanze",
+   "Huye"
+  ]
+ },
+ {
+  "place": "Sao Tome and Principe",
+  "capital": "São Tomé",
+  "capitalAliases": [
+   "Sao Tome",
+   "Sao Tomé",
+   "São Tome"
+  ],
+  "cityClues": [
+   {
+    "hook": "Equator Islet",
+    "text": "The Equator runs through a tiny islet just off the southern tip of this volcanic island, marked by a monument."
+   },
+   {
+    "hook": "Giant Needle",
+    "text": "A thin needle of volcanic rock juts about 1,200 feet above the rainforest on this island."
+   },
+   {
+    "hook": "Bay Fort",
+    "text": "A Portuguese fort built in 1566 to guard the bay against pirates is now the national museum."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Saint Name",
+    "text": "It is named after Saint Thomas, because Portuguese sailors found the island on his saint's day."
+   },
+   {
+    "hook": "Shares Name",
+    "text": "It shares its name with the first part of the country's name, and starts with 'Sao', Portuguese for 'Saint'."
+   }
+  ],
+  "cityDistractors": [
+   "Libreville",
+   "Malabo",
+   "Luanda",
+   "Douala",
+   "Port-Gentil",
+   "Lagos"
+  ],
+  "funFact": "In the early 1900s these islands were the world's top cocoa growers, which earned them the nickname Chocolate Islands.",
+  "otherCities": []
+ },
+ {
+  "place": "Senegal",
+  "capital": "Dakar",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pink Lake",
+    "text": "Not far away, a lake turns pink from tiny algae, and its water is so salty that swimmers float easily."
+   },
+   {
+    "hook": "Giant Monument",
+    "text": "A bronze monument of a family on a hill, about 160 feet tall, is the tallest statue in Africa."
+   },
+   {
+    "hook": "Westernmost Point",
+    "text": "This city sits at the westernmost tip of mainland Africa, sticking out into the Atlantic Ocean."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Tamarind Tree",
+    "text": "Its name comes from the Wolof word for the tamarind, a tree with sticky, sweet-and-sour pods."
+   },
+   {
+    "hook": "Five Letters",
+    "text": "It has 5 letters, starts with D, and ends with the letters 'kar'."
+   }
+  ],
+  "cityDistractors": [
+   "Saint-Louis",
+   "Touba",
+   "Banjul",
+   "Bamako",
+   "Nouakchott",
+   "Conakry"
+  ],
+  "funFact": "A famous desert car race, the Dakar Rally, got its name because it used to end in this city.",
+  "otherCities": [
+   "Saint-Louis",
+   "Touba",
+   "Thiès"
+  ]
+ },
+ {
+  "place": "Seychelles",
+  "capital": "Victoria",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Giant Seed",
+    "text": "The world's heaviest seed, the double coconut, can weigh about 40 pounds and grows wild on only two nearby islands."
+   },
+   {
+    "hook": "Ancient Granite",
+    "text": "Steep granite mountains rise behind the harbor; most ocean islands are volcanic, but this rock is about 750 million years old."
+   },
+   {
+    "hook": "Far Out",
+    "text": "This small capital sits on an island nearly 1,000 miles from the coast of Africa, in the Indian Ocean."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Queen Name",
+    "text": "It is named after a British queen who ruled for more than 63 years."
+   },
+   {
+    "hook": "Falls And Lake",
+    "text": "It shares its name with a huge African waterfall and the biggest lake in Africa, and has 8 letters."
+   }
+  ],
+  "cityDistractors": [
+   "Antananarivo",
+   "Port Louis",
+   "Moroni",
+   "Nairobi",
+   "Dar es Salaam",
+   "Mombasa"
+  ],
+  "funFact": "In the middle of Victoria stands a small clock tower, copied from Little Ben, a clock tower in London.",
+  "otherCities": []
+ },
+ {
+  "place": "Sierra Leone",
+  "capital": "Freetown",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "First University",
+    "text": "The first Western-style university in sub-Saharan Africa, Fourah Bay College, opened here in 1827."
+   },
+   {
+    "hook": "Krio Talk",
+    "text": "Most families here speak Krio, an English-based language that mixes in many African words."
+   },
+   {
+    "hook": "Cotton Tree",
+    "text": "A giant cotton tree in the city center was a famous landmark for generations until a storm toppled it in 2023."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Freedom Home",
+    "text": "It was founded as a home for people who had gained their freedom, and its name tells you so."
+   },
+   {
+    "hook": "Two Short Words",
+    "text": "Its name is two short words stuck together: one means 'not locked up', and one means a small city."
+   }
+  ],
+  "cityDistractors": [
+   "Conakry",
+   "Monrovia",
+   "Bissau",
+   "Dakar",
+   "Banjul",
+   "Abidjan"
+  ],
+  "funFact": "The country's name comes from old words meaning 'lion mountains', because the hills around Freetown reminded sailors of lions.",
+  "otherCities": [
+   "Bo",
+   "Kenema"
+  ]
+ },
+ {
+  "place": "Somalia",
+  "capital": "Mogadishu",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Famous Visitor",
+    "text": "In 1331, the great Moroccan traveler Ibn Battuta visited this port and wrote about its size and fine cloth."
+   },
+   {
+    "hook": "Treasure Ships",
+    "text": "Chinese treasure ships led by Admiral Zheng He sailed to this port in the early 1400s."
+   },
+   {
+    "hook": "Long Coastline",
+    "text": "The country around it has the longest coastline of mainland Africa, along the Indian Ocean and the Gulf of Aden."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Hidden Dish",
+    "text": "Hidden inside its name is the word 'dish', the kind you eat dinner from."
+   },
+   {
+    "hook": "Nine Letters",
+    "text": "It starts with M, has 9 letters, and the word 'dish' is hidden near the end."
+   }
+  ],
+  "cityDistractors": [
+   "Hargeisa",
+   "Kismayo",
+   "Djibouti",
+   "Addis Ababa",
+   "Nairobi",
+   "Asmara"
+  ],
+  "funFact": "Its name may come from Arabic words meaning 'seat of the shah', a name given in the Middle Ages.",
+  "otherCities": [
+   "Hargeisa",
+   "Kismayo",
+   "Berbera"
+  ]
+ },
+ {
+  "place": "South Africa",
+  "capital": "Pretoria",
+  "capitalAliases": [
+   "Cape Town",
+   "Bloemfontein"
+  ],
+  "cityClues": [
+   {
+    "hook": "Giant Diamond",
+    "text": "The Cullinan Diamond, the largest gem diamond ever found at over 3,100 carats, came from a mine just east of here."
+   },
+   {
+    "hook": "Curved Garden",
+    "text": "A grand building with two long wings and a curved garden sits on a hill above the city."
+   },
+   {
+    "hook": "Purple Blossoms",
+    "text": "Thousands of jacaranda trees burst into purple blossoms every spring, covering the streets in a purple carpet."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Settler Leader",
+    "text": "It is named after a man named Pretorius, a leader of settlers in the 1800s."
+   },
+   {
+    "hook": "Victoria Ending",
+    "text": "It has 8 letters, starts with P, and ends in 'oria', the same ending as Victoria."
+   }
+  ],
+  "cityDistractors": [
+   "Johannesburg",
+   "Durban",
+   "Maseru",
+   "Mbabane",
+   "Gaborone",
+   "Maputo"
+  ],
+  "funFact": "South Africa has three capitals: Pretoria runs the government, Cape Town holds parliament and Bloemfontein hosts the top appeal court.",
+  "otherCities": [
+   "Johannesburg",
+   "Durban"
+  ]
+ },
+ {
+  "place": "South Sudan",
+  "capital": "Juba",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Newest Country",
+    "text": "This is the capital of the world's newest country, which became independent in 2011."
+   },
+   {
+    "hook": "Giant Swamp",
+    "text": "The White Nile flows past this city, then spreads into the Sudd, one of the largest swamps in the world."
+   },
+   {
+    "hook": "Great Migration",
+    "text": "Millions of antelope, in the biggest land animal migration on Earth, roam the wild plains to the east."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Say It",
+    "text": "It starts with J and sounds like 'JOO-bah'."
+   },
+   {
+    "hook": "Cuba Ending",
+    "text": "It has just 4 letters and ends with the same three letters as Cuba."
+   }
+  ],
+  "cityDistractors": [
+   "Khartoum",
+   "Addis Ababa",
+   "Kampala",
+   "Nairobi",
+   "Bangui",
+   "Kinshasa"
+  ],
+  "funFact": "Kinyeti, South Sudan's highest peak at 10,456 feet, rises in the Imatong Mountains about 120 miles southeast of Juba.",
+  "otherCities": [
+   "Malakal",
+   "Wau"
+  ]
+ },
+ {
+  "place": "Sudan",
+  "capital": "Khartoum",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pyramid Land",
+    "text": "The country has more pyramids than Egypt, and a field of them stands in the desert about 125 miles northeast."
+   },
+   {
+    "hook": "Two Niles",
+    "text": "Two great rivers, the Blue Nile and the White Nile, join together here to make the longest river in Africa."
+   },
+   {
+    "hook": "Moved Temples",
+    "text": "A museum here shows ancient temples that were carefully moved stone by stone to save them from rising water."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Elephant Trunk",
+    "text": "Its name may come from an Arabic word for an elephant's trunk, because of the shape of the land."
+   },
+   {
+    "hook": "Sounds Like Tomb",
+    "text": "It starts with K, has 8 letters, and its last syllable sounds like 'tomb'."
+   }
+  ],
+  "cityDistractors": [
+   "Omdurman",
+   "Cairo",
+   "Asmara",
+   "Addis Ababa",
+   "Juba",
+   "N'Djamena"
+  ],
+  "funFact": "Tuti Island, a green island of orchards, farms and one small village, sits in the Nile right inside the city.",
+  "otherCities": [
+   "Omdurman",
+   "Port Sudan"
+  ]
+ },
+ {
+  "place": "Tanzania",
+  "capital": "Dodoma",
+  "capitalAliases": [
+   "Dar es Salaam"
+  ],
+  "cityClues": [
+   {
+    "hook": "Rock Paintings",
+    "text": "Rock shelters with paintings thousands of years old, listed by UNESCO, lie about 100 miles to the north."
+   },
+   {
+    "hook": "Wine Country",
+    "text": "This is the center of the country's wine making, with grapes growing on sunny farms all around."
+   },
+   {
+    "hook": "Central Pick",
+    "text": "It was picked as capital in 1973 for its central spot, while the biggest city sits far away on the coast."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Sunk Story",
+    "text": "A story says its name means 'it has sunk', from an elephant that got stuck in mud."
+   },
+   {
+    "hook": "Hidden Bird",
+    "text": "It starts with 'dodo', the name of a big bird that no longer lives, and has 6 letters."
+   }
+  ],
+  "cityDistractors": [
+   "Arusha",
+   "Mwanza",
+   "Zanzibar City",
+   "Nairobi",
+   "Kampala",
+   "Lusaka"
+  ],
+  "funFact": "Modern Dodoma was founded in 1907 by German colonists building the central railway, and the line still connects it to Dar es Salaam.",
+  "otherCities": [
+   "Arusha",
+   "Mwanza",
+   "Zanzibar City"
+  ]
+ },
+ {
+  "place": "Togo",
+  "capital": "Lomé",
+  "capitalAliases": [
+   "Lome"
+  ],
+  "cityClues": [
+   {
+    "hook": "Border Capital",
+    "text": "The city's western edge is an international border, so people can walk from this capital into the country next door."
+   },
+   {
+    "hook": "Short Coast",
+    "text": "It stands on a very short coastline, only about 35 miles long, on a big gulf of the Atlantic Ocean."
+   },
+   {
+    "hook": "Cloth Market",
+    "text": "A huge market sells colorful wax-print cloth, and the women who traded it became famous across West Africa."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Say It",
+    "text": "It sounds like 'loh-MAY', and its last letter is an E with a small mark above it."
+   },
+   {
+    "hook": "Four Letters",
+    "text": "It starts with L, has just 4 letters, and the first two spell 'lo', as in 'lo and behold'."
+   }
+  ],
+  "cityDistractors": [
+   "Accra",
+   "Kumasi",
+   "Cotonou",
+   "Porto-Novo",
+   "Ouagadougou",
+   "Abuja"
+  ],
+  "funFact": "Lomé's port is one of the deepest on West Africa's coast, deep enough for very large container ships.",
+  "otherCities": [
+   "Kara",
+   "Sokodé"
+  ]
+ },
+ {
+  "place": "Tunisia",
+  "capital": "Tunis",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Elephant General",
+    "text": "The ruins of an ancient city, home of the general who crossed the Alps with elephants, lie just outside this city."
+   },
+   {
+    "hook": "Mosaic Museum",
+    "text": "A museum here holds one of the world's biggest collections of Roman floor pictures made from tiny colored stones."
+   },
+   {
+    "hook": "Top Of Africa",
+    "text": "The northernmost point of Africa lies only about 50 miles north of this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Country Twin",
+    "text": "The whole country is named after this city, with a few extra letters added at the end."
+   },
+   {
+    "hook": "Sounds Like",
+    "text": "It has 5 letters, starts with T, and sounds like 'TOO-niss', like 'tune' plus 'is'."
+   }
+  ],
+  "cityDistractors": [
+   "Sfax",
+   "Sousse",
+   "Algiers",
+   "Tripoli",
+   "Rabat",
+   "Cairo"
+  ],
+  "funFact": "The sandy planet Tatooine in the Star Wars movies was named after a real desert town, Tataouine, in Tunisia.",
+  "otherCities": [
+   "Sfax",
+   "Sousse",
+   "Kairouan"
+  ]
+ },
+ {
+  "place": "Uganda",
+  "capital": "Kampala",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Rolled Eggs",
+    "text": "A popular street snack is an omelet rolled in flatbread; its name, from 'rolled eggs', sounds like a famous watch brand."
+   },
+   {
+    "hook": "Thatched Tombs",
+    "text": "A giant dome of grass thatch, now a UNESCO site, shelters the tombs of four kings of an old kingdom."
+   },
+   {
+    "hook": "Lake And Equator",
+    "text": "The world's second-largest freshwater lake lies just south, and the Equator crosses the land a short drive beyond."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Hill Of Impalas",
+    "text": "Its name comes from a phrase meaning 'hill of impalas', which are graceful antelope."
+   },
+   {
+    "hook": "Hidden Pal",
+    "text": "It starts with K, has 7 letters, and the word 'pal' is hidden near the end."
+   }
+  ],
+  "cityDistractors": [
+   "Entebbe",
+   "Jinja",
+   "Gulu",
+   "Nairobi",
+   "Kigali",
+   "Juba"
+  ],
+  "funFact": "Huge marabou storks, with wings about 10 feet wide, nest in the trees of Kampala and walk around the streets.",
+  "otherCities": [
+   "Entebbe",
+   "Jinja",
+   "Gulu"
+  ]
+ },
+ {
+  "place": "Zambia",
+  "capital": "Lusaka",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Capital Switch",
+    "text": "It became capital in 1935, replacing Livingstone, to sit closer to the country's rich copper-mining heartland."
+   },
+   {
+    "hook": "Giant Falls",
+    "text": "Victoria Falls, the world's largest sheet of falling water, lies about 300 miles to the south."
+   },
+   {
+    "hook": "Road Junction",
+    "text": "Two of the country's great highways, the Great North Road and the Great East Road, meet at a roundabout in this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Headman Name",
+    "text": "It is said to be named after a village headman called Lusaaka."
+   },
+   {
+    "hook": "Last Sounds",
+    "text": "It starts with L, has 6 letters, and ends with the sounds 'sah-kah'."
+   }
+  ],
+  "cityDistractors": [
+   "Livingstone",
+   "Ndola",
+   "Kitwe",
+   "Lilongwe",
+   "Harare",
+   "Luanda"
+  ],
+  "funFact": "An orphan nursery near Lusaka raises rescued baby elephants and later returns them to the wild in a national park.",
+  "otherCities": [
+   "Livingstone",
+   "Ndola",
+   "Kitwe"
+  ]
+ },
+ {
+  "place": "Zimbabwe",
+  "capital": "Harare",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Stone City",
+    "text": "Ruins of a great stone city, which gave this country its name, stand about 190 miles to the south."
+   },
+   {
+    "hook": "Stone Animals",
+    "text": "Sculptors carve smooth animal and bird figures from hard dark stone, a modern art form known around the world."
+   },
+   {
+    "hook": "Sunshine City",
+    "text": "Its nickname is the Sunshine City, thanks to about 3,000 hours of sun each year on a high plateau."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Chief Name",
+    "text": "It is named after a chief called Neharawa, who ruled the area long ago."
+   },
+   {
+    "hook": "Hidden Rare",
+    "text": "It has 6 letters, starts with H, and the word 'rare' is hidden at the end."
+   }
+  ],
+  "cityDistractors": [
+   "Bulawayo",
+   "Victoria Falls",
+   "Lusaka",
+   "Gaborone",
+   "Maputo",
+   "Pretoria"
+  ],
+  "funFact": "Giant granite boulders balance on top of each other at Epworth, near Harare, and appear on the country's banknotes.",
+  "otherCities": [
+   "Bulawayo",
+   "Mutare"
+  ]
+ }
+]

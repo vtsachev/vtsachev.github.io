@@ -1,0 +1,2100 @@
+[
+ {
+  "place": "Antigua and Barbuda",
+  "capital": "Saint John's",
+  "capitalAliases": [
+   "St John's",
+   "St. John's",
+   "Saint Johns",
+   "St Johns"
+  ],
+  "cityClues": [
+   {
+    "hook": "Record Score",
+    "text": "A batter scored 400 not out here in 2004, still the highest individual score in Test cricket history."
+   },
+   {
+    "hook": "Church Inside",
+    "text": "A white cathedral with two towers has a second shell of pitch pine inside, built to survive quakes and storms."
+   },
+   {
+    "hook": "Harbor Fort",
+    "text": "A fort built in the 1700s on a headland still has old cannons guarding the harbor entrance."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Cold Cousin",
+    "text": "It shares its name with the capital of a Canadian province called Newfoundland and Labrador."
+   },
+   {
+    "hook": "Holy Boy",
+    "text": "It begins with a holy title, then a boy's name ending in 's that rhymes with swans."
+   }
+  ],
+  "cityDistractors": [
+   "Basseterre",
+   "Roseau",
+   "Castries",
+   "Bridgetown",
+   "Kingstown",
+   "Nassau"
+  ],
+  "funFact": "Nelson's Dockyard on the island's south coast is the world's only continuously working Georgian dockyard, and a World Heritage Site since 2016.",
+  "otherCities": [
+   "Codrington"
+  ]
+ },
+ {
+  "place": "Argentina",
+  "capital": "Buenos Aires",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Underground First",
+    "text": "The first underground railway in the Southern Hemisphere opened here in 1913, and its wooden cars kept running for 100 years."
+   },
+   {
+    "hook": "Pink Palace",
+    "text": "The president's office is a palace painted pink, nicknamed the Pink House, at the end of a huge square."
+   },
+   {
+    "hook": "Wide Avenue",
+    "text": "A white obelisk stands in the middle of one of the widest avenues anywhere, more than 400 feet across."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Fair Winds",
+    "text": "In Spanish, its name means something like fair winds or good breezes."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say it BWAY-nohs EYE-rez: a Spanish word for good, then a word for breezes."
+   }
+  ],
+  "cityDistractors": [
+   "Córdoba",
+   "Rosario",
+   "Mendoza",
+   "Montevideo",
+   "Santiago",
+   "Asunción"
+  ],
+  "funFact": "A grand theater from 1919 is now a bookstore, with books on the stage and shelves in the old balconies, and it is often named among the world's best.",
+  "otherCities": [
+   "Córdoba",
+   "Rosario",
+   "Mendoza"
+  ]
+ },
+ {
+  "place": "Australia",
+  "capital": "Canberra",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Planned City",
+    "text": "Two American architects, a husband and wife, drew this city's circles and spokes after winning a world design contest."
+   },
+   {
+    "hook": "Rival Cities",
+    "text": "This city was built from scratch as a compromise, because Sydney and Melbourne each wanted to be the capital."
+   },
+   {
+    "hook": "Roof Picnic",
+    "text": "Visitors can walk up and picnic on the grassy roof of the parliament building, which is built into a hill."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Meeting Place",
+    "text": "It may come from an old local word meaning meeting place."
+   },
+   {
+    "hook": "Can Bra",
+    "text": "It starts with C, has 8 letters, and sounds like the word can followed by the word bra."
+   }
+  ],
+  "cityDistractors": [
+   "Sydney",
+   "Melbourne",
+   "Brisbane",
+   "Perth",
+   "Adelaide",
+   "Wellington"
+  ],
+  "funFact": "Dishes near this city picked up the first TV pictures of Neil Armstrong stepping onto the Moon in 1969, sent to the whole world.",
+  "otherCities": [
+   "Sydney",
+   "Melbourne",
+   "Brisbane"
+  ]
+ },
+ {
+  "place": "Bahamas",
+  "capital": "Nassau",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pirate Republic",
+    "text": "From 1706 to 1718 pirates ran this harbor town, until a new governor arrived with the motto Pirates Expelled, Commerce Restored."
+   },
+   {
+    "hook": "Island Crowd",
+    "text": "This city sits on one small island that holds about three out of every four people in its whole country."
+   },
+   {
+    "hook": "Sixty-Six Steps",
+    "text": "A staircase of 66 steps carved into solid limestone climbs up to a hilltop fort above the town."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Dutch Orange",
+    "text": "It was named in the 1690s to honor a king from the royal house of Orange."
+   },
+   {
+    "hook": "Starts With N",
+    "text": "It has 6 letters, starts with N, and the end sounds like the word saw."
+   }
+  ],
+  "cityDistractors": [
+   "Freeport",
+   "Havana",
+   "Kingston",
+   "Port-au-Prince",
+   "Santo Domingo",
+   "Miami"
+  ],
+  "funFact": "Every Boxing Day and New Year's Day, huge Junkanoo parades fill the streets with costumes, cowbells and goatskin drums.",
+  "otherCities": [
+   "Freeport"
+  ]
+ },
+ {
+  "place": "Barbados",
+  "capital": "Bridgetown",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Old Parliament",
+    "text": "The parliament that meets in this city is the third oldest continuous parliament in the whole Commonwealth."
+   },
+   {
+    "hook": "Famous Visitor",
+    "text": "George Washington came here in 1751, aged 19, on the only trip outside the United States of his life."
+   },
+   {
+    "hook": "The Careenage",
+    "text": "Its old harbor, the Careenage, cuts the city in two, and boats were once tipped on their sides there for repairs."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Two Words",
+    "text": "Hidden inside its name are two common words: a way to cross a river, and a small city."
+   },
+   {
+    "hook": "First Crossing",
+    "text": "Its first English settlers found a crossing over the river, so the name begins with a word for that."
+   }
+  ],
+  "cityDistractors": [
+   "Speightstown",
+   "Oistins",
+   "Castries",
+   "Kingstown",
+   "Port of Spain",
+   "Roseau"
+  ],
+  "funFact": "This is the easternmost island in the Caribbean, and its capital's old center and nearby garrison became a World Heritage Site in 2011.",
+  "otherCities": [
+   "Speightstown",
+   "Oistins"
+  ]
+ },
+ {
+  "place": "Belize",
+  "capital": "Belmopan",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "New Capital",
+    "text": "Planned in the 1960s and built about 50 miles inland, it replaced a coastal capital that storms had badly damaged."
+   },
+   {
+    "hook": "Maya Style",
+    "text": "The country's National Assembly building was designed to look like an ancient Maya temple."
+   },
+   {
+    "hook": "English Speakers",
+    "text": "It is the capital of the only country in Central America where English is the official language."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "River Mash-Up",
+    "text": "Its name is a mash-up of two rivers' names, joined together into one word."
+   },
+   {
+    "hook": "Bel Bel",
+    "text": "It has 8 letters and starts with the same first three letters as the country's name."
+   }
+  ],
+  "cityDistractors": [
+   "Belize City",
+   "San Ignacio",
+   "Guatemala City",
+   "Tegucigalpa",
+   "San Salvador",
+   "Mexico City"
+  ],
+  "funFact": "A giant sinkhole called the Great Blue Hole, over 1,000 feet wide and about 400 feet deep, lies off the country's coast.",
+  "otherCities": [
+   "Belize City",
+   "San Ignacio",
+   "San Pedro"
+  ]
+ },
+ {
+  "place": "Bolivia",
+  "capital": "Sucre",
+  "capitalAliases": [
+   "La Paz"
+  ],
+  "cityClues": [
+   {
+    "hook": "Dino Wall",
+    "text": "A huge rock wall on this city's edge has thousands of dinosaur footprints, one of the biggest track sites known."
+   },
+   {
+    "hook": "Silver Name",
+    "text": "Its older Spanish name meant 'silver', because it grew rich from the silver mountain at Potosí, about 100 miles away."
+   },
+   {
+    "hook": "Freedom House",
+    "text": "In 1825 the country's independence was signed in a house still standing in its whitewashed old center."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Hero General",
+    "text": "It honors a general named Antonio José, who helped free the region from Spain."
+   },
+   {
+    "hook": "Sweet Word",
+    "text": "It has 5 letters, starts with S, and is also the French word for the sweet stuff in your tea."
+   }
+  ],
+  "cityDistractors": [
+   "Santa Cruz",
+   "Cochabamba",
+   "Lima",
+   "Asunción",
+   "Santiago",
+   "Brasília"
+  ],
+  "funFact": "The country has two capitals: this city, where the highest court sits, and La Paz, the highest seat of government in the world.",
+  "otherCities": [
+   "Santa Cruz",
+   "Cochabamba",
+   "El Alto"
+  ]
+ },
+ {
+  "place": "Brazil",
+  "capital": "Brasília",
+  "capitalAliases": [
+   "Brasilia"
+  ],
+  "cityClues": [
+   {
+    "hook": "Four Years",
+    "text": "The whole city was built from empty highland in less than five years, starting in 1956, to open up the country's middle."
+   },
+   {
+    "hook": "Airplane Shape",
+    "text": "From the sky its main streets are shaped like an airplane or a giant bird."
+   },
+   {
+    "hook": "Reaching Hands",
+    "text": "A cathedral here has 16 curved concrete columns that rise like hands reaching to the sky."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Country Twin",
+    "text": "Its name is the country's name in its own language, Portuguese, with an extra ia on the end."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 8 letters, starts with B, and sounds like bra-ZEE-lee-uh."
+   }
+  ],
+  "cityDistractors": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador",
+   "Buenos Aires",
+   "Lima",
+   "Bogotá"
+  ],
+  "funFact": "In 1987 this city became a World Heritage Site for its design, even though it was less than 30 years old.",
+  "otherCities": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador"
+  ]
+ },
+ {
+  "place": "Canada",
+  "capital": "Ottawa",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Queen's Choice",
+    "text": "Queen Victoria picked this city in 1857 to settle a quarrel between rival cities, as it sits between English and French regions."
+   },
+   {
+    "hook": "Tulip Thanks",
+    "text": "A Dutch princess lived here in the 1940s, and her thank-you gift of tulip bulbs started a yearly tulip festival."
+   },
+   {
+    "hook": "Skate Highway",
+    "text": "In winter a canal freezes into a skating rink about five miles long, often called the biggest in the world."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Trade Talk",
+    "text": "It comes from an Algonquin word meaning to trade."
+   },
+   {
+    "hook": "Say It",
+    "text": "It starts with O, has 6 letters, and sounds like OT-uh-wuh."
+   }
+  ],
+  "cityDistractors": [
+   "Toronto",
+   "Montreal",
+   "Vancouver",
+   "Calgary",
+   "Quebec City",
+   "Washington"
+  ],
+  "funFact": "Across the river from the capital lies Gatineau, in Quebec, so the capital region stretches over two provinces, Ontario and Quebec.",
+  "otherCities": [
+   "Toronto",
+   "Montreal",
+   "Vancouver"
+  ]
+ },
+ {
+  "place": "Chile",
+  "capital": "Santiago",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Poet's House",
+    "text": "A Nobel Prize poet built a house here named 'Tousled Hair' after his wife's wild reddish curls."
+   },
+   {
+    "hook": "Tallest Tower",
+    "text": "One skyscraper here, about 984 feet high, is the tallest building in South America."
+   },
+   {
+    "hook": "Giant Hill Park",
+    "text": "A hilltop park of about 1,780 acres, the largest city park in the Americas, has a funicular railway from 1925."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Spanish Saint",
+    "text": "In Spanish, its name means Saint James."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 8 letters, starts with S, and sounds like san-tee-AH-go."
+   }
+  ],
+  "cityDistractors": [
+   "Valparaíso",
+   "Concepción",
+   "Viña del Mar",
+   "Lima",
+   "Buenos Aires",
+   "La Paz"
+  ],
+  "funFact": "The city was founded in 1541 beside a rocky hill that is now a garden in the middle of town.",
+  "otherCities": [
+   "Valparaíso",
+   "Concepción",
+   "Viña del Mar"
+  ]
+ },
+ {
+  "place": "Colombia",
+  "capital": "Bogotá",
+  "capitalAliases": [
+   "Bogota"
+  ],
+  "cityClues": [
+   {
+    "hook": "Golden Legend",
+    "text": "The legend of El Dorado, a king covered in gold dust, began with people who lived on the high plain here."
+   },
+   {
+    "hook": "Car-Free Sundays",
+    "text": "Every Sunday and on holidays, over 70 miles of main roads close to cars so people can bike, skate and walk."
+   },
+   {
+    "hook": "Church on Top",
+    "text": "A mountain called Monserrate, over 10,000 feet above sea level, has a church on top and a cable car up."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Old Village",
+    "text": "It began as a native word for an area, a name that sounded a bit like Bacatá."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 6 letters, starts with B, and sounds like boh-goh-TAH."
+   }
+  ],
+  "cityDistractors": [
+   "Medellín",
+   "Cali",
+   "Cartagena",
+   "Quito",
+   "Caracas",
+   "Lima"
+  ],
+  "funFact": "A museum here holds more than 55,000 pieces of ancient gold, the largest collection of its kind in the world.",
+  "otherCities": [
+   "Medellín",
+   "Cali",
+   "Cartagena"
+  ]
+ },
+ {
+  "place": "Costa Rica",
+  "capital": "San José",
+  "capitalAliases": [
+   "San Jose"
+  ],
+  "cityClues": [
+   {
+    "hook": "Fort Museum",
+    "text": "The national museum is a former army fort, where the president smashed a wall in 1948 to show the army was over."
+   },
+   {
+    "hook": "Coffee Tax",
+    "text": "A grand theater from the 1890s was paid for with a tax on coffee exports."
+   },
+   {
+    "hook": "Early Lights",
+    "text": "In 1884 this city switched on electric street lamps, among the first cities in the world to do so."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Spanish Saint",
+    "text": "In Spanish, its name means Saint Joseph."
+   },
+   {
+    "hook": "Say It",
+    "text": "It starts with the short word for saint, then a boy's name that sounds like ho-ZAY."
+   }
+  ],
+  "cityDistractors": [
+   "Cartago",
+   "Alajuela",
+   "Limón",
+   "Managua",
+   "Panama City",
+   "Tegucigalpa"
+  ],
+  "funFact": "A museum here holds one of the largest collections of ancient jade in the Americas, carved by people who lived here long ago.",
+  "otherCities": [
+   "Cartago",
+   "Alajuela",
+   "Limón"
+  ]
+ },
+ {
+  "place": "Cuba",
+  "capital": "Havana",
+  "capitalAliases": [
+   "La Habana"
+  ],
+  "cityClues": [
+   {
+    "hook": "Treasure Harbor",
+    "text": "Spanish treasure ships from across the Americas gathered in this harbor so they could sail home to Spain together."
+   },
+   {
+    "hook": "Writer's Hill",
+    "text": "A famous author wrote The Old Man and the Sea at his hilltop farmhouse just outside this city."
+   },
+   {
+    "hook": "Classic Cars",
+    "text": "Shiny American cars from the 1940s and 1950s still cruise the streets, kept running by clever mechanics."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Cigars And Cats",
+    "text": "A fancy kind of cigar and a soft brown cat breed are both named after this city."
+   },
+   {
+    "hook": "Say It",
+    "text": "It starts with H, has 6 letters, and sounds like huh-VAN-uh."
+   }
+  ],
+  "cityDistractors": [
+   "Santiago de Cuba",
+   "Varadero",
+   "Kingston",
+   "Nassau",
+   "Port-au-Prince",
+   "Santo Domingo"
+  ],
+  "funFact": "Every night at 9 o'clock a cannon fires from a fort across the harbor, a tradition from the 1700s when it signaled the city gates closing.",
+  "otherCities": [
+   "Santiago de Cuba",
+   "Varadero",
+   "Trinidad"
+  ]
+ },
+ {
+  "place": "Dominica",
+  "capital": "Roseau",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Whale Neighbors",
+    "text": "About 200 sperm whales live in deep water just off this little capital all year round."
+   },
+   {
+    "hook": "Boiling Lake",
+    "text": "A hard hike from here ends at a bubbling gray-blue lake said to be the world's second largest hot lake."
+   },
+   {
+    "hook": "Movie Gorge",
+    "text": "A narrow gorge with warm and cold water, close to this city, was used to film a Pirates of the Caribbean movie."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "French Reed",
+    "text": "In French, its name means a reed, a tall thin plant that grows by the water."
+   },
+   {
+    "hook": "Say It",
+    "text": "It starts with R, has 6 letters, and sounds like roh-ZOH."
+   }
+  ],
+  "cityDistractors": [
+   "Portsmouth",
+   "Marigot",
+   "Fort-de-France",
+   "Castries",
+   "Basseterre",
+   "Kingstown"
+  ],
+  "funFact": "The sisserou parrot on its flag, with a purple chest, is found nowhere else in the wild.",
+  "otherCities": [
+   "Portsmouth"
+  ]
+ },
+ {
+  "place": "Dominican Republic",
+  "capital": "Santo Domingo",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Oldest Street",
+    "text": "Calle Las Damas, laid out in 1502, is often called the oldest paved street in the Americas."
+   },
+   {
+    "hook": "First Founding",
+    "text": "Founded in 1496 by Christopher Columbus's brother, this is the oldest European-built city in the Americas still lived in."
+   },
+   {
+    "hook": "Columbus Palace",
+    "text": "A palace of coral stone here was built for Columbus's son Diego, who governed the Spanish lands in the Americas."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Holy Sunday",
+    "text": "The first word means holy or saint in Spanish, and the second is the Spanish word for Sunday."
+   },
+   {
+    "hook": "Two Beats",
+    "text": "It is two words, 5 letters then 7, and the second one is also a boy's name."
+   }
+  ],
+  "cityDistractors": [
+   "Santiago",
+   "Punta Cana",
+   "La Romana",
+   "Port-au-Prince",
+   "San Juan",
+   "Havana"
+  ],
+  "funFact": "A university began here in 1538, widely called the first in the Americas, long before any in North America's colonies.",
+  "otherCities": [
+   "Santiago",
+   "Punta Cana",
+   "La Romana"
+  ]
+ },
+ {
+  "place": "Ecuador",
+  "capital": "Quito",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "First Heritage",
+    "text": "In 1978 its old town became one of the very first places named a World Heritage Site."
+   },
+   {
+    "hook": "Gargoyle Zoo",
+    "text": "A giant Gothic church here has stone gargoyles shaped like tortoises, iguanas and other animals from the country."
+   },
+   {
+    "hook": "Middle Line",
+    "text": "The imaginary line splitting Earth into north and south passes about 16 miles north of the city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Early People",
+    "text": "It is named after an early people called the Quitu, who lived here long ago."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 5 letters, starts with Q, and sounds like KEE-toh."
+   }
+  ],
+  "cityDistractors": [
+   "Guayaquil",
+   "Cuenca",
+   "Bogotá",
+   "Lima",
+   "Cali",
+   "Manta"
+  ],
+  "funFact": "This city sits at about 9,350 feet in a narrow valley below a volcano, one of the highest capitals in the world.",
+  "otherCities": [
+   "Guayaquil",
+   "Cuenca"
+  ]
+ },
+ {
+  "place": "El Salvador",
+  "capital": "San Salvador",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Ash Village",
+    "text": "A Maya farm village near this city was buried in volcanic ash about 1,400 years ago, with houses and food preserved."
+   },
+   {
+    "hook": "Giant Crater",
+    "text": "A volcano beside this city has a huge crater, called El Boquerón or the big mouth, that you can hike to."
+   },
+   {
+    "hook": "Stuffed Tortillas",
+    "text": "Thick corn tortillas stuffed with cheese or beans, called pupusas, are the favorite street food here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Holy Savior",
+    "text": "In Spanish, its name means Holy Savior, and the first word is the short form of holy."
+   },
+   {
+    "hook": "Country Twin",
+    "text": "It shares most of its name with the country, with the short word for saint instead of the word el."
+   }
+  ],
+  "cityDistractors": [
+   "Santa Ana",
+   "San Miguel",
+   "Tegucigalpa",
+   "Guatemala City",
+   "Managua",
+   "Panama City"
+  ],
+  "funFact": "This is the smallest country in Central America, and the only one with no Caribbean coast.",
+  "otherCities": [
+   "Santa Ana",
+   "San Miguel"
+  ]
+ },
+ {
+  "place": "Fiji",
+  "capital": "Suva",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Roomier Capital",
+    "text": "The capital moved here in the 1880s from a first capital on another island that had no room to grow."
+   },
+   {
+    "hook": "Rain Machine",
+    "text": "Green hills behind this harbor city catch so much rain that over 100 inches fall in a typical year."
+   },
+   {
+    "hook": "Pacific Campus",
+    "text": "A university here is owned by a dozen Pacific island nations, so students come from all over the ocean."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Four Letters",
+    "text": "It has just 4 letters, and the first one is S."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say SOO as in soup, then vuh."
+   }
+  ],
+  "cityDistractors": [
+   "Nadi",
+   "Lautoka",
+   "Apia",
+   "Nuku'alofa",
+   "Port Vila",
+   "Honiara"
+  ],
+  "funFact": "The 180° line, where the date changes, bends around this country so all its islands share the same day.",
+  "otherCities": [
+   "Nadi",
+   "Lautoka"
+  ]
+ },
+ {
+  "place": "Grenada",
+  "capital": "Saint George's",
+  "capitalAliases": [
+   "St George's",
+   "St. George's",
+   "Saint Georges",
+   "St Georges"
+  ],
+  "cityClues": [
+   {
+    "hook": "Crater Harbor",
+    "text": "Its horseshoe harbor, called the Carenage, fills an old volcano crater that the sea flooded long ago."
+   },
+   {
+    "hook": "Spice Island",
+    "text": "This island grows so much nutmeg that a nutmeg is shown on its flag."
+   },
+   {
+    "hook": "Statue Reef",
+    "text": "Just up the coast, a world-first underwater sculpture park has statues that are slowly growing coral."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Dragon Slayer",
+    "text": "It is named after a holy man famous for slaying a dragon."
+   },
+   {
+    "hook": "Rhymes With Forge",
+    "text": "After the holy title comes a boy's name that rhymes with forge."
+   }
+  ],
+  "cityDistractors": [
+   "Gouyave",
+   "Grenville",
+   "Kingstown",
+   "Castries",
+   "Port of Spain",
+   "Bridgetown"
+  ],
+  "funFact": "Each nutmeg fruit gives two spices: the seed is nutmeg, and its bright red web-like covering is dried to make mace.",
+  "otherCities": [
+   "Grenville",
+   "Gouyave"
+  ]
+ },
+ {
+  "place": "Guatemala",
+  "capital": "Guatemala City",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Hidden Mounds",
+    "text": "Grassy mounds of an ancient Maya city, once a big trading center, lie right inside this modern city."
+   },
+   {
+    "hook": "Marshmallow Volcano",
+    "text": "Near this city, people toast marshmallows over hot ground on an active volcano."
+   },
+   {
+    "hook": "Volcano Ring",
+    "text": "This city sits in a valley ringed by volcanoes and is the biggest city in Central America."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Twin Name",
+    "text": "It shares its name with the country it is in, plus one extra word meaning a big town."
+   },
+   {
+    "hook": "Starts With G",
+    "text": "The first word starts with G and ends with a sound like mah-lah."
+   }
+  ],
+  "cityDistractors": [
+   "Quetzaltenango",
+   "Flores",
+   "San Salvador",
+   "Tegucigalpa",
+   "Belmopan",
+   "Mexico City"
+  ],
+  "funFact": "The money is called the quetzal, after a bird whose male's tail feathers can be three feet long and were once prized above gold.",
+  "otherCities": [
+   "Quetzaltenango",
+   "Antigua Guatemala",
+   "Flores"
+  ]
+ },
+ {
+  "place": "Guyana",
+  "capital": "Georgetown",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Brown Sugar",
+    "text": "A kind of crunchy brown sugar is named after the river that flows into the sea right here."
+   },
+   {
+    "hook": "Below The Sea",
+    "text": "Much of this city lies below sea level, kept dry by a long sea wall and canals first dug by the Dutch."
+   },
+   {
+    "hook": "Wooden Giant",
+    "text": "A white cathedral here, one of the tallest wooden buildings in the world, stands 143 feet high."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "King's Name",
+    "text": "It is a boy's name, shared by a British king, joined to a word for a small city."
+   },
+   {
+    "hook": "Ends In Town",
+    "text": "It starts with G, has 10 letters, and ends with the word for a small city."
+   }
+  ],
+  "cityDistractors": [
+   "Linden",
+   "New Amsterdam",
+   "Paramaribo",
+   "Caracas",
+   "Brasília",
+   "Bridgetown"
+  ],
+  "funFact": "Kaieteur Falls in this country drops about 741 feet in one leap, one of the tallest single-drop waterfalls anywhere.",
+  "otherCities": [
+   "Linden",
+   "New Amsterdam"
+  ]
+ },
+ {
+  "place": "Haiti",
+  "capital": "Port-au-Prince",
+  "capitalAliases": [
+   "Port au Prince"
+  ],
+  "cityClues": [
+   {
+    "hook": "Gingerbread Houses",
+    "text": "Grand wooden mansions with lacy trim, nicknamed gingerbread houses, were built here in the late 1800s."
+   },
+   {
+    "hook": "Barrel Art",
+    "text": "Artists nearby cut and hammer old oil barrels into shiny metal sculptures."
+   },
+   {
+    "hook": "Painted Buses",
+    "text": "Brightly painted pickup trucks called tap-taps zoom around town, covered in art and bold colors."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Harbor And Royal",
+    "text": "It begins with a word for a harbor and ends with a word for a king's son."
+   },
+   {
+    "hook": "Say It",
+    "text": "It is three parts joined by dashes, said por-toh-PRANSS, and may be named for a ship."
+   }
+  ],
+  "cityDistractors": [
+   "Cap-Haïtien",
+   "Jacmel",
+   "Santo Domingo",
+   "Kingston",
+   "Havana",
+   "Nassau"
+  ],
+  "funFact": "The country's name comes from Ayiti, a word from its first people that is said to mean 'land of high mountains'.",
+  "otherCities": [
+   "Cap-Haïtien",
+   "Jacmel"
+  ]
+ },
+ {
+  "place": "Honduras",
+  "capital": "Tegucigalpa",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Hilltop Christ",
+    "text": "A giant statue of Christ, about 98 feet tall with its base, stands on a hill above the city."
+   },
+   {
+    "hook": "Tricky Runway",
+    "text": "Its airport sits among hills and is known as one of the most nerve-racking landings in the Americas."
+   },
+   {
+    "hook": "Twin City",
+    "text": "A twin city sits across a river, and the two together form one big capital."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Silver Hill",
+    "text": "It comes from an old native word that means silver hill."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 11 letters, starts with T, and ends with a sound like GAL-pa."
+   }
+  ],
+  "cityDistractors": [
+   "San Pedro Sula",
+   "La Ceiba",
+   "San Salvador",
+   "Managua",
+   "Guatemala City",
+   "Belmopan"
+  ],
+  "funFact": "Columbus named the country for the deep water off its coast: the Spanish word for depths is hondura.",
+  "otherCities": [
+   "San Pedro Sula",
+   "La Ceiba",
+   "Roatán"
+  ]
+ },
+ {
+  "place": "Jamaica",
+  "capital": "Kingston",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Giant Harbor",
+    "text": "This city grew beside one of the largest natural harbors in the world, shielded by a long sandy spit."
+   },
+   {
+    "hook": "Blue Mountains",
+    "text": "Mountains behind this city, up to about 7,400 feet high, grow some of the world's most famous coffee."
+   },
+   {
+    "hook": "Reggae Home",
+    "text": "A museum in the old home of the reggae star Bob Marley is open to visitors here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Royal Town",
+    "text": "Its name is made of a royal word and a word for a small city."
+   },
+   {
+    "hook": "Hides A King",
+    "text": "It has 8 letters, starts with K, and hides the word king followed by ton."
+   }
+  ],
+  "cityDistractors": [
+   "Montego Bay",
+   "Spanish Town",
+   "Ocho Rios",
+   "Havana",
+   "Nassau",
+   "Port-au-Prince"
+  ],
+  "funFact": "The national dish, ackee and saltfish, uses a fruit that is poisonous until it ripens and opens on the tree.",
+  "otherCities": [
+   "Montego Bay",
+   "Spanish Town",
+   "Ocho Rios"
+  ]
+ },
+ {
+  "place": "Kiribati",
+  "capital": "South Tarawa",
+  "capitalAliases": [
+   "Tarawa",
+   "Bairiki"
+  ],
+  "cityClues": [
+   {
+    "hook": "Crowded Islet",
+    "text": "On one tiny islet at its western end, more than 17,000 people live in under one square mile."
+   },
+   {
+    "hook": "Causeway Chain",
+    "text": "Roads and causeways join a string of coral islets, and about half of the whole country lives along them."
+   },
+   {
+    "hook": "Name Meaning",
+    "text": "Part of its name is an old local word meaning 'The Passage', for the wide channel ships use to enter the lagoon."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Compass Half",
+    "text": "It is named for the southern half of an atoll, so the first word is a compass direction."
+   },
+   {
+    "hook": "Say It",
+    "text": "The main word starts with T, has 6 letters, and sounds like tuh-RAH-wuh."
+   }
+  ],
+  "cityDistractors": [
+   "Kiritimati",
+   "Majuro",
+   "Funafuti",
+   "Yaren",
+   "Suva",
+   "Honiara"
+  ],
+  "funFact": "This is the only country in the world with islands in all four hemispheres: north, south, east and west.",
+  "otherCities": []
+ },
+ {
+  "place": "Marshall Islands",
+  "capital": "Majuro",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Stick Charts",
+    "text": "Sailors from here once memorized ocean swells using charts of sticks and shells that showed how waves bend around islands."
+   },
+   {
+    "hook": "Tuna Port",
+    "text": "This lagoon is one of the world's busiest places for moving tuna from fishing boats onto cargo ships."
+   },
+   {
+    "hook": "Lagoon Ring",
+    "text": "This coral ring surrounds a lagoon of about 114 square miles, full of fish."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Ma Match",
+    "text": "It has 6 letters and starts with the same first two letters as the country's name."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say it MAH-joo-roh, in three beats."
+   }
+  ],
+  "cityDistractors": [
+   "Ebeye",
+   "Kwajalein",
+   "Palikir",
+   "Yaren",
+   "Tarawa",
+   "Honolulu"
+  ],
+  "funFact": "The country is made of 29 coral rings called atolls, plus five single islands, with more than 1,000 tiny islands in all.",
+  "otherCities": [
+   "Ebeye",
+   "Kwajalein"
+  ]
+ },
+ {
+  "place": "Mexico",
+  "capital": "Mexico City",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Buried Temple",
+    "text": "In 1978 workers digging for electric cables hit a carved stone that led to the giant buried temple of the Aztecs."
+   },
+   {
+    "hook": "Lake Island",
+    "text": "The Aztecs built a giant city on an island in a lake right where this city stands today."
+   },
+   {
+    "hook": "Floating Gardens",
+    "text": "Brightly painted boats glide through canals past floating gardens just south of this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Twin Name",
+    "text": "It shares its name with the country it is in, plus one extra word meaning a big town."
+   },
+   {
+    "hook": "Starts With M",
+    "text": "The first word starts with M, has 6 letters, and is also a country."
+   }
+  ],
+  "cityDistractors": [
+   "Guadalajara",
+   "Monterrey",
+   "Cancún",
+   "Tijuana",
+   "Guatemala City",
+   "Belmopan"
+  ],
+  "funFact": "The axolotl, a salamander that can regrow lost limbs, survives in the wild only in the canals near this city.",
+  "otherCities": [
+   "Guadalajara",
+   "Monterrey",
+   "Cancún"
+  ]
+ },
+ {
+  "place": "Micronesia",
+  "capital": "Palikir",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Stone City",
+    "text": "A city of about 100 artificial islets, built from huge basalt logs, is nicknamed the Venice of the Pacific and lies nearby."
+   },
+   {
+    "hook": "Rainy Island",
+    "text": "This capital sits on a green volcanic island that is one of the rainiest places on Earth."
+   },
+   {
+    "hook": "Highest Peak",
+    "text": "The country's highest mountain, about 2,560 feet tall, rises roughly six miles southeast of this capital."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Three Beats",
+    "text": "It has 8 letters, starts with P, and has three beats, PAL-ih-keer."
+   },
+   {
+    "hook": "Pal And Deer",
+    "text": "The first beat sounds like pal, your friend, and the last beat rhymes with deer."
+   }
+  ],
+  "cityDistractors": [
+   "Kolonia",
+   "Weno",
+   "Majuro",
+   "Ngerulmud",
+   "Yaren",
+   "Hagåtña"
+  ],
+  "funFact": "On the island of Yap, in this country, people once used giant stone discs as money, some up to 12 feet wide.",
+  "otherCities": [
+   "Kolonia",
+   "Weno"
+  ]
+ },
+ {
+  "place": "Nauru",
+  "capital": "Yaren",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Bird Stone",
+    "text": "Much of this island's rock is phosphate, made from seabird droppings and coral over thousands of years."
+   },
+   {
+    "hook": "Cave Pool",
+    "text": "A deep pool of fresh water sits inside a cave a short distance away, once the main drinking supply."
+   },
+   {
+    "hook": "Ring Road",
+    "text": "One road circles the whole island and is only about 12 miles long."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Rare Letter",
+    "text": "It has just 5 letters, and the first one is Y, a rare first letter for a capital."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say yah, then ren."
+   }
+  ],
+  "cityDistractors": [
+   "Majuro",
+   "Funafuti",
+   "Tarawa",
+   "Honiara",
+   "Palikir",
+   "Port Moresby"
+  ],
+  "funFact": "This is the smallest island country in the world, with no official capital, though parliament meets in Yaren.",
+  "otherCities": []
+ },
+ {
+  "place": "New Zealand",
+  "capital": "Wellington",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Middle Choice",
+    "text": "The capital moved here in 1865 from a northern city because this harbor sits near the middle of the country."
+   },
+   {
+    "hook": "Beehive House",
+    "text": "The offices of the government are in a building shaped just like a beehive."
+   },
+   {
+    "hook": "Movie Magic",
+    "text": "A workshop here made swords, orcs and creatures for the Lord of the Rings movies."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Rubber Boots",
+    "text": "A kind of tall waterproof rubber boot shares this city's name."
+   },
+   {
+    "hook": "Ends In Ton",
+    "text": "It starts with W, has 10 letters, and ends with ton."
+   }
+  ],
+  "cityDistractors": [
+   "Auckland",
+   "Christchurch",
+   "Queenstown",
+   "Dunedin",
+   "Canberra",
+   "Sydney"
+  ],
+  "funFact": "At about 41 degrees south, this is the southernmost capital city of any country in the world.",
+  "otherCities": [
+   "Auckland",
+   "Christchurch",
+   "Queenstown"
+  ]
+ },
+ {
+  "place": "Nicaragua",
+  "capital": "Managua",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Address Puzzle",
+    "text": "Most streets here have no signs, so people give directions like 'two blocks up and one toward the lake'."
+   },
+   {
+    "hook": "Old Footprints",
+    "text": "Footprints left by people walking through volcanic mud more than 2,000 years ago are preserved at a site in this city."
+   },
+   {
+    "hook": "Lakeside Capital",
+    "text": "This capital sits on the shore of a big lake, surrounded by volcanoes and more crater lakes."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Near Water",
+    "text": "It may come from an old native word meaning near the water or surrounded by water."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 7 letters, starts with M, and sounds like mah-NAH-gwah."
+   }
+  ],
+  "cityDistractors": [
+   "León",
+   "Granada",
+   "Masaya",
+   "San José",
+   "Tegucigalpa",
+   "Panama City"
+  ],
+  "funFact": "Nicaragua's biggest lake has freshwater bull sharks, which swim up a river from the Caribbean sea.",
+  "otherCities": [
+   "León",
+   "Granada",
+   "Masaya"
+  ]
+ },
+ {
+  "place": "Palau",
+  "capital": "Ngerulmud",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Smallest Capital",
+    "text": "Only government buildings stand here, and it is the least populated capital of any country in the world."
+   },
+   {
+    "hook": "Little Capitol",
+    "text": "Its capitol has a white dome like a famous building far away, and it opened in 2006."
+   },
+   {
+    "hook": "Jellyfish Lake",
+    "text": "Islands nearby have a lake full of harmless jellyfish that people swim with."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Odd Start",
+    "text": "It has 9 letters and begins with N and G together, a sound like the end of sing."
+   },
+   {
+    "hook": "Squishy Ending",
+    "text": "The last three letters spell the word for squishy wet dirt."
+   }
+  ],
+  "cityDistractors": [
+   "Koror",
+   "Yaren",
+   "Palikir",
+   "Majuro",
+   "Hagåtña",
+   "Manila"
+  ],
+  "funFact": "In 2009 this country created the world's first national shark sanctuary, protecting every shark in its huge ocean waters.",
+  "otherCities": [
+   "Koror"
+  ]
+ },
+ {
+  "place": "Panama",
+  "capital": "Panama City",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pacific First",
+    "text": "The ruins of the oldest European city on the Pacific coast of the Americas, started in 1519, lie at its edge."
+   },
+   {
+    "hook": "City Rainforest",
+    "text": "A rainforest inside the city is home to sloths and toucans."
+   },
+   {
+    "hook": "Ship Steps",
+    "text": "Giant ships climb water-filled steps called locks on a famous canal that ends right beside this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Twin Name",
+    "text": "It shares its name with the country it is in, plus one extra word meaning a big town."
+   },
+   {
+    "hook": "Fancy Hat",
+    "text": "A famous straw hat shares the first word of its name."
+   }
+  ],
+  "cityDistractors": [
+   "Colón",
+   "David",
+   "San José",
+   "Bogotá",
+   "Managua",
+   "Cartagena"
+  ],
+  "funFact": "Sailing through the canal from the Atlantic to the Pacific, ships head mostly southeast, so the Pacific end lies farther east.",
+  "otherCities": [
+   "Colón",
+   "David"
+  ]
+ },
+ {
+  "place": "Papua New Guinea",
+  "capital": "Port Moresby",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "No Roads Out",
+    "text": "You cannot drive from this capital to the country's other big cities, because mountains block the way, so people fly."
+   },
+   {
+    "hook": "Stilt Village",
+    "text": "Houses on tall wooden stilts stand over the water in a big seaside village inside this city."
+   },
+   {
+    "hook": "Second Island",
+    "text": "This capital sits on the southeast coast of the world's second-largest island, which it shares with another country."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Admiral's Son",
+    "text": "It was named by a British sea captain after his father, an admiral."
+   },
+   {
+    "hook": "Two Words",
+    "text": "The first word is where ships dock, and the second has 7 letters, starts with M and ends in by."
+   }
+  ],
+  "cityDistractors": [
+   "Lae",
+   "Mount Hagen",
+   "Madang",
+   "Honiara",
+   "Jayapura",
+   "Canberra"
+  ],
+  "funFact": "More than 800 languages are spoken in the country, more than in any other place on Earth.",
+  "otherCities": [
+   "Lae",
+   "Mount Hagen",
+   "Madang"
+  ]
+ },
+ {
+  "place": "Paraguay",
+  "capital": "Asunción",
+  "capitalAliases": [
+   "Asuncion"
+  ],
+  "cityClues": [
+   {
+    "hook": "Mother Of Cities",
+    "text": "Explorers set out from this river city to found other big cities, so it is nicknamed the Mother of Cities."
+   },
+   {
+    "hook": "Two Languages",
+    "text": "Most people here speak two languages, one of them a very old language of the region's first peoples."
+   },
+   {
+    "hook": "Border River",
+    "text": "The river beside the city forms the border with Argentina, so the capital faces another country across the water."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Founding Day",
+    "text": "It is named for a church holiday on August 15, the day Spanish explorers founded it."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 8 letters, starts with A, and sounds like ah-soon-SYOHN."
+   }
+  ],
+  "cityDistractors": [
+   "Ciudad del Este",
+   "Encarnación",
+   "Buenos Aires",
+   "Montevideo",
+   "La Paz",
+   "Brasília"
+  ],
+  "funFact": "The country's flag has a different picture on each side, which is very rare for a national flag.",
+  "otherCities": [
+   "Ciudad del Este",
+   "Encarnación"
+  ]
+ },
+ {
+  "place": "Peru",
+  "capital": "Lima",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pyramid Downtown",
+    "text": "A pyramid of hand-shaped mud bricks, about 1,500 years old, stands among restaurants and apartment blocks here."
+   },
+   {
+    "hook": "Fog Desert",
+    "text": "This big city sits in a desert by the ocean where it almost never rains, but cold sea mist covers it."
+   },
+   {
+    "hook": "City Of Kings",
+    "text": "For about 300 years this was the capital of Spain's empire in South America."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Dinner Bean",
+    "text": "A flat green bean you may eat at dinner is named after this city."
+   },
+   {
+    "hook": "Four Letters",
+    "text": "It has 4 letters, starts with L, and ends with ma like in mama."
+   }
+  ],
+  "cityDistractors": [
+   "Cusco",
+   "Arequipa",
+   "Quito",
+   "La Paz",
+   "Santiago",
+   "Bogotá"
+  ],
+  "funFact": "An international research center here keeps thousands of kinds of potatoes in purple, red, yellow and every shape, to protect the crop's future.",
+  "otherCities": [
+   "Cusco",
+   "Arequipa"
+  ]
+ },
+ {
+  "place": "Saint Kitts and Nevis",
+  "capital": "Basseterre",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "London Circus",
+    "text": "A traffic circle in the center has a Victorian clock tower, copied from a famous spot in London."
+   },
+   {
+    "hook": "Two Islands",
+    "text": "It is the capital of the smallest country in the Americas, made of two islands separated by a narrow channel."
+   },
+   {
+    "hook": "Hilltop Fort",
+    "text": "A huge stone fort on a hill nearby is a World Heritage Site and is nicknamed the Gibraltar of the West Indies."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Low Land",
+    "text": "In French, its name means low land."
+   },
+   {
+    "hook": "Fish Sounds",
+    "text": "It begins with a word like the fish bass and ends with a sound like stare."
+   }
+  ],
+  "cityDistractors": [
+   "Charlestown",
+   "Sandy Point Town",
+   "Saint John's",
+   "Roseau",
+   "Plymouth",
+   "Castries"
+  ],
+  "funFact": "Alexander Hamilton, the face on the U.S. ten-dollar bill, was born on Nevis, the second island of this country.",
+  "otherCities": [
+   "Charlestown",
+   "Sandy Point Town"
+  ]
+ },
+ {
+  "place": "Saint Lucia",
+  "capital": "Castries",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Two Nobels",
+    "text": "Two Nobel Prize winners, a poet and an economist, were both born in this small port town."
+   },
+   {
+    "hook": "Lucky Hill",
+    "text": "A hill above the harbor has a French name meaning 'hill of good luck', and its old fort has wide views."
+   },
+   {
+    "hook": "Twin Peaks",
+    "text": "On the island's southwest coast, two giant green volcanic cones rise steeply from the sea, a World Heritage Site."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "French Navy",
+    "text": "It is named for a French nobleman who ran the navy long ago."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 8 letters, starts with C, and sounds like CASS-treez."
+   }
+  ],
+  "cityDistractors": [
+   "Soufrière",
+   "Vieux Fort",
+   "Rodney Bay",
+   "Fort-de-France",
+   "Roseau",
+   "Kingstown"
+  ],
+  "funFact": "Its country is often called the only one in the world named after a woman, Saint Lucy.",
+  "otherCities": [
+   "Soufrière",
+   "Vieux Fort",
+   "Gros Islet"
+  ]
+ },
+ {
+  "place": "Saint Vincent and the Grenadines",
+  "capital": "Kingstown",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Bligh's Breadfruit",
+    "text": "In 1793 Captain Bligh of the Bounty brought breadfruit trees here from Tahiti, and the descendants still grow in its garden."
+   },
+   {
+    "hook": "Island Ferries",
+    "text": "Ferries leave this port for Bequia and a chain of small islands to the south."
+   },
+   {
+    "hook": "Smoking Mountain",
+    "text": "An active volcano rises over 4,000 feet at the northern end of the island."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Royal Town",
+    "text": "Its name is made of a royal word and a word for a small city."
+   },
+   {
+    "hook": "Almost Twin",
+    "text": "It is almost the same as another Caribbean capital, but with town instead of ton."
+   }
+  ],
+  "cityDistractors": [
+   "Port Elizabeth",
+   "Georgetown",
+   "Kingston",
+   "Castries",
+   "Bridgetown",
+   "Saint George's"
+  ],
+  "funFact": "Scenes from the first Pirates of the Caribbean movie were filmed at Wallilabou Bay on the main island of this country.",
+  "otherCities": [
+   "Port Elizabeth"
+  ]
+ },
+ {
+  "place": "Samoa",
+  "capital": "Apia",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Treasure Author",
+    "text": "The author of Treasure Island spent his last years in a house on a hill above this town."
+   },
+   {
+    "hook": "Harbor Storm",
+    "text": "In 1889 a huge storm wrecked German and American warships in the harbor, but one British ship escaped to sea."
+   },
+   {
+    "hook": "First Free",
+    "text": "In 1962 it became the capital of the first Pacific island country to win independence in the twentieth century."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Four Letters",
+    "text": "It has only 4 letters, and the first and last are both A."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say ah, then PEE, then ah."
+   }
+  ],
+  "cityDistractors": [
+   "Pago Pago",
+   "Nuku'alofa",
+   "Suva",
+   "Papeete",
+   "Auckland",
+   "Salelologa"
+  ],
+  "funFact": "In 2011 the country skipped a whole day, December 30, when it moved to the other side of the International Date Line.",
+  "otherCities": []
+ },
+ {
+  "place": "Solomon Islands",
+  "capital": "Honiara",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Shell Money",
+    "text": "In the islands nearby, strings of tiny polished shells were once used as money."
+   },
+   {
+    "hook": "Moved Capital",
+    "text": "The colonial capital moved here in 1952 from Tulagi, a tiny island across the water."
+   },
+   {
+    "hook": "Mountain Island",
+    "text": "This capital sits on the coast of the biggest island, below mountains over 7,000 feet high."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "East Wind",
+    "text": "It comes from a local phrase meaning facing the east wind."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 7 letters, starts with H, and sounds like hoh-nee-AH-rah."
+   }
+  ],
+  "cityDistractors": [
+   "Gizo",
+   "Auki",
+   "Munda",
+   "Port Moresby",
+   "Port Vila",
+   "Suva"
+  ],
+  "funFact": "A Spanish explorer named the islands in 1568 because he hoped they held the gold of King Solomon.",
+  "otherCities": [
+   "Gizo",
+   "Munda",
+   "Auki"
+  ]
+ },
+ {
+  "place": "Suriname",
+  "capital": "Paramaribo",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Neighbor Houses",
+    "text": "A mosque and a synagogue stand side by side in the center, a famous sign of living together."
+   },
+   {
+    "hook": "Dutch Speakers",
+    "text": "People here speak Dutch, the only place in South America where it is an official language."
+   },
+   {
+    "hook": "Wooden Old Town",
+    "text": "Its old center of white wooden buildings is a World Heritage Site."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Three As",
+    "text": "It starts with P, has 10 letters, and the letter A shows up three times."
+   },
+   {
+    "hook": "Drumroll",
+    "text": "Say it pah-rah-MAH-ree-boh: five beats that sound like a drumroll."
+   }
+  ],
+  "cityDistractors": [
+   "Nieuw Nickerie",
+   "Albina",
+   "Georgetown",
+   "Cayenne",
+   "Brasília",
+   "Caracas"
+  ],
+  "funFact": "The country is the smallest in South America, and more than nine-tenths of it is covered in rainforest.",
+  "otherCities": [
+   "Nieuw Nickerie",
+   "Lelydorp"
+  ]
+ },
+ {
+  "place": "Tonga",
+  "capital": "Nuku'alofa",
+  "capitalAliases": [
+   "Nukualofa",
+   "Nuku alofa"
+  ],
+  "cityClues": [
+   {
+    "hook": "Stone Gate",
+    "text": "A huge stone gateway, two posts topped by a beam, about 800 years old, stands nearby, called the Stonehenge of the Pacific."
+   },
+   {
+    "hook": "Palace By Sea",
+    "text": "A white wooden palace with a red roof stands beside the sea and is still home to a king."
+   },
+   {
+    "hook": "Rock Geysers",
+    "text": "Along the island's south coast, hundreds of blowholes shoot sea spray up like geysers, some nearly 60 feet high."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Home Of Love",
+    "text": "In the local language, its name means home of love."
+   },
+   {
+    "hook": "Tiny Pause",
+    "text": "It has 9 letters plus a little apostrophe in the middle, and it starts with N."
+   }
+  ],
+  "cityDistractors": [
+   "Neiafu",
+   "Apia",
+   "Suva",
+   "Pago Pago",
+   "Auckland",
+   "Papeete"
+  ],
+  "funFact": "Captain Cook called the country the Friendly Islands after the welcome he received there.",
+  "otherCities": [
+   "Neiafu"
+  ]
+ },
+ {
+  "place": "Trinidad and Tobago",
+  "capital": "Port of Spain",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Secret Bitters",
+    "text": "A secret-recipe flavoring used in cocktails everywhere moved here from Venezuela in the 1870s and is still made here."
+   },
+   {
+    "hook": "Oil Barrel Drums",
+    "text": "Musicians play shiny drums made from oil barrels, an instrument invented in this area."
+   },
+   {
+    "hook": "Near The Coast",
+    "text": "The island sits only about seven miles off the coast of South America."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Harbor And Country",
+    "text": "Its first word is a place where ships dock, and its last word is a European country."
+   },
+   {
+    "hook": "Three Words",
+    "text": "It is three words with of in the middle, and the first word has 4 letters starting with P."
+   }
+  ],
+  "cityDistractors": [
+   "San Fernando",
+   "Scarborough",
+   "Chaguanas",
+   "Georgetown",
+   "Bridgetown",
+   "Kingstown"
+  ],
+  "funFact": "The limbo dance, bending backward under a stick, was invented in Trinidad.",
+  "otherCities": [
+   "San Fernando",
+   "Scarborough",
+   "Chaguanas"
+  ]
+ },
+ {
+  "place": "Tuvalu",
+  "capital": "Funafuti",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Darwin's Test",
+    "text": "In the 1890s scientists drilled over 1,100 feet into this coral ring to test Charles Darwin's idea of how atolls form."
+   },
+   {
+    "hook": "Dot Tv",
+    "text": "Its website ending, dot tv, is used by video and streaming channels around the world."
+   },
+   {
+    "hook": "Runway Playground",
+    "text": "When no plane is due, kids play soccer on the runway, the biggest open space around."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Fu Fu",
+    "text": "It has 8 letters, and the sound fu shows up twice."
+   },
+   {
+    "hook": "Say It",
+    "text": "Say foo-nah-FOO-tee: it starts with F and has four beats, like a drum."
+   }
+  ],
+  "cityDistractors": [
+   "Majuro",
+   "Tarawa",
+   "Apia",
+   "Suva",
+   "Honiara",
+   "Yaren"
+  ],
+  "funFact": "Tuvalu means 'eight standing together', for the eight islands that were first settled.",
+  "otherCities": []
+ },
+ {
+  "place": "United States",
+  "capital": "Washington, D.C.",
+  "capitalAliases": [
+   "Washington",
+   "Washington DC",
+   "DC",
+   "Washington D.C."
+  ],
+  "cityClues": [
+   {
+    "hook": "Low Skyline",
+    "text": "A law limits how tall buildings may be here, so the monuments stand out above the rooftops."
+   },
+   {
+    "hook": "Paper City",
+    "text": "In 1791 a French-born engineer planned this city on paper, with wide diagonal avenues cutting across a grid."
+   },
+   {
+    "hook": "Pink Blossoms",
+    "text": "Thousands of cherry trees bloom pink around a tidal pool, a gift from Tokyo more than 100 years ago."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "First President",
+    "text": "It is named after the first president, whose face is on the one-dollar bill."
+   },
+   {
+    "hook": "Not A State",
+    "text": "It shares its name with a state in the Pacific Northwest, but this one has two initials after it."
+   }
+  ],
+  "cityDistractors": [
+   "New York City",
+   "Los Angeles",
+   "Chicago",
+   "Philadelphia",
+   "Ottawa",
+   "Mexico City"
+  ],
+  "funFact": "When the Washington Monument's top was set in 1884, its tip was aluminum, a metal then as costly as silver.",
+  "otherCities": [
+   "New York City",
+   "Los Angeles",
+   "Chicago"
+  ]
+ },
+ {
+  "place": "Uruguay",
+  "capital": "Montevideo",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Tall Palace",
+    "text": "A tower finished in 1928 was the tallest building in South America for a few years."
+   },
+   {
+    "hook": "Longest Sidewalk",
+    "text": "One of the longest waterfront sidewalks in the world, about 14 miles of it, runs along the shore here."
+   },
+   {
+    "hook": "First Final",
+    "text": "The very first World Cup soccer final was played here in 1930, in a stadium built for it."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Mountain Story",
+    "text": "A story says a sailor spotted a hill and shouted I see a mountain in Portuguese."
+   },
+   {
+    "hook": "Starts Monte",
+    "text": "It has 10 letters, starts with M, and begins with Monte, a word for mountain."
+   }
+  ],
+  "cityDistractors": [
+   "Punta del Este",
+   "Salto",
+   "Colonia del Sacramento",
+   "Buenos Aires",
+   "Asunción",
+   "Porto Alegre"
+  ],
+  "funFact": "Candombe, a drumming tradition where large groups march through the city's streets, joined UNESCO's cultural heritage list in 2009.",
+  "otherCities": [
+   "Punta del Este",
+   "Salto",
+   "Colonia del Sacramento"
+  ]
+ },
+ {
+  "place": "Vanuatu",
+  "capital": "Port Vila",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Two Rulers",
+    "text": "For 74 years two countries ruled here together, so this town had two police forces and two school systems."
+   },
+   {
+    "hook": "Language Crowd",
+    "text": "More than 100 languages are spoken in this country, among the most per person in the world."
+   },
+   {
+    "hook": "Tower Divers",
+    "text": "On an island not far away, men dive headfirst from wooden towers with vines on their ankles, which inspired bungee jumping."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Dock Town",
+    "text": "The first word is a place for ships to dock, and the second starts with V."
+   },
+   {
+    "hook": "Four And Four",
+    "text": "It is two words with 4 letters each, and the second sounds like VEE-lah."
+   }
+  ],
+  "cityDistractors": [
+   "Luganville",
+   "Isangel",
+   "Lenakel",
+   "Honiara",
+   "Suva",
+   "Noumea"
+  ],
+  "funFact": "Mount Yasur on the island of Tanna is one of the most visited active volcanoes, and visitors can stand on its rim.",
+  "otherCities": [
+   "Luganville"
+  ]
+ },
+ {
+  "place": "Venezuela",
+  "capital": "Caracas",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Garage Orchestra",
+    "text": "A famous youth music program began in 1975 in a garage here with a handful of children."
+   },
+   {
+    "hook": "Hero's Birthplace",
+    "text": "The hero who gave his name to the money here, and to a faraway country, was born in this city."
+   },
+   {
+    "hook": "Green Wall",
+    "text": "A tall green mountain wall rises right behind this city, with a cable car and hiking trails."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Native People",
+    "text": "It is named after a native people who lived in its valley before Spanish settlers came."
+   },
+   {
+    "hook": "Say It",
+    "text": "It has 7 letters, starts with C, and sounds like kah-RAH-kahs."
+   }
+  ],
+  "cityDistractors": [
+   "Maracaibo",
+   "Valencia",
+   "Barquisimeto",
+   "Bogotá",
+   "Georgetown",
+   "Brasília"
+  ],
+  "funFact": "Angel Falls in this country drops 3,212 feet, the tallest waterfall in the world.",
+  "otherCities": [
+   "Maracaibo",
+   "Valencia",
+   "Barquisimeto"
+  ]
+ }
+]

@@ -1,0 +1,1082 @@
+[
+ {
+  "place": "Alabama",
+  "capital": "Montgomery",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Country Legend",
+    "text": "Country singer Hank Williams, who wrote \"Your Cheatin' Heart,\" is buried in this city."
+   },
+   {
+    "hook": "Flying School",
+    "text": "In 1910 the Wright brothers ran the country's first civilian flying school on a farm field outside this city."
+   },
+   {
+    "hook": "Lightning Route",
+    "text": "In 1886 this city launched a streetcar system so early to use electricity that it was nicknamed the Lightning Route."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "General Richard",
+    "text": "It is named for a general named Richard who lived in the 1700s."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with M and has ten letters, with 'gom' in the middle."
+   }
+  ],
+  "cityDistractors": [
+   "Birmingham",
+   "Mobile",
+   "Huntsville",
+   "Atlanta",
+   "Jackson",
+   "Tallahassee"
+  ],
+  "funFact": "F. Scott Fitzgerald met his future wife Zelda here in 1918, and the house where they lived is now a museum about them.",
+  "otherCities": [
+   "Birmingham",
+   "Mobile",
+   "Huntsville"
+  ]
+ },
+ {
+  "place": "Alaska",
+  "capital": "Juneau",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Gold Strike",
+    "text": "A gold find in a creek valley in 1880 started this city, which became its state's capital in 1906."
+   },
+   {
+    "hook": "River Of Ice",
+    "text": "A huge blue glacier spills into a lake just a short drive from downtown here."
+   },
+   {
+    "hook": "No Roads In",
+    "text": "You cannot drive here from anywhere else, so people arrive by boat or by plane."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Say It",
+    "text": "Say the month after May, then add 'oh'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with J, has six letters, and sounds like 'JOO-noh'."
+   }
+  ],
+  "cityDistractors": [
+   "Anchorage",
+   "Fairbanks",
+   "Sitka",
+   "Seattle",
+   "Portland",
+   "Olympia"
+  ],
+  "funFact": "This capital is the second-largest city in the United States by area, bigger than the whole state of Delaware.",
+  "otherCities": [
+   "Anchorage",
+   "Fairbanks",
+   "Sitka"
+  ]
+ },
+ {
+  "place": "Arizona",
+  "capital": "Phoenix",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Ancient Canals",
+    "text": "Farmers dug new canals here in the 1860s, following ditches the Hohokam people had dug centuries earlier."
+   },
+   {
+    "hook": "Record Heat",
+    "text": "In 1990 the temperature here hit 122 degrees, so hot that some airplanes were grounded."
+   },
+   {
+    "hook": "Biggest Capital",
+    "text": "More than a million and a half people live here, more than in any other state capital."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Fire Bird",
+    "text": "It is named after a legendary bird that bursts into flames and is born again from its ashes."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "Dumbledore's pet in the Harry Potter books is this bird, and the name starts with P and has seven letters."
+   }
+  ],
+  "cityDistractors": [
+   "Tucson",
+   "Mesa",
+   "Scottsdale",
+   "Las Vegas",
+   "Santa Fe",
+   "Sacramento"
+  ],
+  "funFact": "The Musical Instrument Museum here is the largest of its kind in the world, with instruments from nearly 200 countries.",
+  "otherCities": [
+   "Tucson",
+   "Mesa",
+   "Scottsdale"
+  ]
+ },
+ {
+  "place": "Arkansas",
+  "capital": "Little Rock",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Cows And Goats",
+    "text": "A charity based here sends farm animals like cows, goats and chickens to families around the world."
+   },
+   {
+    "hook": "Library Bridge",
+    "text": "The library of the 42nd president, who grew up in this state, sits beside the river here."
+   },
+   {
+    "hook": "Big Dam Bridge",
+    "text": "A giant bridge built only for walkers and bikers, called the Big Dam Bridge, crosses the river here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Tiny Stone",
+    "text": "French explorers named it for a small stone that stood beside the river."
+   },
+   {
+    "hook": "Two Words",
+    "text": "It has two words: the opposite of 'big', and a hard stone bigger than a pebble."
+   }
+  ],
+  "cityDistractors": [
+   "Fort Smith",
+   "Fayetteville",
+   "Hot Springs",
+   "Memphis",
+   "Jackson",
+   "Oklahoma City"
+  ],
+  "funFact": "General Douglas MacArthur was born here in 1880, in an arsenal building that is now a military history museum.",
+  "otherCities": [
+   "Fort Smith",
+   "Fayetteville",
+   "Hot Springs"
+  ]
+ },
+ {
+  "place": "California",
+  "capital": "Sacramento",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Rails Go East",
+    "text": "In 1863 workers here began laying the first tracks of the railroad that would link the country coast to coast."
+   },
+   {
+    "hook": "Miners' Supply Stop",
+    "text": "Gold was found at a sawmill not far east in 1848, and this city became the supply stop for miners."
+   },
+   {
+    "hook": "Pony Express Finish",
+    "text": "Riders on fast horses carried mail across the country and ended their long trail in this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "River Name",
+    "text": "It is named for a river, and the name comes from a Spanish word for a solemn ceremony."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with S, has ten letters, and the first part sounds like 'sack'."
+   }
+  ],
+  "cityDistractors": [
+   "Los Angeles",
+   "San Francisco",
+   "San Diego",
+   "San Jose",
+   "Carson City",
+   "Salem"
+  ],
+  "funFact": "After the great flood of 1862, this city spent years raising its downtown streets with dirt, so old first floors became basements.",
+  "otherCities": [
+   "Los Angeles",
+   "San Francisco",
+   "San Diego"
+  ]
+ },
+ {
+  "place": "Colorado",
+  "capital": "Denver",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Gold Camp",
+    "text": "Gold seekers started this city in 1858 where a creek meets a river, at the foot of the Rocky Mountains."
+   },
+   {
+    "hook": "Coin Factory",
+    "text": "One of the country's coin factories is here, and coins it makes are stamped with a small letter D."
+   },
+   {
+    "hook": "Mile High",
+    "text": "One step on the Capitol stairs here is marked as exactly one mile, or 5,280 feet, above sea level."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Governor James",
+    "text": "It is named after a governor named James who ran a faraway territory in the 1850s."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with D, has six letters, and the first part sounds like a wild animal's home, 'den'."
+   }
+  ],
+  "cityDistractors": [
+   "Colorado Springs",
+   "Boulder",
+   "Aurora",
+   "Fort Collins",
+   "Salt Lake City",
+   "Cheyenne"
+  ],
+  "funFact": "Its airport covers about 53 square miles, roughly twice the size of Manhattan, and its roof looks like snowy mountain peaks.",
+  "otherCities": [
+   "Colorado Springs",
+   "Boulder",
+   "Aurora"
+  ]
+ },
+ {
+  "place": "Connecticut",
+  "capital": "Hartford",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Hiding Tree",
+    "text": "A story says a huge oak tree here once hid an important paper from the king's men."
+   },
+   {
+    "hook": "First Bikes",
+    "text": "In 1878 a sewing machine factory here built the first Columbia bicycles, with huge front wheels, for the Pope company."
+   },
+   {
+    "hook": "Famous Author",
+    "text": "The author of Tom Sawyer lived in a bright brick house here that looks a bit like a steamboat."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Deer And River",
+    "text": "It begins with a word for a male deer and ends with a word for a shallow place to cross a river."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with H, has eight letters, and sounds like 'heart' plus the car brand Ford."
+   }
+  ],
+  "cityDistractors": [
+   "New Haven",
+   "Bridgeport",
+   "Stamford",
+   "Providence",
+   "Albany",
+   "Boston"
+  ],
+  "funFact": "A newspaper that began here in 1764 says it is the oldest in the country still being printed.",
+  "otherCities": [
+   "New Haven",
+   "Bridgeport",
+   "Stamford"
+  ]
+ },
+ {
+  "place": "Delaware",
+  "capital": "Dover",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Penn's Plan",
+    "text": "The central town square here, called the Green, comes from a plan made by William Penn in 1683."
+   },
+   {
+    "hook": "Tavern Vote",
+    "text": "A tavern here hosted the vote in 1787 that made its state the first to approve the Constitution."
+   },
+   {
+    "hook": "Record Maker",
+    "text": "Eldridge Johnson, who built the company that sold the Victrola record player, grew up in this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "White Cliffs",
+    "text": "It shares its name with a famous port in England that is known for chalky white cliffs."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with D, has five letters, and rhymes with 'clover'."
+   }
+  ],
+  "cityDistractors": [
+   "Wilmington",
+   "Newark",
+   "Rehoboth Beach",
+   "Philadelphia",
+   "Annapolis",
+   "Trenton"
+  ],
+  "funFact": "This is the only state capital whose fire department is made up of volunteers.",
+  "otherCities": [
+   "Wilmington",
+   "Newark",
+   "Rehoboth Beach"
+  ]
+ },
+ {
+  "place": "Florida",
+  "capital": "Tallahassee",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Halfway Pick",
+    "text": "In 1824 this spot was picked as capital because it lay about halfway between two older, rival towns."
+   },
+   {
+    "hook": "Movie Spring",
+    "text": "Scenes of the 1954 movie Creature from the Black Lagoon were filmed in a huge, deep spring near here."
+   },
+   {
+    "hook": "Candy Stripes",
+    "text": "The old capitol here has red-and-white candy-striped awnings, and a tall new capitol tower rises right behind it."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Old Town",
+    "text": "The name comes from a Native American word that means something like 'old town'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with T, has eleven letters, and sounds like 'tal-uh-HASS-ee'."
+   }
+  ],
+  "cityDistractors": [
+   "Miami",
+   "Orlando",
+   "Tampa",
+   "Jacksonville",
+   "Atlanta",
+   "Montgomery"
+  ],
+  "funFact": "Spanish explorers camped near here in the winter of 1539 and are often said to have held the first Christmas in the continental United States.",
+  "otherCities": [
+   "Miami",
+   "Orlando",
+   "Tampa"
+  ]
+ },
+ {
+  "place": "Georgia",
+  "capital": "Atlanta",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Terminus",
+    "text": "Railroad lines met here, and the spot was first called Terminus, which means the end of the line."
+   },
+   {
+    "hook": "Fizzy Drink",
+    "text": "A famous fizzy soda was invented here in 1886 by a pharmacist, and it first cost five cents a glass."
+   },
+   {
+    "hook": "Busy Airport",
+    "text": "One of the world's busiest airports is here, and it has led the list for passengers almost every year since 1998."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Ocean Cousin",
+    "text": "Its name is a made-up girl-sounding version of the name of a huge ocean."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with A, has seven letters, and sounds like 'Atlantic' with the end changed."
+   }
+  ],
+  "cityDistractors": [
+   "Savannah",
+   "Augusta",
+   "Macon",
+   "Tallahassee",
+   "Columbia",
+   "Montgomery"
+  ],
+  "funFact": "More than seventy streets in this city have the word Peachtree in their names.",
+  "otherCities": [
+   "Savannah",
+   "Augusta",
+   "Columbus"
+  ]
+ },
+ {
+  "place": "Hawaii",
+  "capital": "Honolulu",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Diamond Head",
+    "text": "A crater here got its English name when sailors found sparkling crystals on its slopes and thought they were diamonds."
+   },
+   {
+    "hook": "Royal Lights",
+    "text": "A royal palace here had electric lights in 1887, four years before the White House did."
+   },
+   {
+    "hook": "Tiny Guitar",
+    "text": "The ukulele, a small guitar-like instrument, was first made here in the 1880s by woodworkers from Portugal's Madeira islands."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Safe Harbor",
+    "text": "Its name comes from words that mean 'sheltered bay' or 'place of shelter'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with H, has eight letters, and ends with 'lulu'."
+   }
+  ],
+  "cityDistractors": [
+   "Hilo",
+   "Kailua",
+   "Pearl City",
+   "Kahului",
+   "Wailuku",
+   "Kapolei"
+  ],
+  "funFact": "Duke Kahanamoku, who won Olympic swimming gold and helped spread surfing around the world, was born here in 1890.",
+  "otherCities": [
+   "Hilo",
+   "Kailua",
+   "Pearl City"
+  ]
+ },
+ {
+  "place": "Idaho",
+  "capital": "Boise",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Basque Block",
+    "text": "A downtown block here honors one of the country's biggest Basque communities, with a museum, a pelota court and traditional food."
+   },
+   {
+    "hook": "Falcon Rescue",
+    "text": "A group based here helped bring peregrine falcons back from the edge of extinction and still breeds rare birds of prey."
+   },
+   {
+    "hook": "Underground Heat",
+    "text": "Hot water from deep underground has warmed buildings here since 1892, making it a pioneer of this kind of heating."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "French Woods",
+    "text": "It comes from a French word that means 'wooded', because trees line the river here."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with B, has five letters, and sounds like 'boy' plus 'see'."
+   }
+  ],
+  "cityDistractors": [
+   "Meridian",
+   "Nampa",
+   "Idaho Falls",
+   "Pocatello",
+   "Salt Lake City",
+   "Helena"
+  ],
+  "funFact": "In 1967 Jack Simplot of this city shook hands on a deal to supply frozen french fries to McDonald's.",
+  "otherCities": [
+   "Idaho Falls",
+   "Pocatello",
+   "Coeur d'Alene"
+  ]
+ },
+ {
+  "place": "Illinois",
+  "capital": "Springfield",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Long Nine",
+    "text": "A group of very tall lawmakers called the Long Nine, including young Abraham Lincoln, helped move the state capital here."
+   },
+   {
+    "hook": "Horseshoe Lunch",
+    "text": "An open-faced sandwich of toast, meat, fries and cheese sauce, called the horseshoe, was invented in this city."
+   },
+   {
+    "hook": "Lincoln's Home",
+    "text": "The 16th president lived here for 24 years, and visitors can tour his house and his tomb."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Cartoon Town",
+    "text": "A famous cartoon family lives in a made-up town with the same name as this capital."
+   },
+   {
+    "hook": "Two Parts",
+    "text": "Its name joins a season and a grassy place where crops grow."
+   }
+  ],
+  "cityDistractors": [
+   "Chicago",
+   "Peoria",
+   "Rockford",
+   "Indianapolis",
+   "Madison",
+   "Des Moines"
+  ],
+  "funFact": "Frank Lloyd Wright designed the Dana-Thomas House here in 1902, and it still has many of the furnishings he designed for it.",
+  "otherCities": [
+   "Chicago",
+   "Peoria",
+   "Rockford"
+  ]
+ },
+ {
+  "place": "Indiana",
+  "capital": "Indianapolis",
+  "capitalAliases": [
+   "Indy"
+  ],
+  "cityClues": [
+   {
+    "hook": "Hair Care Pioneer",
+    "text": "Madam C. J. Walker built a hair-care factory here that made her one of America's first self-made women millionaires."
+   },
+   {
+    "hook": "Circle Plan",
+    "text": "A man who helped plan Washington, D.C. laid out this city's streets in 1821, spreading out from a big circle."
+   },
+   {
+    "hook": "Speedway",
+    "text": "Race cars zoom around a famous track here for 500 miles, and the winner kisses a line of old bricks."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "State Plus City",
+    "text": "Its name is the state's name plus the Greek word for 'city'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "Say the state's name, then add 'polis'; it starts with I and has twelve letters."
+   }
+  ],
+  "cityDistractors": [
+   "Fort Wayne",
+   "Evansville",
+   "South Bend",
+   "Chicago",
+   "Louisville",
+   "Columbus"
+  ],
+  "funFact": "One of the first insulin medicines for people with diabetes was made here by a drug company starting in 1923.",
+  "otherCities": [
+   "Fort Wayne",
+   "Evansville",
+   "South Bend"
+  ]
+ },
+ {
+  "place": "Iowa",
+  "capital": "Des Moines",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Food Prize",
+    "text": "The World Food Prize, often called the Nobel Prize for food and farming, is given out here each year."
+   },
+   {
+    "hook": "Ancient Site",
+    "text": "In 2010 workers digging for a new plant here found a 7,000-year-old site with old house remains and over 6,000 artifacts."
+   },
+   {
+    "hook": "Two Rivers",
+    "text": "Two rivers meet right beside downtown here, and one is named for a furry animal with a ringed tail."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "French Monks",
+    "text": "The name is French and means 'of the monks', and it came from the river."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "Say it 'duh MOYN'; it is two words and starts with D."
+   }
+  ],
+  "cityDistractors": [
+   "Cedar Rapids",
+   "Davenport",
+   "Iowa City",
+   "Omaha",
+   "Madison",
+   "Lincoln"
+  ],
+  "funFact": "The state capitol here is the only one in the country with five domes, and its main dome is covered in gold leaf.",
+  "otherCities": [
+   "Cedar Rapids",
+   "Davenport",
+   "Iowa City"
+  ]
+ },
+ {
+  "place": "Kansas",
+  "capital": "Topeka",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Railroad Offices",
+    "text": "A famous railroad named in a 1940s movie song kept its general offices here for many years."
+   },
+   {
+    "hook": "Shoe Chain",
+    "text": "Two cousins started the Payless shoe chain here in 1956, with budget stores where shoppers picked out their own shoes."
+   },
+   {
+    "hook": "Climb The Dome",
+    "text": "Visitors can climb 296 steps up inside the capitol dome and step out onto a high balcony."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Potato Patch",
+    "text": "The name comes from a Native American phrase often explained as 'a good place to dig potatoes'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with T, has six letters, and sounds like 'toe-PEE-kuh'."
+   }
+  ],
+  "cityDistractors": [
+   "Wichita",
+   "Kansas City",
+   "Overland Park",
+   "Oklahoma City",
+   "Lincoln",
+   "Jefferson City"
+  ],
+  "funFact": "In 2010 the mayor temporarily renamed this city after a famous search engine to try to win a contest.",
+  "otherCities": [
+   "Wichita",
+   "Kansas City",
+   "Overland Park"
+  ]
+ },
+ {
+  "place": "Kentucky",
+  "capital": "Frankfort",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Capital Contest",
+    "text": "In 1792 this small town beat bigger rivals to become capital by offering a log house and building supplies."
+   },
+   {
+    "hook": "Pioneer Grave",
+    "text": "The famous frontiersman Daniel Boone was reburied in 1845 in a cemetery on a hill overlooking the river here."
+   },
+   {
+    "hook": "Stair Without Support",
+    "text": "An old stone capitol here, built in 1830, has a spiral staircase that curves up with no support in the middle."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Frank's Crossing",
+    "text": "It comes from 'Frank's ford', a shallow place where people crossed the river long ago."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with a boy's name, Frank, and ends with a word for a stronghold, fort; nine letters in all."
+   }
+  ],
+  "cityDistractors": [
+   "Louisville",
+   "Lexington",
+   "Bowling Green",
+   "Nashville",
+   "Charleston",
+   "Columbus"
+  ],
+  "funFact": "A working clock built from living flowers sits on the capitol lawn here, so the time is told by blossoms.",
+  "otherCities": [
+   "Louisville",
+   "Lexington",
+   "Bowling Green"
+  ]
+ },
+ {
+  "place": "Louisiana",
+  "capital": "Baton Rouge",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Castle Capitol",
+    "text": "The old capitol here looks like a medieval castle on a bluff, with a roof of colored stained glass."
+   },
+   {
+    "hook": "Ocean Ships",
+    "text": "Huge ocean ships can sail up a mighty river this far, about 230 miles from the sea, to reach the port here."
+   },
+   {
+    "hook": "Tallest Capitol",
+    "text": "The capitol building here is the tallest state capitol in the country, with a tower of 450 feet."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Red Stick",
+    "text": "The name is a French phrase that means 'red stick'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "Say it in French, 'bah-ton roozh'; it is two words, ten letters, and starts with B."
+   }
+  ],
+  "cityDistractors": [
+   "New Orleans",
+   "Shreveport",
+   "Lafayette",
+   "Houston",
+   "Jackson",
+   "Little Rock"
+  ],
+  "funFact": "Each step up the capitol here is carved with a state's name, in the order the states joined the country.",
+  "otherCities": [
+   "New Orleans",
+   "Shreveport",
+   "Lafayette"
+  ]
+ },
+ {
+  "place": "Maine",
+  "capital": "Augusta",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pilgrim Post",
+    "text": "Pilgrims from Plymouth set up a trading post here in 1628 to swap goods for beaver furs."
+   },
+   {
+    "hook": "Wooden Fort",
+    "text": "A fort first built in 1754 from wooden logs still stands beside the river here."
+   },
+   {
+    "hook": "Free River",
+    "text": "In 1999 the government removed a dam here against its owner's wishes, so salmon and sturgeon could swim upstream again."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Month Cousin",
+    "text": "It is a girl's name that looks like the month before September."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with A, has seven letters, and sounds like 'uh-GUS-tuh'."
+   }
+  ],
+  "cityDistractors": [
+   "Portland",
+   "Bangor",
+   "Lewiston",
+   "Concord",
+   "Montpelier",
+   "Boston"
+  ],
+  "funFact": "Before it was Augusta, this spot was called Cushnoc, a Native word meaning head of the tide.",
+  "otherCities": [
+   "Portland",
+   "Bangor",
+   "Lewiston"
+  ]
+ },
+ {
+  "place": "Maryland",
+  "capital": "Annapolis",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Nail-Free Dome",
+    "text": "The state house here has the largest wooden dome in the country built without nails."
+   },
+   {
+    "hook": "Nation's Capital",
+    "text": "For about nine months in 1783 and 1784, this small city served as the capital of the whole country."
+   },
+   {
+    "hook": "Ego Alley",
+    "text": "Boat owners cruise slowly up a narrow harbor waterway here called Ego Alley, hoping people will notice their boats."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Anne's City",
+    "text": "It means 'Anne's city' and was named for a British princess who became queen."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with A, has nine letters, and ends with 'polis', the Greek word for city."
+   }
+  ],
+  "cityDistractors": [
+   "Baltimore",
+   "Frederick",
+   "Ocean City",
+   "Dover",
+   "Richmond",
+   "Harrisburg"
+  ],
+  "funFact": "Each year, students at the naval school here climb a greased stone pillar to swap a hat on top.",
+  "otherCities": [
+   "Baltimore",
+   "Frederick",
+   "Ocean City"
+  ]
+ },
+ {
+  "place": "Massachusetts",
+  "capital": "Boston",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Oldest School",
+    "text": "A school founded here in 1635 is the oldest public school in the country, and it is still teaching."
+   },
+   {
+    "hook": "First Subway",
+    "text": "In 1897 this city opened the first subway in North America, and part of it still carries riders."
+   },
+   {
+    "hook": "Green Monster",
+    "text": "Fenway Park, built in 1912, is the oldest active ballpark in major league baseball, with a 37-foot wall called the Green Monster."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "English Twin",
+    "text": "It was named after a town in England that has the very same name."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with B, has six letters, and sounds like 'boss' plus 'ton'."
+   }
+  ],
+  "cityDistractors": [
+   "Worcester",
+   "Springfield",
+   "Cambridge",
+   "Providence",
+   "Hartford",
+   "Concord"
+  ],
+  "funFact": "Cows once grazed in the oldest public park in the country, right in the middle of this city.",
+  "otherCities": [
+   "Worcester",
+   "Springfield",
+   "Cambridge"
+  ]
+ },
+ {
+  "place": "Michigan",
+  "capital": "Lansing",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Forest Capital",
+    "text": "In 1847 lawmakers picked a spot that was mostly forest as their new capital, moving away from a bigger city."
+   },
+   {
+    "hook": "Longest River",
+    "text": "The longest river in this state, about 250 miles, flows through the middle of this city."
+   },
+   {
+    "hook": "Old Cars",
+    "text": "Famous cars were built here by a man named Olds, and his factory made this a car town."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Settlers' Hometown",
+    "text": "It was named after a town in New York state, where many early settlers had come from."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with L, has seven letters, and sounds like 'lance' plus 'ing'."
+   }
+  ],
+  "cityDistractors": [
+   "Detroit",
+   "Grand Rapids",
+   "Ann Arbor",
+   "Flint",
+   "Madison",
+   "Columbus"
+  ],
+  "funFact": "Basketball star Magic Johnson grew up in this city, and a newspaper writer gave him his nickname when he was 15.",
+  "otherCities": [
+   "Detroit",
+   "Grand Rapids",
+   "Ann Arbor"
+  ]
+ },
+ {
+  "place": "Minnesota",
+  "capital": "Saint Paul",
+  "capitalAliases": [
+   "St Paul",
+   "St. Paul"
+  ],
+  "cityClues": [
+   {
+    "hook": "River's End",
+    "text": "This is the farthest point upriver that big steamboats could reach on the mighty Mississippi."
+   },
+   {
+    "hook": "Peanuts Creator",
+    "text": "The cartoonist who drew Snoopy and Charlie Brown grew up here and published his first strips in a local newspaper."
+   },
+   {
+    "hook": "Ice Palace",
+    "text": "A winter carnival that began here in 1886 has built giant palaces out of blocks of ice."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Chapel Name",
+    "text": "It is named for a little chapel, and the second word is a boy's name that rhymes with 'ball'."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It is half of a famous pair, and it starts with S and ends with a boy's name rhyming with 'ball'."
+   }
+  ],
+  "cityDistractors": [
+   "Minneapolis",
+   "Duluth",
+   "Rochester",
+   "Bloomington",
+   "Madison",
+   "Des Moines"
+  ],
+  "funFact": "Before it got its present name in 1841, this settlement was called Pig's Eye, after a tavern keeper's nickname.",
+  "otherCities": [
+   "Minneapolis",
+   "Duluth",
+   "Rochester"
+  ]
+ },
+ {
+  "place": "Mississippi",
+  "capital": "Jackson",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Buried Volcano",
+    "text": "An extinct volcano lies nearly 3,000 feet under this city, and it has been quiet for over 65 million years."
+   },
+   {
+    "hook": "Lung Transplant",
+    "text": "In 1963 doctors here performed the world's first human lung transplant."
+   },
+   {
+    "hook": "Golden Eagle",
+    "text": "A gold-covered eagle with a 15-foot wingspan perches on top of the capitol dome here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Seventh President",
+    "text": "It is named for the seventh president of the United States."
+   },
+   {
+    "hook": "Letter Clue",
+    "text": "It starts with J, has seven letters, and ends with 'son'."
+   }
+  ],
+  "cityDistractors": [
+   "Gulfport",
+   "Biloxi",
+   "Hattiesburg",
+   "Memphis",
+   "Baton Rouge",
+   "Montgomery"
+  ],
+  "funFact": "Pulitzer Prize author Eudora Welty called one house here home for over seventy years, and visitors can tour it.",
+  "otherCities": [
+   "Gulfport",
+   "Biloxi",
+   "Hattiesburg"
+  ]
+ },
+ {
+  "place": "Missouri",
+  "capital": "Jefferson City",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Giant Doors",
+    "text": "The bronze front doors of the capitol here are each 13 by 18 feet, the biggest cast since Roman times."
+   },
+   {
+    "hook": "Lightning Strike",
+    "text": "In 1911 lightning struck the old capitol dome here and burned the building down, so a bigger one was built."
+   },
+   {
+    "hook": "Rail Trail",
+    "text": "A famous trail, the longest of its kind in the country at about 240 miles, follows an old railroad track near here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Declaration Writer",
+    "text": "It is named for the man who wrote the Declaration of Independence and was the third president."
+   },
+   {
+    "hook": "Two Words",
+    "text": "Its name has two words: the last name of that third president, then a word for a big town."
+   }
+  ],
+  "cityDistractors": [
+   "St. Louis",
+   "Kansas City",
+   "Springfield",
+   "Columbia",
+   "Topeka",
+   "Little Rock"
+  ],
+  "funFact": "Inside the capitol here, a huge 1936 mural by the painter Thomas Hart Benton shows scenes from the state's history.",
+  "otherCities": [
+   "St. Louis",
+   "Kansas City",
+   "Springfield"
+  ]
+ }
+]

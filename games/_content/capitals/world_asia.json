@@ -1,0 +1,2071 @@
+[
+ {
+  "place": "Afghanistan",
+  "capital": "Kabul",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Mountain River",
+    "text": "A river flows through this city and heads east to join the Indus, on its way to the Arabian Sea."
+   },
+   {
+    "hook": "Kite Novel",
+    "text": "The Kite Runner, a bestselling novel about two boys and a kite-fighting contest, is set in this city."
+   },
+   {
+    "hook": "High Fort",
+    "text": "A fortress called Bala Hissar, meaning 'high fort', has guarded this city from its ridge for over 1,000 years."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Five Letters",
+    "text": "Its name has just five letters and begins with K."
+   },
+   {
+    "hook": "Cow Cousin",
+    "text": "It sounds like 'KAH-bull', and the second half rhymes with a male cow, a bull."
+   }
+  ],
+  "cityDistractors": [
+   "Kandahar",
+   "Herat",
+   "Mazar-i-Sharif",
+   "Islamabad",
+   "Tehran",
+   "Tashkent"
+  ],
+  "funFact": "Babur, founder of the Mughal dynasty, is said to have asked to be buried in a terraced Kabul garden that visitors still enjoy.",
+  "otherCities": [
+   "Kandahar",
+   "Herat",
+   "Mazar-i-Sharif"
+  ]
+ },
+ {
+  "place": "Armenia",
+  "capital": "Yerevan",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Book Vault",
+    "text": "A library here guards more than 20,000 hand-written books, some over 1,000 years old, many with painted pages."
+   },
+   {
+    "hook": "Pink Stone",
+    "text": "Many buildings are made of rosy volcanic stone called tuff, so the city glows pink in the late sun."
+   },
+   {
+    "hook": "Twin Peaks",
+    "text": "A snowy twin-peaked volcano nearly 17,000 feet high towers over the skyline, though it stands across the border."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Ancient Fort",
+    "text": "Its name probably comes from Erebuni, an ancient hilltop fortress built here in 782 BC."
+   },
+   {
+    "hook": "Seven Letters",
+    "text": "It starts with Y, has seven letters, and sounds like 'yeh-reh-VAHN'."
+   }
+  ],
+  "cityDistractors": [
+   "Gyumri",
+   "Vanadzor",
+   "Tbilisi",
+   "Baku",
+   "Tehran",
+   "Ankara"
+  ],
+  "funFact": "Armenia has its own alphabet, invented by Mesrop Mashtots around the year 405, and it is still used today.",
+  "otherCities": [
+   "Gyumri",
+   "Vanadzor"
+  ]
+ },
+ {
+  "place": "Azerbaijan",
+  "capital": "Baku",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Oil Boom",
+    "text": "Around the year 1900, about half of the oil sold around the world came from wells in and around this city."
+   },
+   {
+    "hook": "Below Sea Level",
+    "text": "At about 92 feet below sea level, this is the lowest-lying national capital in the world."
+   },
+   {
+    "hook": "Flame Towers",
+    "text": "Three skyscrapers shaped like flames light up the night sky, beside the biggest lake on Earth."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Four Letters",
+    "text": "It has just four letters and begins with B."
+   },
+   {
+    "hook": "Zoo Rhyme",
+    "text": "It sounds like 'bah-KOO', rhyming with 'zoo' and 'moo'."
+   }
+  ],
+  "cityDistractors": [
+   "Ganja",
+   "Sumgait",
+   "Tbilisi",
+   "Yerevan",
+   "Tehran",
+   "Makhachkala"
+  ],
+  "funFact": "Near Baku, a hillside called Yanar Dag has natural gas flames that have burned for decades, and its name means 'burning mountain'.",
+  "otherCities": [
+   "Ganja",
+   "Sumgait"
+  ]
+ },
+ {
+  "place": "Bahrain",
+  "capital": "Manama",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Oil Firsts",
+    "text": "In 1932 this island nation became the first Gulf country on the Arab side to strike oil."
+   },
+   {
+    "hook": "Causeway Link",
+    "text": "A causeway of bridges about 15 miles long links this island nation to its giant neighbor on the mainland."
+   },
+   {
+    "hook": "Wind Skyscraper",
+    "text": "Its twin skyscrapers were the first in the world with giant wind turbines built into their design."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Place To Sleep",
+    "text": "Its name is thought to come from an Arabic word meaning 'a place to sleep'."
+   },
+   {
+    "hook": "Pajama Rhyme",
+    "text": "It has six letters, starts with M, and rhymes with 'pajama'."
+   }
+  ],
+  "cityDistractors": [
+   "Muharraq",
+   "Riffa",
+   "Dubai",
+   "Doha",
+   "Riyadh",
+   "Dammam"
+  ],
+  "funFact": "A lone mesquite called the Tree of Life, over 400 years old, grows in the desert, and nobody is sure how it finds water.",
+  "otherCities": [
+   "Muharraq",
+   "Riffa"
+  ]
+ },
+ {
+  "place": "Bangladesh",
+  "capital": "Dhaka",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Woven Air",
+    "text": "Cloth called muslin, woven near here long ago, was so fine and thin that people nicknamed it woven air."
+   },
+   {
+    "hook": "Giant Cutouts",
+    "text": "A famous American architect, Louis Kahn, designed a huge concrete parliament here with giant circles and triangles cut into its walls."
+   },
+   {
+    "hook": "Pink Palace",
+    "text": "A pink palace beside the Buriganga River, once home to a local nawab, is now a museum."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Orange Tree",
+    "text": "One old story says it was named after the dhak tree, which has bright orange flowers."
+   },
+   {
+    "hook": "Five Letters",
+    "text": "It has five letters, starts with D, and sounds like 'DAH-kuh'."
+   }
+  ],
+  "cityDistractors": [
+   "Chittagong",
+   "Sylhet",
+   "Khulna",
+   "Kolkata",
+   "New Delhi",
+   "Kathmandu"
+  ],
+  "funFact": "Dhaka's rickshaws are hand-painted with flowers and movie stars, and UNESCO lists rickshaw painting as world cultural heritage.",
+  "otherCities": [
+   "Chittagong",
+   "Sylhet",
+   "Khulna"
+  ]
+ },
+ {
+  "place": "Bhutan",
+  "capital": "Thimphu",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Happiness Capital",
+    "text": "This is the capital of a country that measures its success by Gross National Happiness, not just by money."
+   },
+   {
+    "hook": "No Traffic Lights",
+    "text": "The whole country has no traffic lights, so white-gloved police officers wave cars along with graceful hand signals here."
+   },
+   {
+    "hook": "Giant Buddha",
+    "text": "A golden Buddha about 170 feet tall sits on a hill above the valley and holds over 100,000 small Buddha statues inside."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Thimble Start",
+    "text": "It begins like the word 'thimble' and has seven letters."
+   },
+   {
+    "hook": "Thim Poo",
+    "text": "It sounds like 'thim-POO', with the last part spelled p-h-u."
+   }
+  ],
+  "cityDistractors": [
+   "Paro",
+   "Punakha",
+   "Kathmandu",
+   "Dhaka",
+   "Gangtok",
+   "Guwahati"
+  ],
+  "funFact": "Legend says a monk invented the takin, Bhutan's national animal, by sticking a goat's head onto a cow's skeleton.",
+  "otherCities": [
+   "Paro",
+   "Punakha",
+   "Phuntsholing"
+  ]
+ },
+ {
+  "place": "Brunei",
+  "capital": "Bandar Seri Begawan",
+  "capitalAliases": [
+   "Bandar",
+   "BSB"
+  ],
+  "cityClues": [
+   {
+    "hook": "Split Country",
+    "text": "It sits on the island of Borneo, in a tiny country that Malaysia splits into two separate pieces."
+   },
+   {
+    "hook": "Water Village",
+    "text": "Thousands of people live in a village of wooden houses on stilts over a river, once called the Venice of the East."
+   },
+   {
+    "hook": "Stone Boat",
+    "text": "A golden-domed mosque rises from a lagoon, with a stone copy of a royal ship beside it, as if sailing."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Port Town",
+    "text": "Its name has three parts, and the first part means 'port' or 'town' in the Malay language."
+   },
+   {
+    "hook": "Tricky Sound",
+    "text": "It has 17 letters in three words, and it is said 'BAN-dar SEH-ree beh-GAH-wan'."
+   }
+  ],
+  "cityDistractors": [
+   "Kuala Belait",
+   "Kuching",
+   "Kota Kinabalu",
+   "Kuala Lumpur",
+   "Jakarta",
+   "Manila"
+  ],
+  "funFact": "The Sultan's palace has 1,788 rooms, and Guinness World Records lists it as the biggest residential palace in the world.",
+  "otherCities": [
+   "Kuala Belait",
+   "Seria",
+   "Tutong"
+  ]
+ },
+ {
+  "place": "Cambodia",
+  "capital": "Phnom Penh",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Silver Floor",
+    "text": "A pagoda inside the royal palace has a floor made of more than 5,000 silver tiles, each weighing over two pounds."
+   },
+   {
+    "hook": "Pearl Of Asia",
+    "text": "Its French-built boulevards and Art Deco buildings once earned this city the nickname Pearl of Asia."
+   },
+   {
+    "hook": "Four Arms",
+    "text": "Three rivers meet here, including the mighty Mekong, forming four waterways like a giant X."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Hill Lady",
+    "text": "Its name means the hill of a woman, and legend says she found four statues in a floating log."
+   },
+   {
+    "hook": "Two Words",
+    "text": "It has two words, both starting with P, and nine letters in all."
+   }
+  ],
+  "cityDistractors": [
+   "Siem Reap",
+   "Battambang",
+   "Sihanoukville",
+   "Bangkok",
+   "Hanoi",
+   "Vientiane"
+  ],
+  "funFact": "Each year the Tonle Sap River flows backward for months, because the swollen Mekong pushes its water the other way.",
+  "otherCities": [
+   "Siem Reap",
+   "Battambang",
+   "Sihanoukville"
+  ]
+ },
+ {
+  "place": "China",
+  "capital": "Beijing",
+  "capitalAliases": [
+   "Peking"
+  ],
+  "cityClues": [
+   {
+    "hook": "Twin Olympics",
+    "text": "This is the first city ever to host both the Summer Olympics and the Winter Olympics."
+   },
+   {
+    "hook": "Palace City",
+    "text": "A walled palace with about 980 buildings was home to 24 emperors across nearly 500 years."
+   },
+   {
+    "hook": "Heaven Temple",
+    "text": "Emperors went to a round temple with dark blue roofs here to pray for good harvests."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Northern Capital",
+    "text": "Its name means 'northern capital', and another big city, Nanjing, means 'southern capital'."
+   },
+   {
+    "hook": "Same Ending",
+    "text": "It has seven letters, starts with B, and ends with the same four letters as Nanjing."
+   }
+  ],
+  "cityDistractors": [
+   "Shanghai",
+   "Hong Kong",
+   "Chengdu",
+   "Tokyo",
+   "Seoul",
+   "Ulaanbaatar"
+  ],
+  "funFact": "English speakers once called this city Peking, and a famous crispy roast duck dish still carries that old name.",
+  "otherCities": [
+   "Shanghai",
+   "Hong Kong",
+   "Guangzhou"
+  ]
+ },
+ {
+  "place": "East Timor",
+  "capital": "Dili",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Reef Boats",
+    "text": "Boats from here reach an island whose reefs have some of the most fish species per site ever recorded."
+   },
+   {
+    "hook": "Official Portuguese",
+    "text": "Portuguese and Tetum are official languages here, and no other independent country in Asia has Portuguese as official."
+   },
+   {
+    "hook": "First Of Century",
+    "text": "This is the capital of the first new country of the 21st century, independent since 2002."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Four Letters",
+    "text": "It has just four letters and starts with D."
+   },
+   {
+    "hook": "Dilly Dally",
+    "text": "It sounds like 'dilly', as in 'dilly-dally'."
+   }
+  ],
+  "cityDistractors": [
+   "Darwin",
+   "Kupang",
+   "Denpasar",
+   "Jakarta",
+   "Port Moresby",
+   "Manila"
+  ],
+  "funFact": "The Timor Hybrid, a natural cross of two coffee species found here in 1927, is now used to breed coffee worldwide.",
+  "otherCities": [
+   "Baucau"
+  ]
+ },
+ {
+  "place": "Georgia",
+  "capital": "Tbilisi",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Wine Origins",
+    "text": "The land around this city is thought to be where wine began about 8,000 years ago, made in buried clay jars."
+   },
+   {
+    "hook": "Mother Statue",
+    "text": "A 66-foot aluminum woman on a hilltop holds a sword for enemies and a bowl for friends."
+   },
+   {
+    "hook": "Hilltop Fortress",
+    "text": "A fortress above the old town, first built in the 4th century, can be reached by cable car."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Warm Word",
+    "text": "Its name comes from an old word meaning 'warm', because of hot springs bubbling up there."
+   },
+   {
+    "hook": "Tricky Start",
+    "text": "It has seven letters, starts with T and B side by side, and sounds like 'tbee-LEE-see'."
+   }
+  ],
+  "cityDistractors": [
+   "Batumi",
+   "Kutaisi",
+   "Yerevan",
+   "Baku",
+   "Ankara",
+   "Moscow"
+  ],
+  "funFact": "A legend says a king's falcon chased a pheasant and both fell into hot water, so he built a city there.",
+  "otherCities": [
+   "Batumi",
+   "Kutaisi"
+  ]
+ },
+ {
+  "place": "India",
+  "capital": "New Delhi",
+  "capitalAliases": [
+   "Delhi"
+  ],
+  "cityClues": [
+   {
+    "hook": "Planned Capital",
+    "text": "Two British architects, Lutyens and Baker, planned this city in the 1910s, and it officially opened as a capital in 1931."
+   },
+   {
+    "hook": "Rustless Pillar",
+    "text": "An iron pillar nearby, about 1,600 years old and over 23 feet tall, has barely rusted."
+   },
+   {
+    "hook": "Lotus Temple",
+    "text": "A white temple shaped like a giant lotus flower, with 27 marble petals, sits in a garden."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Brand New",
+    "text": "It was built about a hundred years ago next to a much older city, which is why its name starts with 'New'."
+   },
+   {
+    "hook": "Belly Jelly",
+    "text": "After 'New', it is a five-letter word that starts with D and rhymes with 'belly' and 'jelly'."
+   }
+  ],
+  "cityDistractors": [
+   "Mumbai",
+   "Kolkata",
+   "Bengaluru",
+   "Chennai",
+   "Islamabad",
+   "Dhaka"
+  ],
+  "funFact": "Humayun's Tomb, a red and cream garden tomb here, helped inspire the design of the Taj Mahal.",
+  "otherCities": [
+   "Mumbai",
+   "Kolkata",
+   "Chennai"
+  ]
+ },
+ {
+  "place": "Indonesia",
+  "capital": "Jakarta",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Old Name",
+    "text": "For over 300 years this city was called Batavia, a name given by Dutch traders in 1619."
+   },
+   {
+    "hook": "Giant City",
+    "text": "It is the biggest city in Southeast Asia, on the northwest coast of the island of Java."
+   },
+   {
+    "hook": "Golden Flame",
+    "text": "A tall white monument topped with a golden flame, covered in real gold leaf, rises in a huge central square."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Complete Victory",
+    "text": "Its name comes from 'Jayakarta', an old word meaning 'complete victory'."
+   },
+   {
+    "hook": "Karta Ending",
+    "text": "It starts with J, has seven letters, and ends with the same five letters as Yogyakarta."
+   }
+  ],
+  "cityDistractors": [
+   "Surabaya",
+   "Bandung",
+   "Denpasar",
+   "Medan",
+   "Kuala Lumpur",
+   "Singapore"
+  ],
+  "funFact": "Jakarta's nickname is the Big Durian, after a spiky, smelly fruit that many people love, just like New York's Big Apple.",
+  "otherCities": [
+   "Surabaya",
+   "Bandung",
+   "Medan"
+  ]
+ },
+ {
+  "place": "Iran",
+  "capital": "Tehran",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Jewel Globe",
+    "text": "A bank vault here displays a globe of the Earth made from gold and more than 50,000 jewels."
+   },
+   {
+    "hook": "Volcano View",
+    "text": "On clear days you can see the tallest volcano in Asia, about 18,000 feet high, some 40 miles to the northeast."
+   },
+   {
+    "hook": "White Gateway",
+    "text": "A 148-foot white marble gateway tower, finished in 1971, is one of the city's best-known landmarks."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Six Letters",
+    "text": "It starts with T and has six letters."
+   },
+   {
+    "hook": "Ran Fast",
+    "text": "It ends with the word 'ran', as in 'she ran fast', and sounds like 'teh-RAN'."
+   }
+  ],
+  "cityDistractors": [
+   "Isfahan",
+   "Shiraz",
+   "Tabriz",
+   "Mashhad",
+   "Baghdad",
+   "Ankara"
+  ],
+  "funFact": "Its Museum of Contemporary Art is considered to hold the most valuable collection of Western modern art outside Europe and North America.",
+  "otherCities": [
+   "Isfahan",
+   "Shiraz",
+   "Tabriz"
+  ]
+ },
+ {
+  "place": "Iraq",
+  "capital": "Baghdad",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Round City",
+    "text": "This city was laid out as a giant circle beside the Tigris River in the year 762."
+   },
+   {
+    "hook": "Biggest City",
+    "text": "In the 800s it was probably the biggest city in the world, with perhaps a million people."
+   },
+   {
+    "hook": "Story Home",
+    "text": "Many tales from One Thousand and One Nights take place in this city, ruled in the stories by Caliph Harun al-Rashid."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Given Name",
+    "text": "Its name may come from old words meaning 'given by God'."
+   },
+   {
+    "hook": "Ends In Dad",
+    "text": "It has seven letters, starts with B, and ends with the word 'dad'."
+   }
+  ],
+  "cityDistractors": [
+   "Basra",
+   "Mosul",
+   "Erbil",
+   "Damascus",
+   "Amman",
+   "Tehran"
+  ],
+  "funFact": "Scholars at Baghdad's House of Wisdom, including al-Khwarizmi, whose name gave us the word algorithm, worked here over 1,000 years ago.",
+  "otherCities": [
+   "Basra",
+   "Mosul",
+   "Erbil"
+  ]
+ },
+ {
+  "place": "Israel",
+  "capital": "Jerusalem",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Ancient Scrolls",
+    "text": "A museum here holds the Dead Sea Scrolls, about 2,000 years old, found in desert caves by a shepherd."
+   },
+   {
+    "hook": "Golden Stone",
+    "text": "A rule from 1918 says buildings must be covered in local pale limestone, so the city glows golden at sunset."
+   },
+   {
+    "hook": "Sultan's Wall",
+    "text": "A stone wall built in the 1500s by Sultan Suleiman the Magnificent still circles the old city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "City Of Peace",
+    "text": "Its name is often said to mean 'city of peace'."
+   },
+   {
+    "hook": "Oregon Ending",
+    "text": "It starts with J, has nine letters, and ends with 'salem', like the capital of Oregon."
+   }
+  ],
+  "cityDistractors": [
+   "Tel Aviv",
+   "Haifa",
+   "Eilat",
+   "Amman",
+   "Beirut",
+   "Cairo"
+  ],
+  "funFact": "More than 2,500 years ago, workers dug a 1,750-foot water tunnel under the city, with two teams starting at opposite ends.",
+  "otherCities": [
+   "Tel Aviv",
+   "Haifa",
+   "Eilat"
+  ]
+ },
+ {
+  "place": "Japan",
+  "capital": "Tokyo",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Loyal Dog",
+    "text": "A dog named Hachiko waited at a train station every day for nearly ten years after his owner died."
+   },
+   {
+    "hook": "Bullet Train",
+    "text": "In 1964 the world's first high-speed bullet train set off from here, just before the city hosted the Olympics."
+   },
+   {
+    "hook": "Mountain View",
+    "text": "On clear winter days, towers here look out to a snow-capped volcano about 60 miles away."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Eastern Capital",
+    "text": "Its name means 'eastern capital' in the language spoken there."
+   },
+   {
+    "hook": "Swap Halves",
+    "text": "It has five letters, and if you swap its two halves, 'To' and 'Kyo', you get the city Kyoto."
+   }
+  ],
+  "cityDistractors": [
+   "Osaka",
+   "Kyoto",
+   "Yokohama",
+   "Hiroshima",
+   "Seoul",
+   "Beijing"
+  ],
+  "funFact": "Until 1868 this city was called Edo, and by the early 1700s it was probably the biggest city in the world.",
+  "otherCities": [
+   "Osaka",
+   "Kyoto",
+   "Yokohama"
+  ]
+ },
+ {
+  "place": "Jordan",
+  "capital": "Amman",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Philadelphia",
+    "text": "More than 2,000 years ago this city was renamed Philadelphia, the same name as a big American city."
+   },
+   {
+    "hook": "Giant Hand",
+    "text": "Pieces of a giant marble hand, once part of a statue of Hercules, rest on a hilltop citadel."
+   },
+   {
+    "hook": "Seven Hills",
+    "text": "It began on seven hills, and a Roman theater cut into one hillside still holds about 6,000 people."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Ancient People",
+    "text": "Its name comes from the Ammonites, an ancient people who lived here more than 3,000 years ago."
+   },
+   {
+    "hook": "Double M",
+    "text": "It has five letters, begins with A, and has a double M in the middle."
+   }
+  ],
+  "cityDistractors": [
+   "Aqaba",
+   "Petra",
+   "Irbid",
+   "Damascus",
+   "Riyadh",
+   "Jerusalem"
+  ],
+  "funFact": "Amman's 'Ain Ghazal statues, about 9,000 years old, are among the earliest large statues of people ever made.",
+  "otherCities": [
+   "Aqaba",
+   "Petra",
+   "Irbid"
+  ]
+ },
+ {
+  "place": "Kazakhstan",
+  "capital": "Astana",
+  "capitalAliases": [
+   "Nur-Sultan",
+   "Nur Sultan",
+   "Nursultan"
+  ],
+  "cityClues": [
+   {
+    "hook": "Capital Move",
+    "text": "In 1997 the government moved here from a bigger southern city, and a new capital rose on flat grassland."
+   },
+   {
+    "hook": "Golden Egg",
+    "text": "A tower shaped like a tree holds a golden ball, from a legend of a bird that laid a golden egg."
+   },
+   {
+    "hook": "Giant Tent",
+    "text": "A see-through tent about 490 feet tall, designed by a famous British architect, holds an indoor beach and shops."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Simply Capital",
+    "text": "In the local language, its name simply means 'capital'."
+   },
+   {
+    "hook": "Starts And Ends",
+    "text": "It has six letters, starts and ends with A, and sounds like 'ahs-TAH-nah'."
+   }
+  ],
+  "cityDistractors": [
+   "Almaty",
+   "Shymkent",
+   "Tashkent",
+   "Bishkek",
+   "Ulaanbaatar",
+   "Moscow"
+  ],
+  "funFact": "Astana is the second-coldest capital city on Earth, after Ulaanbaatar, and its winter nights drop far below zero.",
+  "otherCities": [
+   "Almaty",
+   "Shymkent",
+   "Karaganda"
+  ]
+ },
+ {
+  "place": "Kuwait",
+  "capital": "Kuwait City",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Greek Island",
+    "text": "Soldiers of Alexander the Great settled on an island about 12 miles offshore and gave it a Greek name, Ikaros."
+   },
+   {
+    "hook": "Curved Concrete",
+    "text": "One skyscraper here, about 1,350 feet tall, is the tallest curved concrete skyscraper in the world."
+   },
+   {
+    "hook": "Strong Money",
+    "text": "Its money, the dinar, is worth more than any other currency, about three US dollars for each one."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Same Word",
+    "text": "Look at the country's name: this capital starts with the very same word."
+   },
+   {
+    "hook": "Add City",
+    "text": "Add the word 'City' to the country's name and you have the capital."
+   }
+  ],
+  "cityDistractors": [
+   "Riyadh",
+   "Doha",
+   "Manama",
+   "Baghdad",
+   "Dubai",
+   "Muscat"
+  ],
+  "funFact": "The three famous Kuwait Towers began as water towers, because the country has almost no natural rivers or lakes.",
+  "otherCities": []
+ },
+ {
+  "place": "Kyrgyzstan",
+  "capital": "Bishkek",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Epic Poem",
+    "text": "People here honor Manas, hero of an epic poem about twenty times longer than the Iliad and Odyssey together."
+   },
+   {
+    "hook": "Soviet Name",
+    "text": "Until 1991 it carried the name of a Soviet general, Frunze, and its streets still follow a neat grid."
+   },
+   {
+    "hook": "Old Fortress",
+    "text": "It began in 1825 as a small fortress built by a khan to control a caravan road."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Milk Paddle",
+    "text": "Its name may come from a wooden paddle used to stir a fizzy drink made from horse milk."
+   },
+   {
+    "hook": "Seven Letters",
+    "text": "It has seven letters, starts with B, ends with 'kek', and sounds like 'BISH-kek'."
+   }
+  ],
+  "cityDistractors": [
+   "Osh",
+   "Almaty",
+   "Tashkent",
+   "Dushanbe",
+   "Astana",
+   "Urumqi"
+  ],
+  "funFact": "Lake Issyk-Kul, the world's second-largest mountain lake, rarely freezes, and its name means 'warm lake'.",
+  "otherCities": [
+   "Osh",
+   "Jalal-Abad",
+   "Karakol"
+  ]
+ },
+ {
+  "place": "Laos",
+  "capital": "Vientiane",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Vertical Runway",
+    "text": "A big arch here, built with cement meant for an airport runway, is nicknamed the vertical runway."
+   },
+   {
+    "hook": "Golden Stupa",
+    "text": "A golden tower about 150 feet tall appears on the national coat of arms."
+   },
+   {
+    "hook": "Old Temple",
+    "text": "A temple from 1818, maybe the oldest still standing here, has over 2,000 Buddha images lining its cloister walls."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Sandalwood",
+    "text": "Its name is thought to mean 'city of sandalwood'."
+   },
+   {
+    "hook": "Nine Letters",
+    "text": "It has nine letters, starts with V, and sounds like 'vee-en-TYAHN'."
+   }
+  ],
+  "cityDistractors": [
+   "Luang Prabang",
+   "Pakse",
+   "Hanoi",
+   "Bangkok",
+   "Phnom Penh",
+   "Chiang Mai"
+  ],
+  "funFact": "The first bridge ever built across the lower Mekong, the Friendship Bridge, opened near Vientiane in 1994.",
+  "otherCities": [
+   "Luang Prabang",
+   "Pakse",
+   "Savannakhet"
+  ]
+ },
+ {
+  "place": "Lebanon",
+  "capital": "Beirut",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Law Mother",
+    "text": "In Roman times a law school here was so famous that the city was called the Mother of Laws."
+   },
+   {
+    "hook": "Sea Rocks",
+    "text": "Two giant rocks stand in the sea off the shore, and one has a huge arch that small boats sail through."
+   },
+   {
+    "hook": "Snow And Cedars",
+    "text": "Snowy mountains behind the city grow the cedar trees shown on the national flag, and winter skiers can see the sea."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "The Wells",
+    "text": "Its name probably comes from an ancient word meaning 'the wells'."
+   },
+   {
+    "hook": "Plant Root",
+    "text": "It has six letters, starts with B, and sounds like 'bay-ROOT', like the root of a plant."
+   }
+  ],
+  "cityDistractors": [
+   "Tripoli",
+   "Sidon",
+   "Byblos",
+   "Damascus",
+   "Amman",
+   "Tel Aviv"
+  ],
+  "funFact": "In Beirut's national museum, a stone coffin about 3,000 years old carries one of the oldest long texts in the Phoenician alphabet.",
+  "otherCities": [
+   "Tripoli",
+   "Sidon",
+   "Byblos"
+  ]
+ },
+ {
+  "place": "Malaysia",
+  "capital": "Kuala Lumpur",
+  "capitalAliases": [
+   "KL",
+   "Putrajaya"
+  ],
+  "cityClues": [
+   {
+    "hook": "Tin Rush",
+    "text": "Tin miners founded this city in 1857, and it shipped out its first tin just two years later."
+   },
+   {
+    "hook": "Tallest Twins",
+    "text": "Its two silver towers, joined by a sky bridge, were the tallest buildings in the world from 1998 to 2004."
+   },
+   {
+    "hook": "Cave Steps",
+    "text": "A cave temple hill here has 272 rainbow-colored steps, and its limestone is about 400 million years old."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Muddy Meeting",
+    "text": "Its name means 'muddy meeting of rivers' in the Malay language."
+   },
+   {
+    "hook": "Two Initials",
+    "text": "Its two words begin with K and L, and people shorten the name to just those two letters."
+   }
+  ],
+  "cityDistractors": [
+   "George Town",
+   "Johor Bahru",
+   "Kuching",
+   "Singapore",
+   "Jakarta",
+   "Bangkok"
+  ],
+  "funFact": "Kuala Lumpur's Merdeka 118, finished in 2023, is about 2,227 feet tall, the second-tallest building in the world.",
+  "otherCities": [
+   "George Town",
+   "Johor Bahru",
+   "Kuching"
+  ]
+ },
+ {
+  "place": "Maldives",
+  "capital": "Malé",
+  "capitalAliases": [
+   "Male"
+  ],
+  "cityClues": [
+   {
+    "hook": "Tiny Island",
+    "text": "More than 100,000 people share one island that is smaller than a square mile."
+   },
+   {
+    "hook": "Low Country",
+    "text": "Most of the country around it lies less than 3 feet above the sea, making it the lowest country on Earth."
+   },
+   {
+    "hook": "Coral Mosque",
+    "text": "A mosque built in the 1600s from carved blocks of coral stone stands in the middle of the city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Four Letters",
+    "text": "It is only four letters long and starts with M."
+   },
+   {
+    "hook": "Little Mark",
+    "text": "It sounds like 'MAH-lay', and it looks like a word for a boy or man, with a mark over the last letter."
+   }
+  ],
+  "cityDistractors": [
+   "Colombo",
+   "Kandy",
+   "Kochi",
+   "Trivandrum",
+   "Addu City",
+   "New Delhi"
+  ],
+  "funFact": "In 2009 the president and his ministers held a cabinet meeting underwater, in scuba gear, to warn about rising seas.",
+  "otherCities": [
+   "Addu City"
+  ]
+ },
+ {
+  "place": "Mongolia",
+  "capital": "Ulaanbaatar",
+  "capitalAliases": [
+   "Ulan Bator"
+  ],
+  "cityClues": [
+   {
+    "hook": "Dino Eggs",
+    "text": "In the 1920s, explorers in the desert south of here found the first dinosaur eggs ever recognized."
+   },
+   {
+    "hook": "Coldest Capital",
+    "text": "This is the coldest capital city on Earth, with an average temperature across the whole year of only about freezing."
+   },
+   {
+    "hook": "Giant Rider",
+    "text": "Just east of the city, a 131-foot steel statue of Genghis Khan on horseback is the world's tallest of its kind."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Red Hero",
+    "text": "Its name means 'Red Hero' in the local language."
+   },
+   {
+    "hook": "Double Double",
+    "text": "It has eleven letters, starts with U, and has two pairs of double A's in it."
+   }
+  ],
+  "cityDistractors": [
+   "Erdenet",
+   "Darkhan",
+   "Beijing",
+   "Astana",
+   "Bishkek",
+   "Irkutsk"
+  ],
+  "funFact": "Every July, the city hosts the big Naadam festival of wrestling, archery and horse racing, and kids as young as five ride as jockeys.",
+  "otherCities": [
+   "Erdenet",
+   "Darkhan"
+  ]
+ },
+ {
+  "place": "Myanmar",
+  "capital": "Naypyidaw",
+  "capitalAliases": [
+   "Nay Pyi Taw",
+   "Naypyitaw"
+  ],
+  "cityClues": [
+   {
+    "hook": "Built From Scratch",
+    "text": "Building began in 2002 in open countryside, about 200 miles north of the old capital, and it became the capital in 2005."
+   },
+   {
+    "hook": "Twenty Lanes",
+    "text": "One boulevard here has 20 lanes and is almost empty of cars."
+   },
+   {
+    "hook": "Golden Twin",
+    "text": "A golden pagoda here is only one foot shorter than the famous Shwedagon pagoda it copies."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Abode Of Kings",
+    "text": "Its name means 'abode of kings', or royal city."
+   },
+   {
+    "hook": "Nine Letters",
+    "text": "It has nine letters, starts with N, and sounds like 'nay-pee-DAW'."
+   }
+  ],
+  "cityDistractors": [
+   "Yangon",
+   "Mandalay",
+   "Bagan",
+   "Bangkok",
+   "Dhaka",
+   "Vientiane"
+  ],
+  "funFact": "Rare white elephants, treated as lucky symbols of kings, live in a special pavilion at the foot of Naypyidaw's golden pagoda.",
+  "otherCities": [
+   "Yangon",
+   "Mandalay",
+   "Bagan"
+  ]
+ },
+ {
+  "place": "Nepal",
+  "capital": "Kathmandu",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Lost Lake",
+    "text": "Legend says this high valley was once a giant lake that drained away through a gap in the southern hills."
+   },
+   {
+    "hook": "Monkey Hill",
+    "text": "A hilltop temple is full of monkeys, with a giant pair of painted eyes gazing from its tower."
+   },
+   {
+    "hook": "High Peaks",
+    "text": "This is the capital of the country that shares eight of the world's ten highest mountains, including Everest."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Wooden Shelter",
+    "text": "Its name comes from an old wooden pavilion, whose name meant 'wooden shelter'."
+   },
+   {
+    "hook": "Cat Man Doo",
+    "text": "It has nine letters, starts with K, and sounds like 'cat-man-DOO'."
+   }
+  ],
+  "cityDistractors": [
+   "Pokhara",
+   "Lalitpur",
+   "Bhaktapur",
+   "New Delhi",
+   "Thimphu",
+   "Dhaka"
+  ],
+  "funFact": "Nepal's flag is the only national flag in the world that is not a rectangle, and it is made of two stacked triangles.",
+  "otherCities": [
+   "Pokhara",
+   "Lalitpur",
+   "Bhaktapur"
+  ]
+ },
+ {
+  "place": "North Korea",
+  "capital": "Pyongyang",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Ancient Capital",
+    "text": "About 1,600 years ago, in 427, it became the capital of an ancient kingdom called Goguryeo."
+   },
+   {
+    "hook": "Tall Arch",
+    "text": "A stone Arch of Triumph built in 1982 stands about 200 feet tall, taller than the famous arch in Paris."
+   },
+   {
+    "hook": "Glass Pyramid",
+    "text": "A pyramid-shaped skyscraper over 1,000 feet tall, left unfinished for years, towers above the skyline."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Flat Land",
+    "text": "Its name means 'flat land' in the local language."
+   },
+   {
+    "hook": "Nine Letters",
+    "text": "It has nine letters, starts with P, and sounds like 'pyung-YAHNG'."
+   }
+  ],
+  "cityDistractors": [
+   "Seoul",
+   "Busan",
+   "Incheon",
+   "Beijing",
+   "Tokyo",
+   "Vladivostok"
+  ],
+  "funFact": "Long ago this city was nicknamed the Capital of Willows, for the willow trees that grew along its river.",
+  "otherCities": [
+   "Hamhung",
+   "Chongjin",
+   "Nampo"
+  ]
+ },
+ {
+  "place": "Oman",
+  "capital": "Muscat",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Fort Guards",
+    "text": "Two forts built by Portuguese rulers in the 1500s still guard a harbor shaped like a bowl."
+   },
+   {
+    "hook": "Gold Palace",
+    "text": "The sultan's ceremonial palace, with gold and blue pillars, welcomes visiting leaders beside the harbor."
+   },
+   {
+    "hook": "Opera House",
+    "text": "A grand opera house in Islamic and Italian styles opened here in 2011 with a performance of Turandot."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Cat At End",
+    "text": "It ends with the word 'cat' and starts like the word 'muscle'."
+   },
+   {
+    "hook": "Six Letters",
+    "text": "It has six letters, starts with M, and sounds like 'MUSS-kat'."
+   }
+  ],
+  "cityDistractors": [
+   "Salalah",
+   "Sohar",
+   "Nizwa",
+   "Dubai",
+   "Abu Dhabi",
+   "Riyadh"
+  ],
+  "funFact": "A grand mosque in Muscat has one of the biggest single-piece carpets ever made, woven by about 600 weavers over four years.",
+  "otherCities": [
+   "Salalah",
+   "Sohar",
+   "Nizwa"
+  ]
+ },
+ {
+  "place": "Pakistan",
+  "capital": "Islamabad",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Greek Planner",
+    "text": "A Greek city planner designed it on a grid of numbered sectors, and building began in 1961."
+   },
+   {
+    "hook": "Flower Monument",
+    "text": "A hilltop monument shaped like a blooming flower has seven petals, four big and three small."
+   },
+   {
+    "hook": "Tent Mosque",
+    "text": "A giant mosque shaped like a desert tent, with no dome, is the national mosque, set below green hills."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Place Word",
+    "text": "Its name ends with 'abad', an old word meaning 'city' or 'place where people live'."
+   },
+   {
+    "hook": "Hyderabad Ending",
+    "text": "It has nine letters, starts with I, and ends the same way as Hyderabad."
+   }
+  ],
+  "cityDistractors": [
+   "Karachi",
+   "Lahore",
+   "Peshawar",
+   "Rawalpindi",
+   "New Delhi",
+   "Kabul"
+  ],
+  "funFact": "Islamabad's Faisal Mosque is named after a Saudi king who paid for it, and its four minarets look like sharpened pencils.",
+  "otherCities": [
+   "Karachi",
+   "Lahore",
+   "Rawalpindi"
+  ]
+ },
+ {
+  "place": "Palestine",
+  "capital": "Ramallah",
+  "capitalAliases": [
+   "East Jerusalem",
+   "Jerusalem"
+  ],
+  "cityClues": [
+   {
+    "hook": "Hill Town",
+    "text": "It sits in hill country about 2,900 feet above sea level, so some winters bring snow."
+   },
+   {
+    "hook": "Quaker School",
+    "text": "Quaker teachers from America opened a girls' school here in 1869, and it still teaches children today."
+   },
+   {
+    "hook": "Poet's Museum",
+    "text": "A museum and garden here honor the famous poet Mahmoud Darwish, who is buried right beside them."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "High Place",
+    "text": "The first part of its name means 'high', because the city sits up among the hills."
+   },
+   {
+    "hook": "Double L",
+    "text": "It has eight letters, starts with R, and has a double L in the middle."
+   }
+  ],
+  "cityDistractors": [
+   "Nablus",
+   "Bethlehem",
+   "Jericho",
+   "Hebron",
+   "Amman",
+   "Tel Aviv"
+  ],
+  "funFact": "Ramallah's famous stretchy ice cream gets its chewy pull from mastic, a tree resin, and can be stretched into strands over a foot long.",
+  "otherCities": [
+   "Nablus",
+   "Bethlehem",
+   "Jericho"
+  ]
+ },
+ {
+  "place": "Philippines",
+  "capital": "Manila",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Galleon Route",
+    "text": "For over two centuries, big sailing ships called galleons carried silk and silver between here and Acapulco, Mexico."
+   },
+   {
+    "hook": "Old Jeeps",
+    "text": "Colorful jeepneys, first made from leftover army jeeps after World War II, are this city's famous buses."
+   },
+   {
+    "hook": "Walled Quarter",
+    "text": "A walled old quarter holds a stone church finished in 1607, the oldest stone church in the country."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Nilad Plant",
+    "text": "Its name comes from 'may nilad', meaning a place where the nilad plant grows."
+   },
+   {
+    "hook": "Vanilla Rhyme",
+    "text": "It has six letters, starts with M, and rhymes with 'vanilla'."
+   }
+  ],
+  "cityDistractors": [
+   "Cebu City",
+   "Davao City",
+   "Quezon City",
+   "Jakarta",
+   "Hanoi",
+   "Taipei"
+  ],
+  "funFact": "Tan manila paper and envelopes get their name from abaca, a banana-family plant whose fiber was called Manila hemp.",
+  "otherCities": [
+   "Cebu City",
+   "Davao City",
+   "Quezon City"
+  ]
+ },
+ {
+  "place": "Qatar",
+  "capital": "Doha",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Pei Museum",
+    "text": "A museum on its own man-made island was designed by the famed architect Pei when he was 91."
+   },
+   {
+    "hook": "Torch Tower",
+    "text": "A 980-foot tower shaped like a torch, built for the 2006 Asian Games, lights up the skyline."
+   },
+   {
+    "hook": "World Cup",
+    "text": "The soccer World Cup was played here in 2022, the first time it was held in the Middle East."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Roundness",
+    "text": "Its name may come from an Arabic word meaning 'roundness', like the curve of its bay."
+   },
+   {
+    "hook": "Dough Ha",
+    "text": "It has four letters, starts with D, and sounds like 'dough' plus 'ha', as in 'ha ha'."
+   }
+  ],
+  "cityDistractors": [
+   "Dubai",
+   "Abu Dhabi",
+   "Manama",
+   "Riyadh",
+   "Kuwait City",
+   "Muscat"
+  ],
+  "funFact": "Stadium 974 was built partly from shipping containers, and its number is the same as the country's international phone code.",
+  "otherCities": []
+ },
+ {
+  "place": "Saudi Arabia",
+  "capital": "Riyadh",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Desert Plateau",
+    "text": "It sits on a high plateau, about 2,000 feet up, in the very middle of a huge desert peninsula."
+   },
+   {
+    "hook": "Edge Cliffs",
+    "text": "Cliffs just outside the city drop about 1,000 feet to a plain that was once an ancient sea floor."
+   },
+   {
+    "hook": "Sky Bridge",
+    "text": "A skyscraper here has a huge opening near its top, with a sky bridge across it."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Gardens",
+    "text": "Its name means 'gardens', which sounds odd for a city in the desert."
+   },
+   {
+    "hook": "Six Letters",
+    "text": "It has six letters, starts with R, and sounds like 'ree-YAHD'."
+   }
+  ],
+  "cityDistractors": [
+   "Jeddah",
+   "Mecca",
+   "Dammam",
+   "Dubai",
+   "Doha",
+   "Amman"
+  ],
+  "funFact": "Riyadh is home to Princess Nourah University, the largest women's university in the world.",
+  "otherCities": [
+   "Jeddah",
+   "Mecca",
+   "Medina"
+  ]
+ },
+ {
+  "place": "Singapore",
+  "capital": "Singapore",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Trading Post",
+    "text": "In 1819 a British officer, Stamford Raffles, picked this fishing-village island as a trading post that grew into a world port."
+   },
+   {
+    "hook": "Tropical Gardens",
+    "text": "A botanic garden here is the only tropical one on UNESCO's World Heritage List."
+   },
+   {
+    "hook": "Super Trees",
+    "text": "Giant tree-shaped towers as tall as 160 feet grow real plants and glow in a night light show in a bayside garden."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Lion City",
+    "text": "Its name comes from old words meaning 'Lion City'."
+   },
+   {
+    "hook": "Same Name",
+    "text": "The capital shares its name with the country, because the whole country is one city."
+   }
+  ],
+  "cityDistractors": [
+   "Kuala Lumpur",
+   "Jakarta",
+   "Johor Bahru",
+   "Bangkok",
+   "Batam",
+   "Manila"
+  ],
+  "funFact": "The Merlion, a lion with a fish's tail, honors the Lion City name and the island's start as a fishing village.",
+  "otherCities": []
+ },
+ {
+  "place": "South Korea",
+  "capital": "Seoul",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "New Letters",
+    "text": "In the 1440s a king and his scholars at the royal court here created a new alphabet, still used today."
+   },
+   {
+    "hook": "Mountain Wall",
+    "text": "A stone wall about 11 miles long, begun in the 1390s, still climbs over the four mountains around the old city."
+   },
+   {
+    "hook": "Crowded Country",
+    "text": "Roughly half of all the people in the country live in this city and its suburbs."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Capital City",
+    "text": "In the local language, its name simply means 'capital city'."
+   },
+   {
+    "hook": "Sounds Like Soul",
+    "text": "It sounds exactly like 'soul', the kind of music, but is spelled with five letters."
+   }
+  ],
+  "cityDistractors": [
+   "Busan",
+   "Incheon",
+   "Daegu",
+   "Pyongyang",
+   "Tokyo",
+   "Beijing"
+  ],
+  "funFact": "A stream called Cheonggyecheon, once buried under a highway, was uncovered and now flows through downtown for walking and wading.",
+  "otherCities": [
+   "Busan",
+   "Incheon",
+   "Daegu"
+  ]
+ },
+ {
+  "place": "Sri Lanka",
+  "capital": "Sri Jayawardenepura Kotte",
+  "capitalAliases": [
+   "Kotte",
+   "Colombo"
+  ],
+  "cityClues": [
+   {
+    "hook": "Royal Capital",
+    "text": "It was a royal capital for around two centuries, from the late 1300s until the late 1500s."
+   },
+   {
+    "hook": "Island Parliament",
+    "text": "The parliament building stands on an island in a lake, linked by a causeway, and was designed by Geoffrey Bawa."
+   },
+   {
+    "hook": "Teardrop Island",
+    "text": "It sits on a teardrop-shaped island just off the tip of a huge subcontinent, famous for tea, gems and cinnamon."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Long Name",
+    "text": "Its full name has 23 letters in three words, so most people shorten it to just the last word."
+   },
+   {
+    "hook": "Fort Word",
+    "text": "That short word sounds like 'KOT-tay', and it means 'fort'."
+   }
+  ],
+  "cityDistractors": [
+   "Kandy",
+   "Galle",
+   "Jaffna",
+   "Negombo",
+   "Trincomalee",
+   "Chennai"
+  ],
+  "funFact": "Long ago, Kotte's king had a palace said to have quartz walls that sparkled in the moonlight, topped by a golden spire.",
+  "otherCities": [
+   "Kandy",
+   "Galle",
+   "Jaffna"
+  ]
+ },
+ {
+  "place": "Syria",
+  "capital": "Damascus",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Rail Journey",
+    "text": "A railway opened in 1908 ran from this city more than 800 miles south to Medina, in Arabia."
+   },
+   {
+    "hook": "Straight Street",
+    "text": "A Roman road, once called Straight Street, still cuts through the old city, almost a mile long."
+   },
+   {
+    "hook": "Old Mosque",
+    "text": "A grand mosque finished around the year 715 stands where a Roman temple and later a church once stood."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Eight Letters",
+    "text": "It has eight letters and starts with D."
+   },
+   {
+    "hook": "Mass Of Us",
+    "text": "It sounds like 'duh-MASS-kus', with 'mass' in the middle and 'us' at the end."
+   }
+  ],
+  "cityDistractors": [
+   "Aleppo",
+   "Homs",
+   "Latakia",
+   "Beirut",
+   "Amman",
+   "Baghdad"
+  ],
+  "funFact": "A shiny patterned fabric called damask got its name from this city, once a western end of the Silk Road.",
+  "otherCities": [
+   "Aleppo",
+   "Homs",
+   "Latakia"
+  ]
+ },
+ {
+  "place": "Taiwan",
+  "capital": "Taipei",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Jade Cabbage",
+    "text": "A famous carving of green jade looks like a cabbage with a locust and a katydid hiding on its leaves."
+   },
+   {
+    "hook": "Giant Ball",
+    "text": "A skyscraper here has a steel ball about 18 feet wide, weighing 660 tons, that swings to steady the building."
+   },
+   {
+    "hook": "Steaming Hills",
+    "text": "Steaming volcanic hills with hot springs and vents rise just north of the city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Northern Taiwan",
+    "text": "Its name means 'northern Taiwan', and the cities Taichung and Tainan are 'middle' and 'south'."
+   },
+   {
+    "hook": "Tie Pay",
+    "text": "It has six letters, starts with T, ends with 'pei', and sounds like 'tie-PAY'."
+   }
+  ],
+  "cityDistractors": [
+   "Kaohsiung",
+   "Taichung",
+   "Tainan",
+   "Hong Kong",
+   "Manila",
+   "Shanghai"
+  ],
+  "funFact": "Every New Year's Eve, fireworks burst from the sides of Taipei 101, one of the tallest buildings in the world.",
+  "otherCities": [
+   "Kaohsiung",
+   "Taichung",
+   "Tainan"
+  ]
+ },
+ {
+  "place": "Tajikistan",
+  "capital": "Dushanbe",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Sleeping Giant",
+    "text": "A clay Buddha lying down, about 43 feet long and from the 7th or 8th century, is displayed here."
+   },
+   {
+    "hook": "Soviet Summit",
+    "text": "The country around it is over 90 percent mountains, home to the highest peak of the old Soviet Union."
+   },
+   {
+    "hook": "Valley City",
+    "text": "It lies in a broad valley with the snowy Hisar mountains nearby, on old caravan routes of the Silk Road."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Day Of Week",
+    "text": "Its name means 'Monday' in the local language."
+   },
+   {
+    "hook": "Eight Letters",
+    "text": "It has eight letters, starts with D, and sounds like 'doo-SHAM-buh'."
+   }
+  ],
+  "cityDistractors": [
+   "Khujand",
+   "Samarkand",
+   "Bukhara",
+   "Tashkent",
+   "Bishkek",
+   "Kabul"
+  ],
+  "funFact": "Dushanbe's flagpole, about 540 feet tall, was the tallest in the world when it was raised in 2011.",
+  "otherCities": [
+   "Khujand",
+   "Kulob"
+  ]
+ },
+ {
+  "place": "Thailand",
+  "capital": "Bangkok",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Old Country Name",
+    "text": "This is the capital of a country that was called Siam until 1939, and it became the capital in 1782."
+   },
+   {
+    "hook": "China Tower",
+    "text": "A riverside temple has a tall tower decorated with tiny pieces of colorful porcelain and seashells."
+   },
+   {
+    "hook": "Resting Buddha",
+    "text": "A golden reclining Buddha about 150 feet long, with feet decorated in mother-of-pearl, rests in a temple here."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "City Of Angels",
+    "text": "Local people use a different name for it that means 'City of Angels'."
+   },
+   {
+    "hook": "Starts With Bang",
+    "text": "It has seven letters, starts with B, and begins with the loud word 'bang'."
+   }
+  ],
+  "cityDistractors": [
+   "Chiang Mai",
+   "Phuket",
+   "Pattaya",
+   "Hanoi",
+   "Phnom Penh",
+   "Kuala Lumpur"
+  ],
+  "funFact": "Its full ceremonial name has 168 letters, the longest name of any capital city in the world.",
+  "otherCities": [
+   "Chiang Mai",
+   "Phuket",
+   "Pattaya"
+  ]
+ },
+ {
+  "place": "Turkey",
+  "capital": "Ankara",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Midas Land",
+    "text": "About 45 miles away lie the ruins of Gordion, where King Midas ruled and Alexander cut the Gordian Knot."
+   },
+   {
+    "hook": "Chosen Capital",
+    "text": "In 1923 it was chosen as the capital over a far bigger and more famous city."
+   },
+   {
+    "hook": "Odd Eyes",
+    "text": "A famous breed of long-haired white cat, sometimes with one blue eye and one amber eye, is named after this city."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Anchor",
+    "text": "Long ago its Greek name, Ancyra, meant 'anchor'."
+   },
+   {
+    "hook": "Six Letters",
+    "text": "It has six letters, starts with A, and sounds like 'ANG-kuh-ruh'."
+   }
+  ],
+  "cityDistractors": [
+   "Istanbul",
+   "Izmir",
+   "Antalya",
+   "Bursa",
+   "Athens",
+   "Tbilisi"
+  ],
+  "funFact": "A Roman temple here has the most complete copy of Emperor Augustus's list of his own deeds carved on its walls.",
+  "otherCities": [
+   "Istanbul",
+   "Izmir",
+   "Antalya"
+  ]
+ },
+ {
+  "place": "Turkmenistan",
+  "capital": "Ashgabat",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Golden Horses",
+    "text": "Slender horses with coats that shine like metal in the sun are the pride of this land."
+   },
+   {
+    "hook": "Marble Record",
+    "text": "In 2013 it earned a Guinness record for having more white marble buildings than any other city."
+   },
+   {
+    "hook": "Giant Star",
+    "text": "A giant eight-pointed star on a TV tower here is recorded as the world's largest architectural image of a star."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "City Of Love",
+    "text": "Its name is often said to mean 'city of love'."
+   },
+   {
+    "hook": "Ash Start",
+    "text": "It has eight letters, starts with A, and sounds like 'ASH-gah-baht', with 'ash' like campfire ash."
+   }
+  ],
+  "cityDistractors": [
+   "Turkmenabat",
+   "Mary",
+   "Tashkent",
+   "Dushanbe",
+   "Tehran",
+   "Baku"
+  ],
+  "funFact": "In the desert north of Ashgabat, a crater full of natural-gas flames has been burning for decades.",
+  "otherCities": [
+   "Turkmenabat",
+   "Mary",
+   "Dashoguz"
+  ]
+ },
+ {
+  "place": "United Arab Emirates",
+  "capital": "Abu Dhabi",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Falcon Hospital",
+    "text": "A hospital here treats thousands of sick falcons each year and even gives them their own passports."
+   },
+   {
+    "hook": "Rain Of Light",
+    "text": "A museum under a giant silver dome lets sunlight sparkle through thousands of holes, like a rain of stars."
+   },
+   {
+    "hook": "Biggest Of Seven",
+    "text": "It sits on a T-shaped island linked to the mainland by bridges, in the largest of seven states."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Gazelle Father",
+    "text": "Its name means 'father of the gazelle' in Arabic."
+   },
+   {
+    "hook": "Two Words",
+    "text": "It has two words, one with three letters and one with five."
+   }
+  ],
+  "cityDistractors": [
+   "Dubai",
+   "Sharjah",
+   "Al Ain",
+   "Doha",
+   "Muscat",
+   "Riyadh"
+  ],
+  "funFact": "Abu Dhabi's Sheikh Zayed Grand Mosque has 82 white marble domes and can welcome over 40,000 worshippers.",
+  "otherCities": [
+   "Dubai",
+   "Sharjah",
+   "Al Ain"
+  ]
+ },
+ {
+  "place": "Uzbekistan",
+  "capital": "Tashkent",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Blue Dome",
+    "text": "A huge market under a blue dome here stands on a spot where Silk Road traders have bought and sold for centuries."
+   },
+   {
+    "hook": "Palace Subway",
+    "text": "In 1977 it opened Central Asia's first subway, with stations that look like palaces."
+   },
+   {
+    "hook": "Biggest City",
+    "text": "It is the biggest city in Central Asia, with more than three million people."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Stone City",
+    "text": "Its name means 'stone city' in a Turkic language, from words for stone and city."
+   },
+   {
+    "hook": "Kent Ending",
+    "text": "It has eight letters, starts with T, and ends with 'kent', like the English county Kent."
+   }
+  ],
+  "cityDistractors": [
+   "Samarkand",
+   "Bukhara",
+   "Khiva",
+   "Almaty",
+   "Bishkek",
+   "Dushanbe"
+  ],
+  "funFact": "Its TV tower, about 1,230 feet tall, is the tallest tower in Central Asia.",
+  "otherCities": [
+   "Samarkand",
+   "Bukhara",
+   "Khiva"
+  ]
+ },
+ {
+  "place": "Vietnam",
+  "capital": "Hanoi",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "First University",
+    "text": "A temple here houses the country's first university, from 1076, where stone turtles carry tablets naming top graduates."
+   },
+   {
+    "hook": "Egg Coffee",
+    "text": "A coffee topped with fluffy whipped egg cream was invented here in 1946, when fresh milk ran short."
+   },
+   {
+    "hook": "Turtle Lake",
+    "text": "A downtown lake was home to one of the rarest turtles on Earth until 2016, and to a magic-sword legend."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Inside River",
+    "text": "Its name means 'inside the river', because rivers curve around it."
+   },
+   {
+    "hook": "Boy Toy",
+    "text": "It has five letters, starts with H, and sounds like 'ha-NOY', rhyming with 'boy' and 'toy'."
+   }
+  ],
+  "cityDistractors": [
+   "Ho Chi Minh City",
+   "Da Nang",
+   "Hue",
+   "Hai Phong",
+   "Bangkok",
+   "Vientiane"
+  ],
+  "funFact": "Hanoi's 1,000th birthday was celebrated in 2010, counting from 1010, when King Ly Thai To moved the capital here.",
+  "otherCities": [
+   "Ho Chi Minh City",
+   "Da Nang",
+   "Hue"
+  ]
+ },
+ {
+  "place": "Yemen",
+  "capital": "Sanaa",
+  "capitalAliases": [],
+  "cityClues": [
+   {
+    "hook": "Old Towers",
+    "text": "Its old city has thousands of tall mud-brick and stone houses over 900 years old, decorated with white patterns."
+   },
+   {
+    "hook": "Jewel Windows",
+    "text": "Half-moon windows filled with colored glass glow like jewels in the walls of old houses."
+   },
+   {
+    "hook": "Hidden Pages",
+    "text": "In 1972, workers repairing a great mosque here found ancient Quran pages, some about 1,400 years old, hidden in an attic."
+   }
+  ],
+  "nameHints": [
+   {
+    "hook": "Well Built",
+    "text": "Its name is thought to mean 'well-built' or 'fortified'."
+   },
+   {
+    "hook": "Double A",
+    "text": "It has five letters, starts with S, and ends with a double A."
+   }
+  ],
+  "cityDistractors": [
+   "Aden",
+   "Taiz",
+   "Hodeidah",
+   "Muscat",
+   "Riyadh",
+   "Jeddah"
+  ],
+  "funFact": "The word 'mocha' comes from Mocha, a port in Yemen that sold coffee to the world long ago.",
+  "otherCities": [
+   "Aden",
+   "Taiz",
+   "Hodeidah"
+  ]
+ }
+]
