@@ -536,3 +536,8 @@ button { cursor: pointer; }
 .about li { margin-bottom: 4px; }
 .about a { color: var(--primary); }
 .about-date { font-size: 14px; margin-top: 16px; }
+
+/* The about text stays in the page for search engines; the game folds it away once it starts. */
+.about > summary { cursor: pointer; list-style-position: outside; margin-left: 18px; }
+.about > summary h2 { display: inline; }
+.about[open] > summary { margin-bottom: 8px; }

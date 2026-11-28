@@ -66,7 +66,7 @@ def about_html(d, decks):
     what, q, ans = ABOUT[d['id']]
     faq = [(q, ans.format(n=n, groups=groups)), HOW, AGE, FREE]
     e = html.escape
-    out = ['<section class="about" aria-label="About this game">', '<h2>About %s</h2>' % e(d['title']), '<p>%s</p>' % e(what)]
+    out = ['<details class="about" open>', '<summary><h2>About %s</h2></summary>' % e(d['title']), '<p>%s</p>' % e(what)]
     if card:
         out.append('<h3>Sample clues</h3><ul>' + ''.join('<li><b>%s:</b> %s</li>' % (e(c['hook']), e(c['text'])) for c in card['starterClues']) + '</ul>')
         out.append('<p>Answer: %s.</p>' % e(card['answer']))
@@ -75,7 +75,7 @@ def about_html(d, decks):
         '<li><a href="%s/">%s</a>: %s</li>' % (x['slug'], e(x['title']), e(x['blurb'])) for x in decks if x['id'] != d['id'] and x.get('slug')) +
         '<li><a href="./">All games</a></li></ul>')
     out.append('<p class="about-date">Updated <time datetime="%s">%s</time>.</p>' % (TODAY.isoformat(), NICE_DATE))
-    out.append('</section>')
+    out.append('</details>')
     return '\n'.join(out), faq, n
 
 def jsonld(objs):
@@ -153,14 +153,14 @@ home_faq = [('What is Family Guessing Games?', 'A set of free guessing games for
 sections = []
 for d in decks:
     if d.get('section') and d['section'] not in sections: sections.append(d['section'])
-home = ['<section class="about" aria-label="About these games">', '<h2>About Family Guessing Games</h2>',
+home = ['<details class="about" open>', '<summary><h2>About Family Guessing Games</h2></summary>',
         '<p>%s</p>' % e(home_faq[0][1])]
 for sec in sections:
     home.append('<h3>%s</h3><ul class="about-links">' % e(sec) + ''.join(
         '<li><a href="%s/">%s</a>: %s %s</li>' % (d['slug'], e(d['title']), e(d['blurb']), e(DETAIL.get(d['id'], ''))) for d in decks if d.get('section') == sec and d.get('slug')) + '</ul>')
 home.append('<h3>Questions</h3>' + ''.join('<h4>%s</h4><p>%s</p>' % (e(a), e(b)) for a, b in home_faq[1:]))
 home.append('<p class="about-date">Updated <time datetime="%s">%s</time>.</p>' % (TODAY.isoformat(), NICE_DATE))
-home.append('</section>')
+home.append('</details>')
 home_desc = 'Free guessing games for families: name U.S. states and world countries from a map, a flag or a capital, and name foods from how they grow. ' + TAIL
 home_ld = jsonld([app_ld(NAME, home_desc, SITE + '/games/'), faq_ld(home_faq),
     {'@context': 'https://schema.org', '@type': 'ItemList', 'name': NAME, 'itemListElement': [

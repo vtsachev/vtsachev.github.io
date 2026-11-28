@@ -1469,3 +1469,10 @@
   window.addEventListener('hashchange', route);
   route();
 })(typeof window !== 'undefined' ? window : globalThis);
+
+// Fold the about text away once the game is running. It stays in the page, one tap away.
+(function () {
+  if (typeof document === 'undefined') return;
+  var about = document.querySelector('details.about');
+  if (about) about.open = false;
+})();
