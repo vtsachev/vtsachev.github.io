@@ -24,9 +24,9 @@ def city_block(m,reverse):
         if reverse and st['label']=='Rank': row['hide']=True
         stats.append(row)
     cr=m['credit']
-    return {'image':m['image'],'alt':m['imageAlt'],'stats':stats,'wikiUrl':m['wikiUrl'],
+    return {'image':m['image'],'imageAvif':m['imageAvif'],'alt':m['imageAlt'],'stats':stats,'wikiUrl':m['wikiUrl'],
             'credit':{'title':cr['title'].replace('File:','').rsplit('.',1)[0],'author':cr['author'],'license':cr['license'],
-                      'licenseUrl':_license_url(cr['license']),'sourceUrl':cr['source'],'changes':'Resized and converted to WebP'}}
+                      'licenseUrl':_license_url(cr['license']),'sourceUrl':cr['source'],'changes':'Cropped to 16:10, resized and converted to AVIF and WebP'}}
 
 def strip(s): return ''.join(ch for ch in unicodedata.normalize('NFD',s) if unicodedata.category(ch)!='Mn')
 def words(names,gen=True):

@@ -54,6 +54,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_afghanistan.webp",
+    "imageAvif": "assets/images/city_world_afghanistan.avif",
     "alt": "Snow-capped mountains above a hillside city of mid-rise buildings",
     "stats": [
      {
@@ -80,7 +81,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabul,_Afghanistan_view.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -141,6 +142,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_albania.webp",
+    "imageAvif": "assets/images/city_world_albania.avif",
     "alt": "Square with a bronze horseman statue and yellow government buildings",
     "stats": [
      {
@@ -167,7 +169,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skanderbeg_square_tirana_2016.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -230,6 +232,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_algeria.webp",
+    "imageAvif": "assets/images/city_world_algeria.avif",
     "alt": "Hillside city of white buildings sloping down to a hazy blue bay",
     "stats": [
      {
@@ -260,7 +263,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_baie_d%27Alger_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -323,6 +326,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_andorra.webp",
+    "imageAvif": "assets/images/city_world_andorra.avif",
     "alt": "Mountain valley town with green slopes and a long stone building",
     "stats": [
      {
@@ -349,7 +353,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andorra_la_Vella_-_view2.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -410,6 +414,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_angola.webp",
+    "imageAvif": "assets/images/city_world_angola.avif",
     "alt": "Aerial view of a curved bay with a waterfront road and dense towers",
     "stats": [
      {
@@ -440,7 +445,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luanda_2025_focused_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -506,6 +511,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_antigua_and_barbuda.webp",
+    "imageAvif": "assets/images/city_world_antigua_and_barbuda.avif",
     "alt": "Harbor with cruise ships and houses climbing green hills",
     "stats": [
      {
@@ -528,7 +534,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Johns_Antigua_2012.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -589,6 +595,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_argentina.webp",
+    "imageAvif": "assets/images/city_world_argentina.avif",
     "alt": "Modern waterfront towers beside old brick docks seen from above",
     "stats": [
      {
@@ -619,7 +626,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -680,6 +687,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_armenia.webp",
+    "imageAvif": "assets/images/city_world_armenia.avif",
     "alt": "Twin-peaked snowy volcano rising above a city of low buildings",
     "stats": [
      {
@@ -710,7 +718,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_(June_2018).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -771,6 +779,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_australia.webp",
+    "imageAvif": "assets/images/city_world_australia.avif",
     "alt": "Lake and a hillside parliament building seen from a lookout over suburbs",
     "stats": [
      {
@@ -797,7 +806,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canberra_panorama_from_Mount_Ainslie.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -858,6 +867,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_austria.webp",
+    "imageAvif": "assets/images/city_world_austria.avif",
     "alt": "Aerial view of a formal garden and palaces with a tower on the horizon",
     "stats": [
      {
@@ -884,7 +894,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -945,6 +955,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_azerbaijan.webp",
+    "imageAvif": "assets/images/city_world_azerbaijan.avif",
     "alt": "Flame-shaped glass towers lit in purple above a city at night",
     "stats": [
      {
@@ -971,7 +982,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -1032,6 +1043,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bahamas.webp",
+    "imageAvif": "assets/images/city_world_bahamas.avif",
     "alt": "Aerial view of a harbor, a resort and downtown beside turquoise water",
     "stats": [
      {
@@ -1062,7 +1074,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nassau,_Bahamas_aerial_view_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -1123,6 +1135,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bahrain.webp",
+    "imageAvif": "assets/images/city_world_bahrain.avif",
     "alt": "Skyline with twin sail-shaped towers behind a curved sandy beach",
     "stats": [
      {
@@ -1149,7 +1162,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manama,_Bahrain_Decembre_2014.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -1210,6 +1223,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bangladesh.webp",
+    "imageAvif": "assets/images/city_world_bangladesh.avif",
     "alt": "Dense high-rise districts seen from a drone on a clear day",
     "stats": [
      {
@@ -1240,7 +1254,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -1301,6 +1315,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_barbados.webp",
+    "imageAvif": "assets/images/city_world_barbados.avif",
     "alt": "Aerial view of a coastal town with a harbor and turquoise water",
     "stats": [
      {
@@ -1327,7 +1342,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridgetown_aerial.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -1388,6 +1403,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_belarus.webp",
+    "imageAvif": "assets/images/city_world_belarus.avif",
     "alt": "Modern glass buildings and a park with a sloping lawn",
     "stats": [
      {
@@ -1418,7 +1434,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Minsk_(180819)_09.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -1479,6 +1495,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_belgium.webp",
+    "imageAvif": "assets/images/city_world_belgium.avif",
     "alt": "Historic guildhalls and a Gothic tower around a square carpeted with flower patterns",
     "stats": [
      {
@@ -1509,7 +1526,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -1570,6 +1587,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_belize.webp",
+    "imageAvif": "assets/images/city_world_belize.avif",
     "alt": "Modern government building with a cannon and palm trees",
     "stats": [
      {
@@ -1600,7 +1618,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Belize.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -1663,6 +1681,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_benin.webp",
+    "imageAvif": "assets/images/city_world_benin.avif",
     "alt": "Ornate weathered mosque with a pale tower beside a street where people walk",
     "stats": [
      {
@@ -1693,7 +1712,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grande_Mosquee_Porto-Novo_Benin_Joseph_Herve_Ahissou.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -1754,6 +1773,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bhutan.webp",
+    "imageAvif": "assets/images/city_world_bhutan.avif",
     "alt": "Large white fortress-monastery with sloping roofs above a snowy field",
     "stats": [
      {
@@ -1776,7 +1796,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tashich%C3%B6dzong_Thimphu-2008-01-23.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -1839,6 +1859,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bolivia.webp",
+    "imageAvif": "assets/images/city_world_bolivia.avif",
     "alt": "Aerial view of red-tiled rooftops and a white colonial plaza",
     "stats": [
      {
@@ -1869,7 +1890,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sucre,_Capital_de_Bolivia.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -1930,6 +1951,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bosnia_and_herzegovina.webp",
+    "imageAvif": "assets/images/city_world_bosnia_and_herzegovina.avif",
     "alt": "Hillside city with red roofs, minarets and a river",
     "stats": [
      {
@@ -1956,7 +1978,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -2017,6 +2039,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_botswana.webp",
+    "imageAvif": "assets/images/city_world_botswana.avif",
     "alt": "Modern office buildings across a wide plain with distant hills",
     "stats": [
      {
@@ -2043,7 +2066,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_I-Tower_SE_20200712.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -2106,6 +2129,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_brazil.webp",
+    "imageAvif": "assets/images/city_world_brazil.avif",
     "alt": "Monument fountain on a wide plaza with a long line of ministry buildings",
     "stats": [
      {
@@ -2132,7 +2156,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -2196,6 +2220,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_brunei.webp",
+    "imageAvif": "assets/images/city_world_brunei.avif",
     "alt": "Waterfront row of buildings across a wide river",
     "stats": [
      {
@@ -2222,7 +2247,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pusat_Bandar,_Brunei_skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -2283,6 +2308,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_bulgaria.webp",
+    "imageAvif": "assets/images/city_world_bulgaria.avif",
     "alt": "Aerial view of rooftops and a green dome with a mountain behind",
     "stats": [
      {
@@ -2313,7 +2339,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -2376,6 +2402,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_burkina_faso.webp",
+    "imageAvif": "assets/images/city_world_burkina_faso.avif",
     "alt": "Red water tower and low buildings along a dusty street seen from above",
     "stats": [
      {
@@ -2406,7 +2433,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ouagadougou_Skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -2469,6 +2496,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_burundi.webp",
+    "imageAvif": "assets/images/city_world_burundi.avif",
     "alt": "Hillsides covered with houses and trees beneath a cloudy sky",
     "stats": [
      {
@@ -2495,7 +2523,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burundi.Gitega_36.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -2556,6 +2584,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_cambodia.webp",
+    "imageAvif": "assets/images/city_world_cambodia.avif",
     "alt": "Dense skyline of towers and apartment blocks under a hazy sky",
     "stats": [
      {
@@ -2586,7 +2615,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -2649,6 +2678,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_cameroon.webp",
+    "imageAvif": "assets/images/city_world_cameroon.avif",
     "alt": "Office tower with a huge rounded brown building in front",
     "stats": [
      {
@@ -2679,7 +2709,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immeuble_CNPS_Yaounde.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -2740,6 +2770,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_canada.webp",
+    "imageAvif": "assets/images/city_world_canada.avif",
     "alt": "Gothic Revival parliament building with a tall clock tower under a blue sky",
     "stats": [
      {
@@ -2766,7 +2797,7 @@
      "license": "CC BY 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parliament-Ottawa.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -2827,6 +2858,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_cape_verde.webp",
+    "imageAvif": "assets/images/city_world_cape_verde.avif",
     "alt": "Dry hills and a valley dotted with palm trees and low houses",
     "stats": [
      {
@@ -2853,7 +2885,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_Ribeira_de_Palmarejo_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -2914,6 +2946,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_central_african_republic.webp",
+    "imageAvif": "assets/images/city_world_central_african_republic.avif",
     "alt": "Dusty street corner with a bakery storefront and people standing outside",
     "stats": [
      {
@@ -2940,7 +2973,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bangui_City.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -3006,6 +3039,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_chad.webp",
+    "imageAvif": "assets/images/city_world_chad.avif",
     "alt": "Two flat-roofed museum buildings across a wide green lawn",
     "stats": [
      {
@@ -3036,7 +3070,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_and_National_Library_of_Chad_in_N%27Djamena_-_2014-10-01_a.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -3097,6 +3131,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_chile.webp",
+    "imageAvif": "assets/images/city_world_chile.avif",
     "alt": "Hazy city with one tall glass tower and brown mountains behind",
     "stats": [
      {
@@ -3127,7 +3162,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santiago_de_Chile,_Desde_Cerro_San_Crist%C3%B3bal_(cropped_panorama).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -3190,6 +3225,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_china.webp",
+    "imageAvif": "assets/images/city_world_china.avif",
     "alt": "Skyline of skyscrapers with a tall slender tower rising from the center",
     "stats": [
      {
@@ -3212,7 +3248,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -3275,6 +3311,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_colombia.webp",
+    "imageAvif": "assets/images/city_world_colombia.avif",
     "alt": "City of towers spreading across a high valley with mountains behind",
     "stats": [
      {
@@ -3305,7 +3342,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOGOTA_CITY_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -3366,6 +3403,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_comoros.webp",
+    "imageAvif": "assets/images/city_world_comoros.avif",
     "alt": "Harbor with small boats and white waterfront buildings under storm clouds",
     "stats": [
      {
@@ -3388,7 +3426,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroni-Harbour.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -3451,6 +3489,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_costa_rica.webp",
+    "imageAvif": "assets/images/city_world_costa_rica.avif",
     "alt": "Dense rooftops with a stadium and green mountains in the distance",
     "stats": [
      {
@@ -3481,7 +3520,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Jose_Costa_Rica_Skyline,_December_2023.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -3542,6 +3581,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_croatia.webp",
+    "imageAvif": "assets/images/city_world_croatia.avif",
     "alt": "Market square with red umbrellas below a twin-spired cathedral",
     "stats": [
      {
@@ -3568,7 +3608,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -3631,6 +3671,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_cuba.webp",
+    "imageAvif": "assets/images/city_world_cuba.avif",
     "alt": "Seawall road lined with pastel, weathered buildings on a hazy day",
     "stats": [
      {
@@ -3661,7 +3702,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -3724,6 +3765,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_cyprus.webp",
+    "imageAvif": "assets/images/city_world_cyprus.avif",
     "alt": "City skyline with a tall tower at sunset with orange clouds",
     "stats": [
      {
@@ -3746,7 +3788,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicosia%27s_skyline_2024.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -3807,6 +3849,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_czech_republic.webp",
+    "imageAvif": "assets/images/city_world_czech_republic.avif",
     "alt": "Castle on a hill above a river and a bridge crowded with people at dusk",
     "stats": [
      {
@@ -3837,7 +3880,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -3898,6 +3941,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_democratic_republic_of_the_congo.webp",
+    "imageAvif": "assets/images/city_world_democratic_republic_of_the_congo.avif",
     "alt": "Towers and rooftops glowing in warm evening light under a bright blue sky",
     "stats": [
      {
@@ -3928,7 +3972,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Gombe,_Kinshasa,_RDC_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -3989,6 +4033,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_denmark.webp",
+    "imageAvif": "assets/images/city_world_denmark.avif",
     "alt": "Green copper dome and rooftops with the sea beyond",
     "stats": [
      {
@@ -4019,7 +4064,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_view_from_Christiansborg_castle_(2).JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -4082,6 +4127,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_djibouti.webp",
+    "imageAvif": "assets/images/city_world_djibouti.avif",
     "alt": "White minaret above a busy bus terminal and rooftops",
     "stats": [
      {
@@ -4112,7 +4158,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_(May_2024).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -4173,6 +4219,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_dominica.webp",
+    "imageAvif": "assets/images/city_world_dominica.avif",
     "alt": "Harbor and colorful waterfront buildings below a steep green mountain",
     "stats": [
      {
@@ -4195,7 +4242,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roseau_Dominica.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -4256,6 +4303,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_dominican_republic.webp",
+    "imageAvif": "assets/images/city_world_dominican_republic.avif",
     "alt": "Tall apartments among trees with the sea in the distance",
     "stats": [
      {
@@ -4286,7 +4334,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Los_Cacicazgos_Area,_Santo_Domingo.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -4347,6 +4395,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_east_timor.webp",
+    "imageAvif": "assets/images/city_world_east_timor.avif",
     "alt": "Pale colonnaded palace with palm trees beside an empty roundabout",
     "stats": [
      {
@@ -4369,7 +4418,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Palace,_Dili,_2023_(02).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -4430,6 +4479,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ecuador.webp",
+    "imageAvif": "assets/images/city_world_ecuador.avif",
     "alt": "City sprawl in a valley with a domed arena and a green ridge beyond",
     "stats": [
      {
@@ -4460,7 +4510,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FACHADA_ASAMBLEA_NACIONAL._QUITO,_20_DE_FEBRERO_2020._01.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -4521,6 +4571,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_egypt.webp",
+    "imageAvif": "assets/images/city_world_egypt.avif",
     "alt": "Wide river crossed by a bridge with a lit-up skyline at dusk",
     "stats": [
      {
@@ -4551,7 +4602,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -4612,6 +4663,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_el_salvador.webp",
+    "imageAvif": "assets/images/city_world_el_salvador.avif",
     "alt": "Tall white monument with a globe on top above a plaza and stairs",
     "stats": [
      {
@@ -4642,7 +4694,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumento_al_Salvador_del_Mundo_1.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -4708,6 +4760,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_equatorial_guinea.webp",
+    "imageAvif": "assets/images/city_world_equatorial_guinea.avif",
     "alt": "Ceremonial gate with elephant statues beside a curving road lined with palm trees",
     "stats": [
      {
@@ -4734,7 +4787,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Universidad_Afro-Americana_de_%C3%81frica_Central_(AAUCA).png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -4795,6 +4848,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_eritrea.webp",
+    "imageAvif": "assets/images/city_world_eritrea.avif",
     "alt": "Hazy streets and mid-rise buildings seen from a high viewpoint",
     "stats": [
      {
@@ -4825,7 +4879,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asmara_panorama,_Eritrea.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -4886,6 +4940,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_estonia.webp",
+    "imageAvif": "assets/images/city_world_estonia.avif",
     "alt": "Medieval red-roofed towers and a church spire among green treetops",
     "stats": [
      {
@@ -4912,7 +4967,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Town_of_Tallinn,_Tallinn,_Estonia_-_panoramio_(58_cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -4975,6 +5030,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_eswatini.webp",
+    "imageAvif": "assets/images/city_world_eswatini.avif",
     "alt": "Green hills and scrubland with houses spread across the valley",
     "stats": [
      {
@@ -5001,7 +5057,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mbabane_(6035476964).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -5064,6 +5120,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ethiopia.webp",
+    "imageAvif": "assets/images/city_world_ethiopia.avif",
     "alt": "Glowing tall tower and city lights beneath a dark night sky",
     "stats": [
      {
@@ -5094,7 +5151,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Addis_in_night.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -5155,6 +5212,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_fiji.webp",
+    "imageAvif": "assets/images/city_world_fiji.avif",
     "alt": "Waterfront concrete building with palm trees and a still green inlet",
     "stats": [
      {
@@ -5177,7 +5235,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suva,_Fiji_77.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -5238,6 +5296,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_finland.webp",
+    "imageAvif": "assets/images/city_world_finland.avif",
     "alt": "Boulevard with older stone buildings seen from above, with a tower at left",
     "stats": [
      {
@@ -5264,7 +5323,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helsingin_ydinkeskustaa_ja_Mannerheimintien_alkup%C3%A4%C3%A4t%C3%A4_Erottajan_paloaseman_tornista_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -5325,6 +5384,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_france.webp",
+    "imageAvif": "assets/images/city_world_france.avif",
     "alt": "Iron lattice tower above rooftops and bridges over a river",
     "stats": [
      {
@@ -5351,7 +5411,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -5412,6 +5472,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_gabon.webp",
+    "imageAvif": "assets/images/city_world_gabon.avif",
     "alt": "Seafront boulevard with offices curving along a bright blue ocean",
     "stats": [
      {
@@ -5438,7 +5499,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libreville_frond_de_mer.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -5499,6 +5560,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_gambia.webp",
+    "imageAvif": "assets/images/city_world_gambia.avif",
     "alt": "Large white triumphal arch over a road with a beach nearby",
     "stats": [
      {
@@ -5525,7 +5587,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gambia,_Banjul,_Arch_22.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -5586,6 +5648,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_georgia.webp",
+    "imageAvif": "assets/images/city_world_georgia.avif",
     "alt": "Hilly city with a river, bridges and a hot air balloon over the rooftops",
     "stats": [
      {
@@ -5616,7 +5679,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -5677,6 +5740,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_germany.webp",
+    "imageAvif": "assets/images/city_world_germany.avif",
     "alt": "Museum buildings beside a canal with a tall TV tower beyond",
     "stats": [
      {
@@ -5703,7 +5767,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -5764,6 +5828,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ghana.webp",
+    "imageAvif": "assets/images/city_world_ghana.avif",
     "alt": "Aerial view of modern office towers surrounded by trees and busy roads",
     "stats": [
      {
@@ -5794,7 +5859,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acca.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -5855,6 +5920,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_greece.webp",
+    "imageAvif": "assets/images/city_world_greece.avif",
     "alt": "Ancient hilltop temple glowing at sunrise above city lights",
     "stats": [
      {
@@ -5881,7 +5947,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -5947,6 +6013,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_grenada.webp",
+    "imageAvif": "assets/images/city_world_grenada.avif",
     "alt": "Hillside town of small houses curving around a calm bay",
     "stats": [
      {
@@ -5969,7 +6036,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_07-28_St._George%27s_Bay_(4).JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -6030,6 +6097,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_guatemala.webp",
+    "imageAvif": "assets/images/city_world_guatemala.avif",
     "alt": "Cluster of high-rise apartment towers and trees",
     "stats": [
      {
@@ -6060,7 +6128,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Guatemala,_CA.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -6121,6 +6189,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_guinea.webp",
+    "imageAvif": "assets/images/city_world_guinea.avif",
     "alt": "Coastal city seen from a drone, with rooftops and a mosque in a haze",
     "stats": [
      {
@@ -6147,7 +6216,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_Conaky.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -6208,6 +6277,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_guinea_bissau.webp",
+    "imageAvif": "assets/images/city_world_guinea_bissau.avif",
     "alt": "Busy street with cars, pickup trucks and crowds in front of old buildings",
     "stats": [
      {
@@ -6238,7 +6308,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bissau-Stroossenzeen--w.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -6299,6 +6369,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_guyana.webp",
+    "imageAvif": "assets/images/city_world_guyana.avif",
     "alt": "Pale pink neoclassical government building with a cannon on the lawn",
     "stats": [
      {
@@ -6329,7 +6400,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guyana_Parliament_Building.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -6392,6 +6463,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_haiti.webp",
+    "imageAvif": "assets/images/city_world_haiti.avif",
     "alt": "Aerial view of docks and dense neighborhoods beside a turquoise harbor",
     "stats": [
      {
@@ -6422,7 +6494,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_100221-N-5787K-002_An_aerial_view_of_the_logistical_area_near_the_port_in_Port-au-Prince_(cropped2).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -6483,6 +6555,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_honduras.webp",
+    "imageAvif": "assets/images/city_world_honduras.avif",
     "alt": "Hazy city sprawl across hills with a few towers",
     "stats": [
      {
@@ -6513,7 +6586,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tegucigalpa_Skyline_Summer.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -6574,6 +6647,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_hungary.webp",
+    "imageAvif": "assets/images/city_world_hungary.avif",
     "alt": "Wide river with bridges between two halves of the city, seen from a hill",
     "stats": [
      {
@@ -6604,7 +6678,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -6667,6 +6741,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_iceland.webp",
+    "imageAvif": "assets/images/city_world_iceland.avif",
     "alt": "Colorful rooftops and streets with the sea and mountains beyond",
     "stats": [
      {
@@ -6689,7 +6764,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -6752,6 +6827,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_india.webp",
+    "imageAvif": "assets/images/city_world_india.avif",
     "alt": "Large domed sandstone palace with a columned portico and wide forecourt",
     "stats": [
      {
@@ -6778,7 +6854,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forecourt,_Rashtrapati_Bhavan_-_1.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -6839,6 +6915,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_indonesia.webp",
+    "imageAvif": "assets/images/city_world_indonesia.avif",
     "alt": "Fountain roundabout with a statue and tall glass hotels behind",
     "stats": [
      {
@@ -6869,7 +6946,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundaran_Hotel_Indonesia_(2025)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -6930,6 +7007,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_iran.webp",
+    "imageAvif": "assets/images/city_world_iran.avif",
     "alt": "Snow-covered mountains above a hazy city with green trees",
     "stats": [
      {
@@ -6952,7 +7030,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7013,6 +7091,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_iraq.webp",
+    "imageAvif": "assets/images/city_world_iraq.avif",
     "alt": "Aerial view of a river crossing a hazy city with a large palace in front",
     "stats": [
      {
@@ -7043,7 +7122,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7104,6 +7183,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ireland.webp",
+    "imageAvif": "assets/images/city_world_ireland.avif",
     "alt": "Aerial view of a river with a curved footbridge between modern office blocks",
     "stats": [
      {
@@ -7130,7 +7210,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -7191,6 +7271,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_israel.webp",
+    "imageAvif": "assets/images/city_world_israel.avif",
     "alt": "Golden dome of an ancient shrine above old stone walls and rooftops",
     "stats": [
      {
@@ -7217,7 +7298,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7278,6 +7359,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_italy.webp",
+    "imageAvif": "assets/images/city_world_italy.avif",
     "alt": "Rooftops and domes with a large white monument on a hill",
     "stats": [
      {
@@ -7308,7 +7390,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rome_skyline_panorama.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -7371,6 +7453,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ivory_coast.webp",
+    "imageAvif": "assets/images/city_world_ivory_coast.avif",
     "alt": "Green fields and a lake with a distant white building on the horizon",
     "stats": [
      {
@@ -7397,7 +7480,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamoussoukro_panorama.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -7458,6 +7541,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_jamaica.webp",
+    "imageAvif": "assets/images/city_world_jamaica.avif",
     "alt": "White two-story mansion with wide balconies among palms and flowers",
     "stats": [
      {
@@ -7488,7 +7572,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devonhouse.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -7549,6 +7633,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_japan.webp",
+    "imageAvif": "assets/images/city_world_japan.avif",
     "alt": "Skyscrapers in a dense district with a snow-capped volcano behind them",
     "stats": [
      {
@@ -7579,7 +7664,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7640,6 +7725,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_jordan.webp",
+    "imageAvif": "assets/images/city_world_jordan.avif",
     "alt": "Gray towers rising above hilltop apartment blocks in a dusty haze",
     "stats": [
      {
@@ -7666,7 +7752,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Abdali_2024.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7731,6 +7817,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kazakhstan.webp",
+    "imageAvif": "assets/images/city_world_kazakhstan.avif",
     "alt": "Tall glass tower and a turquoise arched building beyond a reedy riverbank",
     "stats": [
      {
@@ -7761,7 +7848,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -7822,6 +7909,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kenya.webp",
+    "imageAvif": "assets/images/city_world_kenya.avif",
     "alt": "Distant high-rise skyline rising behind a thick band of forest",
     "stats": [
      {
@@ -7852,7 +7940,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nairobi_skyline_from_Gem_Hotel.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -7916,6 +8004,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kiribati.webp",
+    "imageAvif": "assets/images/city_world_kiribati.avif",
     "alt": "Narrow strip of land between a turquoise lagoon and the open sea",
     "stats": [
      {
@@ -7938,7 +8027,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -8002,6 +8091,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kosovo.webp",
+    "imageAvif": "assets/images/city_world_kosovo.avif",
     "alt": "Boulevard and park with a large church and tall buildings",
     "stats": [
      {
@@ -8028,7 +8118,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Prishtina.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -8089,6 +8179,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kuwait.webp",
+    "imageAvif": "assets/images/city_world_kuwait.avif",
     "alt": "Curved glass towers above low rooftops and a parking area",
     "stats": [
      {
@@ -8115,7 +8206,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -8176,6 +8267,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_kyrgyzstan.webp",
+    "imageAvif": "assets/images/city_world_kyrgyzstan.avif",
     "alt": "White columned government hall behind a street of cars and red flowers",
     "stats": [
      {
@@ -8202,7 +8294,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Hall,_Bishkek.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -8263,6 +8355,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_laos.webp",
+    "imageAvif": "assets/images/city_world_laos.avif",
     "alt": "Ornate triumphal arch with tiered roofs, palm trees and a garden path",
     "stats": [
      {
@@ -8293,7 +8386,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://en.wikipedia.org/wiki/File:Vientiane_-_Patuxai_-_0003.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -8354,6 +8447,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_latvia.webp",
+    "imageAvif": "assets/images/city_world_latvia.avif",
     "alt": "Old town of steep red roofs and spires beside a wide river",
     "stats": [
      {
@@ -8384,7 +8478,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -8445,6 +8539,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_lebanon.webp",
+    "imageAvif": "assets/images/city_world_lebanon.avif",
     "alt": "Marina and curved waterfront with tall modern towers",
     "stats": [
      {
@@ -8471,7 +8566,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -8532,6 +8627,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_lesotho.webp",
+    "imageAvif": "assets/images/city_world_lesotho.avif",
     "alt": "Busy downtown street with shops, parked cars and a hotel under a blue sky",
     "stats": [
      {
@@ -8558,7 +8654,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maseru_City_CBD.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -8619,6 +8715,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_liberia.webp",
+    "imageAvif": "assets/images/city_world_liberia.avif",
     "alt": "Hillside city with a wide river and low towers seen from a leafy lookout",
     "stats": [
      {
@@ -8641,7 +8738,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liberia,_Africa_-_panoramio_(256).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -8702,6 +8799,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_libya.webp",
+    "imageAvif": "assets/images/city_world_libya.avif",
     "alt": "Waterfront at dusk with lit towers reflected in calm water",
     "stats": [
      {
@@ -8732,7 +8830,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tripoli_at_night.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -8793,6 +8891,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_liechtenstein.webp",
+    "imageAvif": "assets/images/city_world_liechtenstein.avif",
     "alt": "Hillside town with vineyards and a mountain ridge behind",
     "stats": [
      {
@@ -8815,7 +8914,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Vaduz.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -8876,6 +8975,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_lithuania.webp",
+    "imageAvif": "assets/images/city_world_lithuania.avif",
     "alt": "Red rooftops and church towers of an old town at golden sunset",
     "stats": [
      {
@@ -8902,7 +9002,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -8965,6 +9065,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_luxembourg.webp",
+    "imageAvif": "assets/images/city_world_luxembourg.avif",
     "alt": "Illuminated old stone fortifications and a church above a winding road at night",
     "stats": [
      {
@@ -8995,7 +9096,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_Night_Wikimedia_Commons.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -9058,6 +9159,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_madagascar.webp",
+    "imageAvif": "assets/images/city_world_madagascar.avif",
     "alt": "City on hillsides around a small lake with a monument on an island",
     "stats": [
      {
@@ -9088,7 +9190,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Anosy,_Central_Antananarivo,_Capital_of_Madagascar,_Photo_by_Sascha_Grabow.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -9149,6 +9251,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_malawi.webp",
+    "imageAvif": "assets/images/city_world_malawi.avif",
     "alt": "Tall slim clock tower memorial on a stepped base under a cloudy sky",
     "stats": [
      {
@@ -9175,7 +9278,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K.a.r-.clocktower-in-lilongwe.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -9239,6 +9342,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_malaysia.webp",
+    "imageAvif": "assets/images/city_world_malaysia.avif",
     "alt": "Twin towers and other skyscrapers glowing at night",
     "stats": [
      {
@@ -9269,7 +9373,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kl-skyline-at-night-2022.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -9332,6 +9436,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_maldives.webp",
+    "imageAvif": "assets/images/city_world_maldives.avif",
     "alt": "Densely built small island surrounded by deep blue sea",
     "stats": [
      {
@@ -9358,7 +9463,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mal%C3%A9.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -9419,6 +9524,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mali.webp",
+    "imageAvif": "assets/images/city_world_mali.avif",
     "alt": "Bronze soldiers monument framed by palm trees in front of a white arcaded building",
     "stats": [
      {
@@ -9445,7 +9551,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Place_de_la_libert%C3%A9_-_Bamako.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -9506,6 +9612,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_malta.webp",
+    "imageAvif": "assets/images/city_world_malta.avif",
     "alt": "Honey-colored harbor bastions and domes at sunset beside the sea",
     "stats": [
      {
@@ -9532,7 +9639,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Sebastian_Curtain_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -9593,6 +9700,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_marshall_islands.webp",
+    "imageAvif": "assets/images/city_world_marshall_islands.avif",
     "alt": "Palm trees leaning over a white sand beach",
     "stats": [
      {
@@ -9615,7 +9723,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eneko_Islet_02.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -9676,6 +9784,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mauritania.webp",
+    "imageAvif": "assets/images/city_world_mauritania.avif",
     "alt": "Aerial view of a dense desert city with a dark band of trees",
     "stats": [
      {
@@ -9702,7 +9811,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -9763,6 +9872,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mauritius.webp",
+    "imageAvif": "assets/images/city_world_mauritius.avif",
     "alt": "White high-rise buildings and a harbor beside the sea",
     "stats": [
      {
@@ -9793,7 +9903,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Louis_Skyline.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -9854,6 +9964,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mexico.webp",
+    "imageAvif": "assets/images/city_world_mexico.avif",
     "alt": "Aerial view of a dense city with a tall tower and a green park",
     "stats": [
      {
@@ -9884,7 +9995,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -9945,6 +10056,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_micronesia.webp",
+    "imageAvif": "assets/images/city_world_micronesia.avif",
     "alt": "Low pavilion-style building with a garden and a curved driveway",
     "stats": [
      {
@@ -9963,7 +10075,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palikir_2025-Presidential2.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -10027,6 +10139,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_moldova.webp",
+    "imageAvif": "assets/images/city_world_moldova.avif",
     "alt": "Neoclassical theater with columns on a city street with parked cars",
     "stats": [
      {
@@ -10057,7 +10170,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teatrul_Na%C8%9Bional_%22Mihai_Eminescu%22,_Chisinau,_Republica_Moldova_Mihai_Eminescu_National_Theatre,_Chisinau,_Republic_of_Moldova_(50730297817).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -10120,6 +10233,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_monaco.webp",
+    "imageAvif": "assets/images/city_world_monaco.avif",
     "alt": "Ornate casino building with twin towers and a palm tree",
     "stats": [
      {
@@ -10142,7 +10256,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monaco_-_panoramio_(68).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -10205,6 +10319,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mongolia.webp",
+    "imageAvif": "assets/images/city_world_mongolia.avif",
     "alt": "Downtown streets with a blue curved glass tower and hills in the distance",
     "stats": [
      {
@@ -10231,7 +10346,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -10294,6 +10409,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_montenegro.webp",
+    "imageAvif": "assets/images/city_world_montenegro.avif",
     "alt": "Aerial view of modern buildings and a round building among trees with mountains behind",
     "stats": [
      {
@@ -10324,7 +10440,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P064720-426794_-_Panoramic_view_of_Podgorica.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -10385,6 +10501,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_morocco.webp",
+    "imageAvif": "assets/images/city_world_morocco.avif",
     "alt": "Old fortress walls above a harbor with fishing boats",
     "stats": [
      {
@@ -10415,7 +10532,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Eine_beeindruckende_Festung%22._09.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -10476,6 +10593,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_mozambique.webp",
+    "imageAvif": "assets/images/city_world_mozambique.avif",
     "alt": "Aerial view of dense high-rises along a curving bay",
     "stats": [
      {
@@ -10506,7 +10624,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maputo_seen_from_southeast_-_October_2006_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -10570,6 +10688,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_myanmar.webp",
+    "imageAvif": "assets/images/city_world_myanmar.avif",
     "alt": "Colored fountain jets lit at dusk in a large park",
     "stats": [
      {
@@ -10596,7 +10715,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NPT_Water_Fountain.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -10657,6 +10776,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_namibia.webp",
+    "imageAvif": "assets/images/city_world_namibia.avif",
     "alt": "Red-roofed church with a Gothic spire above a downtown, with mountains behind",
     "stats": [
      {
@@ -10687,7 +10807,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_Church_in_Windhoek,_Namibia.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -10748,6 +10868,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_nauru.webp",
+    "imageAvif": "assets/images/city_world_nauru.avif",
     "alt": "Tropical garden with a white obelisk, a low building and a bare tree",
     "stats": [
      {
@@ -10770,7 +10891,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parliament_(15403802091).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -10831,6 +10952,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_nepal.webp",
+    "imageAvif": "assets/images/city_world_nepal.avif",
     "alt": "Tiered wooden temples and a tall stone pillar in a busy old square",
     "stats": [
      {
@@ -10861,7 +10983,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -10924,6 +11046,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_netherlands.webp",
+    "imageAvif": "assets/images/city_world_netherlands.avif",
     "alt": "Aerial view of concentric canals and dense rooftops beside a river",
     "stats": [
      {
@@ -10954,7 +11077,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -11015,6 +11138,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_new_zealand.webp",
+    "imageAvif": "assets/images/city_world_new_zealand.avif",
     "alt": "Hills curving around a blue harbor with a dense downtown by the water",
     "stats": [
      {
@@ -11041,7 +11165,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Panorama_View.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -11102,6 +11226,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_nicaragua.webp",
+    "imageAvif": "assets/images/city_world_nicaragua.avif",
     "alt": "Low hazy skyline with scattered towers under big clouds",
     "stats": [
      {
@@ -11132,7 +11257,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Managua_skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -11193,6 +11318,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_niger.webp",
+    "imageAvif": "assets/images/city_world_niger.avif",
     "alt": "Dusty road and market stalls under trees, seen from a high point",
     "stats": [
      {
@@ -11219,7 +11345,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niamey_from_grand_mosque_theatre_2006.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -11280,6 +11406,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_nigeria.webp",
+    "imageAvif": "assets/images/city_world_nigeria.avif",
     "alt": "Two glass skyscrapers seen from below next to a palm frond",
     "stats": [
      {
@@ -11310,7 +11437,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abuja_heritages_30.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -11371,6 +11498,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_north_korea.webp",
+    "imageAvif": "assets/images/city_world_north_korea.avif",
     "alt": "River crossing with a bridge and a pyramid-shaped tower among apartment blocks",
     "stats": [
      {
@@ -11393,7 +11521,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mansudae_Housing_Complex_and_Ryugyong_Hotel_in_the_distance_(11641467033).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -11454,6 +11582,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_north_macedonia.webp",
+    "imageAvif": "assets/images/city_world_north_macedonia.avif",
     "alt": "View over a river and rooftops with a domed building and a mountain behind",
     "stats": [
      {
@@ -11476,7 +11605,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skopje_view_from_Kale_3.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -11537,6 +11666,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_norway.webp",
+    "imageAvif": "assets/images/city_world_norway.avif",
     "alt": "Waterfront at sunset with a long low modern building",
     "stats": [
      {
@@ -11567,7 +11697,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bj%C3%B8rvika_-_Oslo,_Norway_2020-12-23.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -11628,6 +11758,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_oman.webp",
+    "imageAvif": "assets/images/city_world_oman.avif",
     "alt": "Seaside promenade with white buildings and rocky hills across the bay",
     "stats": [
      {
@@ -11650,7 +11781,7 @@
      "license": "CC BY 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%A1b%C5%99e%C5%BE%C3%AD_Matry.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -11711,6 +11842,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_pakistan.webp",
+    "imageAvif": "assets/images/city_world_pakistan.avif",
     "alt": "Highway leading toward snow-dusted hills past a mosque with an angular roof",
     "stats": [
      {
@@ -11741,7 +11873,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque,_Islamabad_III.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -11802,6 +11934,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_palau.webp",
+    "imageAvif": "assets/images/city_world_palau.avif",
     "alt": "Capitol building with a white dome and tall columns",
     "stats": [
      {
@@ -11820,7 +11953,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://en.wikipedia.org/wiki/File:Capitol,_Melekeok,_Palau.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -11884,6 +12017,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_palestine.webp",
+    "imageAvif": "assets/images/city_world_palestine.avif",
     "alt": "Rooftops of a hillside town under a bright orange sunset sky",
     "stats": [
      {
@@ -11906,7 +12040,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramallah_Sunset.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -11967,6 +12101,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_panama.webp",
+    "imageAvif": "assets/images/city_world_panama.avif",
     "alt": "Aerial view of a narrow peninsula and a wide channel through green land under clouds",
     "stats": [
      {
@@ -11997,7 +12132,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panama_Canal_-_Pacific_Side_Entrance.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -12058,6 +12193,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_papua_new_guinea.webp",
+    "imageAvif": "assets/images/city_world_papua_new_guinea.avif",
     "alt": "Harbor town on a hilly shore with small islands in the distance",
     "stats": [
      {
@@ -12088,7 +12224,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -12151,6 +12287,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_paraguay.webp",
+    "imageAvif": "assets/images/city_world_paraguay.avif",
     "alt": "Skyline of towers across a green, flat shoreline",
     "stats": [
      {
@@ -12181,7 +12318,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_M%C3%A9ndez_Asunci%C3%B3n_Paraguay.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -12242,6 +12379,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_peru.webp",
+    "imageAvif": "assets/images/city_world_peru.avif",
     "alt": "Coastal cliffs and a dense city beside the sea",
     "stats": [
      {
@@ -12272,7 +12410,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_De_Lima.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -12333,6 +12471,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_philippines.webp",
+    "imageAvif": "assets/images/city_world_philippines.avif",
     "alt": "Treetops and a distant skyline of towers at sunset",
     "stats": [
      {
@@ -12363,7 +12502,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Manila,_2025_(01).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -12424,6 +12563,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_poland.webp",
+    "imageAvif": "assets/images/city_world_poland.avif",
     "alt": "Skyscrapers with one tall glass tower and a Soviet-era spire at right",
     "stats": [
      {
@@ -12454,7 +12594,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -12515,6 +12655,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_portugal.webp",
+    "imageAvif": "assets/images/city_world_portugal.avif",
     "alt": "Red rooftops at sunset with a suspension bridge across the river",
     "stats": [
      {
@@ -12545,7 +12686,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -12606,6 +12747,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_qatar.webp",
+    "imageAvif": "assets/images/city_world_qatar.avif",
     "alt": "Skyline of glass towers across calm water on a hazy day",
     "stats": [
      {
@@ -12632,7 +12774,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doha_Dhow_Harbour_Skyline_View_01.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -12693,6 +12835,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_republic_of_the_congo.webp",
+    "imageAvif": "assets/images/city_world_republic_of_the_congo.avif",
     "alt": "Aerial view of towers and rooftops along a hazy river",
     "stats": [
      {
@@ -12719,7 +12862,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_lieux_de_Brazzaville_03.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -12780,6 +12923,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_romania.webp",
+    "imageAvif": "assets/images/city_world_romania.avif",
     "alt": "Avenue and stately stone buildings around a plaza seen from above",
     "stats": [
      {
@@ -12810,7 +12954,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bucharest_University_Square_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -12871,6 +13015,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_russia.webp",
+    "imageAvif": "assets/images/city_world_russia.avif",
     "alt": "Colorful onion domes and a red brick tower on a sunny square",
     "stats": [
      {
@@ -12897,7 +13042,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -12958,6 +13103,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_rwanda.webp",
+    "imageAvif": "assets/images/city_world_rwanda.avif",
     "alt": "Tree-lined highway and green hills with apartment blocks in a growing city",
     "stats": [
      {
@@ -12984,7 +13130,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_Angle_View_Of_Kigali_City_Street_on_November_29,_2018._Emmanuel_Kwizera.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -13045,6 +13191,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_saint_kitts_and_nevis.webp",
+    "imageAvif": "assets/images/city_world_saint_kitts_and_nevis.avif",
     "alt": "Marina full of yachts below a green volcano",
     "stats": [
      {
@@ -13071,7 +13218,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Kitts,_Karibik_-_Marina_in_Basseterre_-_panoramio.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -13132,6 +13279,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_saint_lucia.webp",
+    "imageAvif": "assets/images/city_world_saint_lucia.avif",
     "alt": "Bay with a harbor and town between green hills",
     "stats": [
      {
@@ -13158,7 +13306,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Castries_Saint_Lucia_Day248bdriveb.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -13219,6 +13367,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_saint_vincent_and_the_grenadines.webp",
+    "imageAvif": "assets/images/city_world_saint_vincent_and_the_grenadines.avif",
     "alt": "Hillside town of white and colorful houses above a harbor",
     "stats": [
      {
@@ -13245,7 +13394,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kingstown.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -13306,6 +13455,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_samoa.webp",
+    "imageAvif": "assets/images/city_world_samoa.avif",
     "alt": "Government office tower with a patterned facade beside a waterfront",
     "stats": [
      {
@@ -13332,7 +13482,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://en.wikipedia.org/wiki/File:WS-apia-regierg.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -13393,6 +13543,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_san_marino.webp",
+    "imageAvif": "assets/images/city_world_san_marino.avif",
     "alt": "Steep rocky mountain topped by fortress towers above green hills",
     "stats": [
      {
@@ -13419,7 +13570,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_marino,_veduta_del_monte_titano_02.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -13484,6 +13635,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_sao_tome_and_principe.webp",
+    "imageAvif": "assets/images/city_world_sao_tome_and_principe.avif",
     "alt": "Narrow street with pastel colonial buildings and parked cars",
     "stats": [
      {
@@ -13510,7 +13662,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012SaoTome-8_(8042889363).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -13571,6 +13723,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_saudi_arabia.webp",
+    "imageAvif": "assets/images/city_world_saudi_arabia.avif",
     "alt": "Evening skyline with a tall open-topped tower and curved glass buildings",
     "stats": [
      {
@@ -13601,7 +13754,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -13662,6 +13815,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_senegal.webp",
+    "imageAvif": "assets/images/city_world_senegal.avif",
     "alt": "Aerial view of a landscaped square surrounded by apartment blocks and a distant port",
     "stats": [
      {
@@ -13692,7 +13846,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakar-Ind%C3%A9pendance.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -13753,6 +13907,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_serbia.webp",
+    "imageAvif": "assets/images/city_world_serbia.avif",
     "alt": "Hazy rooftop view with a large green-domed church on the horizon",
     "stats": [
      {
@@ -13783,7 +13938,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -13844,6 +13999,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_seychelles.webp",
+    "imageAvif": "assets/images/city_world_seychelles.avif",
     "alt": "Small silver clock tower on a street with palm trees and green hills",
     "stats": [
      {
@@ -13862,7 +14018,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_clock_tower.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -13923,6 +14079,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_sierra_leone.webp",
+    "imageAvif": "assets/images/city_world_sierra_leone.avif",
     "alt": "Aerial view of a green hillside city along a wide estuary",
     "stats": [
      {
@@ -13949,7 +14106,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -14010,6 +14167,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_singapore.webp",
+    "imageAvif": "assets/images/city_world_singapore.avif",
     "alt": "Waterfront skyline at sunset with a ship-topped hotel and glass towers",
     "stats": [
      {
@@ -14032,7 +14190,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marina_Bay,_Financial_District_and_Singapore_River_(35622190292).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -14093,6 +14251,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_slovakia.webp",
+    "imageAvif": "assets/images/city_world_slovakia.avif",
     "alt": "River flowing past a hilltop castle and a bridge",
     "stats": [
      {
@@ -14123,7 +14282,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slovakia_bratislava.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -14184,6 +14343,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_slovenia.webp",
+    "imageAvif": "assets/images/city_world_slovenia.avif",
     "alt": "Red-tiled roofs and a river with a castle tower in the foreground and hills behind",
     "stats": [
      {
@@ -14210,7 +14370,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ljubljana_Old_Town,_Slovenia_(Old_Camera)_(33286165680).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -14271,6 +14431,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_solomon_islands.webp",
+    "imageAvif": "assets/images/city_world_solomon_islands.avif",
     "alt": "Hillside suburb with palm trees and a view of the sea",
     "stats": [
      {
@@ -14293,7 +14454,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honiara_View.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -14354,6 +14515,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_somalia.webp",
+    "imageAvif": "assets/images/city_world_somalia.avif",
     "alt": "Seafront with white buildings seen from the water under a bright sky",
     "stats": [
      {
@@ -14380,7 +14542,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lido_beach_from_the_sea_in_Mogadishu.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -14444,6 +14606,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_south_africa.webp",
+    "imageAvif": "assets/images/city_world_south_africa.avif",
     "alt": "Wide skyline of towers seen across green trees from a hilltop",
     "stats": [
      {
@@ -14474,7 +14637,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pretoria_viewed_from_the_Voortrekker_Monument.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -14535,6 +14698,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_south_korea.webp",
+    "imageAvif": "assets/images/city_world_south_korea.avif",
     "alt": "Dense city lights and a tall tower on a hill at dusk",
     "stats": [
      {
@@ -14561,7 +14725,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul_(175734251)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -14622,6 +14786,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_south_sudan.webp",
+    "imageAvif": "assets/images/city_world_south_sudan.avif",
     "alt": "Row of flagpoles with fluttering flags beside a road where people and a motorbike pass",
     "stats": [
      {
@@ -14652,7 +14817,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Garang_Mausoleum_Square_in_Juba.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -14713,6 +14878,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_spain.webp",
+    "imageAvif": "assets/images/city_world_spain.avif",
     "alt": "Rooftop view of modern towers and old buildings stretching to the horizon",
     "stats": [
      {
@@ -14743,7 +14909,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_(Hotel_Riu_Plaza_Espa%C3%B1a),_vistas_19.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -14807,6 +14973,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_sri_lanka.webp",
+    "imageAvif": "assets/images/city_world_sri_lanka.avif",
     "alt": "Calm lake reflecting clouds, with apartment towers behind the trees",
     "stats": [
      {
@@ -14829,7 +14996,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diyawanna_Lake_-_October_2017_(1_of_3).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -14890,6 +15057,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_sudan.webp",
+    "imageAvif": "assets/images/city_world_sudan.avif",
     "alt": "Calm river at dusk with distant towers and one lit skyscraper",
     "stats": [
      {
@@ -14916,7 +15084,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%A9Nile-Project_-Sari_Omer_0025.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -14977,6 +15145,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_suriname.webp",
+    "imageAvif": "assets/images/city_world_suriname.avif",
     "alt": "White wooden presidential palace with arched verandas behind a hedge",
     "stats": [
      {
@@ -15007,7 +15176,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiki_Loves_Monuments_2022_Presidentieel_Paleis_in_Suriname_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -15068,6 +15237,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_sweden.webp",
+    "imageAvif": "assets/images/city_world_sweden.avif",
     "alt": "Row of historic waterfront houses with church spires across the water",
     "stats": [
      {
@@ -15094,7 +15264,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skeppsbron_20-48,_2006.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -15155,6 +15325,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_switzerland.webp",
+    "imageAvif": "assets/images/city_world_switzerland.avif",
     "alt": "Large sandstone parliament building with a green dome and a wide plaza",
     "stats": [
      {
@@ -15181,7 +15352,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bern_2009,_Flooffy.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -15242,6 +15413,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_syria.webp",
+    "imageAvif": "assets/images/city_world_syria.avif",
     "alt": "Hazy plain of dense rooftops stretching to the horizon",
     "stats": [
      {
@@ -15272,7 +15444,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panoramic_view_of_Damascus.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -15333,6 +15505,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_taiwan.webp",
+    "imageAvif": "assets/images/city_world_taiwan.avif",
     "alt": "Tall bamboo-shaped glass skyscraper rising above a hillside city",
     "stats": [
      {
@@ -15359,7 +15532,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -15420,6 +15593,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_tajikistan.webp",
+    "imageAvif": "assets/images/city_world_tajikistan.avif",
     "alt": "Colorful mid-rise buildings among trees under a hazy sky",
     "stats": [
      {
@@ -15446,7 +15620,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_with_buildings,_Dushanbe.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -15509,6 +15683,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_tanzania.webp",
+    "imageAvif": "assets/images/city_world_tanzania.avif",
     "alt": "Pink arcaded mosque with small domes under a blue sky",
     "stats": [
      {
@@ -15535,7 +15710,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodoma_Mosque,_Front,_Dodoma_City_Counci.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -15596,6 +15771,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_thailand.webp",
+    "imageAvif": "assets/images/city_world_thailand.avif",
     "alt": "Skyline of towers at dusk with a glass tower with a notched top",
     "stats": [
      {
@@ -15626,7 +15802,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -15689,6 +15865,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_togo.webp",
+    "imageAvif": "assets/images/city_world_togo.avif",
     "alt": "Coastline and green rooftops seen from a high floor, with the sea beyond",
     "stats": [
      {
@@ -15711,7 +15888,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E2%80%99est_Lom%C3%A9.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -15775,6 +15952,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_tonga.webp",
+    "imageAvif": "assets/images/city_world_tonga.avif",
     "alt": "White wooden palace with a red roof and gables on a green lawn",
     "stats": [
      {
@@ -15797,7 +15975,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palace,_Nuku%27alofa,_Nov_18.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -15858,6 +16036,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_trinidad_and_tobago.webp",
+    "imageAvif": "assets/images/city_world_trinidad_and_tobago.avif",
     "alt": "Glass towers glowing at dusk with domed buildings in the foreground",
     "stats": [
      {
@@ -15888,7 +16067,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:POS_at_night_Skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -15949,6 +16128,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_tunisia.webp",
+    "imageAvif": "assets/images/city_world_tunisia.avif",
     "alt": "Tree-lined boulevard leading toward the port past a tall dark tower",
     "stats": [
      {
@@ -15979,7 +16159,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TunisAveHabibBourguiba.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -16040,6 +16220,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_turkey.webp",
+    "imageAvif": "assets/images/city_world_turkey.avif",
     "alt": "Modern glass buildings and blossoming trees in a park under cloudy skies",
     "stats": [
      {
@@ -16062,7 +16243,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ankara_from_bus_station.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -16123,6 +16304,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_turkmenistan.webp",
+    "imageAvif": "assets/images/city_world_turkmenistan.avif",
     "alt": "White-marble palace with golden domes and horse statues in front of mountains",
     "stats": [
      {
@@ -16149,7 +16331,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Ashgabat_(42376779291).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -16210,6 +16392,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_tuvalu.webp",
+    "imageAvif": "assets/images/city_world_tuvalu.avif",
     "alt": "Small airliner parked on a grass-edged runway beside the terminal",
     "stats": [
      {
@@ -16228,7 +16411,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_airport_-_Fiji_Airways.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -16289,6 +16472,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_uganda.webp",
+    "imageAvif": "assets/images/city_world_uganda.avif",
     "alt": "Cluster of high-rises beyond low rooftops and red earth",
     "stats": [
      {
@@ -16315,7 +16499,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KampalaSkyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -16378,6 +16562,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_ukraine.webp",
+    "imageAvif": "assets/images/city_world_ukraine.avif",
     "alt": "Monument column and arched promenade on a big square under a cloudy sky",
     "stats": [
      {
@@ -16408,7 +16593,7 @@
      "license": "GFDL 1.2",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:17-07-02-Maidan_Nezalezhnosti_RR74377-PANORAMA.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -16469,6 +16654,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_united_arab_emirates.webp",
+    "imageAvif": "assets/images/city_world_united_arab_emirates.avif",
     "alt": "Waterfront skyline of towers across blue sea with small sailboats",
     "stats": [
      {
@@ -16495,7 +16681,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -16556,6 +16742,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_united_kingdom.webp",
+    "imageAvif": "assets/images/city_world_united_kingdom.avif",
     "alt": "Bridge and towers along a river at dusk, with a pointed glass skyscraper",
     "stats": [
      {
@@ -16586,7 +16773,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -16652,6 +16839,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_united_states.webp",
+    "imageAvif": "assets/images/city_world_united_states.avif",
     "alt": "White dome of a legislative building rising above trees and a sidewalk",
     "stats": [
      {
@@ -16682,7 +16870,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "North America",
@@ -16743,6 +16931,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_uruguay.webp",
+    "imageAvif": "assets/images/city_world_uruguay.avif",
     "alt": "Dense cityscape beside a wide bay under a bright sky",
     "stats": [
      {
@@ -16773,7 +16962,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_City_(198895997)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -16834,6 +17023,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_uzbekistan.webp",
+    "imageAvif": "assets/images/city_world_uzbekistan.avif",
     "alt": "Tall glass office tower amid new buildings above a green park",
     "stats": [
      {
@@ -16864,7 +17054,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://en.wikipedia.org/wiki/File:Nest_One_Tashkent.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -16925,6 +17115,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_vanuatu.webp",
+    "imageAvif": "assets/images/city_world_vanuatu.avif",
     "alt": "Bay with a cruise ship and a hilly shoreline under cloud",
     "stats": [
      {
@@ -16947,7 +17138,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Vila_aerial.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Oceania",
@@ -17008,6 +17199,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_vatican_city.webp",
+    "imageAvif": "assets/images/city_world_vatican_city.avif",
     "alt": "Gardens, courtyards and palace roofs seen from above, with white statues at the bottom edge",
     "stats": [
      {
@@ -17030,7 +17222,7 @@
      "license": "CC BY-SA 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatikanische_Gaerten_Museen_Rom.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Europe",
@@ -17091,6 +17283,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_venezuela.webp",
+    "imageAvif": "assets/images/city_world_venezuela.avif",
     "alt": "Valley city of towers with hills covered by clouds",
     "stats": [
      {
@@ -17121,7 +17314,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "South America",
@@ -17182,6 +17375,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_vietnam.webp",
+    "imageAvif": "assets/images/city_world_vietnam.avif",
     "alt": "Lit-up high-rises at sunset with a mountain silhouette behind",
     "stats": [
      {
@@ -17212,7 +17406,7 @@
      "license": "CC0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -17273,6 +17467,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_yemen.webp",
+    "imageAvif": "assets/images/city_world_yemen.avif",
     "alt": "Multi-story mud-brick houses with white decorated windows and a slender minaret",
     "stats": [
      {
@@ -17299,7 +17494,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sana%27a_(2286825748).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Asia",
@@ -17360,6 +17555,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_zambia.webp",
+    "imageAvif": "assets/images/city_world_zambia.avif",
     "alt": "Downtown towers with a tall sign-topped building and a statue in a green square",
     "stats": [
      {
@@ -17390,7 +17586,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Lusaka.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",
@@ -17451,6 +17647,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_world_zimbabwe.webp",
+    "imageAvif": "assets/images/city_world_zimbabwe.avif",
     "alt": "Curved hotel tower behind bright green trees and a festive tent",
     "stats": [
      {
@@ -17481,7 +17678,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowne_Plaza,_Harare.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "continent": "Africa",

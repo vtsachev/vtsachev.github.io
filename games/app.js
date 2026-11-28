@@ -1099,15 +1099,19 @@
         'aria-hidden': 'true', text: ((card.prompt && card.prompt.name) || '') + ((card.prompt && card.prompt.tail) || '?') }));
     }
 
-    // Capital cards can swap the stage for a photo of the city or a card of its key facts.
+    // Capital cards: map, city photo and key stats form a sliding carousel that also advances by itself.
     r.stageBox = r.stage;
     r.showPane = function () {};
     r.unhideStats = function () {};
     if (card.city) {
-      var city = card.city, panes = [r.stage], tabs = [], loaded = false, current = 0;
-      var photo = h('div', { class: 'stage stage-photo', hidden: true });
+      var city = card.city, current = 0, anim = null, timer = null;
+      var panes = [r.stage], tabs = [], dots = [];
+      var SLIDE_MS = 350, AUTO_MS = 5000;
+      var touching = false, hovering = false, focusIn = false;
+      var reduced = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var photo = h('div', { class: 'stage stage-photo' });
       var statRows = h('dl', { class: 'city-stats' });
-      var statsPane = h('div', { class: 'stage stage-stats', hidden: true }, statRows);
+      var statsPane = h('div', { class: 'stage stage-stats' }, statRows);
       var drawStats = function (all) {
         statRows.replaceChildren();
         (city.stats || []).forEach(function (st) {
@@ -1120,47 +1124,179 @@
       r.unhideStats = function () { drawStats(true); };
       panes.push(photo, statsPane);
       var names = [stageType === 'map' ? 'Map' : (stageType === 'image' ? 'Picture' : 'Name'), 'Photo', 'Stats'];
+      var labels = ['Show ' + names[0].toLowerCase(), 'Show photo', 'Show stats'];
+
+      // The photo is built now so it is already painted when it slides in. The AVIF source is optional data.
+      var cityImg = h('img', { src: city.image, alt: city.alt || 'Photo of the city', decoding: 'async' });
+      cityImg.addEventListener('error', function () {
+        photo.replaceChildren(h('div', { class: 'img-fallback', text: 'The photo did not load.' }));
+      });
+      photo.appendChild(city.imageAvif
+        ? h('picture', {}, h('source', { type: 'image/avif', srcset: city.imageAvif }), cityImg)
+        : cityImg);
+      if (city.credit) photo.appendChild(h('span', { class: 'photo-by',
+        text: 'Photo: ' + (city.credit.author || 'Unknown') + ' · ' + (city.credit.license || '') }));
+
+      var view = h('div', { class: 'stage-view' }, r.stage, photo, statsPane);
       var tabRow = h('div', { class: 'stage-tabs', role: 'tablist', 'aria-label': 'What to show' });
-      r.showPane = function (i, byUser) {
-        i = Math.max(0, Math.min(panes.length - 1, i));
-        if (i === 1 && !loaded) {
-          loaded = true;
-          var im = h('img', { src: city.image, alt: city.alt || 'Photo of the city', decoding: 'async' });
-          im.addEventListener('error', function () {
-            photo.replaceChildren(h('div', { class: 'img-fallback', text: 'The photo did not load.' }));
-          });
-          photo.appendChild(im);
-          var cr = city.credit;
-          if (cr) photo.appendChild(h('span', { class: 'photo-by', text: 'Photo: ' + (cr.author || 'Unknown') + ' · ' + (cr.license || '') }));
-        }
-        if (byUser && i !== current && i > 0) track('city/' + meta.id + '/' + (i === 1 ? 'photo' : 'stats'), true);
-        current = i;
-        panes.forEach(function (pn, k) { pn.hidden = k !== i; });
-        tabs.forEach(function (t, k) {
-          t.classList.toggle('on', k === i);
-          t.setAttribute('aria-selected', k === i ? 'true' : 'false');
+      var prevBtn = h('button', { class: 'stage-ctl stage-nav prev', type: 'button', 'aria-label': 'Previous view' });
+      var nextBtn = h('button', { class: 'stage-ctl stage-nav next', type: 'button', 'aria-label': 'Next view' });
+      var dotRow = h('div', { class: 'stage-ctl stage-dots' });
+      view.appendChild(prevBtn); view.appendChild(nextBtn); view.appendChild(dotRow);
+      var wrap = function (i) { return (i + panes.length) % panes.length; };
+      var paused = function () { return touching || hovering || focusIn || document.hidden; };
+
+      // Resting state: only pane `to` is visible and reachable; the others are out of view.
+      var settle = function (to) {
+        if (anim) { clearTimeout(anim.t); anim = null; }
+        panes.forEach(function (pn, k) {
+          pn.style.transition = 'none';
+          pn.style.transform = '';
+          pn.style.visibility = k === to ? '' : 'hidden';
+          if (k === to) { pn.removeAttribute('inert'); pn.removeAttribute('aria-hidden'); }
+          else { pn.setAttribute('inert', ''); pn.setAttribute('aria-hidden', 'true'); }
         });
       };
+      var snapSlide = function () { if (anim) settle(anim.to); };
+      var mark = function () {
+        tabs.forEach(function (t, k) {
+          t.classList.toggle('on', k === current);
+          t.setAttribute('aria-selected', k === current ? 'true' : 'false');
+        });
+        dots.forEach(function (d, k) {
+          d.classList.toggle('on', k === current);
+          if (k === current) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+        });
+      };
+      // Slide pane `from` out to `fromEnd` and pane `inc` in to `incEnd`, then settle on view `to`.
+      var slide = function (from, inc, fromEnd, incEnd, to) {
+        var a = panes[from], b = panes[inc], tr = 'transform ' + SLIDE_MS + 'ms ease-out';
+        void b.offsetWidth; // commit the starting positions before the transition starts
+        a.style.transition = tr; b.style.transition = tr;
+        a.style.transform = 'translateX(' + fromEnd + ')'; b.style.transform = 'translateX(' + incEnd + ')';
+        anim = { to: to, t: setTimeout(snapSlide, SLIDE_MS + 40) };
+      };
+
+      var onVis = function () {
+        if (!r.stageBox.isConnected) { stop(); return; }
+        schedule();
+      };
+      var stop = function () {
+        clearTimeout(timer); timer = null;
+        document.removeEventListener('visibilitychange', onVis);
+      };
+      var schedule = function () {
+        clearTimeout(timer); timer = null;
+        if (reduced || paused()) return;
+        timer = setTimeout(tick, AUTO_MS);
+      };
+      var tick = function () {
+        timer = null;
+        if (!r.stageBox.isConnected) { stop(); return; }
+        if (paused()) return;
+        go(wrap(current + 1), 1, false);
+      };
+      document.addEventListener('visibilitychange', onVis);
+
+      // Move to view `to`; dir 1 enters from the right, -1 from the left (0: by index order).
+      var go = function (to, dir, byUser) {
+        to = Math.max(0, Math.min(panes.length - 1, to));
+        snapSlide();
+        if (to !== current) {
+          if (byUser && to > 0) track('city/' + meta.id + '/' + (to === 1 ? 'photo' : 'stats'), true);
+          var from = current, inc = panes[to];
+          if (!dir) dir = to > from ? 1 : -1;
+          current = to;
+          mark();
+          if (reduced || typeof requestAnimationFrame !== 'function') settle(to);
+          else {
+            inc.style.transition = 'none';
+            inc.style.visibility = '';
+            inc.style.transform = 'translateX(' + (dir * 100) + '%)';
+            inc.removeAttribute('inert'); inc.removeAttribute('aria-hidden');
+            slide(from, to, (-dir * 100) + '%', '0px', to);
+          }
+        }
+        schedule();
+      };
+      r.showPane = function (i, byUser) { go(i, 0, byUser); };
+
       names.forEach(function (nm, i) {
         var t = h('button', { class: 'stage-tab' + (i === 0 ? ' on' : ''), type: 'button', role: 'tab',
           'aria-selected': i === 0 ? 'true' : 'false', text: nm });
-        t.addEventListener('click', function () { r.showPane(i, true); });
+        t.addEventListener('click', function () { go(i, 0, true); });
         tabs.push(t); tabRow.appendChild(t);
+        var d = h('button', { class: 'stage-dot' + (i === 0 ? ' on' : ''), type: 'button', 'aria-label': labels[i] });
+        if (i === 0) d.setAttribute('aria-current', 'true');
+        d.addEventListener('click', function () { go(i, 0, true); });
+        dots.push(d); dotRow.appendChild(d);
       });
+      prevBtn.addEventListener('click', function () { go(wrap(current - 1), -1, true); });
+      nextBtn.addEventListener('click', function () { go(wrap(current + 1), 1, true); });
       r.firstTab = tabs[0];
-      r.stageBox = h('div', { class: 'stage-box' }, r.stage, photo, statsPane, tabRow);
-      // Swipe left or right on the stage to move between the three views.
-      var sx = null, sy = null;
-      r.stageBox.addEventListener('touchstart', function (e) {
-        if (e.touches.length !== 1 || (e.target.closest && e.target.closest('.stage-tabs'))) { sx = null; return; }
-        sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+      r.stageBox = h('div', { class: 'stage-box' }, view, tabRow);
+      settle(0);
+      schedule();
+
+      // Pause while the mouse is over the picture or keyboard focus is inside the carousel.
+      view.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovering = true; schedule(); } });
+      view.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { hovering = false; schedule(); } });
+      r.stageBox.addEventListener('focusin', function (e) {
+        var vis = true;
+        try { vis = e.target.matches(':focus-visible'); } catch (x) { /* assume keyboard */ }
+        focusIn = vis; schedule();
+      });
+      r.stageBox.addEventListener('focusout', function (e) {
+        if (!e.relatedTarget || !r.stageBox.contains(e.relatedTarget)) { focusIn = false; schedule(); }
+      });
+
+      // Finger drag: the panes follow the finger, then finish the slide or spring back.
+      var sx = null, sy = 0, st0 = 0, drag = false, nb = -1, side = 0, vw = 1;
+      var park = function (k) { panes[k].style.transition = 'none'; panes[k].style.transform = ''; panes[k].style.visibility = 'hidden'; };
+      view.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1 || (e.target.closest && e.target.closest('.stage-ctl'))) { sx = null; return; }
+        snapSlide();
+        touching = true; schedule();
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); drag = false; nb = -1; side = 0;
+        vw = view.offsetWidth || 1;
       }, { passive: true });
-      r.stageBox.addEventListener('touchend', function (e) {
+      view.addEventListener('touchmove', function (e) {
         if (sx === null) return;
-        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-        sx = null;
-        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) r.showPane(current + (dx < 0 ? 1 : -1), true);
+        var dx = e.touches[0].clientX - sx, dy = e.touches[0].clientY - sy;
+        if (!drag) {
+          if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+          if (Math.abs(dy) >= Math.abs(dx)) { sx = null; touching = false; schedule(); return; }
+          drag = true;
+        }
+        var s = dx < 0 ? 1 : -1;
+        if (s !== side) {
+          if (nb >= 0) park(nb);
+          side = s; nb = wrap(current + s);
+          panes[nb].style.visibility = ''; panes[nb].removeAttribute('inert'); panes[nb].removeAttribute('aria-hidden');
+        }
+        panes[current].style.transition = 'none'; panes[nb].style.transition = 'none';
+        panes[current].style.transform = 'translateX(' + dx + 'px)';
+        panes[nb].style.transform = 'translateX(' + (side * vw + dx) + 'px)';
       }, { passive: true });
+      var endTouch = function (e, cancelled) {
+        if (sx === null) return;
+        var dx = (e.changedTouches && e.changedTouches[0] ? e.changedTouches[0].clientX : sx) - sx;
+        sx = null; touching = false;
+        if (!drag || nb < 0) { drag = false; schedule(); return; }
+        drag = false;
+        var from = current, to = nb;
+        var fast = Math.abs(dx) / Math.max(1, Date.now() - st0) > 0.5 && Math.abs(dx) > 20;
+        if (!cancelled && (Math.abs(dx) > vw * 0.2 || fast) && (dx < 0) === (side === 1)) {
+          if (to > 0) track('city/' + meta.id + '/' + (to === 1 ? 'photo' : 'stats'), true);
+          current = to; mark();
+          slide(from, to, (-side * 100) + '%', '0px', to);
+        } else {
+          slide(from, to, '0px', (side * 100) + '%', from);
+        }
+        schedule();
+      };
+      view.addEventListener('touchend', function (e) { endTouch(e, false); }, { passive: true });
+      view.addEventListener('touchcancel', function (e) { endTouch(e, true); }, { passive: true });
     }
 
     r.clues = h('ol', { class: 'clues' });

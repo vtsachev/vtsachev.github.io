@@ -7,7 +7,7 @@ For each capital in games/_content/capitals/*.json this script
      and Founded / Area / Population / Elevation / Rank (Wikidata as fallback),
   3. looks up license + author on Commons (imageinfo extmetadata), accepting
      only free licenses,
-  4. downloads a ~1100 px thumbnail and saves it as WebP,
+  4. downloads a ~1100 px thumbnail, centre-crops it to 16:10, resizes to 960x600 and saves AVIF + WebP,
   5. writes games/_content/capitals/city_media.json.
 
 Requires Python 3 and Pillow.  Re-runnable: every API response and download is
@@ -46,8 +46,12 @@ API = "https://en.wikipedia.org/w/api.php"
 WD_API = "https://www.wikidata.org/w/api.php"
 API_SLEEP = 1.0
 IMG_SLEEP = 1.2
-MAX_SIDE = 1100
-TARGET_BYTES = 160 * 1024
+MAX_SIDE = 1100          # width requested from Commons for the cached source download
+BOX_W, BOX_H = 960, 600  # 16:10, 2x the ~490 css px photo box; the page shows a centre crop (object-fit: cover)
+AVIF_CAP = 70 * 1024
+WEBP_CAP = 90 * 1024
+AVIF_QUALITIES = (40, 36, 32, 28, 24, 20, 16, 12)   # first one that fits AVIF_CAP wins (Pillow 11.3+ built-in AVIF)
+WEBP_QUALITIES = (60, 55, 50, 45, 40, 35, 30, 25, 20, 15, 10)  # method=6; first one that fits WEBP_CAP wins
 
 FILES = ["us1", "us2", "world_africa1", "world_africa2", "world_asia",
          "world_europe", "world_americas_oceania"]
@@ -494,6 +498,55 @@ def http_get(url, cache_sub, gap, binary=False, tries=6):
                 delay *= 2
                 continue
             raise
+
+
+# key -> vertical crop position as a fraction of the spare height (0 = top edge, 0.5 = centre, default).
+# Only where the centred crop plainly cut off the subject (tall tower / dome tip).
+CROP_VBIAS = {
+    "us:New Hampshire": 0.20,
+    "world:Canada": 0.03,
+    "world:United States": 0.17,
+}
+
+
+def crop_16x10(im, vbias=0.5):
+    """Centre-crop to exactly 16:10, resize to BOX_W x BOX_H with Lanczos; never upscale (a smaller crop keeps its size)."""
+    W, H = im.size
+    h = min(H, W * 5 // 8)
+    h -= h % 5
+    w = h * 8 // 5
+    left, top = (W - w) // 2, round((H - h) * vbias)
+    im = im.crop((left, top, left + w, top + h))
+    if w > BOX_W:
+        im = im.resize((BOX_W, BOX_H), Image.LANCZOS)
+    return im
+
+
+def encode_city_photo(im, vbias=0.5):
+    """Return (avif_bytes, webp_bytes, avif_quality, webp_quality) for a PIL image, no metadata."""
+    if im.mode != "RGB":
+        im = im.convert("RGB")
+    im = crop_16x10(im, vbias)
+    out = []
+    for fmt, quals, cap, kw in (("AVIF", AVIF_QUALITIES, AVIF_CAP, {"speed": 4}),
+                                ("WEBP", WEBP_QUALITIES, WEBP_CAP, {"method": 6})):
+        # Normally the first fitting quality wins at full size.  A very noisy photo that
+        # still misses the cap at the lowest quality is shrunk 10% at a time (stays 16:10).
+        for sc in (1.0, 0.9, 0.8, 0.7):
+            im2 = im
+            if sc < 1.0:
+                h2 = max(5, round(im.size[1] * sc / 5) * 5)
+                im2 = im.resize((h2 * 8 // 5, h2), Image.LANCZOS)
+            for q in quals:
+                buf = io.BytesIO()
+                im2.save(buf, fmt, quality=q, **kw)
+                data = buf.getvalue()
+                if len(data) <= cap:
+                    break
+            if len(data) <= cap:
+                break
+        out += [data, q]
+    return out[0], out[2], out[1], out[3]
 
 
 def api_json(base, params, sub="api"):
@@ -1218,27 +1271,16 @@ def main():
         raw = http_get(url, "img", IMG_SLEEP, binary=True)
         im = Image.open(io.BytesIO(raw))
         im.load()
-        if im.mode not in ("RGB",):
-            im = im.convert("RGB")
-        if max(im.size) > MAX_SIDE:
-            s = MAX_SIDE / max(im.size)
-            im = im.resize((max(1, round(im.size[0] * s)), max(1, round(im.size[1] * s))), Image.LANCZOS)
-        data = None
-        side = max(im.size)
-        for q, sc in ((72, 1.0), (66, 1.0), (60, 1.0), (60, 0.9), (55, 0.82), (50, 0.75)):
-            im2 = im if sc == 1.0 else im.resize((max(1, round(im.size[0] * sc)), max(1, round(im.size[1] * sc))),
-                                                 Image.LANCZOS)
-            buf = io.BytesIO()
-            im2.save(buf, "WEBP", quality=q, method=6)
-            data = buf.getvalue()
-            if len(data) <= TARGET_BYTES:
-                break
+        avif, data, _qa, _qw = encode_city_photo(im, CROP_VBIAS.get(key, 0.5))
         rel = f"assets/images/city_{e['slug']}.webp"
+        rel_avif = f"assets/images/city_{e['slug']}.avif"
         with open(os.path.join(GAMES, rel), "wb") as fh:
             fh.write(data)
+        with open(os.path.join(GAMES, rel_avif), "wb") as fh:
+            fh.write(avif)
         total += len(data)
-        if len(data) > TARGET_BYTES:
-            report.append(f"{key}: image {len(data)//1024} KB over target")
+        if len(data) > WEBP_CAP or len(avif) > AVIF_CAP:
+            report.append(f"{key}: image over cap (webp {len(data)//1024} KB, avif {len(avif)//1024} KB)")
 
         # stats -> output
         stats = []
@@ -1274,6 +1316,7 @@ def main():
             "wikiTitle": wt,
             "wikiUrl": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(wt.replace(" ", "_"), safe=",_()'!:"),
             "image": rel,
+            "imageAvif": rel_avif,
             "imageAlt": IMAGE_ALT.get(key) or strip_html((meta.get("ImageDescription") or {}).get("value", ""))[:140],
             "credit": {"title": title, "author": author, "license": lic,
                        "source": ii.get("descriptionurl", "https://commons.wikimedia.org/wiki/" + title.replace(" ", "_"))},

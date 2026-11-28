@@ -4,6 +4,7 @@
   "wikiTitle": "Montgomery, Alabama",
   "wikiUrl": "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
   "image": "assets/images/city_us_alabama.webp",
+  "imageAvif": "assets/images/city_us_alabama.avif",
   "imageAlt": "Aerial view of a downtown with mid-rise towers beside a wide river",
   "credit": {
    "title": "File:Aerial view of Montgomery, Alabama LCCN2011646683.jpg",
@@ -39,6 +40,7 @@
   "wikiTitle": "Juneau, Alaska",
   "wikiUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
   "image": "assets/images/city_us_alaska.webp",
+  "imageAvif": "assets/images/city_us_alaska.avif",
   "imageAlt": "Cruise ship in a blue harbor beneath forested mountains, with a small town along the shore",
   "credit": {
    "title": "File:Queen Elizabeth (ship, 2010) in Juneau, Alaska 2024-08-15 (cropped).jpg",
@@ -70,6 +72,7 @@
   "wikiTitle": "Phoenix, Arizona",
   "wikiUrl": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
   "image": "assets/images/city_us_arizona.webp",
+  "imageAvif": "assets/images/city_us_arizona.avif",
   "imageAlt": "Aerial view of downtown towers with desert mountains in the distance",
   "credit": {
    "title": "File:Downtown Phoenix Aerial Looking Northeast.jpg",
@@ -105,6 +108,7 @@
   "wikiTitle": "Little Rock, Arkansas",
   "wikiUrl": "https://en.wikipedia.org/wiki/Little_Rock,_Arkansas",
   "image": "assets/images/city_us_arkansas.webp",
+  "imageAvif": "assets/images/city_us_arkansas.avif",
   "imageAlt": "Aerial view of downtown towers beside a river under a blue sky",
   "credit": {
    "title": "File:Little Rock, Arkansas skyline.jpg",
@@ -140,6 +144,7 @@
   "wikiTitle": "Sacramento, California",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sacramento,_California",
   "image": "assets/images/city_us_california.webp",
+  "imageAvif": "assets/images/city_us_california.avif",
   "imageAlt": "Golden vertical-lift bridge across a river with a downtown skyline behind it",
   "credit": {
    "title": "File:Sacramento, CA skyline (cropped).jpg",
@@ -175,6 +180,7 @@
   "wikiTitle": "Denver",
   "wikiUrl": "https://en.wikipedia.org/wiki/Denver",
   "image": "assets/images/city_us_colorado.webp",
+  "imageAvif": "assets/images/city_us_colorado.avif",
   "imageAlt": "Downtown skyline with snowy mountains on the horizon above a green park",
   "credit": {
    "title": "File:Denver, Colorado skyline (cropped 3x5).jpg",
@@ -210,6 +216,7 @@
   "wikiTitle": "Hartford, Connecticut",
   "wikiUrl": "https://en.wikipedia.org/wiki/Hartford,_Connecticut",
   "image": "assets/images/city_us_connecticut.webp",
+  "imageAvif": "assets/images/city_us_connecticut.avif",
   "imageAlt": "Skyline of tall buildings among autumn-colored trees under a cloudy sky",
   "credit": {
    "title": "File:Hartford, CT skyline (cropped).jpg",
@@ -241,6 +248,7 @@
   "wikiTitle": "Dover, Delaware",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dover,_Delaware",
   "image": "assets/images/city_us_delaware.webp",
+  "imageAvif": "assets/images/city_us_delaware.avif",
   "imageAlt": "Tree-lined main street with brick storefronts and parked cars",
   "credit": {
    "title": "File:Dover Delaware.jpg",
@@ -272,6 +280,7 @@
   "wikiTitle": "Tallahassee, Florida",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
   "image": "assets/images/city_us_florida.webp",
+  "imageAvif": "assets/images/city_us_florida.avif",
   "imageAlt": "Low-rise government buildings among green treetops seen from above",
   "credit": {
    "title": "File:Downtown Tallahassee 2023.png",
@@ -307,6 +316,7 @@
   "wikiTitle": "Atlanta",
   "wikiUrl": "https://en.wikipedia.org/wiki/Atlanta",
   "image": "assets/images/city_us_georgia.webp",
+  "imageAvif": "assets/images/city_us_georgia.avif",
   "imageAlt": "Dense skyline of glass towers in midtown seen from above",
   "credit": {
    "title": "File:A2ATL20250614-0721 (cropped).jpg",
@@ -342,6 +352,7 @@
   "wikiTitle": "Honolulu",
   "wikiUrl": "https://en.wikipedia.org/wiki/Honolulu",
   "image": "assets/images/city_us_hawaii.webp",
+  "imageAvif": "assets/images/city_us_hawaii.avif",
   "imageAlt": "Beachfront high-rises along a blue coastline below a green hillside",
   "credit": {
    "title": "File:2022 Views from Diamond Head 02.jpg",
@@ -369,6 +380,7 @@
   "wikiTitle": "Boise, Idaho",
   "wikiUrl": "https://en.wikipedia.org/wiki/Boise,_Idaho",
   "image": "assets/images/city_us_idaho.webp",
+  "imageAvif": "assets/images/city_us_idaho.avif",
   "imageAlt": "Downtown buildings at the end of a tree-lined avenue below golden foothills",
   "credit": {
    "title": "File:Boise, Idaho.jpg",
@@ -404,6 +416,7 @@
   "wikiTitle": "Springfield, Illinois",
   "wikiUrl": "https://en.wikipedia.org/wiki/Springfield,_Illinois",
   "image": "assets/images/city_us_illinois.webp",
+  "imageAvif": "assets/images/city_us_illinois.avif",
   "imageAlt": "Stone building with a red dome on a downtown street corner",
   "credit": {
    "title": "File:Old Illinois State Capitol, Adams Street, Springfield, IL - 53330437646 (cropped).jpg",
@@ -435,6 +448,7 @@
   "wikiTitle": "Indianapolis",
   "wikiUrl": "https://en.wikipedia.org/wiki/Indianapolis",
   "image": "assets/images/city_us_indiana.webp",
+  "imageAvif": "assets/images/city_us_indiana.avif",
   "imageAlt": "Downtown towers and a sports arena seen from above",
   "credit": {
    "title": "File:Indianapolis-1872529 1920 (cropped).jpg",
@@ -470,6 +484,7 @@
   "wikiTitle": "Des Moines, Iowa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
   "image": "assets/images/city_us_iowa.webp",
+  "imageAvif": "assets/images/city_us_iowa.avif",
   "imageAlt": "Skyline of glass towers beyond a river and a bridge on a snowy day",
   "credit": {
    "title": "File:Morning Skyline - Des Moines, Iowa - Winter on the Des Moines River (24805016620) (cropped).jpg",
@@ -505,6 +520,7 @@
   "wikiTitle": "Topeka, Kansas",
   "wikiUrl": "https://en.wikipedia.org/wiki/Topeka,_Kansas",
   "image": "assets/images/city_us_kansas.webp",
+  "imageAvif": "assets/images/city_us_kansas.avif",
   "imageAlt": "Distant downtown buildings rising above a wide band of green treetops",
   "credit": {
    "title": "File:Topeka, Kansas.JPG",
@@ -540,6 +556,7 @@
   "wikiTitle": "Frankfort, Kentucky",
   "wikiUrl": "https://en.wikipedia.org/wiki/Frankfort,_Kentucky",
   "image": "assets/images/city_us_kentucky.webp",
+  "imageAvif": "assets/images/city_us_kentucky.avif",
   "imageAlt": "Domed stone capitol building behind bare trees under a cloudy sky",
   "credit": {
    "title": "File:U.S. Route 60 Frankfort, KY (23892062134) (cropped).jpg",
@@ -571,6 +588,7 @@
   "wikiTitle": "Baton Rouge, Louisiana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",
   "image": "assets/images/city_us_louisiana.webp",
+  "imageAvif": "assets/images/city_us_louisiana.avif",
   "imageAlt": "Distant downtown towers behind a stadium rooftop, with a tall radio mast",
   "credit": {
    "title": "File:Downtown Baton Rouge, Louisiana from Tiger Stadium (LSU).jpg",
@@ -606,6 +624,7 @@
   "wikiTitle": "Augusta, Maine",
   "wikiUrl": "https://en.wikipedia.org/wiki/Augusta,_Maine",
   "image": "assets/images/city_us_maine.webp",
+  "imageAvif": "assets/images/city_us_maine.avif",
   "imageAlt": "Aerial view of a river town with a bridge crossing the water",
   "credit": {
    "title": "File:Augusta, Maine downtown.jpg",
@@ -637,6 +656,7 @@
   "wikiTitle": "Annapolis, Maryland",
   "wikiUrl": "https://en.wikipedia.org/wiki/Annapolis,_Maryland",
   "image": "assets/images/city_us_maryland.webp",
+  "imageAvif": "assets/images/city_us_maryland.avif",
   "imageAlt": "Brick-paved street lined with shops and a church steeple at the end",
   "credit": {
    "title": "File:Some Annapolis commercial strip.jpg",
@@ -668,6 +688,7 @@
   "wikiTitle": "Boston",
   "wikiUrl": "https://en.wikipedia.org/wiki/Boston",
   "image": "assets/images/city_us_massachusetts.webp",
+  "imageAvif": "assets/images/city_us_massachusetts.avif",
   "imageAlt": "Waterfront skyline of towers across a harbor with a small boat",
   "credit": {
    "title": "File:Boston - panoramio (23).jpg",
@@ -703,6 +724,7 @@
   "wikiTitle": "Lansing, Michigan",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lansing,_Michigan",
   "image": "assets/images/city_us_michigan.webp",
+  "imageAvif": "assets/images/city_us_michigan.avif",
   "imageAlt": "Low skyline with a central tower stretching along the horizon beneath clouds",
   "credit": {
    "title": "File:Lansing Skyline 2022.jpg",
@@ -734,6 +756,7 @@
   "wikiTitle": "Saint Paul, Minnesota",
   "wikiUrl": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota",
   "image": "assets/images/city_us_minnesota.webp",
+  "imageAvif": "assets/images/city_us_minnesota.avif",
   "imageAlt": "Skyline of tall buildings beyond a highway bridge and a river",
   "credit": {
    "title": "File:Saint Paul, Minnesota (cropped) (cropped102).jpg",
@@ -765,6 +788,7 @@
   "wikiTitle": "Jackson, Mississippi",
   "wikiUrl": "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
   "image": "assets/images/city_us_mississippi.webp",
+  "imageAvif": "assets/images/city_us_mississippi.avif",
   "imageAlt": "Government buildings and treetops stretching toward the horizon",
   "credit": {
    "title": "File:JacksonMS Downtown Panorama.jpg",
@@ -796,6 +820,7 @@
   "wikiTitle": "Jefferson City, Missouri",
   "wikiUrl": "https://en.wikipedia.org/wiki/Jefferson_City,_Missouri",
   "image": "assets/images/city_us_missouri.webp",
+  "imageAvif": "assets/images/city_us_missouri.avif",
   "imageAlt": "Stone capitol with a tall dome and a columned entrance under puffy clouds",
   "credit": {
    "title": "File:MissouriCapitol.jpg",
@@ -827,6 +852,7 @@
   "wikiTitle": "Helena, Montana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Helena,_Montana",
   "image": "assets/images/city_us_montana.webp",
+  "imageAvif": "assets/images/city_us_montana.avif",
   "imageAlt": "Hilltop houses in a valley with distant mountains and a wide sky",
   "credit": {
    "title": "File:Helena Montana 2006.jpg",
@@ -858,6 +884,7 @@
   "wikiTitle": "Lincoln, Nebraska",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska",
   "image": "assets/images/city_us_nebraska.webp",
+  "imageAvif": "assets/images/city_us_nebraska.avif",
   "imageAlt": "Aerial view of downtown streets with a tall, slender tower topped by a dome",
   "credit": {
    "title": "File:Lincoln, Nebraska skyline.jpg",
@@ -889,6 +916,7 @@
   "wikiTitle": "Carson City, Nevada",
   "wikiUrl": "https://en.wikipedia.org/wiki/Carson_City,_Nevada",
   "image": "assets/images/city_us_nevada.webp",
+  "imageAvif": "assets/images/city_us_nevada.avif",
   "imageAlt": "Aerial view of city blocks with a desert mountain on the horizon",
   "credit": {
    "title": "File:Skyline of Carson City, NV.jpg",
@@ -920,6 +948,7 @@
   "wikiTitle": "Concord, New Hampshire",
   "wikiUrl": "https://en.wikipedia.org/wiki/Concord,_New_Hampshire",
   "image": "assets/images/city_us_new_hampshire.webp",
+  "imageAvif": "assets/images/city_us_new_hampshire.avif",
   "imageAlt": "White stone statehouse with a gold dome and flags under a deep blue sky",
   "credit": {
    "title": "File:New Hampshire State House 6.JPG",
@@ -951,6 +980,7 @@
   "wikiTitle": "Trenton, New Jersey",
   "wikiUrl": "https://en.wikipedia.org/wiki/Trenton,_New_Jersey",
   "image": "assets/images/city_us_new_jersey.webp",
+  "imageAvif": "assets/images/city_us_new_jersey.avif",
   "imageAlt": "Aerial view of a river bend with low downtown buildings and trees",
   "credit": {
    "title": "File:Trenton, New Jersey (cropped).jpg",
@@ -986,6 +1016,7 @@
   "wikiTitle": "Santa Fe, New Mexico",
   "wikiUrl": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
   "image": "assets/images/city_us_new_mexico.webp",
+  "imageAvif": "assets/images/city_us_new_mexico.avif",
   "imageAlt": "Long adobe building with a covered porch and people walking along it",
   "credit": {
    "title": "File:Santa Fe 2 (15528352405) (cropped).jpg",
@@ -1021,6 +1052,7 @@
   "wikiTitle": "Albany, New York",
   "wikiUrl": "https://en.wikipedia.org/wiki/Albany,_New_York",
   "image": "assets/images/city_us_new_york.webp",
+  "imageAvif": "assets/images/city_us_new_york.avif",
   "imageAlt": "Aerial view of downtown towers beside a wide river",
   "credit": {
    "title": "File:Albany, New York.jpg",
@@ -1052,6 +1084,7 @@
   "wikiTitle": "Raleigh, North Carolina",
   "wikiUrl": "https://en.wikipedia.org/wiki/Raleigh,_North_Carolina",
   "image": "assets/images/city_us_north_carolina.webp",
+  "imageAvif": "assets/images/city_us_north_carolina.avif",
   "imageAlt": "Sunlit downtown skyline with green parkland in the foreground",
   "credit": {
    "title": "File:Raleigh Skyline.jpg",
@@ -1087,6 +1120,7 @@
   "wikiTitle": "Bismarck, North Dakota",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota",
   "image": "assets/images/city_us_north_dakota.webp",
+  "imageAvif": "assets/images/city_us_north_dakota.avif",
   "imageAlt": "Aerial view of a grid of downtown streets and low buildings",
   "credit": {
    "title": "File:Bismarck, North Dakota aerial view.jpg",
@@ -1122,6 +1156,7 @@
   "wikiTitle": "Columbus, Ohio",
   "wikiUrl": "https://en.wikipedia.org/wiki/Columbus,_Ohio",
   "image": "assets/images/city_us_ohio.webp",
+  "imageAvif": "assets/images/city_us_ohio.avif",
   "imageAlt": "Skyline of towers beside a river with a long bridge",
   "credit": {
    "title": "File:Downtown Columbus View from Main St Bridge - edit1.jpg",
@@ -1157,6 +1192,7 @@
   "wikiTitle": "Oklahoma City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Oklahoma_City",
   "image": "assets/images/city_us_oklahoma.webp",
+  "imageAvif": "assets/images/city_us_oklahoma.avif",
   "imageAlt": "Skyline with a tall blue-glass tower above a convention center roof",
   "credit": {
    "title": "File:Oklahoma City skyline from drone.jpg",
@@ -1192,6 +1228,7 @@
   "wikiTitle": "Salem, Oregon",
   "wikiUrl": "https://en.wikipedia.org/wiki/Salem,_Oregon",
   "image": "assets/images/city_us_oregon.webp",
+  "imageAvif": "assets/images/city_us_oregon.avif",
   "imageAlt": "Downtown rooftops and a church spire among leafy trees seen from above",
   "credit": {
    "title": "File:Salem Oregon downtown.JPG",
@@ -1227,6 +1264,7 @@
   "wikiTitle": "Harrisburg, Pennsylvania",
   "wikiUrl": "https://en.wikipedia.org/wiki/Harrisburg,_Pennsylvania",
   "image": "assets/images/city_us_pennsylvania.webp",
+  "imageAvif": "assets/images/city_us_pennsylvania.avif",
   "imageAlt": "Low skyline along a wide river under a partly cloudy sky",
   "credit": {
    "title": "File:Harrisburg, PA Skyline 2021.jpg",
@@ -1258,6 +1296,7 @@
   "wikiTitle": "Providence, Rhode Island",
   "wikiUrl": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
   "image": "assets/images/city_us_rhode_island.webp",
+  "imageAvif": "assets/images/city_us_rhode_island.avif",
   "imageAlt": "Skyline across a river with a teal arched pedestrian bridge",
   "credit": {
    "title": "File:Providence RI skyline.jpg",
@@ -1293,6 +1332,7 @@
   "wikiTitle": "Columbia, South Carolina",
   "wikiUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
   "image": "assets/images/city_us_south_carolina.webp",
+  "imageAvif": "assets/images/city_us_south_carolina.avif",
   "imageAlt": "Downtown buildings behind a park of autumn-colored trees",
   "credit": {
    "title": "File:Fall skyline of Columbia SC from Arsenal Hill.jpg",
@@ -1328,6 +1368,7 @@
   "wikiTitle": "Pierre, South Dakota",
   "wikiUrl": "https://en.wikipedia.org/wiki/Pierre,_South_Dakota",
   "image": "assets/images/city_us_south_dakota.webp",
+  "imageAvif": "assets/images/city_us_south_dakota.avif",
   "imageAlt": "Main street with old brick storefronts and parked cars",
   "credit": {
    "title": "File:Pierre, South Dakota (2022) (cropped).jpg",
@@ -1359,6 +1400,7 @@
   "wikiTitle": "Nashville, Tennessee",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
   "image": "assets/images/city_us_tennessee.webp",
+  "imageAvif": "assets/images/city_us_tennessee.avif",
   "imageAlt": "Skyline behind a river with an old iron bridge and green trees",
   "credit": {
    "title": "File:Nashville from Cumberland River September 2026 005.jpg",
@@ -1394,6 +1436,7 @@
   "wikiTitle": "Austin, Texas",
   "wikiUrl": "https://en.wikipedia.org/wiki/Austin,_Texas",
   "image": "assets/images/city_us_texas.webp",
+  "imageAvif": "assets/images/city_us_texas.avif",
   "imageAlt": "Downtown towers beside a bend of a calm blue river",
   "credit": {
    "title": "File:Skyline of Austin, Texas (cropped).jpg",
@@ -1429,6 +1472,7 @@
   "wikiTitle": "Salt Lake City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Salt_Lake_City",
   "image": "assets/images/city_us_utah.webp",
+  "imageAvif": "assets/images/city_us_utah.avif",
   "imageAlt": "Downtown skyline beneath snow-capped mountains",
   "credit": {
    "title": "File:SLC Skyline 2024.jpg",
@@ -1464,6 +1508,7 @@
   "wikiTitle": "Montpelier, Vermont",
   "wikiUrl": "https://en.wikipedia.org/wiki/Montpelier,_Vermont",
   "image": "assets/images/city_us_vermont.webp",
+  "imageAvif": "assets/images/city_us_vermont.avif",
   "imageAlt": "White-columned statehouse with a gold dome in front of a forested hill",
   "credit": {
    "title": "File:2022-04 Vermont State House 01.jpg",
@@ -1495,6 +1540,7 @@
   "wikiTitle": "Richmond, Virginia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
   "image": "assets/images/city_us_virginia.webp",
+  "imageAvif": "assets/images/city_us_virginia.avif",
   "imageAlt": "Downtown towers behind a brick building and green treetops",
   "credit": {
    "title": "File:A downtown view of Richmond, VA.jpg",
@@ -1530,6 +1576,7 @@
   "wikiTitle": "Olympia, Washington",
   "wikiUrl": "https://en.wikipedia.org/wiki/Olympia,_Washington",
   "image": "assets/images/city_us_washington.webp",
+  "imageAvif": "assets/images/city_us_washington.avif",
   "imageAlt": "Calm lake with a tree-lined shore and a few distant buildings",
   "credit": {
    "title": "File:Capitol Lake, Olympia, Washington, July 20, 2025 (cropped).jpg",
@@ -1565,6 +1612,7 @@
   "wikiTitle": "Charleston, West Virginia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Charleston,_West_Virginia",
   "image": "assets/images/city_us_west_virginia.webp",
+  "imageAvif": "assets/images/city_us_west_virginia.avif",
   "imageAlt": "Downtown buildings along a river with a wooded bluff behind",
   "credit": {
    "title": "File:Charleston, West Virginia (2023).jpg",
@@ -1600,6 +1648,7 @@
   "wikiTitle": "Madison, Wisconsin",
   "wikiUrl": "https://en.wikipedia.org/wiki/Madison,_Wisconsin",
   "image": "assets/images/city_us_wisconsin.webp",
+  "imageAvif": "assets/images/city_us_wisconsin.avif",
   "imageAlt": "Aerial view of a lakeshore with boat piers and buildings on a narrow strip of land",
   "credit": {
    "title": "File:Aerial View of Campus, with Helen C. White Hall in foreground (14070186173).jpg",
@@ -1635,6 +1684,7 @@
   "wikiTitle": "Cheyenne, Wyoming",
   "wikiUrl": "https://en.wikipedia.org/wiki/Cheyenne,_Wyoming",
   "image": "assets/images/city_us_wyoming.webp",
+  "imageAvif": "assets/images/city_us_wyoming.avif",
   "imageAlt": "Low-rise downtown and tree-lined streets under a blue sky",
   "credit": {
    "title": "File:CheyenneWyoming (cropped).jpg",
@@ -1666,6 +1716,7 @@
   "wikiTitle": "Algiers",
   "wikiUrl": "https://en.wikipedia.org/wiki/Algiers",
   "image": "assets/images/city_world_algeria.webp",
+  "imageAvif": "assets/images/city_world_algeria.avif",
   "imageAlt": "Hillside city of white buildings sloping down to a hazy blue bay",
   "credit": {
    "title": "File:La baie d'Alger (cropped).jpg",
@@ -1701,6 +1752,7 @@
   "wikiTitle": "Luanda",
   "wikiUrl": "https://en.wikipedia.org/wiki/Luanda",
   "image": "assets/images/city_world_angola.webp",
+  "imageAvif": "assets/images/city_world_angola.avif",
   "imageAlt": "Aerial view of a curved bay with a waterfront road and dense towers",
   "credit": {
    "title": "File:Luanda 2025 focused (cropped).jpg",
@@ -1736,6 +1788,7 @@
   "wikiTitle": "Porto-Novo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Porto-Novo",
   "image": "assets/images/city_world_benin.webp",
+  "imageAvif": "assets/images/city_world_benin.avif",
   "imageAlt": "Ornate weathered mosque with a pale tower beside a street where people walk",
   "credit": {
    "title": "File:Grande Mosquee Porto-Novo Benin Joseph Herve Ahissou.jpg",
@@ -1771,6 +1824,7 @@
   "wikiTitle": "Gaborone",
   "wikiUrl": "https://en.wikipedia.org/wiki/Gaborone",
   "image": "assets/images/city_world_botswana.webp",
+  "imageAvif": "assets/images/city_world_botswana.avif",
   "imageAlt": "Modern office buildings across a wide plain with distant hills",
   "credit": {
    "title": "File:View from I-Tower SE 20200712.jpg",
@@ -1802,6 +1856,7 @@
   "wikiTitle": "Ouagadougou",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ouagadougou",
   "image": "assets/images/city_world_burkina_faso.webp",
+  "imageAvif": "assets/images/city_world_burkina_faso.avif",
   "imageAlt": "Red water tower and low buildings along a dusty street seen from above",
   "credit": {
    "title": "File:Ouagadougou Skyline.jpg",
@@ -1837,6 +1892,7 @@
   "wikiTitle": "Gitega",
   "wikiUrl": "https://en.wikipedia.org/wiki/Gitega",
   "image": "assets/images/city_world_burundi.webp",
+  "imageAvif": "assets/images/city_world_burundi.avif",
   "imageAlt": "Hillsides covered with houses and trees beneath a cloudy sky",
   "credit": {
    "title": "File:Burundi.Gitega 36.jpg",
@@ -1868,6 +1924,7 @@
   "wikiTitle": "Yaoundé",
   "wikiUrl": "https://en.wikipedia.org/wiki/Yaound%C3%A9",
   "image": "assets/images/city_world_cameroon.webp",
+  "imageAvif": "assets/images/city_world_cameroon.avif",
   "imageAlt": "Office tower with a huge rounded brown building in front",
   "credit": {
    "title": "File:Immeuble CNPS Yaounde.jpg",
@@ -1903,6 +1960,7 @@
   "wikiTitle": "Praia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Praia",
   "image": "assets/images/city_world_cape_verde.webp",
+  "imageAvif": "assets/images/city_world_cape_verde.avif",
   "imageAlt": "Dry hills and a valley dotted with palm trees and low houses",
   "credit": {
    "title": "File:Praia Ribeira de Palmarejo (cropped).jpg",
@@ -1934,6 +1992,7 @@
   "wikiTitle": "Bangui",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bangui",
   "image": "assets/images/city_world_central_african_republic.webp",
+  "imageAvif": "assets/images/city_world_central_african_republic.avif",
   "imageAlt": "Dusty street corner with a bakery storefront and people standing outside",
   "credit": {
    "title": "File:The Bangui City.jpg",
@@ -1965,6 +2024,7 @@
   "wikiTitle": "N'Djamena",
   "wikiUrl": "https://en.wikipedia.org/wiki/N'Djamena",
   "image": "assets/images/city_world_chad.webp",
+  "imageAvif": "assets/images/city_world_chad.avif",
   "imageAlt": "Two flat-roofed museum buildings across a wide green lawn",
   "credit": {
    "title": "File:National Museum and National Library of Chad in N'Djamena - 2014-10-01 a.jpg",
@@ -2000,6 +2060,7 @@
   "wikiTitle": "Moroni, Comoros",
   "wikiUrl": "https://en.wikipedia.org/wiki/Moroni,_Comoros",
   "image": "assets/images/city_world_comoros.webp",
+  "imageAvif": "assets/images/city_world_comoros.avif",
   "imageAlt": "Harbor with small boats and white waterfront buildings under storm clouds",
   "credit": {
    "title": "File:Moroni-Harbour.jpg",
@@ -2027,6 +2088,7 @@
   "wikiTitle": "Kinshasa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kinshasa",
   "image": "assets/images/city_world_democratic_republic_of_the_congo.webp",
+  "imageAvif": "assets/images/city_world_democratic_republic_of_the_congo.avif",
   "imageAlt": "Towers and rooftops glowing in warm evening light under a bright blue sky",
   "credit": {
    "title": "File:La Gombe, Kinshasa, RDC (cropped).jpg",
@@ -2062,6 +2124,7 @@
   "wikiTitle": "Djibouti City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Djibouti_City",
   "image": "assets/images/city_world_djibouti.webp",
+  "imageAvif": "assets/images/city_world_djibouti.avif",
   "imageAlt": "White minaret above a busy bus terminal and rooftops",
   "credit": {
    "title": "File:Minaret of Hamoudi Mosque overlooking Djibouti City's central bus terminal (May 2024).jpg",
@@ -2097,6 +2160,7 @@
   "wikiTitle": "Cairo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Cairo",
   "image": "assets/images/city_world_egypt.webp",
+  "imageAvif": "assets/images/city_world_egypt.avif",
   "imageAlt": "Wide river crossed by a bridge with a lit-up skyline at dusk",
   "credit": {
    "title": "File:Cairo From Tower (cropped).jpg",
@@ -2132,6 +2196,7 @@
   "wikiTitle": "Ciudad de la Paz",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ciudad_de_la_Paz",
   "image": "assets/images/city_world_equatorial_guinea.webp",
+  "imageAvif": "assets/images/city_world_equatorial_guinea.avif",
   "imageAlt": "Ceremonial gate with elephant statues beside a curving road lined with palm trees",
   "credit": {
    "title": "File:Universidad Afro-Americana de África Central (AAUCA).png",
@@ -2163,6 +2228,7 @@
   "wikiTitle": "Asmara",
   "wikiUrl": "https://en.wikipedia.org/wiki/Asmara",
   "image": "assets/images/city_world_eritrea.webp",
+  "imageAvif": "assets/images/city_world_eritrea.avif",
   "imageAlt": "Hazy streets and mid-rise buildings seen from a high viewpoint",
   "credit": {
    "title": "File:Asmara panorama, Eritrea.jpg",
@@ -2198,6 +2264,7 @@
   "wikiTitle": "Mbabane",
   "wikiUrl": "https://en.wikipedia.org/wiki/Mbabane",
   "image": "assets/images/city_world_eswatini.webp",
+  "imageAvif": "assets/images/city_world_eswatini.avif",
   "imageAlt": "Green hills and scrubland with houses spread across the valley",
   "credit": {
    "title": "File:Mbabane (6035476964).jpg",
@@ -2229,6 +2296,7 @@
   "wikiTitle": "Addis Ababa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Addis_Ababa",
   "image": "assets/images/city_world_ethiopia.webp",
+  "imageAvif": "assets/images/city_world_ethiopia.avif",
   "imageAlt": "Glowing tall tower and city lights beneath a dark night sky",
   "credit": {
    "title": "File:Addis in night.jpg",
@@ -2264,6 +2332,7 @@
   "wikiTitle": "Libreville",
   "wikiUrl": "https://en.wikipedia.org/wiki/Libreville",
   "image": "assets/images/city_world_gabon.webp",
+  "imageAvif": "assets/images/city_world_gabon.avif",
   "imageAlt": "Seafront boulevard with offices curving along a bright blue ocean",
   "credit": {
    "title": "File:Libreville frond de mer.jpg",
@@ -2295,6 +2364,7 @@
   "wikiTitle": "Banjul",
   "wikiUrl": "https://en.wikipedia.org/wiki/Banjul",
   "image": "assets/images/city_world_gambia.webp",
+  "imageAvif": "assets/images/city_world_gambia.avif",
   "imageAlt": "Large white triumphal arch over a road with a beach nearby",
   "credit": {
    "title": "File:Gambia, Banjul, Arch 22.jpg",
@@ -2326,6 +2396,7 @@
   "wikiTitle": "Accra",
   "wikiUrl": "https://en.wikipedia.org/wiki/Accra",
   "image": "assets/images/city_world_ghana.webp",
+  "imageAvif": "assets/images/city_world_ghana.avif",
   "imageAlt": "Aerial view of modern office towers surrounded by trees and busy roads",
   "credit": {
    "title": "File:Acca.jpg",
@@ -2361,6 +2432,7 @@
   "wikiTitle": "Conakry",
   "wikiUrl": "https://en.wikipedia.org/wiki/Conakry",
   "image": "assets/images/city_world_guinea.webp",
+  "imageAvif": "assets/images/city_world_guinea.avif",
   "imageAlt": "Coastal city seen from a drone, with rooftops and a mosque in a haze",
   "credit": {
    "title": "File:Ville de Conaky.jpg",
@@ -2392,6 +2464,7 @@
   "wikiTitle": "Bissau",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bissau",
   "image": "assets/images/city_world_guinea_bissau.webp",
+  "imageAvif": "assets/images/city_world_guinea_bissau.avif",
   "imageAlt": "Busy street with cars, pickup trucks and crowds in front of old buildings",
   "credit": {
    "title": "File:Bissau-Stroossenzeen--w.jpg",
@@ -2427,6 +2500,7 @@
   "wikiTitle": "Yamoussoukro",
   "wikiUrl": "https://en.wikipedia.org/wiki/Yamoussoukro",
   "image": "assets/images/city_world_ivory_coast.webp",
+  "imageAvif": "assets/images/city_world_ivory_coast.avif",
   "imageAlt": "Green fields and a lake with a distant white building on the horizon",
   "credit": {
    "title": "File:Yamoussoukro panorama.jpg",
@@ -2458,6 +2532,7 @@
   "wikiTitle": "Nairobi",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nairobi",
   "image": "assets/images/city_world_kenya.webp",
+  "imageAvif": "assets/images/city_world_kenya.avif",
   "imageAlt": "Distant high-rise skyline rising behind a thick band of forest",
   "credit": {
    "title": "File:Nairobi skyline from Gem Hotel.jpg",
@@ -2493,6 +2568,7 @@
   "wikiTitle": "Maseru",
   "wikiUrl": "https://en.wikipedia.org/wiki/Maseru",
   "image": "assets/images/city_world_lesotho.webp",
+  "imageAvif": "assets/images/city_world_lesotho.avif",
   "imageAlt": "Busy downtown street with shops, parked cars and a hotel under a blue sky",
   "credit": {
    "title": "File:Maseru City CBD.jpg",
@@ -2524,6 +2600,7 @@
   "wikiTitle": "Monrovia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Monrovia",
   "image": "assets/images/city_world_liberia.webp",
+  "imageAvif": "assets/images/city_world_liberia.avif",
   "imageAlt": "Hillside city with a wide river and low towers seen from a leafy lookout",
   "credit": {
    "title": "File:Liberia, Africa - panoramio (256).jpg",
@@ -2551,6 +2628,7 @@
   "wikiTitle": "Tripoli, Libya",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tripoli,_Libya",
   "image": "assets/images/city_world_libya.webp",
+  "imageAvif": "assets/images/city_world_libya.avif",
   "imageAlt": "Waterfront at dusk with lit towers reflected in calm water",
   "credit": {
    "title": "File:Tripoli at night.jpg",
@@ -2586,6 +2664,7 @@
   "wikiTitle": "Antananarivo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Antananarivo",
   "image": "assets/images/city_world_madagascar.webp",
+  "imageAvif": "assets/images/city_world_madagascar.avif",
   "imageAlt": "City on hillsides around a small lake with a monument on an island",
   "credit": {
    "title": "File:Lake Anosy, Central Antananarivo, Capital of Madagascar, Photo by Sascha Grabow.jpg",
@@ -2621,6 +2700,7 @@
   "wikiTitle": "Lilongwe",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lilongwe",
   "image": "assets/images/city_world_malawi.webp",
+  "imageAvif": "assets/images/city_world_malawi.avif",
   "imageAlt": "Tall slim clock tower memorial on a stepped base under a cloudy sky",
   "credit": {
    "title": "File:K.a.r-.clocktower-in-lilongwe.jpg",
@@ -2652,6 +2732,7 @@
   "wikiTitle": "Bamako",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bamako",
   "image": "assets/images/city_world_mali.webp",
+  "imageAvif": "assets/images/city_world_mali.avif",
   "imageAlt": "Bronze soldiers monument framed by palm trees in front of a white arcaded building",
   "credit": {
    "title": "File:Place de la liberté - Bamako.jpg",
@@ -2683,6 +2764,7 @@
   "wikiTitle": "Nouakchott",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nouakchott",
   "image": "assets/images/city_world_mauritania.webp",
+  "imageAvif": "assets/images/city_world_mauritania.avif",
   "imageAlt": "Aerial view of a dense desert city with a dark band of trees",
   "credit": {
    "title": "File:Nouakchott.jpg",
@@ -2714,6 +2796,7 @@
   "wikiTitle": "Port Louis",
   "wikiUrl": "https://en.wikipedia.org/wiki/Port_Louis",
   "image": "assets/images/city_world_mauritius.webp",
+  "imageAvif": "assets/images/city_world_mauritius.avif",
   "imageAlt": "White high-rise buildings and a harbor beside the sea",
   "credit": {
    "title": "File:Port Louis Skyline.JPG",
@@ -2749,6 +2832,7 @@
   "wikiTitle": "Rabat",
   "wikiUrl": "https://en.wikipedia.org/wiki/Rabat",
   "image": "assets/images/city_world_morocco.webp",
+  "imageAvif": "assets/images/city_world_morocco.avif",
   "imageAlt": "Old fortress walls above a harbor with fishing boats",
   "credit": {
    "title": "File:\"Eine beeindruckende Festung\". 09.jpg",
@@ -2784,6 +2868,7 @@
   "wikiTitle": "Maputo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Maputo",
   "image": "assets/images/city_world_mozambique.webp",
+  "imageAvif": "assets/images/city_world_mozambique.avif",
   "imageAlt": "Aerial view of dense high-rises along a curving bay",
   "credit": {
    "title": "File:Maputo seen from southeast - October 2006 (cropped).jpg",
@@ -2819,6 +2904,7 @@
   "wikiTitle": "Windhoek",
   "wikiUrl": "https://en.wikipedia.org/wiki/Windhoek",
   "image": "assets/images/city_world_namibia.webp",
+  "imageAvif": "assets/images/city_world_namibia.avif",
   "imageAlt": "Red-roofed church with a Gothic spire above a downtown, with mountains behind",
   "credit": {
    "title": "File:Christ Church in Windhoek, Namibia.jpg",
@@ -2854,6 +2940,7 @@
   "wikiTitle": "Niamey",
   "wikiUrl": "https://en.wikipedia.org/wiki/Niamey",
   "image": "assets/images/city_world_niger.webp",
+  "imageAvif": "assets/images/city_world_niger.avif",
   "imageAlt": "Dusty road and market stalls under trees, seen from a high point",
   "credit": {
    "title": "File:Niamey from grand mosque theatre 2006.jpg",
@@ -2885,6 +2972,7 @@
   "wikiTitle": "Abuja",
   "wikiUrl": "https://en.wikipedia.org/wiki/Abuja",
   "image": "assets/images/city_world_nigeria.webp",
+  "imageAvif": "assets/images/city_world_nigeria.avif",
   "imageAlt": "Two glass skyscrapers seen from below next to a palm frond",
   "credit": {
    "title": "File:Abuja heritages 30.jpg",
@@ -2920,6 +3008,7 @@
   "wikiTitle": "Brazzaville",
   "wikiUrl": "https://en.wikipedia.org/wiki/Brazzaville",
   "image": "assets/images/city_world_republic_of_the_congo.webp",
+  "imageAvif": "assets/images/city_world_republic_of_the_congo.avif",
   "imageAlt": "Aerial view of towers and rooftops along a hazy river",
   "credit": {
    "title": "File:Les lieux de Brazzaville 03.jpg",
@@ -2951,6 +3040,7 @@
   "wikiTitle": "Kigali",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kigali",
   "image": "assets/images/city_world_rwanda.webp",
+  "imageAvif": "assets/images/city_world_rwanda.avif",
   "imageAlt": "Tree-lined highway and green hills with apartment blocks in a growing city",
   "credit": {
    "title": "File:High Angle View Of Kigali City Street on November 29, 2018. Emmanuel Kwizera.jpg",
@@ -2982,6 +3072,7 @@
   "wikiTitle": "São Tomé",
   "wikiUrl": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9",
   "image": "assets/images/city_world_sao_tome_and_principe.webp",
+  "imageAvif": "assets/images/city_world_sao_tome_and_principe.avif",
   "imageAlt": "Narrow street with pastel colonial buildings and parked cars",
   "credit": {
    "title": "File:2012SaoTome-8 (8042889363).jpg",
@@ -3013,6 +3104,7 @@
   "wikiTitle": "Dakar",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dakar",
   "image": "assets/images/city_world_senegal.webp",
+  "imageAvif": "assets/images/city_world_senegal.avif",
   "imageAlt": "Aerial view of a landscaped square surrounded by apartment blocks and a distant port",
   "credit": {
    "title": "File:Dakar-Indépendance.jpg",
@@ -3048,6 +3140,7 @@
   "wikiTitle": "Victoria, Seychelles",
   "wikiUrl": "https://en.wikipedia.org/wiki/Victoria,_Seychelles",
   "image": "assets/images/city_world_seychelles.webp",
+  "imageAvif": "assets/images/city_world_seychelles.avif",
   "imageAlt": "Small silver clock tower on a street with palm trees and green hills",
   "credit": {
    "title": "File:Victoria clock tower.jpg",
@@ -3071,6 +3164,7 @@
   "wikiTitle": "Freetown",
   "wikiUrl": "https://en.wikipedia.org/wiki/Freetown",
   "image": "assets/images/city_world_sierra_leone.webp",
+  "imageAvif": "assets/images/city_world_sierra_leone.avif",
   "imageAlt": "Aerial view of a green hillside city along a wide estuary",
   "credit": {
    "title": "File:Freetown-aerialview.jpg",
@@ -3102,6 +3196,7 @@
   "wikiTitle": "Mogadishu",
   "wikiUrl": "https://en.wikipedia.org/wiki/Mogadishu",
   "image": "assets/images/city_world_somalia.webp",
+  "imageAvif": "assets/images/city_world_somalia.avif",
   "imageAlt": "Seafront with white buildings seen from the water under a bright sky",
   "credit": {
    "title": "File:Lido beach from the sea in Mogadishu.jpg",
@@ -3133,6 +3228,7 @@
   "wikiTitle": "Pretoria",
   "wikiUrl": "https://en.wikipedia.org/wiki/Pretoria",
   "image": "assets/images/city_world_south_africa.webp",
+  "imageAvif": "assets/images/city_world_south_africa.avif",
   "imageAlt": "Wide skyline of towers seen across green trees from a hilltop",
   "credit": {
    "title": "File:Pretoria viewed from the Voortrekker Monument.jpg",
@@ -3168,6 +3264,7 @@
   "wikiTitle": "Juba",
   "wikiUrl": "https://en.wikipedia.org/wiki/Juba",
   "image": "assets/images/city_world_south_sudan.webp",
+  "imageAvif": "assets/images/city_world_south_sudan.avif",
   "imageAlt": "Row of flagpoles with fluttering flags beside a road where people and a motorbike pass",
   "credit": {
    "title": "File:John Garang Mausoleum Square in Juba.JPG",
@@ -3203,6 +3300,7 @@
   "wikiTitle": "Khartoum",
   "wikiUrl": "https://en.wikipedia.org/wiki/Khartoum",
   "image": "assets/images/city_world_sudan.webp",
+  "imageAvif": "assets/images/city_world_sudan.avif",
   "imageAlt": "Calm river at dusk with distant towers and one lit skyscraper",
   "credit": {
    "title": "File:©Nile-Project -Sari Omer 0025.jpg",
@@ -3234,6 +3332,7 @@
   "wikiTitle": "Dodoma",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dodoma",
   "image": "assets/images/city_world_tanzania.webp",
+  "imageAvif": "assets/images/city_world_tanzania.avif",
   "imageAlt": "Pink arcaded mosque with small domes under a blue sky",
   "credit": {
    "title": "File:Dodoma Mosque, Front, Dodoma City Counci.jpg",
@@ -3265,6 +3364,7 @@
   "wikiTitle": "Lomé",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lom%C3%A9",
   "image": "assets/images/city_world_togo.webp",
+  "imageAvif": "assets/images/city_world_togo.avif",
   "imageAlt": "Coastline and green rooftops seen from a high floor, with the sea beyond",
   "credit": {
    "title": "File:C’est Lomé.jpg",
@@ -3292,6 +3392,7 @@
   "wikiTitle": "Tunis",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tunis",
   "image": "assets/images/city_world_tunisia.webp",
+  "imageAvif": "assets/images/city_world_tunisia.avif",
   "imageAlt": "Tree-lined boulevard leading toward the port past a tall dark tower",
   "credit": {
    "title": "File:TunisAveHabibBourguiba.jpg",
@@ -3327,6 +3428,7 @@
   "wikiTitle": "Kampala",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kampala",
   "image": "assets/images/city_world_uganda.webp",
+  "imageAvif": "assets/images/city_world_uganda.avif",
   "imageAlt": "Cluster of high-rises beyond low rooftops and red earth",
   "credit": {
    "title": "File:KampalaSkyline.jpg",
@@ -3358,6 +3460,7 @@
   "wikiTitle": "Lusaka",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lusaka",
   "image": "assets/images/city_world_zambia.webp",
+  "imageAvif": "assets/images/city_world_zambia.avif",
   "imageAlt": "Downtown towers with a tall sign-topped building and a statue in a green square",
   "credit": {
    "title": "File:Downtown Lusaka.JPG",
@@ -3393,6 +3496,7 @@
   "wikiTitle": "Harare",
   "wikiUrl": "https://en.wikipedia.org/wiki/Harare",
   "image": "assets/images/city_world_zimbabwe.webp",
+  "imageAvif": "assets/images/city_world_zimbabwe.avif",
   "imageAlt": "Curved hotel tower behind bright green trees and a festive tent",
   "credit": {
    "title": "File:Crowne Plaza, Harare.png",
@@ -3428,6 +3532,7 @@
   "wikiTitle": "Kabul",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kabul",
   "image": "assets/images/city_world_afghanistan.webp",
+  "imageAvif": "assets/images/city_world_afghanistan.avif",
   "imageAlt": "Snow-capped mountains above a hillside city of mid-rise buildings",
   "credit": {
    "title": "File:Kabul, Afghanistan view.jpg",
@@ -3459,6 +3564,7 @@
   "wikiTitle": "Yerevan",
   "wikiUrl": "https://en.wikipedia.org/wiki/Yerevan",
   "image": "assets/images/city_world_armenia.webp",
+  "imageAvif": "assets/images/city_world_armenia.avif",
   "imageAlt": "Twin-peaked snowy volcano rising above a city of low buildings",
   "credit": {
    "title": "File:Mount Ararat and the Yerevan skyline (June 2018).jpg",
@@ -3494,6 +3600,7 @@
   "wikiTitle": "Baku",
   "wikiUrl": "https://en.wikipedia.org/wiki/Baku",
   "image": "assets/images/city_world_azerbaijan.webp",
+  "imageAvif": "assets/images/city_world_azerbaijan.avif",
   "imageAlt": "Flame-shaped glass towers lit in purple above a city at night",
   "credit": {
    "title": "File:Baku city at night.jpg",
@@ -3525,6 +3632,7 @@
   "wikiTitle": "Manama",
   "wikiUrl": "https://en.wikipedia.org/wiki/Manama",
   "image": "assets/images/city_world_bahrain.webp",
+  "imageAvif": "assets/images/city_world_bahrain.avif",
   "imageAlt": "Skyline with twin sail-shaped towers behind a curved sandy beach",
   "credit": {
    "title": "File:Manama, Bahrain Decembre 2014.jpg",
@@ -3556,6 +3664,7 @@
   "wikiTitle": "Dhaka",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dhaka",
   "image": "assets/images/city_world_bangladesh.webp",
+  "imageAvif": "assets/images/city_world_bangladesh.avif",
   "imageAlt": "Dense high-rise districts seen from a drone on a clear day",
   "credit": {
    "title": "File:Drone view from Kamal Atatürk Avenue.jpg",
@@ -3591,6 +3700,7 @@
   "wikiTitle": "Thimphu",
   "wikiUrl": "https://en.wikipedia.org/wiki/Thimphu",
   "image": "assets/images/city_world_bhutan.webp",
+  "imageAvif": "assets/images/city_world_bhutan.avif",
   "imageAlt": "Large white fortress-monastery with sloping roofs above a snowy field",
   "credit": {
    "title": "File:Tashichödzong Thimphu-2008-01-23.jpg",
@@ -3618,6 +3728,7 @@
   "wikiTitle": "Bandar Seri Begawan",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bandar_Seri_Begawan",
   "image": "assets/images/city_world_brunei.webp",
+  "imageAvif": "assets/images/city_world_brunei.avif",
   "imageAlt": "Waterfront row of buildings across a wide river",
   "credit": {
    "title": "File:Pusat Bandar, Brunei skyline.jpg",
@@ -3649,6 +3760,7 @@
   "wikiTitle": "Phnom Penh",
   "wikiUrl": "https://en.wikipedia.org/wiki/Phnom_Penh",
   "image": "assets/images/city_world_cambodia.webp",
+  "imageAvif": "assets/images/city_world_cambodia.avif",
   "imageAlt": "Dense skyline of towers and apartment blocks under a hazy sky",
   "credit": {
    "title": "File:Phnom Penh skyline from TK district Dec 2024.jpg",
@@ -3684,6 +3796,7 @@
   "wikiTitle": "Beijing",
   "wikiUrl": "https://en.wikipedia.org/wiki/Beijing",
   "image": "assets/images/city_world_china.webp",
+  "imageAvif": "assets/images/city_world_china.avif",
   "imageAlt": "Skyline of skyscrapers with a tall slender tower rising from the center",
   "credit": {
    "title": "File:Skyline of Beijing CBD with B-5906 approaching (20211016171955) (1).jpg",
@@ -3711,6 +3824,7 @@
   "wikiTitle": "Dili",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dili",
   "image": "assets/images/city_world_east_timor.webp",
+  "imageAvif": "assets/images/city_world_east_timor.avif",
   "imageAlt": "Pale colonnaded palace with palm trees beside an empty roundabout",
   "credit": {
    "title": "File:Government Palace, Dili, 2023 (02).jpg",
@@ -3738,6 +3852,7 @@
   "wikiTitle": "Tbilisi",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tbilisi",
   "image": "assets/images/city_world_georgia.webp",
+  "imageAvif": "assets/images/city_world_georgia.avif",
   "imageAlt": "Hilly city with a river, bridges and a hot air balloon over the rooftops",
   "credit": {
    "title": "File:View of Tbilisi from Tabori Church 2023-10-08-2.jpg",
@@ -3773,6 +3888,7 @@
   "wikiTitle": "New Delhi",
   "wikiUrl": "https://en.wikipedia.org/wiki/New_Delhi",
   "image": "assets/images/city_world_india.webp",
+  "imageAvif": "assets/images/city_world_india.avif",
   "imageAlt": "Large domed sandstone palace with a columned portico and wide forecourt",
   "credit": {
    "title": "File:Forecourt, Rashtrapati Bhavan - 1.jpg",
@@ -3804,6 +3920,7 @@
   "wikiTitle": "Jakarta",
   "wikiUrl": "https://en.wikipedia.org/wiki/Jakarta",
   "image": "assets/images/city_world_indonesia.webp",
+  "imageAvif": "assets/images/city_world_indonesia.avif",
   "imageAlt": "Fountain roundabout with a statue and tall glass hotels behind",
   "credit": {
    "title": "File:Bundaran Hotel Indonesia (2025) (cropped).jpg",
@@ -3839,6 +3956,7 @@
   "wikiTitle": "Tehran",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tehran",
   "image": "assets/images/city_world_iran.webp",
+  "imageAvif": "assets/images/city_world_iran.avif",
   "imageAlt": "Snow-covered mountains above a hazy city with green trees",
   "credit": {
    "title": "File:North of Tehran Skyline view.jpg",
@@ -3866,6 +3984,7 @@
   "wikiTitle": "Baghdad",
   "wikiUrl": "https://en.wikipedia.org/wiki/Baghdad",
   "image": "assets/images/city_world_iraq.webp",
+  "imageAvif": "assets/images/city_world_iraq.avif",
   "imageAlt": "Aerial view of a river crossing a hazy city with a large palace in front",
   "credit": {
    "title": "File:5628442718 b10fc2c47f o.jpg",
@@ -3901,6 +4020,7 @@
   "wikiTitle": "Jerusalem",
   "wikiUrl": "https://en.wikipedia.org/wiki/Jerusalem",
   "image": "assets/images/city_world_israel.webp",
+  "imageAvif": "assets/images/city_world_israel.avif",
   "imageAlt": "Golden dome of an ancient shrine above old stone walls and rooftops",
   "credit": {
    "title": "File:Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg",
@@ -3932,6 +4052,7 @@
   "wikiTitle": "Tokyo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tokyo",
   "image": "assets/images/city_world_japan.webp",
+  "imageAvif": "assets/images/city_world_japan.avif",
   "imageAlt": "Skyscrapers in a dense district with a snow-capped volcano behind them",
   "credit": {
    "title": "File:Skyscrapers of Shinjuku 2009 January.jpg",
@@ -3967,6 +4088,7 @@
   "wikiTitle": "Amman",
   "wikiUrl": "https://en.wikipedia.org/wiki/Amman",
   "image": "assets/images/city_world_jordan.webp",
+  "imageAvif": "assets/images/city_world_jordan.avif",
   "imageAlt": "Gray towers rising above hilltop apartment blocks in a dusty haze",
   "credit": {
    "title": "File:New Abdali 2024.png",
@@ -3998,6 +4120,7 @@
   "wikiTitle": "Astana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Astana",
   "image": "assets/images/city_world_kazakhstan.webp",
+  "imageAvif": "assets/images/city_world_kazakhstan.avif",
   "imageAlt": "Tall glass tower and a turquoise arched building beyond a reedy riverbank",
   "credit": {
    "title": "File:Astana Esil view.jpg",
@@ -4033,6 +4156,7 @@
   "wikiTitle": "Kuwait City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kuwait_City",
   "image": "assets/images/city_world_kuwait.webp",
+  "imageAvif": "assets/images/city_world_kuwait.avif",
   "imageAlt": "Curved glass towers above low rooftops and a parking area",
   "credit": {
    "title": "File:Kuwait City Skyline 1.jpg",
@@ -4064,6 +4188,7 @@
   "wikiTitle": "Bishkek",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bishkek",
   "image": "assets/images/city_world_kyrgyzstan.webp",
+  "imageAvif": "assets/images/city_world_kyrgyzstan.avif",
   "imageAlt": "White columned government hall behind a street of cars and red flowers",
   "credit": {
    "title": "File:City Hall, Bishkek.jpg",
@@ -4095,6 +4220,7 @@
   "wikiTitle": "Vientiane",
   "wikiUrl": "https://en.wikipedia.org/wiki/Vientiane",
   "image": "assets/images/city_world_laos.webp",
+  "imageAvif": "assets/images/city_world_laos.avif",
   "imageAlt": "Ornate triumphal arch with tiered roofs, palm trees and a garden path",
   "credit": {
    "title": "File:Vientiane - Patuxai - 0003.jpg",
@@ -4130,6 +4256,7 @@
   "wikiTitle": "Beirut",
   "wikiUrl": "https://en.wikipedia.org/wiki/Beirut",
   "image": "assets/images/city_world_lebanon.webp",
+  "imageAvif": "assets/images/city_world_lebanon.avif",
   "imageAlt": "Marina and curved waterfront with tall modern towers",
   "credit": {
    "title": "File:Platinum Tower 3 - Beirut - Nabil Gholam Achitects.jpg",
@@ -4161,6 +4288,7 @@
   "wikiTitle": "Kuala Lumpur",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
   "image": "assets/images/city_world_malaysia.webp",
+  "imageAvif": "assets/images/city_world_malaysia.avif",
   "imageAlt": "Twin towers and other skyscrapers glowing at night",
   "credit": {
    "title": "File:Kl-skyline-at-night-2022.jpg",
@@ -4196,6 +4324,7 @@
   "wikiTitle": "Malé",
   "wikiUrl": "https://en.wikipedia.org/wiki/Mal%C3%A9",
   "image": "assets/images/city_world_maldives.webp",
+  "imageAvif": "assets/images/city_world_maldives.avif",
   "imageAlt": "Densely built small island surrounded by deep blue sea",
   "credit": {
    "title": "File:Malé.jpg",
@@ -4227,6 +4356,7 @@
   "wikiTitle": "Ulaanbaatar",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ulaanbaatar",
   "image": "assets/images/city_world_mongolia.webp",
+  "imageAvif": "assets/images/city_world_mongolia.avif",
   "imageAlt": "Downtown streets with a blue curved glass tower and hills in the distance",
   "credit": {
    "title": "File:UB downtown.jpg",
@@ -4258,6 +4388,7 @@
   "wikiTitle": "Naypyidaw",
   "wikiUrl": "https://en.wikipedia.org/wiki/Naypyidaw",
   "image": "assets/images/city_world_myanmar.webp",
+  "imageAvif": "assets/images/city_world_myanmar.avif",
   "imageAlt": "Colored fountain jets lit at dusk in a large park",
   "credit": {
    "title": "File:NPT Water Fountain.jpg",
@@ -4289,6 +4420,7 @@
   "wikiTitle": "Kathmandu",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kathmandu",
   "image": "assets/images/city_world_nepal.webp",
+  "imageAvif": "assets/images/city_world_nepal.avif",
   "imageAlt": "Tiered wooden temples and a tall stone pillar in a busy old square",
   "credit": {
    "title": "File:Kathmandu-Durbar Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
@@ -4324,6 +4456,7 @@
   "wikiTitle": "Pyongyang",
   "wikiUrl": "https://en.wikipedia.org/wiki/Pyongyang",
   "image": "assets/images/city_world_north_korea.webp",
+  "imageAvif": "assets/images/city_world_north_korea.avif",
   "imageAlt": "River crossing with a bridge and a pyramid-shaped tower among apartment blocks",
   "credit": {
    "title": "File:The Mansudae Housing Complex and Ryugyong Hotel in the distance (11641467033).jpg",
@@ -4351,6 +4484,7 @@
   "wikiTitle": "Muscat",
   "wikiUrl": "https://en.wikipedia.org/wiki/Muscat",
   "image": "assets/images/city_world_oman.webp",
+  "imageAvif": "assets/images/city_world_oman.avif",
   "imageAlt": "Seaside promenade with white buildings and rocky hills across the bay",
   "credit": {
    "title": "File:Nábřeží Matry.jpg",
@@ -4378,6 +4512,7 @@
   "wikiTitle": "Islamabad",
   "wikiUrl": "https://en.wikipedia.org/wiki/Islamabad",
   "image": "assets/images/city_world_pakistan.webp",
+  "imageAvif": "assets/images/city_world_pakistan.avif",
   "imageAlt": "Highway leading toward snow-dusted hills past a mosque with an angular roof",
   "credit": {
    "title": "File:Faisal Mosque, Islamabad III.jpg",
@@ -4413,6 +4548,7 @@
   "wikiTitle": "Ramallah",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ramallah",
   "image": "assets/images/city_world_palestine.webp",
+  "imageAvif": "assets/images/city_world_palestine.avif",
   "imageAlt": "Rooftops of a hillside town under a bright orange sunset sky",
   "credit": {
    "title": "File:Ramallah Sunset.jpg",
@@ -4440,6 +4576,7 @@
   "wikiTitle": "Manila",
   "wikiUrl": "https://en.wikipedia.org/wiki/Manila",
   "image": "assets/images/city_world_philippines.webp",
+  "imageAvif": "assets/images/city_world_philippines.avif",
   "imageAlt": "Treetops and a distant skyline of towers at sunset",
   "credit": {
    "title": "File:Cityscape of Manila, 2025 (01).jpg",
@@ -4475,6 +4612,7 @@
   "wikiTitle": "Doha",
   "wikiUrl": "https://en.wikipedia.org/wiki/Doha",
   "image": "assets/images/city_world_qatar.webp",
+  "imageAvif": "assets/images/city_world_qatar.avif",
   "imageAlt": "Skyline of glass towers across calm water on a hazy day",
   "credit": {
    "title": "File:Doha Dhow Harbour Skyline View 01.jpg",
@@ -4506,6 +4644,7 @@
   "wikiTitle": "Riyadh",
   "wikiUrl": "https://en.wikipedia.org/wiki/Riyadh",
   "image": "assets/images/city_world_saudi_arabia.webp",
+  "imageAvif": "assets/images/city_world_saudi_arabia.avif",
   "imageAlt": "Evening skyline with a tall open-topped tower and curved glass buildings",
   "credit": {
    "title": "File:Riyadh Skyline.jpg",
@@ -4541,6 +4680,7 @@
   "wikiTitle": "Singapore",
   "wikiUrl": "https://en.wikipedia.org/wiki/Singapore",
   "image": "assets/images/city_world_singapore.webp",
+  "imageAvif": "assets/images/city_world_singapore.avif",
   "imageAlt": "Waterfront skyline at sunset with a ship-topped hotel and glass towers",
   "credit": {
    "title": "File:Marina Bay, Financial District and Singapore River (35622190292).jpg",
@@ -4568,6 +4708,7 @@
   "wikiTitle": "Seoul",
   "wikiUrl": "https://en.wikipedia.org/wiki/Seoul",
   "image": "assets/images/city_world_south_korea.webp",
+  "imageAvif": "assets/images/city_world_south_korea.avif",
   "imageAlt": "Dense city lights and a tall tower on a hill at dusk",
   "credit": {
    "title": "File:Seoul (175734251) (cropped).jpg",
@@ -4599,6 +4740,7 @@
   "wikiTitle": "Sri Jayawardenepura Kotte",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte",
   "image": "assets/images/city_world_sri_lanka.webp",
+  "imageAvif": "assets/images/city_world_sri_lanka.avif",
   "imageAlt": "Calm lake reflecting clouds, with apartment towers behind the trees",
   "credit": {
    "title": "File:Diyawanna Lake - October 2017 (1 of 3).jpg",
@@ -4626,6 +4768,7 @@
   "wikiTitle": "Damascus",
   "wikiUrl": "https://en.wikipedia.org/wiki/Damascus",
   "image": "assets/images/city_world_syria.webp",
+  "imageAvif": "assets/images/city_world_syria.avif",
   "imageAlt": "Hazy plain of dense rooftops stretching to the horizon",
   "credit": {
    "title": "File:Damascus, Syria, Panoramic view of Damascus.jpg",
@@ -4661,6 +4804,7 @@
   "wikiTitle": "Taipei",
   "wikiUrl": "https://en.wikipedia.org/wiki/Taipei",
   "image": "assets/images/city_world_taiwan.webp",
+  "imageAvif": "assets/images/city_world_taiwan.avif",
   "imageAlt": "Tall bamboo-shaped glass skyscraper rising above a hillside city",
   "credit": {
    "title": "File:Taipei Skyline 2022.06.29.jpg",
@@ -4692,6 +4836,7 @@
   "wikiTitle": "Dushanbe",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dushanbe",
   "image": "assets/images/city_world_tajikistan.webp",
+  "imageAvif": "assets/images/city_world_tajikistan.avif",
   "imageAlt": "Colorful mid-rise buildings among trees under a hazy sky",
   "credit": {
    "title": "File:Panorama with buildings, Dushanbe.jpg",
@@ -4723,6 +4868,7 @@
   "wikiTitle": "Bangkok",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bangkok",
   "image": "assets/images/city_world_thailand.webp",
+  "imageAvif": "assets/images/city_world_thailand.avif",
   "imageAlt": "Skyline of towers at dusk with a glass tower with a notched top",
   "credit": {
    "title": "File:4Y1A1159 Bangkok (33536795515).jpg",
@@ -4758,6 +4904,7 @@
   "wikiTitle": "Ankara",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ankara",
   "image": "assets/images/city_world_turkey.webp",
+  "imageAvif": "assets/images/city_world_turkey.avif",
   "imageAlt": "Modern glass buildings and blossoming trees in a park under cloudy skies",
   "credit": {
    "title": "File:Ankara from bus station.jpg",
@@ -4785,6 +4932,7 @@
   "wikiTitle": "Ashgabat",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ashgabat",
   "image": "assets/images/city_world_turkmenistan.webp",
+  "imageAvif": "assets/images/city_world_turkmenistan.avif",
   "imageAlt": "White-marble palace with golden domes and horse statues in front of mountains",
   "credit": {
    "title": "File:View of Ashgabat (42376779291).jpg",
@@ -4816,6 +4964,7 @@
   "wikiTitle": "Abu Dhabi",
   "wikiUrl": "https://en.wikipedia.org/wiki/Abu_Dhabi",
   "image": "assets/images/city_world_united_arab_emirates.webp",
+  "imageAvif": "assets/images/city_world_united_arab_emirates.avif",
   "imageAlt": "Waterfront skyline of towers across blue sea with small sailboats",
   "credit": {
    "title": "File:Abu dhabi skylines 2014.jpg",
@@ -4847,6 +4996,7 @@
   "wikiTitle": "Tashkent",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tashkent",
   "image": "assets/images/city_world_uzbekistan.webp",
+  "imageAvif": "assets/images/city_world_uzbekistan.avif",
   "imageAlt": "Tall glass office tower amid new buildings above a green park",
   "credit": {
    "title": "File:Nest One Tashkent.jpg",
@@ -4882,6 +5032,7 @@
   "wikiTitle": "Hanoi",
   "wikiUrl": "https://en.wikipedia.org/wiki/Hanoi",
   "image": "assets/images/city_world_vietnam.webp",
+  "imageAvif": "assets/images/city_world_vietnam.avif",
   "imageAlt": "Lit-up high-rises at sunset with a mountain silhouette behind",
   "credit": {
    "title": "File:Hanoi skyline with Ba Vi Mountain.jpg",
@@ -4917,6 +5068,7 @@
   "wikiTitle": "Sanaa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sanaa",
   "image": "assets/images/city_world_yemen.webp",
+  "imageAvif": "assets/images/city_world_yemen.avif",
   "imageAlt": "Multi-story mud-brick houses with white decorated windows and a slender minaret",
   "credit": {
    "title": "File:Sana'a (2286825748).jpg",
@@ -4948,6 +5100,7 @@
   "wikiTitle": "Tirana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tirana",
   "image": "assets/images/city_world_albania.webp",
+  "imageAvif": "assets/images/city_world_albania.avif",
   "imageAlt": "Square with a bronze horseman statue and yellow government buildings",
   "credit": {
    "title": "File:Skanderbeg square tirana 2016.jpg",
@@ -4979,6 +5132,7 @@
   "wikiTitle": "Andorra la Vella",
   "wikiUrl": "https://en.wikipedia.org/wiki/Andorra_la_Vella",
   "image": "assets/images/city_world_andorra.webp",
+  "imageAvif": "assets/images/city_world_andorra.avif",
   "imageAlt": "Mountain valley town with green slopes and a long stone building",
   "credit": {
    "title": "File:Andorra la Vella - view2.jpg",
@@ -5010,6 +5164,7 @@
   "wikiTitle": "Vienna",
   "wikiUrl": "https://en.wikipedia.org/wiki/Vienna",
   "image": "assets/images/city_world_austria.webp",
+  "imageAvif": "assets/images/city_world_austria.avif",
   "imageAlt": "Aerial view of a formal garden and palaces with a tower on the horizon",
   "credit": {
    "title": "File:Palais Schwarzenberg Wien Sept 2020 1.jpg",
@@ -5041,6 +5196,7 @@
   "wikiTitle": "Minsk",
   "wikiUrl": "https://en.wikipedia.org/wiki/Minsk",
   "image": "assets/images/city_world_belarus.webp",
+  "imageAvif": "assets/images/city_world_belarus.avif",
   "imageAlt": "Modern glass buildings and a park with a sloping lawn",
   "credit": {
    "title": "File:View of Minsk (180819) 09.jpg",
@@ -5076,6 +5232,7 @@
   "wikiTitle": "Brussels",
   "wikiUrl": "https://en.wikipedia.org/wiki/Brussels",
   "image": "assets/images/city_world_belgium.webp",
+  "imageAvif": "assets/images/city_world_belgium.avif",
   "imageAlt": "Historic guildhalls and a Gothic tower around a square carpeted with flower patterns",
   "credit": {
    "title": "File:Grand Place Bruselas 2.jpg",
@@ -5111,6 +5268,7 @@
   "wikiTitle": "Sarajevo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sarajevo",
   "image": "assets/images/city_world_bosnia_and_herzegovina.webp",
+  "imageAvif": "assets/images/city_world_bosnia_and_herzegovina.avif",
   "imageAlt": "Hillside city with red roofs, minarets and a river",
   "credit": {
    "title": "File:Sarajevo City Panorama.JPG",
@@ -5142,6 +5300,7 @@
   "wikiTitle": "Sofia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sofia",
   "image": "assets/images/city_world_bulgaria.webp",
+  "imageAvif": "assets/images/city_world_bulgaria.avif",
   "imageAlt": "Aerial view of rooftops and a green dome with a mountain behind",
   "credit": {
    "title": "File:Panoramic view over central Sofia and the Vitosha Mountain 2017-10-08.jpg",
@@ -5177,6 +5336,7 @@
   "wikiTitle": "Zagreb",
   "wikiUrl": "https://en.wikipedia.org/wiki/Zagreb",
   "image": "assets/images/city_world_croatia.webp",
+  "imageAvif": "assets/images/city_world_croatia.avif",
   "imageAlt": "Market square with red umbrellas below a twin-spired cathedral",
   "credit": {
    "title": "File:Zagreb (29255640143).jpg",
@@ -5208,6 +5368,7 @@
   "wikiTitle": "Nicosia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nicosia",
   "image": "assets/images/city_world_cyprus.webp",
+  "imageAvif": "assets/images/city_world_cyprus.avif",
   "imageAlt": "City skyline with a tall tower at sunset with orange clouds",
   "credit": {
    "title": "File:Nicosia's skyline 2024.jpg",
@@ -5235,6 +5396,7 @@
   "wikiTitle": "Prague",
   "wikiUrl": "https://en.wikipedia.org/wiki/Prague",
   "image": "assets/images/city_world_czech_republic.webp",
+  "imageAvif": "assets/images/city_world_czech_republic.avif",
   "imageAlt": "Castle on a hill above a river and a bridge crowded with people at dusk",
   "credit": {
    "title": "File:Prague (6365119737).jpg",
@@ -5270,6 +5432,7 @@
   "wikiTitle": "Copenhagen",
   "wikiUrl": "https://en.wikipedia.org/wiki/Copenhagen",
   "image": "assets/images/city_world_denmark.webp",
+  "imageAvif": "assets/images/city_world_denmark.avif",
   "imageAlt": "Green copper dome and rooftops with the sea beyond",
   "credit": {
    "title": "File:Copenhagen - view from Christiansborg castle (2).JPG",
@@ -5305,6 +5468,7 @@
   "wikiTitle": "Tallinn",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tallinn",
   "image": "assets/images/city_world_estonia.webp",
+  "imageAvif": "assets/images/city_world_estonia.avif",
   "imageAlt": "Medieval red-roofed towers and a church spire among green treetops",
   "credit": {
    "title": "File:Old Town of Tallinn, Tallinn, Estonia - panoramio (58 cropped).jpg",
@@ -5336,6 +5500,7 @@
   "wikiTitle": "Helsinki",
   "wikiUrl": "https://en.wikipedia.org/wiki/Helsinki",
   "image": "assets/images/city_world_finland.webp",
+  "imageAvif": "assets/images/city_world_finland.avif",
   "imageAlt": "Boulevard with older stone buildings seen from above, with a tower at left",
   "credit": {
    "title": "File:Helsingin ydinkeskustaa ja Mannerheimintien alkupäätä Erottajan paloaseman tornista (cropped).jpg",
@@ -5367,6 +5532,7 @@
   "wikiTitle": "Paris",
   "wikiUrl": "https://en.wikipedia.org/wiki/Paris",
   "image": "assets/images/city_world_france.webp",
+  "imageAvif": "assets/images/city_world_france.avif",
   "imageAlt": "Iron lattice tower above rooftops and bridges over a river",
   "credit": {
    "title": "File:La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
@@ -5398,6 +5564,7 @@
   "wikiTitle": "Berlin",
   "wikiUrl": "https://en.wikipedia.org/wiki/Berlin",
   "image": "assets/images/city_world_germany.webp",
+  "imageAvif": "assets/images/city_world_germany.avif",
   "imageAlt": "Museum buildings beside a canal with a tall TV tower beyond",
   "credit": {
    "title": "File:Museumsinsel Berlin Juli 2021 1 (cropped) b.jpg",
@@ -5429,6 +5596,7 @@
   "wikiTitle": "Athens",
   "wikiUrl": "https://en.wikipedia.org/wiki/Athens",
   "image": "assets/images/city_world_greece.webp",
+  "imageAvif": "assets/images/city_world_greece.avif",
   "imageAlt": "Ancient hilltop temple glowing at sunrise above city lights",
   "credit": {
    "title": "File:Athens Acropolis at Daybreak.jpg",
@@ -5460,6 +5628,7 @@
   "wikiTitle": "Budapest",
   "wikiUrl": "https://en.wikipedia.org/wiki/Budapest",
   "image": "assets/images/city_world_hungary.webp",
+  "imageAvif": "assets/images/city_world_hungary.avif",
   "imageAlt": "Wide river with bridges between two halves of the city, seen from a hill",
   "credit": {
    "title": "File:View from Gellért Hill to the Danube, Hungary - Budapest (28493220635).jpg",
@@ -5495,6 +5664,7 @@
   "wikiTitle": "Reykjavík",
   "wikiUrl": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
   "image": "assets/images/city_world_iceland.webp",
+  "imageAvif": "assets/images/city_world_iceland.avif",
   "imageAlt": "Colorful rooftops and streets with the sea and mountains beyond",
   "credit": {
    "title": "File:Reykjavík, view from Hallgrímskirkja (2).jpg",
@@ -5522,6 +5692,7 @@
   "wikiTitle": "Dublin",
   "wikiUrl": "https://en.wikipedia.org/wiki/Dublin",
   "image": "assets/images/city_world_ireland.webp",
+  "imageAvif": "assets/images/city_world_ireland.avif",
   "imageAlt": "Aerial view of a river with a curved footbridge between modern office blocks",
   "credit": {
    "title": "File:Dublin - aerial - 2025-07-07 01.jpg",
@@ -5553,6 +5724,7 @@
   "wikiTitle": "Rome",
   "wikiUrl": "https://en.wikipedia.org/wiki/Rome",
   "image": "assets/images/city_world_italy.webp",
+  "imageAvif": "assets/images/city_world_italy.avif",
   "imageAlt": "Rooftops and domes with a large white monument on a hill",
   "credit": {
    "title": "File:Rome skyline panorama.jpg",
@@ -5588,6 +5760,7 @@
   "wikiTitle": "Pristina",
   "wikiUrl": "https://en.wikipedia.org/wiki/Pristina",
   "image": "assets/images/city_world_kosovo.webp",
+  "imageAvif": "assets/images/city_world_kosovo.avif",
   "imageAlt": "Boulevard and park with a large church and tall buildings",
   "credit": {
    "title": "File:View of Prishtina.jpg",
@@ -5619,6 +5792,7 @@
   "wikiTitle": "Riga",
   "wikiUrl": "https://en.wikipedia.org/wiki/Riga",
   "image": "assets/images/city_world_latvia.webp",
+  "imageAvif": "assets/images/city_world_latvia.avif",
   "imageAlt": "Old town of steep red roofs and spires beside a wide river",
   "credit": {
    "title": "File:Riga (33844464828).jpg",
@@ -5654,6 +5828,7 @@
   "wikiTitle": "Vaduz",
   "wikiUrl": "https://en.wikipedia.org/wiki/Vaduz",
   "image": "assets/images/city_world_liechtenstein.webp",
+  "imageAvif": "assets/images/city_world_liechtenstein.avif",
   "imageAlt": "Hillside town with vineyards and a mountain ridge behind",
   "credit": {
    "title": "File:View of Vaduz.jpg",
@@ -5681,6 +5856,7 @@
   "wikiTitle": "Vilnius",
   "wikiUrl": "https://en.wikipedia.org/wiki/Vilnius",
   "image": "assets/images/city_world_lithuania.webp",
+  "imageAvif": "assets/images/city_world_lithuania.avif",
   "imageAlt": "Red rooftops and church towers of an old town at golden sunset",
   "credit": {
    "title": "File:Vilnius old town by Augustas Didzgalvis.jpg",
@@ -5712,6 +5888,7 @@
   "wikiTitle": "Luxembourg City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Luxembourg_City",
   "image": "assets/images/city_world_luxembourg.webp",
+  "imageAvif": "assets/images/city_world_luxembourg.avif",
   "imageAlt": "Illuminated old stone fortifications and a church above a winding road at night",
   "credit": {
    "title": "File:Luxembourg City Night Wikimedia Commons.jpg",
@@ -5747,6 +5924,7 @@
   "wikiTitle": "Valletta",
   "wikiUrl": "https://en.wikipedia.org/wiki/Valletta",
   "image": "assets/images/city_world_malta.webp",
+  "imageAvif": "assets/images/city_world_malta.avif",
   "imageAlt": "Honey-colored harbor bastions and domes at sunset beside the sea",
   "credit": {
    "title": "File:St Sebastian Curtain (cropped).jpg",
@@ -5778,6 +5956,7 @@
   "wikiTitle": "Chișinău",
   "wikiUrl": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
   "image": "assets/images/city_world_moldova.webp",
+  "imageAvif": "assets/images/city_world_moldova.avif",
   "imageAlt": "Neoclassical theater with columns on a city street with parked cars",
   "credit": {
    "title": "File:Teatrul Național \"Mihai Eminescu\", Chisinau, Republica Moldova Mihai Eminescu National Theatre, Chisinau, Republic of Moldova (50730297817).jpg",
@@ -5813,6 +5992,7 @@
   "wikiTitle": "Monaco",
   "wikiUrl": "https://en.wikipedia.org/wiki/Monaco",
   "image": "assets/images/city_world_monaco.webp",
+  "imageAvif": "assets/images/city_world_monaco.avif",
   "imageAlt": "Ornate casino building with twin towers and a palm tree",
   "credit": {
    "title": "File:Monaco - panoramio (68).jpg",
@@ -5840,6 +6020,7 @@
   "wikiTitle": "Podgorica",
   "wikiUrl": "https://en.wikipedia.org/wiki/Podgorica",
   "image": "assets/images/city_world_montenegro.webp",
+  "imageAvif": "assets/images/city_world_montenegro.avif",
   "imageAlt": "Aerial view of modern buildings and a round building among trees with mountains behind",
   "credit": {
    "title": "File:P064720-426794 - Panoramic view of Podgorica.jpg",
@@ -5875,6 +6056,7 @@
   "wikiTitle": "Amsterdam",
   "wikiUrl": "https://en.wikipedia.org/wiki/Amsterdam",
   "image": "assets/images/city_world_netherlands.webp",
+  "imageAvif": "assets/images/city_world_netherlands.avif",
   "imageAlt": "Aerial view of concentric canals and dense rooftops beside a river",
   "credit": {
    "title": "File:Imagen de los canales concéntricos en Ámsterdam.png",
@@ -5910,6 +6092,7 @@
   "wikiTitle": "Skopje",
   "wikiUrl": "https://en.wikipedia.org/wiki/Skopje",
   "image": "assets/images/city_world_north_macedonia.webp",
+  "imageAvif": "assets/images/city_world_north_macedonia.avif",
   "imageAlt": "View over a river and rooftops with a domed building and a mountain behind",
   "credit": {
    "title": "File:Skopje view from Kale 3.jpg",
@@ -5937,6 +6120,7 @@
   "wikiTitle": "Oslo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Oslo",
   "image": "assets/images/city_world_norway.webp",
+  "imageAvif": "assets/images/city_world_norway.avif",
   "imageAlt": "Waterfront at sunset with a long low modern building",
   "credit": {
    "title": "File:Bjørvika - Oslo, Norway 2020-12-23.jpg",
@@ -5972,6 +6156,7 @@
   "wikiTitle": "Warsaw",
   "wikiUrl": "https://en.wikipedia.org/wiki/Warsaw",
   "image": "assets/images/city_world_poland.webp",
+  "imageAvif": "assets/images/city_world_poland.avif",
   "imageAlt": "Skyscrapers with one tall glass tower and a Soviet-era spire at right",
   "credit": {
    "title": "File:Aleja Niepdleglosci Warsaw 2022 aerial (cropped).jpg",
@@ -6007,6 +6192,7 @@
   "wikiTitle": "Lisbon",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lisbon",
   "image": "assets/images/city_world_portugal.webp",
+  "imageAvif": "assets/images/city_world_portugal.avif",
   "imageAlt": "Red rooftops at sunset with a suspension bridge across the river",
   "credit": {
    "title": "File:Lisbon (36831596786) (cropped).jpg",
@@ -6042,6 +6228,7 @@
   "wikiTitle": "Bucharest",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bucharest",
   "image": "assets/images/city_world_romania.webp",
+  "imageAvif": "assets/images/city_world_romania.avif",
   "imageAlt": "Avenue and stately stone buildings around a plaza seen from above",
   "credit": {
    "title": "File:Bucharest University Square (cropped).jpg",
@@ -6077,6 +6264,7 @@
   "wikiTitle": "Moscow",
   "wikiUrl": "https://en.wikipedia.org/wiki/Moscow",
   "image": "assets/images/city_world_russia.webp",
+  "imageAvif": "assets/images/city_world_russia.avif",
   "imageAlt": "Colorful onion domes and a red brick tower on a sunny square",
   "credit": {
    "title": "File:Saint Basil's Cathedral and the Red Square.jpg",
@@ -6108,6 +6296,7 @@
   "wikiTitle": "City of San Marino",
   "wikiUrl": "https://en.wikipedia.org/wiki/City_of_San_Marino",
   "image": "assets/images/city_world_san_marino.webp",
+  "imageAvif": "assets/images/city_world_san_marino.avif",
   "imageAlt": "Steep rocky mountain topped by fortress towers above green hills",
   "credit": {
    "title": "File:San marino, veduta del monte titano 02.jpg",
@@ -6139,6 +6328,7 @@
   "wikiTitle": "Belgrade",
   "wikiUrl": "https://en.wikipedia.org/wiki/Belgrade",
   "image": "assets/images/city_world_serbia.webp",
+  "imageAvif": "assets/images/city_world_serbia.avif",
   "imageAlt": "Hazy rooftop view with a large green-domed church on the horizon",
   "credit": {
    "title": "File:Panorama Belgrad.jpg",
@@ -6174,6 +6364,7 @@
   "wikiTitle": "Bratislava",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bratislava",
   "image": "assets/images/city_world_slovakia.webp",
+  "imageAvif": "assets/images/city_world_slovakia.avif",
   "imageAlt": "River flowing past a hilltop castle and a bridge",
   "credit": {
    "title": "File:Slovakia bratislava.jpg",
@@ -6209,6 +6400,7 @@
   "wikiTitle": "Ljubljana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ljubljana",
   "image": "assets/images/city_world_slovenia.webp",
+  "imageAvif": "assets/images/city_world_slovenia.avif",
   "imageAlt": "Red-tiled roofs and a river with a castle tower in the foreground and hills behind",
   "credit": {
    "title": "File:Ljubljana Old Town, Slovenia (Old Camera) (33286165680).jpg",
@@ -6240,6 +6432,7 @@
   "wikiTitle": "Madrid",
   "wikiUrl": "https://en.wikipedia.org/wiki/Madrid",
   "image": "assets/images/city_world_spain.webp",
+  "imageAvif": "assets/images/city_world_spain.avif",
   "imageAlt": "Rooftop view of modern towers and old buildings stretching to the horizon",
   "credit": {
    "title": "File:Madrid - Sky Bar 360º (Hotel Riu Plaza España), vistas 19.jpg",
@@ -6275,6 +6468,7 @@
   "wikiTitle": "Stockholm",
   "wikiUrl": "https://en.wikipedia.org/wiki/Stockholm",
   "image": "assets/images/city_world_sweden.webp",
+  "imageAvif": "assets/images/city_world_sweden.avif",
   "imageAlt": "Row of historic waterfront houses with church spires across the water",
   "credit": {
    "title": "File:Skeppsbron 20-48, 2006.jpg",
@@ -6306,6 +6500,7 @@
   "wikiTitle": "Bern",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bern",
   "image": "assets/images/city_world_switzerland.webp",
+  "imageAvif": "assets/images/city_world_switzerland.avif",
   "imageAlt": "Large sandstone parliament building with a green dome and a wide plaza",
   "credit": {
    "title": "File:Bundeshaus Bern 2009, Flooffy.jpg",
@@ -6337,6 +6532,7 @@
   "wikiTitle": "Kyiv",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kyiv",
   "image": "assets/images/city_world_ukraine.webp",
+  "imageAvif": "assets/images/city_world_ukraine.avif",
   "imageAlt": "Monument column and arched promenade on a big square under a cloudy sky",
   "credit": {
    "title": "File:17-07-02-Maidan Nezalezhnosti RR74377-PANORAMA.jpg",
@@ -6372,6 +6568,7 @@
   "wikiTitle": "London",
   "wikiUrl": "https://en.wikipedia.org/wiki/London",
   "image": "assets/images/city_world_united_kingdom.webp",
+  "imageAvif": "assets/images/city_world_united_kingdom.avif",
   "imageAlt": "Bridge and towers along a river at dusk, with a pointed glass skyscraper",
   "credit": {
    "title": "File:London Skyline (125508655).jpeg",
@@ -6407,6 +6604,7 @@
   "wikiTitle": "Vatican City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Vatican_City",
   "image": "assets/images/city_world_vatican_city.webp",
+  "imageAvif": "assets/images/city_world_vatican_city.avif",
   "imageAlt": "Gardens, courtyards and palace roofs seen from above, with white statues at the bottom edge",
   "credit": {
    "title": "File:Vatikanische Gaerten Museen Rom.jpg",
@@ -6434,6 +6632,7 @@
   "wikiTitle": "St. John's, Antigua and Barbuda",
   "wikiUrl": "https://en.wikipedia.org/wiki/St._John's,_Antigua_and_Barbuda",
   "image": "assets/images/city_world_antigua_and_barbuda.webp",
+  "imageAvif": "assets/images/city_world_antigua_and_barbuda.avif",
   "imageAlt": "Harbor with cruise ships and houses climbing green hills",
   "credit": {
    "title": "File:St Johns Antigua 2012.jpg",
@@ -6461,6 +6660,7 @@
   "wikiTitle": "Buenos Aires",
   "wikiUrl": "https://en.wikipedia.org/wiki/Buenos_Aires",
   "image": "assets/images/city_world_argentina.webp",
+  "imageAvif": "assets/images/city_world_argentina.avif",
   "imageAlt": "Modern waterfront towers beside old brick docks seen from above",
   "credit": {
    "title": "File:Puerto Madero, Buenos Aires (40689219792) (cropped).jpg",
@@ -6496,6 +6696,7 @@
   "wikiTitle": "Canberra",
   "wikiUrl": "https://en.wikipedia.org/wiki/Canberra",
   "image": "assets/images/city_world_australia.webp",
+  "imageAvif": "assets/images/city_world_australia.avif",
   "imageAlt": "Lake and a hillside parliament building seen from a lookout over suburbs",
   "credit": {
    "title": "File:Canberra panorama from Mount Ainslie.jpg",
@@ -6527,6 +6728,7 @@
   "wikiTitle": "Nassau, Bahamas",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nassau,_Bahamas",
   "image": "assets/images/city_world_bahamas.webp",
+  "imageAvif": "assets/images/city_world_bahamas.avif",
   "imageAlt": "Aerial view of a harbor, a resort and downtown beside turquoise water",
   "credit": {
    "title": "File:Nassau, Bahamas aerial view (cropped).jpg",
@@ -6562,6 +6764,7 @@
   "wikiTitle": "Bridgetown",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bridgetown",
   "image": "assets/images/city_world_barbados.webp",
+  "imageAvif": "assets/images/city_world_barbados.avif",
   "imageAlt": "Aerial view of a coastal town with a harbor and turquoise water",
   "credit": {
    "title": "File:Bridgetown aerial.JPG",
@@ -6593,6 +6796,7 @@
   "wikiTitle": "Belmopan",
   "wikiUrl": "https://en.wikipedia.org/wiki/Belmopan",
   "image": "assets/images/city_world_belize.webp",
+  "imageAvif": "assets/images/city_world_belize.avif",
   "imageAlt": "Modern government building with a cannon and palm trees",
   "credit": {
    "title": "File:National Assembly Building, Belize.png",
@@ -6628,6 +6832,7 @@
   "wikiTitle": "Sucre",
   "wikiUrl": "https://en.wikipedia.org/wiki/Sucre",
   "image": "assets/images/city_world_bolivia.webp",
+  "imageAvif": "assets/images/city_world_bolivia.avif",
   "imageAlt": "Aerial view of red-tiled rooftops and a white colonial plaza",
   "credit": {
    "title": "File:Sucre, Capital de Bolivia.jpg",
@@ -6663,6 +6868,7 @@
   "wikiTitle": "Brasília",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
   "image": "assets/images/city_world_brazil.webp",
+  "imageAvif": "assets/images/city_world_brazil.avif",
   "imageAlt": "Monument fountain on a wide plaza with a long line of ministry buildings",
   "credit": {
    "title": "File:Planalto Central (cropped).jpg",
@@ -6694,6 +6900,7 @@
   "wikiTitle": "Ottawa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ottawa",
   "image": "assets/images/city_world_canada.webp",
+  "imageAvif": "assets/images/city_world_canada.avif",
   "imageAlt": "Gothic Revival parliament building with a tall clock tower under a blue sky",
   "credit": {
    "title": "File:Parliament-Ottawa.jpg",
@@ -6725,6 +6932,7 @@
   "wikiTitle": "Santiago",
   "wikiUrl": "https://en.wikipedia.org/wiki/Santiago",
   "image": "assets/images/city_world_chile.webp",
+  "imageAvif": "assets/images/city_world_chile.avif",
   "imageAlt": "Hazy city with one tall glass tower and brown mountains behind",
   "credit": {
    "title": "File:Santiago de Chile, Desde Cerro San Cristóbal (cropped panorama).jpg",
@@ -6760,6 +6968,7 @@
   "wikiTitle": "Bogotá",
   "wikiUrl": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
   "image": "assets/images/city_world_colombia.webp",
+  "imageAvif": "assets/images/city_world_colombia.avif",
   "imageAlt": "City of towers spreading across a high valley with mountains behind",
   "credit": {
    "title": "File:BOGOTA CITY (cropped).jpg",
@@ -6795,6 +7004,7 @@
   "wikiTitle": "San José, Costa Rica",
   "wikiUrl": "https://en.wikipedia.org/wiki/San_Jos%C3%A9,_Costa_Rica",
   "image": "assets/images/city_world_costa_rica.webp",
+  "imageAvif": "assets/images/city_world_costa_rica.avif",
   "imageAlt": "Dense rooftops with a stadium and green mountains in the distance",
   "credit": {
    "title": "File:San Jose Costa Rica Skyline, December 2023.png",
@@ -6830,6 +7040,7 @@
   "wikiTitle": "Havana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Havana",
   "image": "assets/images/city_world_cuba.webp",
+  "imageAvif": "assets/images/city_world_cuba.avif",
   "imageAlt": "Seawall road lined with pastel, weathered buildings on a hazy day",
   "credit": {
    "title": "File:DJI 0197 crp wiki.jpg",
@@ -6865,6 +7076,7 @@
   "wikiTitle": "Roseau",
   "wikiUrl": "https://en.wikipedia.org/wiki/Roseau",
   "image": "assets/images/city_world_dominica.webp",
+  "imageAvif": "assets/images/city_world_dominica.avif",
   "imageAlt": "Harbor and colorful waterfront buildings below a steep green mountain",
   "credit": {
    "title": "File:Roseau Dominica.jpg",
@@ -6892,6 +7104,7 @@
   "wikiTitle": "Santo Domingo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Santo_Domingo",
   "image": "assets/images/city_world_dominican_republic.webp",
+  "imageAvif": "assets/images/city_world_dominican_republic.avif",
   "imageAlt": "Tall apartments among trees with the sea in the distance",
   "credit": {
    "title": "File:View of Los Cacicazgos Area, Santo Domingo.jpg",
@@ -6927,6 +7140,7 @@
   "wikiTitle": "Quito",
   "wikiUrl": "https://en.wikipedia.org/wiki/Quito",
   "image": "assets/images/city_world_ecuador.webp",
+  "imageAvif": "assets/images/city_world_ecuador.avif",
   "imageAlt": "City sprawl in a valley with a domed arena and a green ridge beyond",
   "credit": {
    "title": "File:FACHADA ASAMBLEA NACIONAL. QUITO, 20 DE FEBRERO 2020. 01.jpg",
@@ -6962,6 +7176,7 @@
   "wikiTitle": "San Salvador",
   "wikiUrl": "https://en.wikipedia.org/wiki/San_Salvador",
   "image": "assets/images/city_world_el_salvador.webp",
+  "imageAvif": "assets/images/city_world_el_salvador.avif",
   "imageAlt": "Tall white monument with a globe on top above a plaza and stairs",
   "credit": {
    "title": "File:Monumento al Salvador del Mundo 1.jpg",
@@ -6997,6 +7212,7 @@
   "wikiTitle": "Suva",
   "wikiUrl": "https://en.wikipedia.org/wiki/Suva",
   "image": "assets/images/city_world_fiji.webp",
+  "imageAvif": "assets/images/city_world_fiji.avif",
   "imageAlt": "Waterfront concrete building with palm trees and a still green inlet",
   "credit": {
    "title": "File:Suva, Fiji 77.jpg",
@@ -7024,6 +7240,7 @@
   "wikiTitle": "St. George's, Grenada",
   "wikiUrl": "https://en.wikipedia.org/wiki/St._George's,_Grenada",
   "image": "assets/images/city_world_grenada.webp",
+  "imageAvif": "assets/images/city_world_grenada.avif",
   "imageAlt": "Hillside town of small houses curving around a calm bay",
   "credit": {
    "title": "File:2009 07-28 St. George's Bay (4).JPG",
@@ -7051,6 +7268,7 @@
   "wikiTitle": "Guatemala City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Guatemala_City",
   "image": "assets/images/city_world_guatemala.webp",
+  "imageAvif": "assets/images/city_world_guatemala.avif",
   "imageAlt": "Cluster of high-rise apartment towers and trees",
   "credit": {
    "title": "File:Ciudad de Guatemala, CA.jpg",
@@ -7086,6 +7304,7 @@
   "wikiTitle": "Georgetown, Guyana",
   "wikiUrl": "https://en.wikipedia.org/wiki/Georgetown,_Guyana",
   "image": "assets/images/city_world_guyana.webp",
+  "imageAvif": "assets/images/city_world_guyana.avif",
   "imageAlt": "Pale pink neoclassical government building with a cannon on the lawn",
   "credit": {
    "title": "File:Guyana Parliament Building.jpg",
@@ -7121,6 +7340,7 @@
   "wikiTitle": "Port-au-Prince",
   "wikiUrl": "https://en.wikipedia.org/wiki/Port-au-Prince",
   "image": "assets/images/city_world_haiti.webp",
+  "imageAvif": "assets/images/city_world_haiti.avif",
   "imageAlt": "Aerial view of docks and dense neighborhoods beside a turquoise harbor",
   "credit": {
    "title": "File:US Navy 100221-N-5787K-002 An aerial view of the logistical area near the port in Port-au-Prince (cropped2).jpg",
@@ -7156,6 +7376,7 @@
   "wikiTitle": "Tegucigalpa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Tegucigalpa",
   "image": "assets/images/city_world_honduras.webp",
+  "imageAvif": "assets/images/city_world_honduras.avif",
   "imageAlt": "Hazy city sprawl across hills with a few towers",
   "credit": {
    "title": "File:Tegucigalpa Skyline Summer.jpg",
@@ -7191,6 +7412,7 @@
   "wikiTitle": "Kingston, Jamaica",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kingston,_Jamaica",
   "image": "assets/images/city_world_jamaica.webp",
+  "imageAvif": "assets/images/city_world_jamaica.avif",
   "imageAlt": "White two-story mansion with wide balconies among palms and flowers",
   "credit": {
    "title": "File:Devonhouse.jpg",
@@ -7226,6 +7448,7 @@
   "wikiTitle": "South Tarawa",
   "wikiUrl": "https://en.wikipedia.org/wiki/South_Tarawa",
   "image": "assets/images/city_world_kiribati.webp",
+  "imageAvif": "assets/images/city_world_kiribati.avif",
   "imageAlt": "Narrow strip of land between a turquoise lagoon and the open sea",
   "credit": {
    "title": "File:South Tarawa from the air.jpg",
@@ -7253,6 +7476,7 @@
   "wikiTitle": "Majuro",
   "wikiUrl": "https://en.wikipedia.org/wiki/Majuro",
   "image": "assets/images/city_world_marshall_islands.webp",
+  "imageAvif": "assets/images/city_world_marshall_islands.avif",
   "imageAlt": "Palm trees leaning over a white sand beach",
   "credit": {
    "title": "File:Eneko Islet 02.JPG",
@@ -7280,6 +7504,7 @@
   "wikiTitle": "Mexico City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Mexico_City",
   "image": "assets/images/city_world_mexico.webp",
+  "imageAvif": "assets/images/city_world_mexico.avif",
   "imageAlt": "Aerial view of a dense city with a tall tower and a green park",
   "credit": {
    "title": "File:Sobrevuelos CDMX HJ2A4913 (25514321687) (cropped).jpg",
@@ -7315,6 +7540,7 @@
   "wikiTitle": "Palikir",
   "wikiUrl": "https://en.wikipedia.org/wiki/Palikir",
   "image": "assets/images/city_world_micronesia.webp",
+  "imageAvif": "assets/images/city_world_micronesia.avif",
   "imageAlt": "Low pavilion-style building with a garden and a curved driveway",
   "credit": {
    "title": "File:Palikir 2025-Presidential2.jpg",
@@ -7338,6 +7564,7 @@
   "wikiTitle": "Yaren",
   "wikiUrl": "https://en.wikipedia.org/wiki/Yaren",
   "image": "assets/images/city_world_nauru.webp",
+  "imageAvif": "assets/images/city_world_nauru.avif",
   "imageAlt": "Tropical garden with a white obelisk, a low building and a bare tree",
   "credit": {
    "title": "File:Parliament (15403802091).jpg",
@@ -7365,6 +7592,7 @@
   "wikiTitle": "Wellington",
   "wikiUrl": "https://en.wikipedia.org/wiki/Wellington",
   "image": "assets/images/city_world_new_zealand.webp",
+  "imageAvif": "assets/images/city_world_new_zealand.avif",
   "imageAlt": "Hills curving around a blue harbor with a dense downtown by the water",
   "credit": {
    "title": "File:Wellington Panorama View.jpg",
@@ -7396,6 +7624,7 @@
   "wikiTitle": "Managua",
   "wikiUrl": "https://en.wikipedia.org/wiki/Managua",
   "image": "assets/images/city_world_nicaragua.webp",
+  "imageAvif": "assets/images/city_world_nicaragua.avif",
   "imageAlt": "Low hazy skyline with scattered towers under big clouds",
   "credit": {
    "title": "File:Managua skyline.jpg",
@@ -7431,6 +7660,7 @@
   "wikiTitle": "Ngerulmud",
   "wikiUrl": "https://en.wikipedia.org/wiki/Ngerulmud",
   "image": "assets/images/city_world_palau.webp",
+  "imageAvif": "assets/images/city_world_palau.avif",
   "imageAlt": "Capitol building with a white dome and tall columns",
   "credit": {
    "title": "File:Capitol, Melekeok, Palau.jpg",
@@ -7454,6 +7684,7 @@
   "wikiTitle": "Panama City",
   "wikiUrl": "https://en.wikipedia.org/wiki/Panama_City",
   "image": "assets/images/city_world_panama.webp",
+  "imageAvif": "assets/images/city_world_panama.avif",
   "imageAlt": "Aerial view of a narrow peninsula and a wide channel through green land under clouds",
   "credit": {
    "title": "File:Panama Canal - Pacific Side Entrance.jpg",
@@ -7489,6 +7720,7 @@
   "wikiTitle": "Port Moresby",
   "wikiUrl": "https://en.wikipedia.org/wiki/Port_Moresby",
   "image": "assets/images/city_world_papua_new_guinea.webp",
+  "imageAvif": "assets/images/city_world_papua_new_guinea.avif",
   "imageAlt": "Harbor town on a hilly shore with small islands in the distance",
   "credit": {
    "title": "File:Port Moresby Town2 Mschlauch.jpg",
@@ -7524,6 +7756,7 @@
   "wikiTitle": "Asunción",
   "wikiUrl": "https://en.wikipedia.org/wiki/Asunci%C3%B3n",
   "image": "assets/images/city_world_paraguay.webp",
+  "imageAvif": "assets/images/city_world_paraguay.avif",
   "imageAlt": "Skyline of towers across a green, flat shoreline",
   "credit": {
    "title": "File:Felipe Méndez Asunción Paraguay.jpg",
@@ -7559,6 +7792,7 @@
   "wikiTitle": "Lima",
   "wikiUrl": "https://en.wikipedia.org/wiki/Lima",
   "image": "assets/images/city_world_peru.webp",
+  "imageAvif": "assets/images/city_world_peru.avif",
   "imageAlt": "Coastal cliffs and a dense city beside the sea",
   "credit": {
    "title": "File:Ciudad De Lima.jpg",
@@ -7594,6 +7828,7 @@
   "wikiTitle": "Basseterre",
   "wikiUrl": "https://en.wikipedia.org/wiki/Basseterre",
   "image": "assets/images/city_world_saint_kitts_and_nevis.webp",
+  "imageAvif": "assets/images/city_world_saint_kitts_and_nevis.avif",
   "imageAlt": "Marina full of yachts below a green volcano",
   "credit": {
    "title": "File:St. Kitts, Karibik - Marina in Basseterre - panoramio.jpg",
@@ -7625,6 +7860,7 @@
   "wikiTitle": "Castries",
   "wikiUrl": "https://en.wikipedia.org/wiki/Castries",
   "image": "assets/images/city_world_saint_lucia.webp",
+  "imageAvif": "assets/images/city_world_saint_lucia.avif",
   "imageAlt": "Bay with a harbor and town between green hills",
   "credit": {
    "title": "File:View of Castries Saint Lucia Day248bdriveb.jpg",
@@ -7656,6 +7892,7 @@
   "wikiTitle": "Kingstown",
   "wikiUrl": "https://en.wikipedia.org/wiki/Kingstown",
   "image": "assets/images/city_world_saint_vincent_and_the_grenadines.webp",
+  "imageAvif": "assets/images/city_world_saint_vincent_and_the_grenadines.avif",
   "imageAlt": "Hillside town of white and colorful houses above a harbor",
   "credit": {
    "title": "File:Kingstown.jpg",
@@ -7687,6 +7924,7 @@
   "wikiTitle": "Apia",
   "wikiUrl": "https://en.wikipedia.org/wiki/Apia",
   "image": "assets/images/city_world_samoa.webp",
+  "imageAvif": "assets/images/city_world_samoa.avif",
   "imageAlt": "Government office tower with a patterned facade beside a waterfront",
   "credit": {
    "title": "File:WS-apia-regierg.jpg",
@@ -7718,6 +7956,7 @@
   "wikiTitle": "Honiara",
   "wikiUrl": "https://en.wikipedia.org/wiki/Honiara",
   "image": "assets/images/city_world_solomon_islands.webp",
+  "imageAvif": "assets/images/city_world_solomon_islands.avif",
   "imageAlt": "Hillside suburb with palm trees and a view of the sea",
   "credit": {
    "title": "File:Honiara View.jpg",
@@ -7745,6 +7984,7 @@
   "wikiTitle": "Paramaribo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Paramaribo",
   "image": "assets/images/city_world_suriname.webp",
+  "imageAvif": "assets/images/city_world_suriname.avif",
   "imageAlt": "White wooden presidential palace with arched verandas behind a hedge",
   "credit": {
    "title": "File:Wiki Loves Monuments 2022 Presidentieel Paleis in Suriname (cropped).jpg",
@@ -7780,6 +8020,7 @@
   "wikiTitle": "Nukuʻalofa",
   "wikiUrl": "https://en.wikipedia.org/wiki/Nuku%CA%BBalofa",
   "image": "assets/images/city_world_tonga.webp",
+  "imageAvif": "assets/images/city_world_tonga.avif",
   "imageAlt": "White wooden palace with a red roof and gables on a green lawn",
   "credit": {
    "title": "File:Royal Palace, Nuku'alofa, Nov 18.jpg",
@@ -7807,6 +8048,7 @@
   "wikiTitle": "Port of Spain",
   "wikiUrl": "https://en.wikipedia.org/wiki/Port_of_Spain",
   "image": "assets/images/city_world_trinidad_and_tobago.webp",
+  "imageAvif": "assets/images/city_world_trinidad_and_tobago.avif",
   "imageAlt": "Glass towers glowing at dusk with domed buildings in the foreground",
   "credit": {
    "title": "File:POS at night Skyline.jpg",
@@ -7842,6 +8084,7 @@
   "wikiTitle": "Funafuti",
   "wikiUrl": "https://en.wikipedia.org/wiki/Funafuti",
   "image": "assets/images/city_world_tuvalu.webp",
+  "imageAvif": "assets/images/city_world_tuvalu.avif",
   "imageAlt": "Small airliner parked on a grass-edged runway beside the terminal",
   "credit": {
    "title": "File:Funafuti airport - Fiji Airways.jpg",
@@ -7865,6 +8108,7 @@
   "wikiTitle": "Washington, D.C.",
   "wikiUrl": "https://en.wikipedia.org/wiki/Washington,_D.C.",
   "image": "assets/images/city_world_united_states.webp",
+  "imageAvif": "assets/images/city_world_united_states.avif",
   "imageAlt": "White dome of a legislative building rising above trees and a sidewalk",
   "credit": {
    "title": "File:12-07-13-washington-by-RalfR-08.jpg",
@@ -7900,6 +8144,7 @@
   "wikiTitle": "Montevideo",
   "wikiUrl": "https://en.wikipedia.org/wiki/Montevideo",
   "image": "assets/images/city_world_uruguay.webp",
+  "imageAvif": "assets/images/city_world_uruguay.avif",
   "imageAlt": "Dense cityscape beside a wide bay under a bright sky",
   "credit": {
    "title": "File:The City (198895997) (cropped).jpg",
@@ -7935,6 +8180,7 @@
   "wikiTitle": "Port Vila",
   "wikiUrl": "https://en.wikipedia.org/wiki/Port_Vila",
   "image": "assets/images/city_world_vanuatu.webp",
+  "imageAvif": "assets/images/city_world_vanuatu.avif",
   "imageAlt": "Bay with a cruise ship and a hilly shoreline under cloud",
   "credit": {
    "title": "File:Port Vila aerial.jpg",
@@ -7962,6 +8208,7 @@
   "wikiTitle": "Caracas",
   "wikiUrl": "https://en.wikipedia.org/wiki/Caracas",
   "image": "assets/images/city_world_venezuela.webp",
+  "imageAvif": "assets/images/city_world_venezuela.avif",
   "imageAlt": "Valley city of towers with hills covered by clouds",
   "credit": {
    "title": "File:Caracas desde el ávila.jpg",

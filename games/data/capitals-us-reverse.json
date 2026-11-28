@@ -47,6 +47,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_alabama.webp",
+    "imageAvif": "assets/images/city_us_alabama.avif",
     "alt": "Aerial view of a downtown with mid-rise towers beside a wide river",
     "stats": [
      {
@@ -78,7 +79,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Montgomery,_Alabama_LCCN2011646683.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -137,6 +138,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_alaska.webp",
+    "imageAvif": "assets/images/city_us_alaska.avif",
     "alt": "Cruise ship in a blue harbor beneath forested mountains, with a small town along the shore",
     "stats": [
      {
@@ -163,7 +165,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_(ship,_2010)_in_Juneau,_Alaska_2024-08-15_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -222,6 +224,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_arizona.webp",
+    "imageAvif": "assets/images/city_us_arizona.avif",
     "alt": "Aerial view of downtown towers with desert mountains in the distance",
     "stats": [
      {
@@ -253,7 +256,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Phoenix_Aerial_Looking_Northeast.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -312,6 +315,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_arkansas.webp",
+    "imageAvif": "assets/images/city_us_arkansas.avif",
     "alt": "Aerial view of downtown towers beside a river under a blue sky",
     "stats": [
      {
@@ -343,7 +347,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Rock,_Arkansas_skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -402,6 +406,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_california.webp",
+    "imageAvif": "assets/images/city_us_california.avif",
     "alt": "Golden vertical-lift bridge across a river with a downtown skyline behind it",
     "stats": [
      {
@@ -433,7 +438,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacramento,_CA_skyline_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -492,6 +497,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_colorado.webp",
+    "imageAvif": "assets/images/city_us_colorado.avif",
     "alt": "Downtown skyline with snowy mountains on the horizon above a green park",
     "stats": [
      {
@@ -523,7 +529,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -582,6 +588,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_connecticut.webp",
+    "imageAvif": "assets/images/city_us_connecticut.avif",
     "alt": "Skyline of tall buildings among autumn-colored trees under a cloudy sky",
     "stats": [
      {
@@ -608,7 +615,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hartford,_CT_skyline_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -667,6 +674,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_delaware.webp",
+    "imageAvif": "assets/images/city_us_delaware.avif",
     "alt": "Tree-lined main street with brick storefronts and parked cars",
     "stats": [
      {
@@ -693,7 +701,7 @@
      "license": "CC BY-SA 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dover_Delaware.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -752,6 +760,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_florida.webp",
+    "imageAvif": "assets/images/city_us_florida.avif",
     "alt": "Low-rise government buildings among green treetops seen from above",
     "stats": [
      {
@@ -783,7 +792,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Tallahassee_2023.png",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -842,6 +851,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_georgia.webp",
+    "imageAvif": "assets/images/city_us_georgia.avif",
     "alt": "Dense skyline of glass towers in midtown seen from above",
     "stats": [
      {
@@ -873,7 +883,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -932,6 +942,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_hawaii.webp",
+    "imageAvif": "assets/images/city_us_hawaii.avif",
     "alt": "Beachfront high-rises along a blue coastline below a green hillside",
     "stats": [
      {
@@ -954,7 +965,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1013,6 +1024,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_idaho.webp",
+    "imageAvif": "assets/images/city_us_idaho.avif",
     "alt": "Downtown buildings at the end of a tree-lined avenue below golden foothills",
     "stats": [
      {
@@ -1044,7 +1056,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boise,_Idaho.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1103,6 +1115,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_illinois.webp",
+    "imageAvif": "assets/images/city_us_illinois.avif",
     "alt": "Stone building with a red dome on a downtown street corner",
     "stats": [
      {
@@ -1129,7 +1142,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Illinois_State_Capitol,_Adams_Street,_Springfield,_IL_-_53330437646_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1188,6 +1201,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_indiana.webp",
+    "imageAvif": "assets/images/city_us_indiana.avif",
     "alt": "Downtown towers and a sports arena seen from above",
     "stats": [
      {
@@ -1219,7 +1233,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indianapolis-1872529_1920_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1278,6 +1292,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_iowa.webp",
+    "imageAvif": "assets/images/city_us_iowa.avif",
     "alt": "Skyline of glass towers beyond a river and a bridge on a snowy day",
     "stats": [
      {
@@ -1309,7 +1324,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morning_Skyline_-_Des_Moines,_Iowa_-_Winter_on_the_Des_Moines_River_(24805016620)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1368,6 +1383,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_kansas.webp",
+    "imageAvif": "assets/images/city_us_kansas.avif",
     "alt": "Distant downtown buildings rising above a wide band of green treetops",
     "stats": [
      {
@@ -1399,7 +1415,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Topeka,_Kansas.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1458,6 +1474,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_kentucky.webp",
+    "imageAvif": "assets/images/city_us_kentucky.avif",
     "alt": "Domed stone capitol building behind bare trees under a cloudy sky",
     "stats": [
      {
@@ -1484,7 +1501,7 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Route_60_Frankfort,_KY_(23892062134)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1543,6 +1560,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_louisiana.webp",
+    "imageAvif": "assets/images/city_us_louisiana.avif",
     "alt": "Distant downtown towers behind a stadium rooftop, with a tall radio mast",
     "stats": [
      {
@@ -1574,7 +1592,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana_from_Tiger_Stadium_(LSU).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1633,6 +1651,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_maine.webp",
+    "imageAvif": "assets/images/city_us_maine.avif",
     "alt": "Aerial view of a river town with a bridge crossing the water",
     "stats": [
      {
@@ -1659,7 +1678,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Augusta,_Maine_downtown.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1718,6 +1737,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_maryland.webp",
+    "imageAvif": "assets/images/city_us_maryland.avif",
     "alt": "Brick-paved street lined with shops and a church steeple at the end",
     "stats": [
      {
@@ -1744,7 +1764,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Some_Annapolis_commercial_strip.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1803,6 +1823,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_massachusetts.webp",
+    "imageAvif": "assets/images/city_us_massachusetts.avif",
     "alt": "Waterfront skyline of towers across a harbor with a small boat",
     "stats": [
      {
@@ -1834,7 +1855,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_-_panoramio_(23).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1893,6 +1914,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_michigan.webp",
+    "imageAvif": "assets/images/city_us_michigan.avif",
     "alt": "Low skyline with a central tower stretching along the horizon beneath clouds",
     "stats": [
      {
@@ -1919,7 +1941,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lansing_Skyline_2022.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -1978,6 +2000,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_minnesota.webp",
+    "imageAvif": "assets/images/city_us_minnesota.avif",
     "alt": "Skyline of tall buildings beyond a highway bridge and a river",
     "stats": [
      {
@@ -2005,7 +2028,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Minnesota_(cropped)_(cropped102).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2064,6 +2087,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_mississippi.webp",
+    "imageAvif": "assets/images/city_us_mississippi.avif",
     "alt": "Government buildings and treetops stretching toward the horizon",
     "stats": [
      {
@@ -2091,7 +2115,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JacksonMS_Downtown_Panorama.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2150,6 +2174,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_missouri.webp",
+    "imageAvif": "assets/images/city_us_missouri.avif",
     "alt": "Stone capitol with a tall dome and a columned entrance under puffy clouds",
     "stats": [
      {
@@ -2176,7 +2201,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MissouriCapitol.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2235,6 +2260,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_montana.webp",
+    "imageAvif": "assets/images/city_us_montana.avif",
     "alt": "Hilltop houses in a valley with distant mountains and a wide sky",
     "stats": [
      {
@@ -2261,7 +2287,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helena_Montana_2006.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2320,6 +2346,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_nebraska.webp",
+    "imageAvif": "assets/images/city_us_nebraska.avif",
     "alt": "Aerial view of downtown streets with a tall, slender tower topped by a dome",
     "stats": [
      {
@@ -2346,7 +2373,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lincoln,_Nebraska_skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2405,6 +2432,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_nevada.webp",
+    "imageAvif": "assets/images/city_us_nevada.avif",
     "alt": "Aerial view of city blocks with a desert mountain on the horizon",
     "stats": [
      {
@@ -2431,7 +2459,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Carson_City,_NV.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2490,6 +2518,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_new_hampshire.webp",
+    "imageAvif": "assets/images/city_us_new_hampshire.avif",
     "alt": "White stone statehouse with a gold dome and flags under a deep blue sky",
     "stats": [
      {
@@ -2516,7 +2545,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Hampshire_State_House_6.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2575,6 +2604,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_new_jersey.webp",
+    "imageAvif": "assets/images/city_us_new_jersey.avif",
     "alt": "Aerial view of a river bend with low downtown buildings and trees",
     "stats": [
      {
@@ -2606,7 +2636,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trenton,_New_Jersey_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2665,6 +2695,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_new_mexico.webp",
+    "imageAvif": "assets/images/city_us_new_mexico.avif",
     "alt": "Long adobe building with a covered porch and people walking along it",
     "stats": [
      {
@@ -2696,7 +2727,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2755,6 +2786,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_new_york.webp",
+    "imageAvif": "assets/images/city_us_new_york.avif",
     "alt": "Aerial view of downtown towers beside a wide river",
     "stats": [
      {
@@ -2781,7 +2813,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany,_New_York.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2840,6 +2872,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_north_carolina.webp",
+    "imageAvif": "assets/images/city_us_north_carolina.avif",
     "alt": "Sunlit downtown skyline with green parkland in the foreground",
     "stats": [
      {
@@ -2871,7 +2904,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raleigh_Skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -2930,6 +2963,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_north_dakota.webp",
+    "imageAvif": "assets/images/city_us_north_dakota.avif",
     "alt": "Aerial view of a grid of downtown streets and low buildings",
     "stats": [
      {
@@ -2961,7 +2995,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bismarck,_North_Dakota_aerial_view.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3020,6 +3054,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_ohio.webp",
+    "imageAvif": "assets/images/city_us_ohio.avif",
     "alt": "Skyline of towers beside a river with a long bridge",
     "stats": [
      {
@@ -3051,7 +3086,7 @@
      "license": "Public domain",
      "licenseUrl": null,
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Columbus_View_from_Main_St_Bridge_-_edit1.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3110,6 +3145,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_oklahoma.webp",
+    "imageAvif": "assets/images/city_us_oklahoma.avif",
     "alt": "Skyline with a tall blue-glass tower above a convention center roof",
     "stats": [
      {
@@ -3141,7 +3177,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oklahoma_City_skyline_from_drone.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3200,6 +3236,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_oregon.webp",
+    "imageAvif": "assets/images/city_us_oregon.avif",
     "alt": "Downtown rooftops and a church spire among leafy trees seen from above",
     "stats": [
      {
@@ -3231,7 +3268,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salem_Oregon_downtown.JPG",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3290,6 +3327,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_pennsylvania.webp",
+    "imageAvif": "assets/images/city_us_pennsylvania.avif",
     "alt": "Low skyline along a wide river under a partly cloudy sky",
     "stats": [
      {
@@ -3316,7 +3354,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrisburg,_PA_Skyline_2021.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3375,6 +3413,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_rhode_island.webp",
+    "imageAvif": "assets/images/city_us_rhode_island.avif",
     "alt": "Skyline across a river with a teal arched pedestrian bridge",
     "stats": [
      {
@@ -3406,7 +3445,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_RI_skyline.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3465,6 +3504,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_south_carolina.webp",
+    "imageAvif": "assets/images/city_us_south_carolina.avif",
     "alt": "Downtown buildings behind a park of autumn-colored trees",
     "stats": [
      {
@@ -3496,7 +3536,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_skyline_of_Columbia_SC_from_Arsenal_Hill.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3555,6 +3595,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_south_dakota.webp",
+    "imageAvif": "assets/images/city_us_south_dakota.avif",
     "alt": "Main street with old brick storefronts and parked cars",
     "stats": [
      {
@@ -3581,7 +3622,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierre,_South_Dakota_(2022)_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3640,6 +3681,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_tennessee.webp",
+    "imageAvif": "assets/images/city_us_tennessee.avif",
     "alt": "Skyline behind a river with an old iron bridge and green trees",
     "stats": [
      {
@@ -3671,7 +3713,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nashville_from_Cumberland_River_September_2026_005.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3730,6 +3772,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_texas.webp",
+    "imageAvif": "assets/images/city_us_texas.avif",
     "alt": "Downtown towers beside a bend of a calm blue river",
     "stats": [
      {
@@ -3761,7 +3804,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3820,6 +3863,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_utah.webp",
+    "imageAvif": "assets/images/city_us_utah.avif",
     "alt": "Downtown skyline beneath snow-capped mountains",
     "stats": [
      {
@@ -3851,7 +3895,7 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SLC_Skyline_2024.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3910,6 +3954,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_vermont.webp",
+    "imageAvif": "assets/images/city_us_vermont.avif",
     "alt": "White-columned statehouse with a gold dome in front of a forested hill",
     "stats": [
      {
@@ -3936,7 +3981,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-04_Vermont_State_House_01.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -3995,6 +4040,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_virginia.webp",
+    "imageAvif": "assets/images/city_us_virginia.avif",
     "alt": "Downtown towers behind a brick building and green treetops",
     "stats": [
      {
@@ -4026,7 +4072,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_downtown_view_of_Richmond,_VA.jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -4085,6 +4131,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_washington.webp",
+    "imageAvif": "assets/images/city_us_washington.avif",
     "alt": "Calm lake with a tree-lined shore and a few distant buildings",
     "stats": [
      {
@@ -4116,7 +4163,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_Lake,_Olympia,_Washington,_July_20,_2025_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -4175,6 +4222,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_west_virginia.webp",
+    "imageAvif": "assets/images/city_us_west_virginia.avif",
     "alt": "Downtown buildings along a river with a wooded bluff behind",
     "stats": [
      {
@@ -4206,7 +4254,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charleston,_West_Virginia_(2023).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -4265,6 +4313,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_wisconsin.webp",
+    "imageAvif": "assets/images/city_us_wisconsin.avif",
     "alt": "Aerial view of a lakeshore with boat piers and buildings on a narrow strip of land",
     "stats": [
      {
@@ -4296,7 +4345,7 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Campus,_with_Helen_C._White_Hall_in_foreground_(14070186173).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
@@ -4355,6 +4404,7 @@
    "revealCredit": null,
    "city": {
     "image": "assets/images/city_us_wyoming.webp",
+    "imageAvif": "assets/images/city_us_wyoming.avif",
     "alt": "Low-rise downtown and tree-lined streets under a blue sky",
     "stats": [
      {
@@ -4381,7 +4431,7 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CheyenneWyoming_(cropped).jpg",
-     "changes": "Resized and converted to WebP"
+     "changes": "Cropped to 16:10, resized and converted to AVIF and WebP"
     }
    },
    "image": null,
