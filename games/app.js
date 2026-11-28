@@ -1337,7 +1337,7 @@
       var next = h('button', { class: 'btn big', type: 'button', text: isLast ? 'See results →' : 'Next card →' });
       next.addEventListener('click', function () {
         run.idx += 1;
-        if (run.idx >= run.queue.length) renderSummary(); else startCard();
+        if (run.idx >= run.queue.length) renderSummary(true); else startCard();
       });
       r.result.appendChild(next);
       // The picture credit goes at the very bottom, below the clues.
@@ -1383,9 +1383,9 @@
   // ---------------------------------------------------------------------
   // Summary
   // ---------------------------------------------------------------------
-  function renderSummary() {
+  function renderSummary(justFinished) {
     clearTimers();
-    track('finished/' + run.meta.id + (run.grouped ? '/' + run.groupSlug : ''), true);
+    if (justFinished) track('finished/' + run.meta.id + (run.grouped ? '/' + run.groupSlug : ''), true);
     var ds = deckState(run.meta.id);
     var earned = 0;
     run.groupCards.forEach(function (c) { earned += ds.stars[c.id] || 0; });

@@ -1,0 +1,10 @@
+[
+  {"id":"usmap","slug":"state-map","type":"mapgame","section":"United States","title":"State Map","emoji":"🗺️","blurb":"See a blank map. Name all 50 states."},
+  {"id":"flags","slug":"state-flags","section":"United States","title":"State Flags","emoji":"🚩","blurb":"See a flag. Name the state.","file":"data/flags.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
+  {"id":"statecaps","slug":"state-capitals","section":"United States","title":"State Capitals","emoji":"🏛️","blurb":"See a state. Name its capital.","file":"data/capitals-us.json","dictionary":"data/dict-us-cities.json","placeholder":"Type a city…"},
+  {"id":"capstates","slug":"states-by-capital","section":"United States","title":"States by Capital","emoji":"⭐","blurb":"See a capital city. Name its state.","file":"data/capitals-us-reverse.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
+  {"id":"countries","slug":"country-flags","section":"World","title":"Country Flags","emoji":"🌍","blurb":"See a flag. Name the country.","file":"data/countries.json","dictionary":"data/dict-countries.json","placeholder":"Type a country…","groupBy":"continent"},
+  {"id":"worldcaps","slug":"country-capitals","section":"World","title":"Country Capitals","emoji":"🏙️","blurb":"See a country. Name its capital.","file":"data/capitals-world.json","dictionary":"data/dict-world-cities.json","placeholder":"Type a city…","groupBy":"continent"},
+  {"id":"capcountries","slug":"countries-by-capital","section":"World","title":"Countries by Capital","emoji":"🧭","blurb":"See a capital city. Name its country.","file":"data/capitals-world-reverse.json","dictionary":"data/dict-countries.json","placeholder":"Type a country…","groupBy":"continent"},
+  {"id":"foods","slug":"how-foods-grow","section":"Food","title":"How Foods Grow","emoji":"🌱","blurb":"See a food growing. Name the food.","file":"data/foods.json","dictionary":"data/dict-foods.json","placeholder":"Type a food…","groupBy":"kind"}
+]
