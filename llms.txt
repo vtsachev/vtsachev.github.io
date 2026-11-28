@@ -1,6 +1,6 @@
 # Family Guessing Games
 
-> Free guessing games for families: name U.S. states and world countries from a map, a flag or a capital, and name foods from how they grow. For families with kids about 7 to 9, on one phone. Free, no sign-up, no ads.
+> Free guessing games for families: name U.S. states and world countries from a map, a flag or a capital, and name foods from how they grow. A group activity for families, played together on one screen. Free, no sign-up, no ads.
 
 Each game shows a picture or a name and asks for one answer. Cards have three starter clues, two extra clues and a fun fact. Players type a guess; hints are two more clues, four choices, or revealing the answer. The site is static, free, has no accounts and no ads.
 
@@ -17,8 +17,8 @@ Each game shows a picture or a name and asks for one answer. Cards have three st
 
 ## Details
 
-- Audience: families with kids about 7 to 9, played together on one phone; also usable by older kids and adults.
+- Audience: families playing together as a group activity on one phone, tablet or computer. Kids and adults guess side by side.
 - Cost: free. No sign-up, no ads. Progress is stored only in the browser.
 - Photos and flags: Wikimedia Commons, credited at https://tsachev.us/games/#/credits
 - Home: https://tsachev.us/games/
-- Updated: 2026-11-27
+- Updated: 2026-11-28

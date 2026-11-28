@@ -19,7 +19,7 @@ DETAIL = {
     'capcountries': '197 capital cities, playable by continent, with clues about each country.',
     'foods': 'Photos of foods on the plant, from chocolate to pineapple, with clues about how each one grows.',
 }
-TAIL = 'For families with kids about 7 to 9, on one phone. Free, no sign-up, no ads.'
+TAIL = 'A group activity for families, played together on one screen. Free, no sign-up, no ads.'
 ABOUT = {
  'usmap': ('You see a blank map of the United States. Type the name of any state you know, or tap a state and name it, until all 50 are filled in. Small states in the Northeast have a zoom box, and the five U.S. territories are a bonus round.',
            'How many states do you have to name?', 'All 50 U.S. states, in any order. Washington, D.C. is on the map, and Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa and the Northern Mariana Islands are a bonus round.'),
@@ -41,7 +41,7 @@ ABOUT = {
 SAMPLE = {'flags': 'Ohio', 'statecaps': 'Honolulu', 'capstates': 'Alaska', 'countries': 'Japan', 'worldcaps': 'Paris', 'capcountries': 'Egypt', 'foods': 'Pineapple'}
 HOW = ('How do you play?', 'Type your guess. The game suggests names as you type and accepts small spelling mistakes. If you are stuck, ask for two more clues, pick from four choices, or reveal the answer. Fewer hints earn more stars.')
 FREE = ('Is it free?', 'Yes. The games are free, with no sign-up and no ads. Progress is saved only on your own device.')
-AGE = ('What age is it for?', 'The clues are written for kids about 7 to 9 playing with a parent on one phone. A grown-up can read the clues aloud for younger kids, and older kids and adults can play alone.')
+AGE = ('Who is it for?', 'Families playing together as a group. One person reads the clues aloud and everyone guesses. Each clue is one short sentence that kids can follow, and adults learn from the facts too.')
 TODAY = datetime.date.today()
 NICE_DATE = TODAY.strftime('%B %-d, %Y')
 
@@ -179,7 +179,7 @@ for d in decks:
     if not d.get('slug'): continue
     n, groups, card = deck_info(d)
     lines.append('- [%s](%s/games/%s/): %s %s' % (d['title'], SITE, d['slug'], d['blurb'], DETAIL.get(d['id'], '')))
-lines += ['', '## Details', '', '- Audience: families with kids about 7 to 9, played together on one phone; also usable by older kids and adults.',
+lines += ['', '## Details', '', '- Audience: families playing together as a group activity on one phone, tablet or computer. Kids and adults guess side by side.',
           '- Cost: free. No sign-up, no ads. Progress is stored only in the browser.',
           '- Photos and flags: Wikimedia Commons, credited at %s/games/#/credits' % SITE, '- Home: %s/games/' % SITE, '- Updated: ' + TODAY.isoformat(), '']
 open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(lines))
