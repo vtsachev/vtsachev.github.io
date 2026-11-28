@@ -452,3 +452,69 @@ button { cursor: pointer; }
 .chooser .deck-card .emoji { grid-row: span 2; }
 .chooser .deck-card h2 { overflow-wrap: anywhere; }
 .summary .actions .link-btn { justify-self: center; display: inline-flex; align-items: center; justify-content: center; }
+
+/* ---------- Home sections + compact tiles ---------- */
+.deck-section .deck-list { gap: 10px; margin: 8px 0 6px; }
+.section-head {
+  margin: 18px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.deck-section:first-child .section-head { margin-top: 6px; }
+.home-sections + .home-foot { margin-top: 14px; }
+.deck-section .deck-card {
+  grid-template-columns: 44px 1fr;
+  gap: 1px 12px;
+  padding: 10px 14px;
+  min-height: 64px;
+}
+.deck-section .deck-card .emoji { font-size: 34px; }
+.deck-section .deck-card h3 { font-size: 18px; line-height: 1.2; }
+.deck-section .deck-card .blurb { font-size: 15px; line-height: 1.3; }
+.deck-section .deck-card .progress { font-size: 15px; }
+
+/* ---------- Question banner ---------- */
+.prompt { margin: 0 0 8px; line-height: 1.15; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
+.prompt-lead { font-size: 15px; font-weight: 600; color: var(--muted); }
+.prompt-name { font-size: 28px; font-weight: 800; letter-spacing: -.3px; overflow-wrap: anywhere; }
+.prompt-name.size-long { font-size: 22px; }
+.prompt-name.size-xlong { font-size: 19px; }
+.prompt-tail { font-size: .85em; font-weight: 800; white-space: nowrap; }
+.prompt-name { text-wrap: balance; }
+
+/* ---------- Map and text stages (same 16:10 box as the picture stage) ---------- */
+.stage-map svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.map-region { fill: #c7d4e4; stroke: #fff; stroke-width: 2.2; stroke-linejoin: round; }
+.map-region.is-highlight { fill: var(--primary); }
+.map-region.is-reveal { fill: var(--good); }
+.map-ring circle { fill: none; }
+.map-ring .ring-halo { stroke: #fff; stroke-width: 10; }
+.map-ring .ring-line { stroke: var(--primary); stroke-width: 5; }
+.map-ring.is-reveal .ring-line { stroke: var(--good); }
+.map-star-shape {
+  fill: #ffc400;
+  stroke: #1b2430;
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: starPulse 1.6s ease-in-out infinite;
+}
+.map-star.is-done .map-star-shape { animation: none; }
+@keyframes starPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+.map-label text { font-family: inherit; font-weight: 800; }
+.map-label-halo { fill: #fff; stroke: #fff; stroke-width: 9; stroke-linejoin: round; }
+.map-label-text { fill: var(--ink); }
+
+.stage-text { display: grid; place-items: center; padding: 10px 14px; text-align: center; }
+.stage-name { font-size: 46px; font-weight: 800; line-height: 1.1; letter-spacing: -.5px; color: var(--ink); overflow-wrap: anywhere; }
+.stage-name.size-long { font-size: 32px; }
+.stage-name.size-xlong { font-size: 26px; }
+
+/* Text-only cards: the stage shows the name, so the banner keeps just its lead-in. */
+.prompt.prompt-leadonly { margin-bottom: 4px; }
+.prompt.prompt-leadonly .prompt-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.prompt.prompt-leadonly .prompt-lead { font-size: 16px; }

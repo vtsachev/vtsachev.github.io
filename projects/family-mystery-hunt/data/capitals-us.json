@@ -1,0 +1,2660 @@
+{
+ "id": "statecap",
+ "cards": [
+  {
+   "id": "statecap_001",
+   "answer": "Montgomery",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Birmingham",
+    "Mobile",
+    "Huntsville",
+    "Atlanta",
+    "Jackson",
+    "Tallahassee"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Alabama",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Flying School",
+     "text": "In 1910 the Wright brothers opened the first flying school in the country here."
+    },
+    {
+     "hook": "Biscuit Team",
+     "text": "A minor league baseball team here is called the Biscuits and plays in an old railroad building."
+    },
+    {
+     "hook": "Trolley Town",
+     "text": "In 1886 this city started one of the first electric streetcar systems that covered a whole town."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "General Richard",
+     "text": "It is named for a general named Richard who lived in the 1700s."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with M and has ten letters, with 'gom' in the middle."
+    }
+   ],
+   "funFact": "Streetcars here ran on electricity so early that the system got the nickname Lightning Route.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "AL",
+    "star": "AL",
+    "revealHighlight": "AL",
+    "revealLabel": "Montgomery"
+   }
+  },
+  {
+   "id": "statecap_002",
+   "answer": "Juneau",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Anchorage",
+    "Fairbanks",
+    "Sitka",
+    "Seattle",
+    "Portland",
+    "Olympia"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Alaska",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "No Roads In",
+     "text": "You cannot drive here from anywhere else, so people arrive by boat or by plane."
+    },
+    {
+     "hook": "River Of Ice",
+     "text": "A huge blue glacier about thirteen miles long flows down a valley just outside town."
+    },
+    {
+     "hook": "Whale Watching",
+     "text": "Boats take visitors out to see humpback whales, bald eagles and sea lions near this gold rush town."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Say It",
+     "text": "Say the month after May, then add 'oh'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with J, has six letters, and sounds like 'JOO-noh'."
+    }
+   ],
+   "funFact": "This capital covers more land than the whole state of Rhode Island, yet no road leads in or out.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "AK",
+    "star": "AK",
+    "revealHighlight": "AK",
+    "revealLabel": "Juneau"
+   }
+  },
+  {
+   "id": "statecap_003",
+   "answer": "Phoenix",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Tucson",
+    "Mesa",
+    "Scottsdale",
+    "Las Vegas",
+    "Santa Fe",
+    "Sacramento"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Arizona",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Ballpark Pool",
+     "text": "A baseball stadium here has a swimming pool beyond the outfield fence and a roof that opens."
+    },
+    {
+     "hook": "Giant Cactus",
+     "text": "A garden here shows off tall saguaro cactuses that can grow arms and live more than a hundred years."
+    },
+    {
+     "hook": "Scorching Summers",
+     "text": "Summers here are so hot that the sidewalks can be too warm for bare feet."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Fire Bird",
+     "text": "It is named after a legendary bird that bursts into flames and is born again from its ashes."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "Dumbledore's pet in the Harry Potter books is this bird, and the name starts with P and has seven letters."
+    }
+   ],
+   "funFact": "The city was built near ruins of ancient canals, so its founders named it after a bird that rises from old ashes.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "AZ",
+    "star": "AZ",
+    "revealHighlight": "AZ",
+    "revealLabel": "Phoenix"
+   }
+  },
+  {
+   "id": "statecap_004",
+   "answer": "Little Rock",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Fort Smith",
+    "Fayetteville",
+    "Hot Springs",
+    "Memphis",
+    "Jackson",
+    "Oklahoma City"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Arkansas",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Big Dam Bridge",
+     "text": "A giant bridge just for walkers and bikers, called the Big Dam Bridge, stretches over the river here."
+    },
+    {
+     "hook": "Cows And Goats",
+     "text": "A charity here sends farm animals like cows, goats and chickens to families around the world."
+    },
+    {
+     "hook": "Climb The Peak",
+     "text": "Families hike up a steep, pointy mountain on the edge of town for a view of the river valley."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Tiny Stone",
+     "text": "French explorers named it for a small stone that stood beside the river."
+    },
+    {
+     "hook": "Two Words",
+     "text": "It has two words: the opposite of 'big', and a hard stone bigger than a pebble."
+    }
+   ],
+   "funFact": "The Big Dam Bridge is over 4,000 feet long and rises 90 feet above the river.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "AR",
+    "star": "AR",
+    "revealHighlight": "AR",
+    "revealLabel": "Little Rock"
+   }
+  },
+  {
+   "id": "statecap_005",
+   "answer": "Sacramento",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Los Angeles",
+    "San Francisco",
+    "San Diego",
+    "San Jose",
+    "Carson City",
+    "Salem"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "California",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Rush Boardwalk",
+     "text": "Wooden sidewalks and old steamboats line a riverfront district that looks like the Wild West."
+    },
+    {
+     "hook": "Train Museum",
+     "text": "A museum here has giant old steam locomotives you can walk right up to and climb aboard."
+    },
+    {
+     "hook": "Pony Express Finish",
+     "text": "Riders on fast horses carried mail across the country and ended their long trail in this city."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "River Name",
+     "text": "It is named for a river, and the name comes from a Spanish word for a solemn ceremony."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with S, has ten letters, and the first part sounds like 'sack'."
+    }
+   ],
+   "funFact": "This capital calls itself the farm-to-fork capital because farms all around grow fruits and vegetables for the whole country.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "CA",
+    "star": "CA",
+    "revealHighlight": "CA",
+    "revealLabel": "Sacramento"
+   }
+  },
+  {
+   "id": "statecap_006",
+   "answer": "Denver",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Colorado Springs",
+    "Boulder",
+    "Aurora",
+    "Fort Collins",
+    "Salt Lake City",
+    "Cheyenne"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Colorado",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Mile High",
+     "text": "One step on the Capitol stairs here is marked as exactly one mile, or 5,280 feet, above sea level."
+    },
+    {
+     "hook": "Coin Factory",
+     "text": "A mint here makes real coins, like the quarters and pennies in your piggy bank."
+    },
+    {
+     "hook": "Horse Team",
+     "text": "The football team here is named after a wild horse that bucks, and it plays at a big stadium."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Governor James",
+     "text": "It is named after a governor named James who ran a faraway territory in the 1850s."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with D, has six letters, and the first part sounds like a wild animal's home, 'den'."
+    }
+   ],
+   "funFact": "Its nickname is the Mile High City because the Capitol steps are marked at exactly 5,280 feet above sea level.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "CO",
+    "star": "CO",
+    "revealHighlight": "CO",
+    "revealLabel": "Denver"
+   }
+  },
+  {
+   "id": "statecap_007",
+   "answer": "Hartford",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Haven",
+    "Bridgeport",
+    "Stamford",
+    "Providence",
+    "Albany",
+    "Boston"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Connecticut",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Famous Author",
+     "text": "The author of Tom Sawyer lived in a bright brick house here that looks a bit like a steamboat."
+    },
+    {
+     "hook": "Insurance Capital",
+     "text": "This city is known as the insurance capital of the world, with many tall office towers."
+    },
+    {
+     "hook": "Hiding Tree",
+     "text": "A story says a huge oak tree here once hid an important paper from the king's men."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Deer And River",
+     "text": "It begins with a word for a male deer and ends with a word for a shallow place to cross a river."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with H, has eight letters, and sounds like 'heart' plus the car brand Ford."
+    }
+   ],
+   "funFact": "Two famous writers, Mark Twain and Harriet Beecher Stowe, lived as neighbors here.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "CT",
+    "star": "CT",
+    "revealHighlight": "CT",
+    "revealLabel": "Hartford"
+   }
+  },
+  {
+   "id": "statecap_008",
+   "answer": "Dover",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Wilmington",
+    "Newark",
+    "Rehoboth Beach",
+    "Philadelphia",
+    "Annapolis",
+    "Trenton"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Delaware",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Monster Mile",
+     "text": "A famous car racetrack here is nicknamed the Monster Mile and has a giant monster statue."
+    },
+    {
+     "hook": "Giant Planes",
+     "text": "At a museum here, visitors can walk around huge cargo planes parked on an air base."
+    },
+    {
+     "hook": "Tavern Vote",
+     "text": "A tavern here hosted the vote in 1787 that made its state the first to approve the Constitution."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "White Cliffs",
+     "text": "It shares its name with a famous port in England that is known for chalky white cliffs."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with D, has five letters, and rhymes with 'clover'."
+    }
+   ],
+   "funFact": "Its state is nicknamed the First State because its leaders were the first to approve the Constitution.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "DE",
+    "star": "DE",
+    "revealHighlight": "DE",
+    "revealLabel": "Dover"
+   }
+  },
+  {
+   "id": "statecap_009",
+   "answer": "Tallahassee",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Miami",
+    "Orlando",
+    "Tampa",
+    "Jacksonville",
+    "Atlanta",
+    "Montgomery"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Florida",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Striped Capitol",
+     "text": "An old capitol building here has bright red-and-white striped awnings like a candy shop."
+    },
+    {
+     "hook": "Spring Boat Ride",
+     "text": "Glass-bottom boats nearby float over one of the biggest and deepest freshwater springs in the world."
+    },
+    {
+     "hook": "Garnet And Gold",
+     "text": "Football fans here cheer for the Seminoles in garnet and gold at a big college stadium."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Old Town",
+     "text": "The name comes from a Native American word that means something like 'old town'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with T, has eleven letters, and sounds like 'tal-uh-HASS-ee'."
+    }
+   ],
+   "funFact": "This capital is not near the beach, since it sits inland among hills and giant oak trees that arch over the roads.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "FL",
+    "star": "FL",
+    "revealHighlight": "FL",
+    "revealLabel": "Tallahassee"
+   }
+  },
+  {
+   "id": "statecap_010",
+   "answer": "Atlanta",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Savannah",
+    "Augusta",
+    "Macon",
+    "Tallahassee",
+    "Columbia",
+    "Montgomery"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Georgia",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Fizzy Drink",
+     "text": "A famous fizzy soda was invented here in 1886 by a pharmacist, and it first cost five cents a glass."
+    },
+    {
+     "hook": "Whale Sharks",
+     "text": "A giant aquarium here has whale sharks, the biggest fish in the sea, swimming above your head."
+    },
+    {
+     "hook": "Busy Airport",
+     "text": "One of the busiest airports in the world is here, with planes taking off all day long."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Ocean Cousin",
+     "text": "Its name is a made-up girl-sounding version of the name of a huge ocean."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with A, has seven letters, and sounds like 'Atlantic' with the end changed."
+    }
+   ],
+   "funFact": "The soda first sold here for five cents a glass at a drugstore soda fountain in 1886.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "GA",
+    "star": "GA",
+    "revealHighlight": "GA",
+    "revealLabel": "Atlanta"
+   }
+  },
+  {
+   "id": "statecap_011",
+   "answer": "Honolulu",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Hilo",
+    "Kailua",
+    "Pearl City",
+    "Kahului",
+    "Wailuku",
+    "Kapolei"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Hawaii",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Surf Lessons",
+     "text": "Visitors learn to surf on gentle waves at a long, famous beach here."
+    },
+    {
+     "hook": "Volcano Crater",
+     "text": "Families hike up the rim of an old volcano crater here that looks like a giant bowl."
+    },
+    {
+     "hook": "Rainbow Ice",
+     "text": "Kids eat shaved ice covered in colorful fruit syrup, often with ice cream hiding at the bottom."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Safe Harbor",
+     "text": "Its name comes from words that mean 'sheltered bay' or 'place of shelter'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with H, has eight letters, and ends with 'lulu'."
+    }
+   ],
+   "funFact": "A royal palace here had electric lights before the White House did.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "HI",
+    "star": "HI",
+    "revealHighlight": "HI",
+    "revealLabel": "Honolulu"
+   }
+  },
+  {
+   "id": "statecap_012",
+   "answer": "Boise",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Meridian",
+    "Nampa",
+    "Idaho Falls",
+    "Pocatello",
+    "Salt Lake City",
+    "Helena"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Idaho",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Blue Field",
+     "text": "A college football team here plays on bright blue turf instead of green grass."
+    },
+    {
+     "hook": "Float The River",
+     "text": "On hot days, people float down the river in tubes right through the middle of town."
+    },
+    {
+     "hook": "City Of Trees",
+     "text": "Its nickname is the City of Trees, and a long path winds under big cottonwoods beside the river."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "French Woods",
+     "text": "It comes from a French word that means 'wooded', because trees line the river here."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with B, has five letters, and sounds like 'boy' plus 'see'."
+    }
+   ],
+   "funFact": "Hot water from deep underground has warmed buildings here since 1892, making it a pioneer of this kind of heating.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "ID",
+    "star": "ID",
+    "revealHighlight": "ID",
+    "revealLabel": "Boise"
+   }
+  },
+  {
+   "id": "statecap_013",
+   "answer": "Springfield",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Chicago",
+    "Peoria",
+    "Rockford",
+    "Indianapolis",
+    "Madison",
+    "Des Moines"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Illinois",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Lincoln's Home",
+     "text": "The 16th president lived here for 24 years, and visitors can tour his house and his tomb."
+    },
+    {
+     "hook": "Stick Dog",
+     "text": "A hot dog dipped in batter and served on a stick was first made at a diner here, people say."
+    },
+    {
+     "hook": "Tall Dome",
+     "text": "The dome on the state capitol here is taller than the dome on the national Capitol in Washington."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Cartoon Town",
+     "text": "A famous cartoon family lives in a made-up town with the same name as this capital."
+    },
+    {
+     "hook": "Two Parts",
+     "text": "Its name joins a season and a grassy place where crops grow."
+    }
+   ],
+   "funFact": "Abraham Lincoln practiced law here and left from this city in 1861 to become president.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "IL",
+    "star": "IL",
+    "revealHighlight": "IL",
+    "revealLabel": "Springfield"
+   }
+  },
+  {
+   "id": "statecap_014",
+   "answer": "Indianapolis",
+   "acceptedAliases": [
+    "Indy"
+   ],
+   "plausibleDistractors": [
+    "Fort Wayne",
+    "Evansville",
+    "South Bend",
+    "Chicago",
+    "Louisville",
+    "Columbus"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Indiana",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Speedway",
+     "text": "Race cars zoom around a famous track here for 500 miles, and the winner kisses a line of old bricks."
+    },
+    {
+     "hook": "Giant Kids Museum",
+     "text": "One of the biggest children's museums in the world is here, with a real dinosaur dig and a huge glass sculpture."
+    },
+    {
+     "hook": "Circle Plan",
+     "text": "This city was planned on paper before it was built, with streets spreading out from a big circle."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "State Plus City",
+     "text": "Its name is the state's name plus the Greek word for 'city'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "Say the state's name, then add 'polis'; it starts with I and has twelve letters."
+    }
+   ],
+   "funFact": "The Colts play football here, the Pacers play basketball here, and race cars fill the track every May.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "IN",
+    "star": "IN",
+    "revealHighlight": "IN",
+    "revealLabel": "Indianapolis"
+   }
+  },
+  {
+   "id": "statecap_015",
+   "answer": "Des Moines",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Cedar Rapids",
+    "Davenport",
+    "Iowa City",
+    "Omaha",
+    "Madison",
+    "Lincoln"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Iowa",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Dome",
+     "text": "The dome on the state capitol here is covered in real gold leaf and shines in the sun."
+    },
+    {
+     "hook": "Two Rivers",
+     "text": "Two rivers meet right beside downtown here, and one is named for a furry animal with a ringed tail."
+    },
+    {
+     "hook": "Letter Art",
+     "text": "A free sculpture park here has a giant white statue of a person made out of steel letters."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "French Monks",
+     "text": "The name is French and means 'of the monks', and it came from the river."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "Say it 'duh MOYN'; it is two words and starts with D."
+    }
+   ],
+   "funFact": "At the big fair here, a life-size cow carved from butter has been a favorite sight since 1911.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "IA",
+    "star": "IA",
+    "revealHighlight": "IA",
+    "revealLabel": "Des Moines"
+   }
+  },
+  {
+   "id": "statecap_016",
+   "answer": "Topeka",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Wichita",
+    "Kansas City",
+    "Overland Park",
+    "Oklahoma City",
+    "Lincoln",
+    "Jefferson City"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Kansas",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Climb The Dome",
+     "text": "Visitors can climb 296 steps up inside the capitol dome and step out onto a high balcony."
+    },
+    {
+     "hook": "Carousel And Train",
+     "text": "A park here has a carousel built in 1908 and a little train that kids can ride."
+    },
+    {
+     "hook": "Search Engine Name",
+     "text": "For a month in 2010 the mayor changed this city's name to that of a famous search engine."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Potato Patch",
+     "text": "The name comes from a Native American phrase often explained as 'a good place to dig potatoes'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with T, has six letters, and sounds like 'toe-PEE-kuh'."
+    }
+   ],
+   "funFact": "In 2010 the mayor temporarily renamed this city after a famous search engine to try to win a contest.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "KS",
+    "star": "KS",
+    "revealHighlight": "KS",
+    "revealLabel": "Topeka"
+   }
+  },
+  {
+   "id": "statecap_017",
+   "answer": "Frankfort",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Louisville",
+    "Lexington",
+    "Bowling Green",
+    "Nashville",
+    "Charleston",
+    "Columbus"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Kentucky",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Flower Clock",
+     "text": "A giant working clock made of flower beds blooms on the capitol grounds here."
+    },
+    {
+     "hook": "Pioneer Grave",
+     "text": "The famous frontiersman Daniel Boone is buried in a cemetery on a hill overlooking the river here."
+    },
+    {
+     "hook": "Tiny Capital",
+     "text": "Only about 28,000 people live here, so it is one of the smallest state capitals."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Frank's Crossing",
+     "text": "It comes from 'Frank's ford', a shallow place where people crossed the river long ago."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with a boy's name, Frank, and ends with a word for a stronghold, fort; nine letters in all."
+    }
+   ],
+   "funFact": "A working clock built from living flowers sits on the capitol lawn here, so the time is told by blossoms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "KY",
+    "star": "KY",
+    "revealHighlight": "KY",
+    "revealLabel": "Frankfort"
+   }
+  },
+  {
+   "id": "statecap_018",
+   "answer": "Baton Rouge",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Orleans",
+    "Shreveport",
+    "Lafayette",
+    "Houston",
+    "Jackson",
+    "Little Rock"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Louisiana",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Live Tiger",
+     "text": "A real tiger named Mike lives in a big habitat next to a football stadium here."
+    },
+    {
+     "hook": "Tallest Capitol",
+     "text": "The capitol building here is the tallest state capitol in the country, with a tower of 450 feet."
+    },
+    {
+     "hook": "Ocean Ships",
+     "text": "Huge ocean ships sail up a mighty river to reach the busy port here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Red Stick",
+     "text": "The name is a French phrase that means 'red stick'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "Say it in French, 'bah-ton roozh'; it is two words, ten letters, and starts with B."
+    }
+   ],
+   "funFact": "The capitol tower here is taller than the one on the national Capitol in Washington.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "LA",
+    "star": "LA",
+    "revealHighlight": "LA",
+    "revealLabel": "Baton Rouge"
+   }
+  },
+  {
+   "id": "statecap_019",
+   "answer": "Augusta",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Portland",
+    "Bangor",
+    "Lewiston",
+    "Concord",
+    "Montpelier",
+    "Boston"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Maine",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Wooden Fort",
+     "text": "A fort built in 1754 from wooden logs still stands beside the river here."
+    },
+    {
+     "hook": "Wisdom On Top",
+     "text": "A statue called Wisdom stands on top of the granite dome of the capitol here."
+    },
+    {
+     "hook": "Small Capital",
+     "text": "Fewer than 20,000 people live here, so it is one of the smallest capitals."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Month Cousin",
+     "text": "It is a girl's name that looks like the month before September."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with A, has seven letters, and sounds like 'uh-GUS-tuh'."
+    }
+   ],
+   "funFact": "This capital belongs to the state that catches most of the lobsters eaten in the country.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "ME",
+    "star": "ME",
+    "revealHighlight": "ME",
+    "revealLabel": "Augusta"
+   }
+  },
+  {
+   "id": "statecap_020",
+   "answer": "Annapolis",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Baltimore",
+    "Frederick",
+    "Ocean City",
+    "Dover",
+    "Richmond",
+    "Harrisburg"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Maryland",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Hat Toss",
+     "text": "Graduates of a famous naval school here throw their caps high in the air."
+    },
+    {
+     "hook": "Sailing Capital",
+     "text": "So many sailboats fill the harbor that this city is nicknamed the sailing capital of the world."
+    },
+    {
+     "hook": "Old State House",
+     "text": "Its state house is the oldest in the country still used by lawmakers every year."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Anne's City",
+     "text": "It means 'Anne's city' and was named for a British princess who became queen."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with A, has nine letters, and ends with 'polis', the Greek word for city."
+    }
+   ],
+   "funFact": "Each year, students at the naval school here climb a greased stone pillar to swap a hat on top.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MD",
+    "star": "MD",
+    "revealHighlight": "MD",
+    "revealLabel": "Annapolis"
+   }
+  },
+  {
+   "id": "statecap_021",
+   "answer": "Boston",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Worcester",
+    "Springfield",
+    "Cambridge",
+    "Providence",
+    "Hartford",
+    "Concord"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Massachusetts",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Green Monster",
+     "text": "A baseball park here has a giant green wall in left field called the Green Monster."
+    },
+    {
+     "hook": "Swan Boats",
+     "text": "Pedal-powered swan boats glide around a pond in a public garden here."
+    },
+    {
+     "hook": "Duckling Statues",
+     "text": "Bronze statues of a mother duck and her ducklings stand in a park here from a favorite picture book."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "English Twin",
+     "text": "It was named after a town in England that has the very same name."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with B, has six letters, and sounds like 'boss' plus 'ton'."
+    }
+   ],
+   "funFact": "Cows once grazed in the oldest public park in the country, and this city also opened the first subway.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MA",
+    "star": "MA",
+    "revealHighlight": "MA",
+    "revealLabel": "Boston"
+   }
+  },
+  {
+   "id": "statecap_022",
+   "answer": "Lansing",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Detroit",
+    "Grand Rapids",
+    "Ann Arbor",
+    "Flint",
+    "Madison",
+    "Columbus"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Michigan",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Old Cars",
+     "text": "Famous cars were built here by a man named Olds, and his factory made this a car town."
+    },
+    {
+     "hook": "Lugnuts",
+     "text": "The baseball team here is named for the nuts that hold a car's wheels on."
+    },
+    {
+     "hook": "Spartans Next Door",
+     "text": "A big college next door is home to the Spartans, who cheer in green and white."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Settlers' Hometown",
+     "text": "It was named after a town in New York state, where many early settlers had come from."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with L, has seven letters, and sounds like 'lance' plus 'ing'."
+    }
+   ],
+   "funFact": "The rock band REO Speedwagon took its name from a truck made at a car company here.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MI",
+    "star": "MI",
+    "revealHighlight": "MI",
+    "revealLabel": "Lansing"
+   }
+  },
+  {
+   "id": "statecap_023",
+   "answer": "Saint Paul",
+   "acceptedAliases": [
+    "St Paul",
+    "St. Paul"
+   ],
+   "plausibleDistractors": [
+    "Minneapolis",
+    "Duluth",
+    "Rochester",
+    "Bloomington",
+    "Madison",
+    "Des Moines"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Minnesota",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Twin Pair",
+     "text": "This city and its neighbor across the river are called the Twin Cities."
+    },
+    {
+     "hook": "Ice Palace",
+     "text": "Every winter a carnival here builds giant castles out of ice blocks."
+    },
+    {
+     "hook": "Snoopy Statues",
+     "text": "Statues of Snoopy and Charlie Brown stand here, because the cartoonist who drew them grew up in this city."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Chapel Name",
+     "text": "It is named for a little chapel, and the second word is a boy's name that rhymes with 'ball'."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It is half of a famous pair, and it starts with S and ends with a boy's name rhyming with 'ball'."
+    }
+   ],
+   "funFact": "The winter carnival here has built huge ice palaces since 1886, and some have towers of glittering ice.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MN",
+    "star": "MN",
+    "revealHighlight": "MN",
+    "revealLabel": "Saint Paul"
+   }
+  },
+  {
+   "id": "statecap_024",
+   "answer": "Jackson",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Gulfport",
+    "Biloxi",
+    "Hattiesburg",
+    "Memphis",
+    "Baton Rouge",
+    "Montgomery"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Mississippi",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Pretend River",
+     "text": "A children's museum here has a pretend river where kids can go fishing."
+    },
+    {
+     "hook": "Dinosaur Models",
+     "text": "A nature museum here has life-size dinosaur models, aquariums and a sandbox for digging."
+    },
+    {
+     "hook": "Zoo Train",
+     "text": "A zoo here has a little train and a carousel to ride."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Seventh President",
+     "text": "It is named for the seventh president of the United States."
+    },
+    {
+     "hook": "Letter Clue",
+     "text": "It starts with J, has seven letters, and ends with 'son'."
+    }
+   ],
+   "funFact": "Famous author Eudora Welty lived her whole adult life in a house here, and visitors can tour it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MS",
+    "star": "MS",
+    "revealHighlight": "MS",
+    "revealLabel": "Jackson"
+   }
+  },
+  {
+   "id": "statecap_025",
+   "answer": "Jefferson City",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "St. Louis",
+    "Kansas City",
+    "Springfield",
+    "Columbia",
+    "Topeka",
+    "Little Rock"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Missouri",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Ceres On Top",
+     "text": "A statue of a Roman grain goddess named Ceres stands atop the capitol dome."
+    },
+    {
+     "hook": "Bluff Capitol",
+     "text": "The capitol sits high on a bluff over a long muddy river."
+    },
+    {
+     "hook": "Bike Trail",
+     "text": "A famous bike trail follows an old railroad track beside the river near here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Declaration Writer",
+     "text": "It is named for the man who wrote the Declaration of Independence and was the third president."
+    },
+    {
+     "hook": "Two Words",
+     "text": "Its name has two words: the last name of that third president, then a word for a big town."
+    }
+   ],
+   "funFact": "The capitol's dome is topped by a statue of Ceres, goddess of grain, in a state with plenty of farms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MO",
+    "star": "MO",
+    "revealHighlight": "MO",
+    "revealLabel": "Jefferson City"
+   }
+  },
+  {
+   "id": "statecap_026",
+   "answer": "Helena",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Billings",
+    "Missoula",
+    "Bozeman",
+    "Boise",
+    "Bismarck",
+    "Cheyenne"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Montana",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Street",
+     "text": "Gold found in a gulch here in 1864 started a boom, and the main street still follows that gulch."
+    },
+    {
+     "hook": "Boat Gates",
+     "text": "Boats glide down a river north of here between steep cliffs that Lewis and Clark named the Gates of the Mountains."
+    },
+    {
+     "hook": "Small Capital",
+     "text": "This small capital sits in a valley ringed by mountains, and a hiking trail climbs the one right above downtown."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Girl's Name",
+     "text": "It is a girl's name that starts with H and ends with the letter A."
+    },
+    {
+     "hook": "Greek Queen",
+     "text": "It is just one letter longer than Helen, the queen in the old Greek story of Troy."
+    }
+   ],
+   "funFact": "Gold diggers found a rich gold spot called Last Chance Gulch here in 1864, and the city grew up right on top of it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "MT",
+    "star": "MT",
+    "revealHighlight": "MT",
+    "revealLabel": "Helena"
+   }
+  },
+  {
+   "id": "statecap_027",
+   "answer": "Lincoln",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Omaha",
+    "Kearney",
+    "Grand Island",
+    "Topeka",
+    "Des Moines",
+    "Pierre"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Nebraska",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Seed Sower",
+     "text": "A statue of a farmer scattering seeds stands on top of a tall tower on the capitol here."
+    },
+    {
+     "hook": "Sea Of Red",
+     "text": "On football days, fans in red fill a huge stadium here, and every game has been sold out since 1962."
+    },
+    {
+     "hook": "Bread Pockets",
+     "text": "Hot bread pockets stuffed with beef and cabbage, called runzas, started at a drive-in restaurant here in 1949."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Toy Logs",
+     "text": "Its name is the same as toy wooden logs for building tiny cabins."
+    },
+    {
+     "hook": "Penny Face",
+     "text": "It is named for the 16th president, whose face is on the penny and the five-dollar bill."
+    }
+   ],
+   "funFact": "A farmer statue called the Sower tops a capitol tower about four hundred feet tall, so the building looks like a skyscraper on the plains.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NE",
+    "star": "NE",
+    "revealHighlight": "NE",
+    "revealLabel": "Lincoln"
+   }
+  },
+  {
+   "id": "statecap_028",
+   "answer": "Carson City",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Las Vegas",
+    "Reno",
+    "Henderson",
+    "Sacramento",
+    "Salt Lake City",
+    "Phoenix"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Nevada",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Coin Letters",
+     "text": "Coins stamped with the letters CC were made in a mint here more than a hundred years ago."
+    },
+    {
+     "hook": "Steam Trains",
+     "text": "Old steam trains once hauled silver ore here, and a railroad museum now shows them off."
+    },
+    {
+     "hook": "Tahoe Close",
+     "text": "A huge, clear mountain lake with beaches and ski slopes is only a short drive from this small capital."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Two Words",
+     "text": "Its name has two words, and the second one means a big town."
+    },
+    {
+     "hook": "Wild West Scout",
+     "text": "The first word is the last name of Kit, a famous Wild West scout and mountain man."
+    }
+   ],
+   "funFact": "Carson City is one of the smallest U.S. state capitals, with about 58,000 people, and it sits at the foot of tall mountains.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NV",
+    "star": "NV",
+    "revealHighlight": "NV",
+    "revealLabel": "Carson City"
+   }
+  },
+  {
+   "id": "statecap_029",
+   "answer": "Concord",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Manchester",
+    "Nashua",
+    "Portsmouth",
+    "Boston",
+    "Montpelier",
+    "Augusta"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "New Hampshire",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Wild West Wagons",
+     "text": "Famous stagecoaches built here carried passengers across the Wild West in the 1800s."
+    },
+    {
+     "hook": "Gold Eagle",
+     "text": "A shiny gold dome topped with an eagle sits on a state house built of local granite."
+    },
+    {
+     "hook": "River Town",
+     "text": "The Merrimack River winds through this small capital, which is a short drive from lakes and mountains."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Getting Along",
+     "text": "Its name is a word that means people agreeing and getting along."
+    },
+    {
+     "hook": "Purple Grape",
+     "text": "It shares its name with a deep purple grape used in jelly, and it starts with C and has seven letters."
+    }
+   ],
+   "funFact": "The state house here, finished in 1819, is the oldest one where lawmakers still meet in the original rooms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NH",
+    "star": "NH",
+    "revealHighlight": "NH",
+    "revealLabel": "Concord"
+   }
+  },
+  {
+   "id": "statecap_030",
+   "answer": "Trenton",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Newark",
+    "Jersey City",
+    "Atlantic City",
+    "Albany",
+    "Harrisburg",
+    "Dover"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "New Jersey",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Bridge Sign",
+     "text": "A bridge here carries a giant lit-up sign saying that the world takes what this city makes."
+    },
+    {
+     "hook": "Fancy Dishes",
+     "text": "Fancy china dishes made in a factory here have been served on at the White House."
+    },
+    {
+     "hook": "Falls Stop",
+     "text": "Boats coming upriver from the sea had to stop here, because rapids blocked the way."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Town Ending",
+     "text": "Its name ends in 'ton', an old word for a town."
+    },
+    {
+     "hook": "Trent's Town",
+     "text": "A businessman named William Trent owned the land, so people called it Trent's town."
+    }
+   ],
+   "funFact": "A giant sign on a bridge here says the world takes what this city makes, and its big red letters glow at night.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NJ",
+    "star": "NJ",
+    "revealHighlight": "NJ",
+    "revealLabel": "Trenton"
+   }
+  },
+  {
+   "id": "statecap_031",
+   "answer": "Santa Fe",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Albuquerque",
+    "Las Cruces",
+    "Roswell",
+    "Phoenix",
+    "Denver",
+    "Austin"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "New Mexico",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Oldest Capital",
+     "text": "Founded around 1610, this is the oldest state capital in the United States."
+    },
+    {
+     "hook": "Mud Bricks",
+     "text": "Many buildings here are made of mud bricks called adobe, painted in warm earth colors."
+    },
+    {
+     "hook": "Sky High",
+     "text": "At about seven thousand feet above sea level, this is the highest state capital in the country."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Holy Faith",
+     "text": "Its name is Spanish for 'holy faith'."
+    },
+    {
+     "hook": "Red Suit",
+     "text": "The first word is the one that comes before 'Claus' for the man in the red suit."
+    }
+   ],
+   "funFact": "This city was started around 1610, ten years before the Pilgrims landed at Plymouth Rock.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NM",
+    "star": "NM",
+    "revealHighlight": "NM",
+    "revealLabel": "Santa Fe"
+   }
+  },
+  {
+   "id": "statecap_032",
+   "answer": "Albany",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New York City",
+    "Buffalo",
+    "Rochester",
+    "Syracuse",
+    "Hartford",
+    "Trenton"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "New York",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Giant Egg",
+     "text": "A concert hall here is shaped exactly like a giant egg."
+    },
+    {
+     "hook": "Canal Boats",
+     "text": "A famous canal once met a big river here, so boats could carry goods between the Great Lakes and the sea."
+    },
+    {
+     "hook": "Stone Faces",
+     "text": "A giant staircase inside the capitol here is carved with hundreds of faces."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "British Duke",
+     "text": "It was named for a British duke who later became King James the Second."
+    },
+    {
+     "hook": "Six Letters",
+     "text": "It starts with A, has six letters, and sounds like 'ALL-buh-nee'."
+    }
+   ],
+   "funFact": "The concert hall called the Egg really does look like an egg, and it sits on a plaza with tall towers.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NY",
+    "star": "NY",
+    "revealHighlight": "NY",
+    "revealLabel": "Albany"
+   }
+  },
+  {
+   "id": "statecap_033",
+   "answer": "Raleigh",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Charlotte",
+    "Greensboro",
+    "Asheville",
+    "Columbia",
+    "Richmond",
+    "Nashville"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "North Carolina",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Oak Streets",
+     "text": "Thousands of oak trees line the streets here, which gives this city its nickname."
+    },
+    {
+     "hook": "Acorn Drop",
+     "text": "On New Year's Eve, a giant acorn is lowered over downtown instead of a ball."
+    },
+    {
+     "hook": "Planned Capital",
+     "text": "In 1792 leaders picked an empty forest spot and had this city mapped out before it was built."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Explorer",
+     "text": "It is named for an English explorer who sent settlers to Roanoke Island."
+    },
+    {
+     "hook": "Sounds Like",
+     "text": "Its name sounds like 'RAW-lee', and the first letter is R."
+    }
+   ],
+   "funFact": "Raleigh is nicknamed the City of Oaks, and its New Year's Eve acorn is 10 feet tall and weighs 1,250 pounds.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "NC",
+    "star": "NC",
+    "revealHighlight": "NC",
+    "revealLabel": "Raleigh"
+   }
+  },
+  {
+   "id": "statecap_034",
+   "answer": "Bismarck",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Fargo",
+    "Grand Forks",
+    "Minot",
+    "Pierre",
+    "Helena",
+    "Saint Paul"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "North Dakota",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Prairie Skyscraper",
+     "text": "A skyscraper-style capitol with nineteen floors towers over the flat grassy plains here."
+    },
+    {
+     "hook": "Paddle Boat",
+     "text": "Visitors can ride a paddle-wheel riverboat on the Missouri River here."
+    },
+    {
+     "hook": "Earth Lodges",
+     "text": "Just across the river, you can step inside round earth lodges like those native villagers built long ago."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "German Leader",
+     "text": "It was named for a famous German leader, to attract settlers from Germany."
+    },
+    {
+     "hook": "Eight Letters",
+     "text": "It starts with B, has eight letters, and sounds like 'BIZ-mark'."
+    }
+   ],
+   "funFact": "In 1873 this town was named for a German leader, hoping to attract people and money from Germany to help build a railroad.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "ND",
+    "star": "ND",
+    "revealHighlight": "ND",
+    "revealLabel": "Bismarck"
+   }
+  },
+  {
+   "id": "statecap_035",
+   "answer": "Columbus",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Cleveland",
+    "Cincinnati",
+    "Toledo",
+    "Dayton",
+    "Indianapolis",
+    "Lansing"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Ohio",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "First Gorilla",
+     "text": "The first gorilla ever born in a zoo, named Colo, arrived at a zoo here in 1956."
+    },
+    {
+     "hook": "Hedge Painting",
+     "text": "A park here has hedges clipped into people, boats and a dog, copying a famous painting."
+    },
+    {
+     "hook": "Nutty Team",
+     "text": "Fans in scarlet and gray pack a horseshoe-shaped stadium to cheer for a team named after a nut."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Explorer 1492",
+     "text": "It is named for an explorer who sailed across the ocean in 1492."
+    },
+    {
+     "hook": "Three Ships",
+     "text": "It is named for Christopher, whose three ships were the Nina, the Pinta and the Santa Maria."
+    }
+   ],
+   "funFact": "Colo, the first gorilla born in a zoo, was born here, and she lived to be 60 years old.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "OH",
+    "star": "OH",
+    "revealHighlight": "OH",
+    "revealLabel": "Columbus"
+   }
+  },
+  {
+   "id": "statecap_036",
+   "answer": "Oklahoma City",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Tulsa",
+    "Norman",
+    "Lawton",
+    "Dallas",
+    "Little Rock",
+    "Topeka"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Oklahoma",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Instant Town",
+     "text": "In 1889 thousands raced in on horses and wagons to claim land, and a town appeared in a single day."
+    },
+    {
+     "hook": "Oil Lawn",
+     "text": "An oil well once pumped right on the lawn of the state capitol here."
+    },
+    {
+     "hook": "Brick Canal",
+     "text": "Boats cruise a canal lined with old brick warehouses that are now restaurants and shops."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Same First Word",
+     "text": "The first word of this capital's name is the same as the state's name."
+    },
+    {
+     "hook": "Big Town",
+     "text": "The last word is what you call a very big town where many people live."
+    }
+   ],
+   "funFact": "On April 22, 1889, a town of about ten thousand people appeared here in one day after a giant land race.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "OK",
+    "star": "OK",
+    "revealHighlight": "OK",
+    "revealLabel": "Oklahoma City"
+   }
+  },
+  {
+   "id": "statecap_037",
+   "answer": "Salem",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Portland",
+    "Eugene",
+    "Bend",
+    "Seattle",
+    "Boise",
+    "Sacramento"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Oregon",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Golden Pioneer",
+     "text": "A shiny gold statue of a pioneer holding an ax stands on top of the state capitol here."
+    },
+    {
+     "hook": "Volunteer Carousel",
+     "text": "A carousel by the river here has wooden animals carved and painted by local volunteers."
+    },
+    {
+     "hook": "Storybook Park",
+     "text": "Just south of here, a small storybook theme park invites kids into fairy-tale houses."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Peace Word",
+     "text": "Its name comes from an old word that means peace."
+    },
+    {
+     "hook": "Five Letters",
+     "text": "It starts with S, has five letters, and sounds like 'SAY-lum'."
+    }
+   ],
+   "funFact": "The carousel here began with 42 wooden horses, each carved and painted by local people over about four years.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "OR",
+    "star": "OR",
+    "revealHighlight": "OR",
+    "revealLabel": "Salem"
+   }
+  },
+  {
+   "id": "statecap_038",
+   "answer": "Harrisburg",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Philadelphia",
+    "Pittsburgh",
+    "Allentown",
+    "Erie",
+    "Dover",
+    "Trenton"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Pennsylvania",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Chocolate Town",
+     "text": "Fifteen miles away is a town where the streetlights are shaped like chocolate kisses."
+    },
+    {
+     "hook": "Dome Copy",
+     "text": "The giant capitol dome here was inspired by a famous church dome in Rome."
+    },
+    {
+     "hook": "River Island",
+     "text": "A river island here has a baseball stadium, a little steam train and a riverboat."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Burg Ending",
+     "text": "It ends with 'burg', an old word for a town."
+    },
+    {
+     "hook": "Ferry Man",
+     "text": "A man named John Harris ran a ferry here, and the town was named for him plus 'burg'."
+    }
+   ],
+   "funFact": "When President Theodore Roosevelt opened the capitol here in 1906, he called it the handsomest building he ever saw.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "PA",
+    "star": "PA",
+    "revealHighlight": "PA",
+    "revealLabel": "Harrisburg"
+   }
+  },
+  {
+   "id": "statecap_039",
+   "answer": "Providence",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Newport",
+    "Warwick",
+    "Cranston",
+    "Boston",
+    "Hartford",
+    "Albany"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Rhode Island",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Big Blue Bug",
+     "text": "A giant blue bug nearly sixty feet long sits on a rooftop here."
+    },
+    {
+     "hook": "River Bonfires",
+     "text": "On some nights, dozens of bonfires blaze on the rivers downtown while music plays."
+    },
+    {
+     "hook": "Marble Dome",
+     "text": "One of the biggest marble domes in the world tops the white capitol here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Cared For",
+     "text": "Its name is an old word that means being cared for and looked after."
+    },
+    {
+     "hook": "Safe Home",
+     "text": "Roger Williams started it in 1636 and chose this name because he felt cared for after finding a safe home."
+    }
+   ],
+   "funFact": "A giant blue termite statue, 58 feet long, sits on a roof here and greets people driving into town.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "RI",
+    "star": "RI",
+    "revealHighlight": "RI",
+    "revealLabel": "Providence"
+   }
+  },
+  {
+   "id": "statecap_040",
+   "answer": "Columbia",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Charleston",
+    "Greenville",
+    "Myrtle Beach",
+    "Charlotte",
+    "Atlanta",
+    "Raleigh"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "South Carolina",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Planned Capital",
+     "text": "In 1786 leaders planned this city from scratch to be a new capital in the middle of the state."
+    },
+    {
+     "hook": "Rooster Mascot",
+     "text": "College teams here are named for roosters, and the mascot is called Cocky."
+    },
+    {
+     "hook": "River Rapids",
+     "text": "Tubers and kayakers can float through river rapids right at the edge of downtown."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Poetic Name",
+     "text": "It is a poetic old name for the United States, used in songs and statues."
+    },
+    {
+     "hook": "Old Explorer",
+     "text": "It is built from the name of the explorer who sailed across the ocean in 1492, and starts with C."
+    }
+   ],
+   "funFact": "A national park near this city glows each spring when fireflies there flash their lights all at the same time.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "SC",
+    "star": "SC",
+    "revealHighlight": "SC",
+    "revealLabel": "Columbia"
+   }
+  },
+  {
+   "id": "statecap_041",
+   "answer": "Pierre",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Sioux Falls",
+    "Rapid City",
+    "Aberdeen",
+    "Bismarck",
+    "Lincoln",
+    "Helena"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "South Dakota",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Tiny Capital",
+     "text": "Only one other state capital has fewer people living in it."
+    },
+    {
+     "hook": "Buried Plate",
+     "text": "In 1913 students found a lead plate here that French explorers had buried in 1743."
+    },
+    {
+     "hook": "Fire Fountain",
+     "text": "A fountain here burns with a flame, because the well water carries natural gas."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Peter",
+     "text": "Its name is the French way to say Peter."
+    },
+    {
+     "hook": "Peer Sound",
+     "text": "Locals say it just like the word 'peer', and it has six letters starting with P."
+    }
+   ],
+   "funFact": "Even though it is spelled like a French name, people here say it exactly like the word 'peer'.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "SD",
+    "star": "SD",
+    "revealHighlight": "SD",
+    "revealLabel": "Pierre"
+   }
+  },
+  {
+   "id": "statecap_042",
+   "answer": "Nashville",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Memphis",
+    "Knoxville",
+    "Chattanooga",
+    "Atlanta",
+    "Birmingham",
+    "Louisville"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Tennessee",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Radio Show",
+     "text": "A famous radio show with live country music has been broadcast from here since 1925."
+    },
+    {
+     "hook": "Greek Copy",
+     "text": "A full-size copy of an ancient Greek temple stands in a park here."
+    },
+    {
+     "hook": "Fiery Chicken",
+     "text": "A fried chicken so spicy it brings tears to your eyes is the favorite local food."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Town Ending",
+     "text": "It ends in 'ville', a French word for town."
+    },
+    {
+     "hook": "Francis Nash",
+     "text": "A general named Francis Nash is honored in the first part of its name, and the second part means town."
+    }
+   ],
+   "funFact": "The Greek temple copy here holds a gold-covered statue of the goddess Athena that is nearly 42 feet tall.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "TN",
+    "star": "TN",
+    "revealHighlight": "TN",
+    "revealLabel": "Nashville"
+   }
+  },
+  {
+   "id": "statecap_043",
+   "answer": "Austin",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Houston",
+    "Dallas",
+    "San Antonio",
+    "El Paso",
+    "Fort Worth",
+    "Little Rock"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Texas",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Bat Show",
+     "text": "Over a million bats fly out from under a bridge here at sunset to hunt for bugs."
+    },
+    {
+     "hook": "Pink Capitol",
+     "text": "The capitol here is built of pink granite and is taller than the U.S. Capitol."
+    },
+    {
+     "hook": "Cool Springs",
+     "text": "A huge swimming pool here is fed by natural springs and stays cool all year, about 68 degrees."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Tin Ending",
+     "text": "The name of this six-letter city ends with 'tin', like the metal in a food can."
+    },
+    {
+     "hook": "Stephen F.",
+     "text": "It is named for Stephen F., the man called the Father of this state, who brought the first settlers."
+    }
+   ],
+   "funFact": "This city calls itself the live music capital of the world, with bands playing in clubs and cafes almost every night.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "TX",
+    "star": "TX",
+    "revealHighlight": "TX",
+    "revealLabel": "Austin"
+   }
+  },
+  {
+   "id": "statecap_044",
+   "answer": "Salt Lake City",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Provo",
+    "Ogden",
+    "Boise",
+    "Denver",
+    "Las Vegas",
+    "Phoenix"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Utah",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Olympic Snow",
+     "text": "The Winter Olympics came here in 2002, and ski slopes are only a short drive away."
+    },
+    {
+     "hook": "Floating Easy",
+     "text": "A huge nearby body of water is so salty that people float on top of it without trying."
+    },
+    {
+     "hook": "Wide Streets",
+     "text": "The streets here are 132 feet wide, so a team of oxen and a wagon could turn around."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Three Words",
+     "text": "Its three words are what you sprinkle on fries, a big body of water, and a word for a big town."
+    },
+    {
+     "hook": "French Fries",
+     "text": "The first word is the white seasoning you shake onto french fries."
+    }
+   ],
+   "funFact": "The water near this city is so salty that only tiny shrimp and a few bugs can live in it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "UT",
+    "star": "UT",
+    "revealHighlight": "UT",
+    "revealLabel": "Salt Lake City"
+   }
+  },
+  {
+   "id": "statecap_045",
+   "answer": "Montpelier",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Burlington",
+    "Concord",
+    "Albany",
+    "Boston",
+    "Augusta",
+    "Hartford"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Vermont",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Tiny Capital",
+     "text": "This is the smallest state capital in America, with fewer than nine thousand people."
+    },
+    {
+     "hook": "No Burgers",
+     "text": "It is the only state capital in the country without a McDonald's restaurant."
+    },
+    {
+     "hook": "Grain Goddess",
+     "text": "A statue of the Roman goddess of grain stands on top of the golden dome of the state house here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "French City",
+     "text": "Its name was borrowed from a city in southern France."
+    },
+    {
+     "hook": "Ten Letters",
+     "text": "It sounds like 'mont-PEEL-yer', starts with M, and has ten letters."
+    }
+   ],
+   "funFact": "The name of this tiny capital was borrowed from a French city, and people here say it 'mont-PEEL-yer'.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "VT",
+    "star": "VT",
+    "revealHighlight": "VT",
+    "revealLabel": "Montpelier"
+   }
+  },
+  {
+   "id": "statecap_046",
+   "answer": "Richmond",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Virginia Beach",
+    "Norfolk",
+    "Arlington",
+    "Charleston",
+    "Raleigh",
+    "Annapolis"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Virginia",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "City Rapids",
+     "text": "Kayakers paddle through real river rapids right in the middle of this big city."
+    },
+    {
+     "hook": "Jefferson Design",
+     "text": "Thomas Jefferson designed the state capitol here, copying an ancient Roman temple in France."
+    },
+    {
+     "hook": "Raven Writer",
+     "text": "The writer of a famous spooky poem about a raven grew up here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Money Start",
+     "text": "Its name starts with a word for having lots of money."
+    },
+    {
+     "hook": "Eight Letters",
+     "text": "It is named for a town near London, England, and it has eight letters starting with R."
+    }
+   ],
+   "funFact": "A park here called Maymont has a Japanese garden, a 45-foot waterfall and a farm where kids can feed goats.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "VA",
+    "star": "VA",
+    "revealHighlight": "VA",
+    "revealLabel": "Richmond"
+   }
+  },
+  {
+   "id": "statecap_047",
+   "answer": "Olympia",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Seattle",
+    "Tacoma",
+    "Spokane",
+    "Portland",
+    "Boise",
+    "Salem"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Washington",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Sound's End",
+     "text": "It sits at the very bottom tip of a long, winding saltwater inlet called Puget Sound."
+    },
+    {
+     "hook": "Stone Dome",
+     "text": "A giant stone dome tops the capitol here."
+    },
+    {
+     "hook": "Gooey Duck",
+     "text": "The college here has a mascot that is a giant clam called a geoduck, pronounced 'gooey-duck'."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Games Sound",
+     "text": "Its name sounds like the Olympic Games, which began in ancient Greece."
+    },
+    {
+     "hook": "Seven Letters",
+     "text": "It starts with O, has seven letters, and is named for the Olympic Mountains nearby."
+    }
+   ],
+   "funFact": "A tiny kind of oyster that lives in the nearby waters is named after this city.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "WA",
+    "star": "WA",
+    "revealHighlight": "WA",
+    "revealLabel": "Olympia"
+   }
+  },
+  {
+   "id": "statecap_048",
+   "answer": "Charleston",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Huntington",
+    "Morgantown",
+    "Wheeling",
+    "Richmond",
+    "Columbus",
+    "Harrisburg"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "West Virginia",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Dome",
+     "text": "The state capitol here has a gold-covered dome that is taller than the dome on the U.S. Capitol."
+    },
+    {
+     "hook": "Two Rivers",
+     "text": "Two rivers meet here, in a valley with green hills all around."
+    },
+    {
+     "hook": "Dirty Birds",
+     "text": "The minor league baseball team here has one of the funniest names in sports: the Dirty Birds."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Town Ending",
+     "text": "It ends with 'ton', an old word for a town."
+    },
+    {
+     "hook": "Charles",
+     "text": "Its first part is a man's name, Charles, so it means 'Charles's town'."
+    }
+   ],
+   "funFact": "The gold dome here is covered in real gold leaf and stands five feet higher than the dome on the U.S. Capitol.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "WV",
+    "star": "WV",
+    "revealHighlight": "WV",
+    "revealLabel": "Charleston"
+   }
+  },
+  {
+   "id": "statecap_049",
+   "answer": "Madison",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Milwaukee",
+    "Green Bay",
+    "Kenosha",
+    "Chicago",
+    "Minneapolis",
+    "Springfield"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Wisconsin",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Skinny Strip",
+     "text": "Downtown sits on a skinny strip of land between two big lakes."
+    },
+    {
+     "hook": "Sunburst Chairs",
+     "text": "Brightly colored sunburst chairs line a lakeside terrace at the university here."
+    },
+    {
+     "hook": "Granite Dome",
+     "text": "The capitol here has the only granite dome of any state capitol in America."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Fourth President",
+     "text": "It is named for the fourth president of the United States."
+    },
+    {
+     "hook": "Hidden Words",
+     "text": "Its name begins with 'mad' for angry and ends with 'son' for a boy."
+    }
+   ],
+   "funFact": "Every Saturday in warm months, a huge farmers' market wraps all the way around the capitol square.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "WI",
+    "star": "WI",
+    "revealHighlight": "WI",
+    "revealLabel": "Madison"
+   }
+  },
+  {
+   "id": "statecap_050",
+   "answer": "Cheyenne",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Casper",
+    "Laramie",
+    "Jackson",
+    "Denver",
+    "Billings",
+    "Boise"
+   ],
+   "prompt": {
+    "lead": "What is the capital of",
+    "name": "Wyoming",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Rodeo Party",
+     "text": "Every July this city hosts a huge rodeo with bucking broncos, nicknamed the Daddy of 'Em All."
+    },
+    {
+     "hook": "Big Boots",
+     "text": "Dozens of giant cowboy boots, painted by artists, stand in parks and shops around town."
+    },
+    {
+     "hook": "Steam Giant",
+     "text": "A Big Boy, one of the largest steam locomotives ever built, sits on display in a park here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Plains People",
+     "text": "It is named for a Native American people of the Great Plains."
+    },
+    {
+     "hook": "Shy Ann",
+     "text": "It sounds like 'shy-ANN', starts with C, and has eight letters."
+    }
+   ],
+   "funFact": "The giant steam locomotives called Big Boys were 132 feet long, and one of them is parked in this city.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": "WY",
+    "star": "WY",
+    "revealHighlight": "WY",
+    "revealLabel": "Cheyenne"
+   }
+  }
+ ]
+}

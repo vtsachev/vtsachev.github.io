@@ -234,7 +234,142 @@
     return 'All ' + noun;
   }
 
+  // Label of the "everything" tile in a group chooser. Decks grouped by
+  // continent are always about countries, even when the guess is a city.
+  function allLabelFor(meta) {
+    if (meta && meta.allLabel) return String(meta.allLabel);
+    if (meta && meta.groupBy === 'continent') return 'All countries';
+    return allLabel(meta && meta.placeholder);
+  }
+
+  // ---- Home sections ----
+  // [{name, items}] in the order sections first appear; decks without a
+  // section go last under a null name (no heading).
+  function sectionGroups(metas) {
+    var names = [], by = Object.create(null), rest = [];
+    (metas || []).forEach(function (m) {
+      var s = m && m.section ? String(m.section) : '';
+      if (!s) { rest.push(m); return; }
+      if (!by[s]) { by[s] = []; names.push(s); }
+      by[s].push(m);
+    });
+    var out = names.map(function (n) { return { name: n, items: by[n] }; });
+    if (rest.length) out.push({ name: null, items: rest });
+    return out;
+  }
+
+  // ---- Question banner / stage text ----
+  // Size class for a question name: long names get smaller type so they fit.
+  function promptSize(name) {
+    var n = String(name == null ? '' : name).length;
+    return n > 30 ? 'xlong' : (n > 22 ? 'long' : 'normal');
+  }
+
+  // Which kind of stage a card gets: its picture, the map, or big text.
+  function stageKind(card) {
+    if (card && card.image) return 'image';
+    if (card && card.map) return 'map';
+    return 'text';
+  }
+
+  // ---- Map helpers ----
+  function round1(x) { return Math.round(x * 10) / 10; }
+
+  // Points of a 5-point star centred on (cx, cy).
+  function starPoints(cx, cy, outer, inner) {
+    var pts = [];
+    for (var i = 0; i < 10; i++) {
+      var rad = i % 2 === 0 ? outer : inner;
+      var a = -Math.PI / 2 + i * Math.PI / 5;
+      pts.push(round1(cx + Math.cos(a) * rad) + ',' + round1(cy + Math.sin(a) * rad));
+    }
+    return pts.join(' ');
+  }
+
+  // Capital position from the map data ({xy:[x,y]} or a bare [x,y]); null if unknown.
+  function capitalXY(map, id) {
+    var c = map && map.capitals && map.capitals[id];
+    var xy = c && (Array.isArray(c) ? c : c.xy);
+    return xy && xy.length === 2 && isFinite(xy[0]) && isFinite(xy[1]) ? [+xy[0], +xy[1]] : null;
+  }
+
+  // Ring drawn around a tiny state: centred on its bounding box, radius ~22.
+  function ringFor(region) {
+    var b = region && region.bbox;
+    if (!b || b.length !== 4) return null;
+    var w = b[2] - b[0], hh = b[3] - b[1];
+    var r = Math.max(22, Math.min(34, Math.max(w, hh) / 2 + 6));
+    return { cx: round1((b[0] + b[2]) / 2), cy: round1((b[1] + b[3]) / 2), r: round1(r) };
+  }
+
+  // Where the capital's name goes next to its star, kept inside the map box.
+  // Right of the star if it fits, else left; a name that fits neither side is
+  // pinned to the right edge. The baseline stays far enough from the top and
+  // bottom edges for the letters to be fully inside.
+  function labelPlacement(sx, sy, text, opts) {
+    opts = opts || {};
+    var W = opts.width || 960, H = opts.height || 600;
+    var fs = opts.fontSize || 32, gap = opts.gap == null ? 8 : opts.gap;
+    var starR = opts.starRadius || 27, pad = opts.pad == null ? 6 : opts.pad;
+    var w = String(text == null ? '' : text).length * fs * 0.6 + 4;
+    var x = sx + starR + gap, anchor = 'start';
+    if (x + w > W - pad) {
+      x = sx - starR - gap; anchor = 'end';
+      if (x - w < pad) { x = Math.max(pad, W - pad - w); anchor = 'start'; }
+    }
+    var y = sy + fs * 0.35;
+    y = Math.max(fs * 0.85 + pad, Math.min(H - pad - fs * 0.25, y));
+    return { x: round1(x), y: round1(y), anchor: anchor, width: round1(w) };
+  }
+
+  // ---- Photo credits ----
+  // Plan for the credits page. items: [{id, title, emoji, cards}]. Per deck:
+  // rows for cards that have a credit or an answer-picture credit, whether the
+  // deck's cards use the map, and a count of pictures already listed under an
+  // earlier deck (same sourceUrl), which collapse into one "same images" line.
+  function creditKey(c) {
+    return c && c.sourceUrl ? String(c.sourceUrl) : null;
+  }
+  function creditPlan(items) {
+    var firstDeck = Object.create(null);
+    return (items || []).map(function (it) {
+      var rows = [], dupFrom = [], dupCount = 0, usesMap = false;
+      var mine = [];
+      (it.cards || []).forEach(function (card, i) {
+        if (card && card.map && !card.image) usesMap = true;
+        [['image', card && card.credit], ['reveal', card && card.revealCredit]].forEach(function (p) {
+          var c = p[1];
+          if (!c) return;
+          var key = creditKey(c);
+          if (key && firstDeck[key] && firstDeck[key] !== it.title) {
+            dupCount++;
+            if (dupFrom.indexOf(firstDeck[key]) === -1) dupFrom.push(firstDeck[key]);
+            return;
+          }
+          if (key) mine.push(key);
+          rows.push({ cardIndex: i, cardId: card.id, which: p[0], credit: c });
+        });
+      });
+      mine.forEach(function (k) { if (!firstDeck[k]) firstDeck[k] = it.title; });
+      return { id: it.id, title: it.title, emoji: it.emoji, rows: rows, usesMap: usesMap, dupCount: dupCount, dupFrom: dupFrom };
+    });
+  }
+
+  // Per-run counters: both the streak shown while playing and the best streak
+  // on the summary start from zero whenever a deck or group run starts.
+  function freshStreaks() { return { streak: 0, bestStreak: 0 }; }
+
   var FMH = {
+    allLabelFor: allLabelFor,
+    sectionGroups: sectionGroups,
+    promptSize: promptSize,
+    stageKind: stageKind,
+    starPoints: starPoints,
+    capitalXY: capitalXY,
+    ringFor: ringFor,
+    labelPlacement: labelPlacement,
+    creditPlan: creditPlan,
+    freshStreaks: freshStreaks,
     slugify: slugify,
     groupsOf: groupsOf,
     cardsInGroup: cardsInGroup,
@@ -315,6 +450,30 @@
     if (!decksMeta) decksMeta = fetchJSON('data/decks.json');
     return decksMeta;
   }
+  // The U.S. map, fetched once and kept in memory.
+  var mapPromise = null;
+  var mapCredit = null;
+  function fetchMap() {
+    if (!mapPromise) {
+      mapPromise = fetchJSON('data/us-map.json').then(function (d) {
+        if (!d || !Array.isArray(d.regions)) throw new Error('bad map');
+        mapCredit = d.credit || null;
+        return d;
+      });
+      mapPromise.catch(function () { mapPromise = null; });
+    }
+    return mapPromise;
+  }
+
+  function mapGame() { return window.FMHMapGame && typeof window.FMHMapGame.mount === 'function' ? window.FMHMapGame : null; }
+
+  // Home/credits entry for one deck: map-game decks have no card file.
+  function loadItem(m) {
+    if (m.type === 'mapgame') return Promise.resolve({ meta: m, data: null });
+    return loadDeck(m).then(function (d) { return { meta: m, data: d }; },
+                            function () { return { meta: m, data: null }; });
+  }
+
   function loadDeck(meta) {
     if (!deckCache[meta.id]) {
       deckCache[meta.id] = Promise.all([
@@ -360,7 +519,8 @@
     return el;
   }
   function mount() {
-    appEl.replaceChildren.apply(appEl, arguments);
+    var kids = Array.prototype.slice.call(arguments).filter(function (k) { return k != null && k !== false; });
+    appEl.replaceChildren.apply(appEl, kids);
     window.scrollTo(0, 0);
   }
   function later(fn, ms) { var t = setTimeout(fn, ms); timers.push(t); return t; }
@@ -368,14 +528,47 @@
   function pluralize(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
 
   // ---- Routing ----
+  var mapMounted = false;
+  function unmountMapGame() {
+    if (!mapMounted) return;
+    mapMounted = false;
+    var g = window.FMHMapGame;
+    try { if (g && typeof g.unmount === 'function') g.unmount(); } catch (e) { /* never block navigation */ }
+  }
+
   function route() {
     clearTimers();
+    unmountMapGame();
     var token = ++routeToken;
     var hash = window.location.hash || '#/';
     var m;
     if ((m = hash.match(/^#\/deck\/([\w-]+)(?:\/([\w-]+))?/))) openDeck(m[1], m[2] ? m[2].toLowerCase() : '', token);
+    else if ((m = hash.match(/^#\/map\/([\w-]+)/))) openMapGame(m[1], token);
     else if (hash.indexOf('#/credits') === 0) renderCredits(token);
     else renderHome(token);
+  }
+
+  function openMapGame(id, token) {
+    mount(h('p', { class: 'notice', text: 'Loading…' }));
+    loadDecksMeta().then(function (metas) {
+      if (token !== routeToken) return;
+      var meta = metas.filter(function (x) { return x.id === id && x.type === 'mapgame'; })[0];
+      var g = mapGame();
+      if (!meta) { mount(errorBox('Sorry, that game could not be found.')); return; }
+      if (!g) { mount(errorBox('This game is coming soon.')); return; }
+      appEl.replaceChildren();
+      window.scrollTo(0, 0);
+      mapMounted = true;
+      try {
+        g.mount(appEl, { homeHref: '#/', mapUrl: 'data/us-map.json', title: meta.title });
+      } catch (e) {
+        mapMounted = false;
+        mount(errorBox('Sorry, this game could not start.'));
+      }
+    }).catch(function () {
+      if (token !== routeToken) return;
+      mount(errorBox('Sorry, the games could not load. Check your connection and try again.'));
+    });
   }
 
   function errorBox(msg) {
@@ -390,37 +583,52 @@
   function renderHome(token) {
     mount(h('p', { class: 'notice', text: 'Loading…' }));
     loadDecksMeta().then(function (metas) {
-      return Promise.all(metas.map(function (m) {
-        return loadDeck(m).then(function (d) { return { meta: m, data: d }; },
-                                function () { return { meta: m, data: null }; });
-      }));
+      return Promise.all(metas.map(loadItem));
     }).then(function (items) {
       if (token !== routeToken) return;
-      var list = h('div', { class: 'deck-list' });
-      items.forEach(function (it) {
-        if (!it.data) {
-          list.appendChild(h('div', { class: 'deck-card unavailable' },
-            h('span', { class: 'emoji', text: it.meta.emoji }),
-            h('h2', { text: it.meta.title }),
+      var byId = {};
+      items.forEach(function (it) { byId[it.meta.id] = it; });
+
+      function tile(it) {
+        function body(cls, href, progressText, done) {
+          var kids = [
+            h('span', { class: 'emoji', 'aria-hidden': 'true', text: it.meta.emoji }),
+            h('h3', { text: it.meta.title }),
             h('p', { class: 'blurb', text: it.meta.blurb }),
-            h('p', { class: 'progress', text: 'Coming soon' })));
-          return;
+            h('p', { class: 'progress', text: progressText })
+          ];
+          var props = { class: 'deck-card' + cls };
+          if (href) props.href = href;
+          return h.apply(null, [href ? 'a' : 'div', props].concat(kids));
         }
+        if (it.meta.type === 'mapgame') {
+          var g = mapGame();
+          if (!g) return body(' unavailable', null, 'Coming soon');
+          var p = { done: 0, total: 50 };
+          try { var q = g.progress(); if (q && isFinite(q.done) && isFinite(q.total)) p = q; } catch (e) { /* keep zero */ }
+          return body(p.total > 0 && p.done >= p.total ? ' done' : '', '#/map/' + it.meta.id, p.done + '/' + p.total + ' named');
+        }
+        if (!it.data) return body(' unavailable', null, 'Coming soon');
         var total = it.data.cards.length;
         var ids = {};
         it.data.cards.forEach(function (c) { ids[c.id] = 1; });
         var seen = deckState(it.meta.id).seen.filter(function (id) { return ids[id]; }).length;
-        list.appendChild(h('a', { class: 'deck-card' + (seen >= total ? ' done' : ''), href: '#/deck/' + it.meta.id },
-          h('span', { class: 'emoji', 'aria-hidden': 'true', text: it.meta.emoji }),
-          h('h2', { text: it.meta.title }),
-          h('p', { class: 'blurb', text: it.meta.blurb }),
-          h('p', { class: 'progress', text: seen + '/' + total + ' played' })));
+        return body(seen >= total ? ' done' : '', '#/deck/' + it.meta.id, seen + '/' + total + ' played');
+      }
+
+      var sections = h('div', { class: 'home-sections' });
+      sectionGroups(items.map(function (it) { return it.meta; })).forEach(function (sec) {
+        var list = h('div', { class: 'deck-list' });
+        sec.items.forEach(function (m) { list.appendChild(tile(byId[m.id])); });
+        sections.appendChild(h('section', { class: 'deck-section' },
+          sec.name ? h('h2', { class: 'section-head', text: sec.name }) : null,
+          list));
       });
       mount(
         h('header', { class: 'home-head' },
           h('h1', { text: 'Family Mystery Hunt' }),
           h('p', { text: 'Look closely, read the clues, and name the mystery!' })),
-        list,
+        sections,
         homeFooter());
     }).catch(function () {
       if (token !== routeToken) return;
@@ -439,6 +647,8 @@
         return;
       }
       clearStore();
+      var g = window.FMHMapGame;
+      try { if (g && typeof g.reset === 'function') g.reset(); } catch (e) { /* keep going */ }
       session.streak = 0;
       route();
     });
@@ -454,28 +664,43 @@
   function renderCredits(token) {
     mount(h('p', { class: 'notice', text: 'Loading…' }));
     loadDecksMeta().then(function (metas) {
-      return Promise.all(metas.map(function (m) {
-        return loadDeck(m).then(function (d) { return { meta: m, data: d }; },
-                                function () { return { meta: m, data: null }; });
-      }));
+      return Promise.all(metas.map(loadItem));
     }).then(function (items) {
+      var loaded = items.filter(function (it) { return it.data; });
+      var plan = creditPlan(loaded.map(function (it) {
+        return { id: it.meta.id, title: it.meta.title, emoji: it.meta.emoji, cards: it.data.cards };
+      }));
+      var needMap = plan.some(function (p) { return p.usesMap; });
+      return (needMap ? fetchMap().catch(function () { return null; }) : Promise.resolve(null)).then(function (mapData) {
+        return { loaded: loaded, plan: plan, mapData: mapData };
+      });
+    }).then(function (res) {
       if (token !== routeToken) return;
       var page = h('section', { class: 'credits' },
         h('a', { class: 'back-btn', href: '#/', text: '← Decks' }),
         h('h1', { text: 'Photo credits' }),
-        h('p', { class: 'intro', text: 'Every picture comes from Wikimedia Commons. Thank you to the photographers and artists! Answers stay hidden until you have played a card.' }));
-      items.forEach(function (it) {
-        if (!it.data) return;
+        h('p', { class: 'intro', text: 'Pictures come from Wikimedia Commons and the map comes from the U.S. Census Bureau. Thank you to the photographers and artists! Answers stay hidden until you have played a card.' }));
+      res.plan.forEach(function (p, di) {
+        var it = res.loaded[di];
         var seen = {};
         deckState(it.meta.id).seen.forEach(function (id) { seen[id] = 1; });
         var label = it.meta.id.charAt(0).toUpperCase() + it.meta.id.slice(1);
         var ul = h('ul', { class: 'credit-list' });
-        it.data.cards.forEach(function (card, i) {
-          var tag = label + ' #' + (i + 1);
-          var revealed = !!seen[card.id];
-          creditRow(ul, tag, card.credit, revealed);
-          if (card.revealCredit) creditRow(ul, tag + ' (answer picture)', card.revealCredit, revealed);
+        p.rows.forEach(function (row) {
+          var tag = label + ' #' + (row.cardIndex + 1) + (row.which === 'reveal' ? ' (answer picture)' : '');
+          creditRow(ul, tag, row.credit, !!seen[row.cardId]);
         });
+        if (p.dupCount) {
+          ul.appendChild(h('li', {}, h('b', { text: it.meta.title + ': same images as ' + p.dupFrom.join(', ') }),
+            h('span', { class: 'meta', text: pluralize(p.dupCount, 'picture') + ' already credited above' })));
+        }
+        if (p.usesMap && res.mapData && res.mapData.credit) {
+          var mc = res.mapData.credit;
+          ul.appendChild(h('li', {}, h('b', { text: 'Map' }),
+            h('span', { class: 'meta' }, (mc.author || 'Unknown author') + ' · ' + (mc.license || '') + ' · ',
+              mc.sourceUrl ? h('a', { href: mc.sourceUrl, target: '_blank', rel: 'noopener', text: 'source' }) : '')));
+        }
+        if (!ul.children.length) return;
         page.appendChild(h('h2', { text: it.meta.emoji + ' ' + it.meta.title }));
         page.appendChild(ul);
       });
@@ -528,10 +753,13 @@
       var seen = {};
       deckState(res.meta.id).seen.forEach(function (x) { seen[x] = 1; });
       var unseen = groupCards.filter(function (c) { return !seen[c.id]; });
+      // Every deck or group run (including "Play again") starts its streaks at 0.
+      var st = freshStreaks();
+      session.streak = st.streak;
       run = {
         meta: res.meta, cards: res.data.cards, dict: res.data.dict,
         grouped: !!field, groupCards: groupCards, groupName: groupName, groupSlug: groupSlug,
-        queue: shuffle(unseen), idx: 0, bestStreak: 0
+        queue: shuffle(unseen), idx: 0, bestStreak: st.bestStreak
       };
       if (!run.queue.length) renderSummary();
       else startCard();
@@ -558,7 +786,7 @@
         h('p', { class: 'progress', text: (p.done ? '\u2713 ' : '') + p.seen + '/' + p.total + ' played' }));
     }
     var list = h('div', { class: 'deck-list' },
-      chooseCard('all', groupEmoji(''), allLabel(meta.placeholder), data.cards));
+      chooseCard('all', groupEmoji(''), allLabelFor(meta), data.cards));
     groupsOf(data.cards, meta.groupBy).forEach(function (g) {
       list.appendChild(chooseCard(g.slug, groupEmoji(g.name), g.name, g.cards));
     });
@@ -570,9 +798,9 @@
 
   function preload(card) {
     if (!card) return;
-    var img = new Image();
-    img.src = card.image;
+    if (card.image) { var img = new Image(); img.src = card.image; }
     if (card.revealImage) { var r = new Image(); r.src = card.revealImage; }
+    if (stageKind(card) === 'map') fetchMap().catch(function () { /* the card shows its own fallback */ });
   }
 
   function startCard() {
@@ -594,6 +822,102 @@
       h('b', { text: clue.hook }), clue.text);
   }
 
+  // ---- Question banner above the stage ----
+  function promptBanner(p) {
+    return h('p', { class: 'prompt' },
+      p.lead ? h('span', { class: 'prompt-lead', text: p.lead }) : null,
+      // The tail ("?") lives inside the name so it can never wrap onto a line of its own.
+      h('strong', { class: 'prompt-name size-' + promptSize(p.name) },
+        p.name, p.tail ? h('span', { class: 'prompt-tail', text: p.tail }) : null));
+  }
+
+  // ---- U.S. map stage ----
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  function svgEl(tag, attrs) {
+    var el = document.createElementNS(SVG_NS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+    return el;
+  }
+  var STAR_OUTER = 27, STAR_INNER = 11, LABEL_FONT = 32;
+
+  /*
+   * <svg class="us-map" viewBox role="img" aria-label="Map of the United States...">
+   *   <g class="map-regions"><path class="map-region [is-highlight|is-reveal]" data-id d/> ...</g>
+   *   <g class="map-ring [is-reveal]"><circle class="ring-halo"/><circle class="ring-line"/></g>   (tiny states only)
+   *   <g class="map-star [is-done]" transform="translate(x y)"><polygon class="map-star-shape" points/></g>
+   *   <g class="map-label"><text class="map-label-halo"/><text class="map-label-text"/></g>        (after reveal)
+   * </svg>
+   * spec: {highlight, star, revealHighlight, revealLabel}; the answer never appears
+   * in the markup until `revealed` is true.
+   */
+  function buildMapSvg(mapData, spec, revealed) {
+    var vb = String(mapData.viewBox || '0 0 960 600');
+    var parts = vb.split(/\s+/).map(Number);
+    var W = parts[2] || 960, H = parts[3] || 600;
+    var revealId = revealed && spec.revealHighlight ? spec.revealHighlight : null;
+    var svg = svgEl('svg', {
+      'class': 'us-map', viewBox: vb, role: 'img', focusable: 'false',
+      preserveAspectRatio: 'xMidYMid meet',
+      'aria-label': 'Map of the United States' + (spec.highlight || spec.star ? ' with one place marked' : '')
+    });
+    var gRegions = svgEl('g', { 'class': 'map-regions' });
+    var byId = {}, regionById = {};
+    mapData.regions.forEach(function (reg) {
+      var cls = 'map-region';
+      if (reg.id === revealId) cls += ' is-reveal';
+      else if (reg.id === spec.highlight) cls += ' is-highlight';
+      var p = svgEl('path', { 'class': cls, 'data-id': reg.id, d: reg.d });
+      byId[reg.id] = p; regionById[reg.id] = reg;
+      gRegions.appendChild(p);
+    });
+    // Painted last so its white border sits on top of the neighbours.
+    [spec.highlight, revealId].forEach(function (id) { if (id && byId[id]) gRegions.appendChild(byId[id]); });
+    svg.appendChild(gRegions);
+
+    // A ring makes tiny states (and D.C.) easy to spot on a phone.
+    var ringed = [];
+    [spec.highlight, revealId].forEach(function (id) {
+      if (id && regionById[id] && regionById[id].small && ringed.indexOf(id) === -1) ringed.push(id);
+    });
+    ringed.forEach(function (id) {
+      var ring = ringFor(regionById[id]);
+      if (!ring) return;
+      var g = svgEl('g', { 'class': 'map-ring' + (id === revealId ? ' is-reveal' : '') });
+      g.appendChild(svgEl('circle', { 'class': 'ring-halo', cx: ring.cx, cy: ring.cy, r: ring.r }));
+      g.appendChild(svgEl('circle', { 'class': 'ring-line', cx: ring.cx, cy: ring.cy, r: ring.r }));
+      svg.appendChild(g);
+    });
+
+    // The star sits on the capital. A card whose answer is the capital has no
+    // star until the reveal, which shows it together with the capital's name.
+    var starId = spec.star || (revealed && spec.revealLabel ? (spec.revealHighlight || spec.highlight) : null);
+    var xy = starId ? capitalXY(mapData, starId) : null;
+    if (xy) {
+      var sg = svgEl('g', { 'class': 'map-star' + (revealed ? ' is-done' : ''), transform: 'translate(' + xy[0] + ' ' + xy[1] + ')' });
+      sg.appendChild(svgEl('polygon', { 'class': 'map-star-shape', points: starPoints(0, 0, STAR_OUTER, STAR_INNER) }));
+      svg.appendChild(sg);
+      if (revealed && spec.revealLabel) {
+        var pl = labelPlacement(xy[0], xy[1], spec.revealLabel, { width: W, height: H, fontSize: LABEL_FONT, starRadius: STAR_OUTER });
+        var lg = svgEl('g', { 'class': 'map-label' });
+        ['map-label-halo', 'map-label-text'].forEach(function (c) {
+          var t = svgEl('text', { 'class': c, x: pl.x, y: pl.y, 'text-anchor': pl.anchor, 'font-size': LABEL_FONT });
+          t.textContent = spec.revealLabel;
+          lg.appendChild(t);
+        });
+        svg.appendChild(lg);
+      }
+    }
+    return svg;
+  }
+
+  function creditLine(label, cr) {
+    if (!cr) return null;
+    var line = h('p', { class: 'img-credit' }, label + ': ' + (cr.author || 'Unknown') + ' · ');
+    if (cr.licenseUrl) line.appendChild(h('a', { href: cr.licenseUrl, target: '_blank', rel: 'noopener', text: cr.license || 'Licence' }));
+    else line.appendChild(document.createTextNode(cr.license || ''));
+    return line;
+  }
+
   function buildPlay(cs) {
     var card = cs.card, meta = run.meta;
     var r = {}; // element refs
@@ -606,13 +930,44 @@
       h('span', { class: 'title', text: run.grouped ? run.groupName : meta.title }),
       r.streak, r.count);
 
-    r.img = h('img', { src: card.image, alt: card.imageAlt || '', decoding: 'async' });
-    r.stage = h('div', { class: 'stage' }, r.img);
-    r.img.addEventListener('error', function () {
+    // The stage is always the same 16:10 box: a picture, the map, or big text.
+    var stageType = stageKind(card);
+    var spec = card.map || {};
+    r.prompt = card.prompt && card.prompt.name ? promptBanner(card.prompt) : null;
+    // Text-only cards show the name large inside the stage, so the banner keeps only its lead
+    // (the name stays in the DOM for screen readers, visually hidden).
+    if (r.prompt && stageType === 'text') r.prompt.classList.add('prompt-leadonly');
+    r.img = null;
+    r.mapData = null;
+    r.stage = h('div', { class: 'stage' + (stageType === 'map' ? ' stage-map' : '') + (stageType === 'text' ? ' stage-text' : '') });
+
+    function stageFallback() {
       if (!r.stage.querySelector('.img-fallback')) {
         r.stage.appendChild(h('div', { class: 'img-fallback', text: 'The picture did not load. You can still play with the clues!' }));
       }
-    });
+    }
+    function stageImg(src, alt) {
+      var img = h('img', { src: src, alt: alt || '', decoding: 'async' });
+      img.addEventListener('error', stageFallback);
+      return img;
+    }
+    function drawMap(revealed) {
+      if (!r.mapData) return;
+      r.stage.replaceChildren(buildMapSvg(r.mapData, spec, revealed));
+    }
+
+    if (stageType === 'image') {
+      r.img = stageImg(card.image, card.imageAlt || '');
+      r.stage.appendChild(r.img);
+    } else if (stageType === 'map') {
+      fetchMap().then(function (d) {
+        r.mapData = d;
+        drawMap(cs.over);
+      }, stageFallback);
+    } else {
+      r.stage.appendChild(h('div', { class: 'stage-name size-' + promptSize(card.prompt && card.prompt.name),
+        'aria-hidden': 'true', text: ((card.prompt && card.prompt.name) || '') + ((card.prompt && card.prompt.tail) || '?') }));
+    }
 
     r.clues = h('ol', { class: 'clues' });
     card.starterClues.forEach(function (c) { r.clues.appendChild(clueItem(c, false, false)); });
@@ -649,7 +1004,7 @@
 
     r.result = h('section', { class: 'result', hidden: true });
 
-    mount(header, r.stage,
+    mount(header, r.prompt, r.stage,
       h('h2', { class: 'section-label', text: 'CLUES' }), r.clues,
       r.tried, r.playArea, r.lifelines, r.revealWrap, r.result);
 
@@ -784,8 +1139,18 @@
       d.stars[card.id] = stars;
       saveDeckState(run.meta.id, d);
 
-      var usedReveal = false;
-      if (card.revealImage) { r.img.src = card.revealImage; usedReveal = true; }
+      // What the stage shows now decides which credit line goes under the result.
+      var shown = 'none';
+      if (stageType === 'image') {
+        shown = 'image';
+        if (card.revealImage) { r.img.src = card.revealImage; shown = 'reveal'; }
+      } else if (stageType === 'map') {
+        shown = 'map';
+        drawMap(true);
+      } else if (card.revealImage) {
+        r.stage.replaceChildren(stageImg(card.revealImage, card.revealAlt || ''));
+        shown = 'reveal';
+      }
       r.count.textContent = Math.min(seenCount(), total) + '/' + total;
       updateStreak();
 
@@ -793,11 +1158,11 @@
       r.lifelines.hidden = true;
       r.revealWrap.hidden = true;
       r.input.blur();
-      buildResult(won, stars, usedReveal);
+      buildResult(won, stars, shown);
       if (won && !reducedMotion) confetti();
     }
 
-    function buildResult(won, stars, usedRevealImage) {
+    function buildResult(won, stars, shown) {
       var isLast = run.idx >= run.queue.length - 1;
       var praise = pick(won ? PRAISE_WON : PRAISE_REVEALED);
       var head = h('div', { class: 'answer-head' + (won ? '' : ' revealed'), tabindex: '-1' });
@@ -827,13 +1192,10 @@
         facts.forEach(function (f) { factCard.appendChild(f); });
         r.result.appendChild(factCard);
       }
-      var cr = usedRevealImage && card.revealCredit ? card.revealCredit : card.credit;
       var line = null;
-      if (cr) {
-        line = h('p', { class: 'img-credit' }, 'Picture: ' + (cr.author || 'Unknown') + ' · ');
-        if (cr.licenseUrl) line.appendChild(h('a', { href: cr.licenseUrl, target: '_blank', rel: 'noopener', text: cr.license || 'Licence' }));
-        else line.appendChild(document.createTextNode(cr.license || ''));
-      }
+      if (shown === 'map') line = creditLine('Map', mapCredit);
+      else if (shown === 'reveal') line = creditLine('Picture', card.revealCredit || card.credit);
+      else if (shown === 'image') line = creditLine('Picture', card.credit);
       var next = h('button', { class: 'btn big', type: 'button', text: isLast ? 'See results →' : 'Next Mystery →' });
       next.addEventListener('click', function () {
         run.idx += 1;

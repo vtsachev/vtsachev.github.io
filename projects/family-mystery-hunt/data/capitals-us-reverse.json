@@ -1,0 +1,2655 @@
+{
+ "id": "capstate",
+ "cards": [
+  {
+   "id": "capstate_001",
+   "answer": "Alabama",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Georgia",
+    "Mississippi",
+    "Tennessee",
+    "Florida",
+    "Louisiana",
+    "Arkansas"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Montgomery",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Flying School",
+     "text": "In 1910 the Wright brothers opened the first flying school in the country here."
+    },
+    {
+     "hook": "Biscuit Team",
+     "text": "A minor league baseball team here is called the Biscuits and plays in an old railroad building."
+    },
+    {
+     "hook": "Trolley Town",
+     "text": "In 1886 this city started one of the first electric streetcar systems that covered a whole town."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Bus Hero",
+     "text": "In 1955 Rosa Parks refused to give up her bus seat in this state's capital, sparking a famous bus boycott."
+    },
+    {
+     "hook": "Sweet Home",
+     "text": "A famous rock song calls this state \"Sweet Home\"."
+    }
+   ],
+   "funFact": "Streetcars here ran on electricity so early that the system got the nickname Lightning Route.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "AL",
+    "revealHighlight": "AL",
+    "revealLabel": "Montgomery"
+   }
+  },
+  {
+   "id": "capstate_002",
+   "answer": "Alaska",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Hawaii",
+    "Washington",
+    "Montana",
+    "Wyoming",
+    "Idaho",
+    "Oregon"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Juneau",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "No Roads In",
+     "text": "You cannot drive here from anywhere else, so people arrive by boat or by plane."
+    },
+    {
+     "hook": "River Of Ice",
+     "text": "A huge blue glacier about thirteen miles long flows down a valley just outside town."
+    },
+    {
+     "hook": "Whale Watching",
+     "text": "Boats take visitors out to see humpback whales, bald eagles and sea lions near this gold rush town."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Tallest Peak",
+     "text": "The tallest mountain in North America, Denali, rises more than twenty thousand feet in this state."
+    },
+    {
+     "hook": "Biggest of All",
+     "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
+    }
+   ],
+   "funFact": "This capital covers more land than the whole state of Rhode Island, yet no road leads in or out.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "AK",
+    "revealHighlight": "AK",
+    "revealLabel": "Juneau"
+   }
+  },
+  {
+   "id": "capstate_003",
+   "answer": "Arizona",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Mexico",
+    "California",
+    "Nevada",
+    "Utah",
+    "Colorado",
+    "Texas"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Phoenix",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Ballpark Pool",
+     "text": "A baseball stadium here has a swimming pool beyond the outfield fence and a roof that opens."
+    },
+    {
+     "hook": "Giant Cactus",
+     "text": "A garden here shows off tall saguaro cactuses that can grow arms and live more than a hundred years."
+    },
+    {
+     "hook": "Scorching Summers",
+     "text": "Summers here are so hot that the sidewalks can be too warm for bare feet."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Mile-Deep Gap",
+     "text": "A famous canyon more than a mile deep, carved by a mighty river, stretches across this state."
+    },
+    {
+     "hook": "Bird of Fire",
+     "text": "The capital city is named after a legendary bird that rises from its own ashes."
+    }
+   ],
+   "funFact": "The city was built near ruins of ancient canals, so its founders named it after a bird that rises from old ashes.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "AZ",
+    "revealHighlight": "AZ",
+    "revealLabel": "Phoenix"
+   }
+  },
+  {
+   "id": "capstate_004",
+   "answer": "Arkansas",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Tennessee",
+    "Mississippi",
+    "Missouri",
+    "Oklahoma",
+    "Louisiana",
+    "Texas"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Little Rock",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Big Dam Bridge",
+     "text": "A giant bridge just for walkers and bikers, called the Big Dam Bridge, stretches over the river here."
+    },
+    {
+     "hook": "Cows And Goats",
+     "text": "A charity here sends farm animals like cows, goats and chickens to families around the world."
+    },
+    {
+     "hook": "Climb The Peak",
+     "text": "Families hike up a steep, pointy mountain on the edge of town for a view of the river valley."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Natural State",
+     "text": "It is nicknamed the Natural State, and its capital is called Little Rock."
+    },
+    {
+     "hook": "Silent Ending",
+     "text": "Its name ends just like its neighbor Kansas, but here the last S is silent."
+    }
+   ],
+   "funFact": "The Big Dam Bridge is over 4,000 feet long and rises 90 feet above the river.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "AR",
+    "revealHighlight": "AR",
+    "revealLabel": "Little Rock"
+   }
+  },
+  {
+   "id": "capstate_005",
+   "answer": "California",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Nevada",
+    "Oregon",
+    "Arizona",
+    "Washington",
+    "Utah",
+    "Hawaii"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Sacramento",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Rush Boardwalk",
+     "text": "Wooden sidewalks and old steamboats line a riverfront district that looks like the Wild West."
+    },
+    {
+     "hook": "Train Museum",
+     "text": "A museum here has giant old steam locomotives you can walk right up to and climb aboard."
+    },
+    {
+     "hook": "Pony Express Finish",
+     "text": "Riders on fast horses carried mail across the country and ended their long trail in this city."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Most People",
+     "text": "More people live here than in any other U.S. state."
+    },
+    {
+     "hook": "Movie Town",
+     "text": "Most big movies are made in a famous neighborhood here with giant white letters on a hillside."
+    }
+   ],
+   "funFact": "This capital calls itself the farm-to-fork capital because farms all around grow fruits and vegetables for the whole country.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "CA",
+    "revealHighlight": "CA",
+    "revealLabel": "Sacramento"
+   }
+  },
+  {
+   "id": "capstate_006",
+   "answer": "Colorado",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Utah",
+    "Wyoming",
+    "New Mexico",
+    "Nebraska",
+    "Kansas",
+    "Arizona"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Denver",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Mile High",
+     "text": "One step on the Capitol stairs here is marked as exactly one mile, or 5,280 feet, above sea level."
+    },
+    {
+     "hook": "Coin Factory",
+     "text": "A mint here makes real coins, like the quarters and pennies in your piggy bank."
+    },
+    {
+     "hook": "Horse Team",
+     "text": "The football team here is named after a wild horse that bucks, and it plays at a big stadium."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Mile High",
+     "text": "The capital city is one mile above sea level, and a step on the capitol building marks the exact spot."
+    },
+    {
+     "hook": "Big Letter",
+     "text": "The big red letter wrapped around the golden sun is the first letter of this state's name."
+    }
+   ],
+   "funFact": "Its nickname is the Mile High City because the Capitol steps are marked at exactly 5,280 feet above sea level.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "CO",
+    "revealHighlight": "CO",
+    "revealLabel": "Denver"
+   }
+  },
+  {
+   "id": "capstate_007",
+   "answer": "Connecticut",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Rhode Island",
+    "Massachusetts",
+    "New Jersey",
+    "Delaware",
+    "New Hampshire",
+    "Vermont"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Hartford",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Famous Author",
+     "text": "The author of Tom Sawyer lived in a bright brick house here that looks a bit like a steamboat."
+    },
+    {
+     "hook": "Insurance Capital",
+     "text": "This city is known as the insurance capital of the world, with many tall office towers."
+    },
+    {
+     "hook": "Hiding Tree",
+     "text": "A story says a huge oak tree here once hid an important paper from the king's men."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Burger Birthplace",
+     "text": "A tiny lunch counter in New Haven here says it served the very first hamburger sandwich, back in 1900."
+    },
+    {
+     "hook": "New England Corner",
+     "text": "It is the southernmost state in New England, tucked between New York and Rhode Island."
+    }
+   ],
+   "funFact": "Two famous writers, Mark Twain and Harriet Beecher Stowe, lived as neighbors here.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "CT",
+    "revealHighlight": "CT",
+    "revealLabel": "Hartford"
+   }
+  },
+  {
+   "id": "capstate_008",
+   "answer": "Delaware",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Maryland",
+    "New Jersey",
+    "Rhode Island",
+    "Connecticut",
+    "Pennsylvania",
+    "Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Dover",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Monster Mile",
+     "text": "A famous car racetrack here is nicknamed the Monster Mile and has a giant monster statue."
+    },
+    {
+     "hook": "Giant Planes",
+     "text": "At a museum here, visitors can walk around huge cargo planes parked on an air base."
+    },
+    {
+     "hook": "Tavern Vote",
+     "text": "A tavern here hosted the vote in 1787 that made its state the first to approve the Constitution."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "President's Home",
+     "text": "President Joe Biden has lived here since he was a boy."
+    },
+    {
+     "hook": "Number One",
+     "text": "It was the very first state to approve the U.S. Constitution, so it is nicknamed the First State."
+    }
+   ],
+   "funFact": "Its state is nicknamed the First State because its leaders were the first to approve the Constitution.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "DE",
+    "revealHighlight": "DE",
+    "revealLabel": "Dover"
+   }
+  },
+  {
+   "id": "capstate_009",
+   "answer": "Florida",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Georgia",
+    "Alabama",
+    "Louisiana",
+    "Hawaii",
+    "Texas",
+    "South Carolina"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Tallahassee",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Striped Capitol",
+     "text": "An old capitol building here has bright red-and-white striped awnings like a candy shop."
+    },
+    {
+     "hook": "Spring Boat Ride",
+     "text": "Glass-bottom boats nearby float over one of the biggest and deepest freshwater springs in the world."
+    },
+    {
+     "hook": "Garnet And Gold",
+     "text": "Football fans here cheer for the Seminoles in garnet and gold at a big college stadium."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Rocket Coast",
+     "text": "Rockets carrying astronauts to space blast off from Cape Canaveral here."
+    },
+    {
+     "hook": "Mouse House",
+     "text": "Walt Disney World is here, in the Sunshine State."
+    }
+   ],
+   "funFact": "This capital is not near the beach, since it sits inland among hills and giant oak trees that arch over the roads.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "FL",
+    "revealHighlight": "FL",
+    "revealLabel": "Tallahassee"
+   }
+  },
+  {
+   "id": "capstate_010",
+   "answer": "Georgia",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Florida",
+    "Alabama",
+    "South Carolina",
+    "North Carolina",
+    "Tennessee",
+    "Mississippi"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Atlanta",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Fizzy Drink",
+     "text": "A famous fizzy soda was invented here in 1886 by a pharmacist, and it first cost five cents a glass."
+    },
+    {
+     "hook": "Whale Sharks",
+     "text": "A giant aquarium here has whale sharks, the biggest fish in the sea, swimming above your head."
+    },
+    {
+     "hook": "Busy Airport",
+     "text": "One of the busiest airports in the world is here, with planes taking off all day long."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Dream Speaker",
+     "text": "Martin Luther King Jr. was born and grew up in its capital city."
+    },
+    {
+     "hook": "Peach State",
+     "text": "It is nicknamed the Peach State, and its capital is Atlanta."
+    }
+   ],
+   "funFact": "The soda first sold here for five cents a glass at a drugstore soda fountain in 1886.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "GA",
+    "revealHighlight": "GA",
+    "revealLabel": "Atlanta"
+   }
+  },
+  {
+   "id": "capstate_011",
+   "answer": "Hawaii",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Alaska",
+    "California",
+    "Florida",
+    "Washington",
+    "Oregon",
+    "Louisiana"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Honolulu",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Surf Lessons",
+     "text": "Visitors learn to surf on gentle waves at a long, famous beach here."
+    },
+    {
+     "hook": "Volcano Crater",
+     "text": "Families hike up the rim of an old volcano crater here that looks like a giant bowl."
+    },
+    {
+     "hook": "Rainbow Ice",
+     "text": "Kids eat shaved ice covered in colorful fruit syrup, often with ice cream hiding at the bottom."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Fire Mountains",
+     "text": "These islands were built by volcanoes, and some of them are still active."
+    },
+    {
+     "hook": "All Islands",
+     "text": "It is the only U.S. state made up entirely of islands."
+    }
+   ],
+   "funFact": "A royal palace here had electric lights before the White House did.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "HI",
+    "revealHighlight": "HI",
+    "revealLabel": "Honolulu"
+   }
+  },
+  {
+   "id": "capstate_012",
+   "answer": "Idaho",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Montana",
+    "Wyoming",
+    "Oregon",
+    "Washington",
+    "Utah",
+    "Nevada"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Boise",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Blue Field",
+     "text": "A college football team here plays on bright blue turf instead of green grass."
+    },
+    {
+     "hook": "Float The River",
+     "text": "On hot days, people float down the river in tubes right through the middle of town."
+    },
+    {
+     "hook": "City Of Trees",
+     "text": "Its nickname is the City of Trees, and a long path winds under big cottonwoods beside the river."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Spud King",
+     "text": "It grows more potatoes than any other state."
+    },
+    {
+     "hook": "Tater Plates",
+     "text": "Its license plates proudly say 'Famous Potatoes'."
+    }
+   ],
+   "funFact": "Hot water from deep underground has warmed buildings here since 1892, making it a pioneer of this kind of heating.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "ID",
+    "revealHighlight": "ID",
+    "revealLabel": "Boise"
+   }
+  },
+  {
+   "id": "capstate_013",
+   "answer": "Illinois",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Indiana",
+    "Iowa",
+    "Wisconsin",
+    "Missouri",
+    "Michigan",
+    "Ohio"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Springfield",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Lincoln's Home",
+     "text": "The 16th president lived here for 24 years, and visitors can tour his house and his tomb."
+    },
+    {
+     "hook": "Stick Dog",
+     "text": "A hot dog dipped in batter and served on a stick was first made at a diner here, people say."
+    },
+    {
+     "hook": "Tall Dome",
+     "text": "The dome on the state capitol here is taller than the dome on the national Capitol in Washington."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Deep Dish",
+     "text": "Its biggest city, on the shore of Lake Michigan, is famous for deep-dish pizza and is nicknamed the Windy City."
+    },
+    {
+     "hook": "Lincoln's Land",
+     "text": "Abraham Lincoln lived here before he became president, and the license plates say 'Land of Lincoln'."
+    }
+   ],
+   "funFact": "Abraham Lincoln practiced law here and left from this city in 1861 to become president.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "IL",
+    "revealHighlight": "IL",
+    "revealLabel": "Springfield"
+   }
+  },
+  {
+   "id": "capstate_014",
+   "answer": "Indiana",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Illinois",
+    "Ohio",
+    "Kentucky",
+    "Michigan",
+    "Iowa",
+    "Wisconsin"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Indianapolis",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Speedway",
+     "text": "Race cars zoom around a famous track here for 500 miles, and the winner kisses a line of old bricks."
+    },
+    {
+     "hook": "Giant Kids Museum",
+     "text": "One of the biggest children's museums in the world is here, with a real dinosaur dig and a huge glass sculpture."
+    },
+    {
+     "hook": "Circle Plan",
+     "text": "This city was planned on paper before it was built, with streets spreading out from a big circle."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Hoosiers",
+     "text": "People from this state are called Hoosiers, and nobody is quite sure why."
+    },
+    {
+     "hook": "Capital Clue",
+     "text": "Its capital city's name is just the state's own name with 'polis' added on the end."
+    }
+   ],
+   "funFact": "The Colts play football here, the Pacers play basketball here, and race cars fill the track every May.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "IN",
+    "revealHighlight": "IN",
+    "revealLabel": "Indianapolis"
+   }
+  },
+  {
+   "id": "capstate_015",
+   "answer": "Iowa",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Illinois",
+    "Nebraska",
+    "Minnesota",
+    "Missouri",
+    "Kansas",
+    "Ohio"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Des Moines",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Dome",
+     "text": "The dome on the state capitol here is covered in real gold leaf and shines in the sun."
+    },
+    {
+     "hook": "Two Rivers",
+     "text": "Two rivers meet right beside downtown here, and one is named for a furry animal with a ringed tail."
+    },
+    {
+     "hook": "Letter Art",
+     "text": "A free sculpture park here has a giant white statue of a person made out of steel letters."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "River Sandwich",
+     "text": "Its east and west borders are both big rivers: the Mississippi and the Missouri."
+    },
+    {
+     "hook": "Corn King",
+     "text": "It grows more corn than any other state, and its capital is Des Moines."
+    }
+   ],
+   "funFact": "At the big fair here, a life-size cow carved from butter has been a favorite sight since 1911.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "IA",
+    "revealHighlight": "IA",
+    "revealLabel": "Des Moines"
+   }
+  },
+  {
+   "id": "capstate_016",
+   "answer": "Kansas",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Nebraska",
+    "Oklahoma",
+    "Missouri",
+    "Iowa",
+    "Colorado",
+    "Arkansas"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Topeka",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Climb The Dome",
+     "text": "Visitors can climb 296 steps up inside the capitol dome and step out onto a high balcony."
+    },
+    {
+     "hook": "Carousel And Train",
+     "text": "A park here has a carousel built in 1908 and a little train that kids can ride."
+    },
+    {
+     "hook": "Search Engine Name",
+     "text": "For a month in 2010 the mayor changed this city's name to that of a famous search engine."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Sunflower State",
+     "text": "It is nicknamed the Sunflower State, and it sits right in the middle of the country."
+    },
+    {
+     "hook": "Dorothy's Home",
+     "text": "In The Wizard of Oz, a tornado carries Dorothy and Toto away from their farm in this state."
+    }
+   ],
+   "funFact": "In 2010 the mayor temporarily renamed this city after a famous search engine to try to win a contest.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "KS",
+    "revealHighlight": "KS",
+    "revealLabel": "Topeka"
+   }
+  },
+  {
+   "id": "capstate_017",
+   "answer": "Kentucky",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Tennessee",
+    "West Virginia",
+    "Virginia",
+    "Ohio",
+    "Indiana",
+    "Missouri"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Frankfort",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Flower Clock",
+     "text": "A giant working clock made of flower beds blooms on the capitol grounds here."
+    },
+    {
+     "hook": "Pioneer Grave",
+     "text": "The famous frontiersman Daniel Boone is buried in a cemetery on a hill overlooking the river here."
+    },
+    {
+     "hook": "Tiny Capital",
+     "text": "Only about 28,000 people live here, so it is one of the smallest state capitals."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Run for Roses",
+     "text": "The most famous horse race in America is run here on the first Saturday in May."
+    },
+    {
+     "hook": "Fried Chicken",
+     "text": "Colonel Sanders first served his famous fried chicken here, and his restaurants are named after this state."
+    }
+   ],
+   "funFact": "A working clock built from living flowers sits on the capitol lawn here, so the time is told by blossoms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "KY",
+    "revealHighlight": "KY",
+    "revealLabel": "Frankfort"
+   }
+  },
+  {
+   "id": "capstate_018",
+   "answer": "Louisiana",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Mississippi",
+    "Alabama",
+    "Texas",
+    "Florida",
+    "Arkansas",
+    "Georgia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Baton Rouge",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Live Tiger",
+     "text": "A real tiger named Mike lives in a big habitat next to a football stadium here."
+    },
+    {
+     "hook": "Tallest Capitol",
+     "text": "The capitol building here is the tallest state capitol in the country, with a tower of 450 feet."
+    },
+    {
+     "hook": "Ocean Ships",
+     "text": "Huge ocean ships sail up a mighty river to reach the busy port here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Parade Beads",
+     "text": "At Mardi Gras in New Orleans here, people on parade floats toss beads to the crowd."
+    },
+    {
+     "hook": "Boot Shape",
+     "text": "On a map this state is shaped like a boot, right where the Mississippi River meets the sea."
+    }
+   ],
+   "funFact": "The capitol tower here is taller than the one on the national Capitol in Washington.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "LA",
+    "revealHighlight": "LA",
+    "revealLabel": "Baton Rouge"
+   }
+  },
+  {
+   "id": "capstate_019",
+   "answer": "Maine",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Hampshire",
+    "Vermont",
+    "Massachusetts",
+    "Alaska",
+    "Washington",
+    "Michigan"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Augusta",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Wooden Fort",
+     "text": "A fort built in 1754 from wooden logs still stands beside the river here."
+    },
+    {
+     "hook": "Wisdom On Top",
+     "text": "A statue called Wisdom stands on top of the granite dome of the capitol here."
+    },
+    {
+     "hook": "Small Capital",
+     "text": "Fewer than 20,000 people live here, so it is one of the smallest capitals."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "One Neighbor",
+     "text": "It is the only state that touches exactly one other state."
+    },
+    {
+     "hook": "Top Corner",
+     "text": "It is the state in the far top right corner of the map, next to Canada."
+    }
+   ],
+   "funFact": "This capital belongs to the state that catches most of the lobsters eaten in the country.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "ME",
+    "revealHighlight": "ME",
+    "revealLabel": "Augusta"
+   }
+  },
+  {
+   "id": "capstate_020",
+   "answer": "Maryland",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Delaware",
+    "Virginia",
+    "Pennsylvania",
+    "West Virginia",
+    "New Jersey",
+    "Georgia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Annapolis",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Hat Toss",
+     "text": "Graduates of a famous naval school here throw their caps high in the air."
+    },
+    {
+     "hook": "Sailing Capital",
+     "text": "So many sailboats fill the harbor that this city is nicknamed the sailing capital of the world."
+    },
+    {
+     "hook": "Old State House",
+     "text": "Its state house is the oldest in the country still used by lawmakers every year."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Orange Bird",
+     "text": "The state bird is an orange-and-black oriole, and a famous baseball team in the biggest city shares its name."
+    },
+    {
+     "hook": "Capital Hugger",
+     "text": "This small East Coast state wraps around Washington, D.C., on three sides."
+    }
+   ],
+   "funFact": "Each year, students at the naval school here climb a greased stone pillar to swap a hat on top.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MD",
+    "revealHighlight": "MD",
+    "revealLabel": "Annapolis"
+   }
+  },
+  {
+   "id": "capstate_021",
+   "answer": "Massachusetts",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Connecticut",
+    "Rhode Island",
+    "New Hampshire",
+    "Maine",
+    "New York",
+    "Pennsylvania"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Boston",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Green Monster",
+     "text": "A baseball park here has a giant green wall in left field called the Green Monster."
+    },
+    {
+     "hook": "Swan Boats",
+     "text": "Pedal-powered swan boats glide around a pond in a public garden here."
+    },
+    {
+     "hook": "Duckling Statues",
+     "text": "Bronze statues of a mother duck and her ducklings stand in a park here from a favorite picture book."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Pilgrim Landing",
+     "text": "The Pilgrims landed here on the Mayflower in 1620 and later held a famous Thanksgiving feast."
+    },
+    {
+     "hook": "Tea Party",
+     "text": "In 1773 angry colonists dumped chests of tea into the harbor of its capital city, Boston."
+    }
+   ],
+   "funFact": "Cows once grazed in the oldest public park in the country, and this city also opened the first subway.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MA",
+    "revealHighlight": "MA",
+    "revealLabel": "Boston"
+   }
+  },
+  {
+   "id": "capstate_022",
+   "answer": "Michigan",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Wisconsin",
+    "Ohio",
+    "Minnesota",
+    "Indiana",
+    "Illinois",
+    "New York"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Lansing",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Old Cars",
+     "text": "Famous cars were built here by a man named Olds, and his factory made this a car town."
+    },
+    {
+     "hook": "Lugnuts",
+     "text": "The baseball team here is named for the nuts that hold a car's wheels on."
+    },
+    {
+     "hook": "Spartans Next Door",
+     "text": "A big college next door is home to the Spartans, who cheer in green and white."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Motor City",
+     "text": "Henry Ford built his cars here, and its biggest city, Detroit, is called Motor City."
+    },
+    {
+     "hook": "Mitten Map",
+     "text": "It looks like a mitten on the map and touches four of the five Great Lakes."
+    }
+   ],
+   "funFact": "The rock band REO Speedwagon took its name from a truck made at a car company here.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MI",
+    "revealHighlight": "MI",
+    "revealLabel": "Lansing"
+   }
+  },
+  {
+   "id": "capstate_023",
+   "answer": "Minnesota",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Wisconsin",
+    "Iowa",
+    "North Dakota",
+    "South Dakota",
+    "Michigan",
+    "Alaska"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Saint Paul",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Twin Pair",
+     "text": "This city and its neighbor across the river are called the Twin Cities."
+    },
+    {
+     "hook": "Ice Palace",
+     "text": "Every winter a carnival here builds giant castles out of ice blocks."
+    },
+    {
+     "hook": "Snoopy Statues",
+     "text": "Statues of Snoopy and Charlie Brown stand here, because the cartoonist who drew them grew up in this city."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Wet Wonderland",
+     "text": "The license plates say 'Land of 10,000 Lakes', and there are really more than eleven thousand."
+    },
+    {
+     "hook": "Indoor Coasters",
+     "text": "A giant mall here has an indoor theme park with roller coasters inside."
+    }
+   ],
+   "funFact": "The winter carnival here has built huge ice palaces since 1886, and some have towers of glittering ice.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MN",
+    "revealHighlight": "MN",
+    "revealLabel": "Saint Paul"
+   }
+  },
+  {
+   "id": "capstate_024",
+   "answer": "Mississippi",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Alabama",
+    "Louisiana",
+    "Arkansas",
+    "Tennessee",
+    "Georgia",
+    "Missouri"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Jackson",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Pretend River",
+     "text": "A children's museum here has a pretend river where kids can go fishing."
+    },
+    {
+     "hook": "Dinosaur Models",
+     "text": "A nature museum here has life-size dinosaur models, aquariums and a sandbox for digging."
+    },
+    {
+     "hook": "Zoo Train",
+     "text": "A zoo here has a little train and a carousel to ride."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Frog Maker",
+     "text": "Jim Henson, who created Kermit the Frog and the Muppets, was born here."
+    },
+    {
+     "hook": "Spelling Champ",
+     "text": "Its name has four S's, four I's and two P's, and it shares that name with a mighty river."
+    }
+   ],
+   "funFact": "Famous author Eudora Welty lived her whole adult life in a house here, and visitors can tour it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MS",
+    "revealHighlight": "MS",
+    "revealLabel": "Jackson"
+   }
+  },
+  {
+   "id": "capstate_025",
+   "answer": "Missouri",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Kansas",
+    "Illinois",
+    "Arkansas",
+    "Iowa",
+    "Kentucky",
+    "Oklahoma"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Jefferson City",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Ceres On Top",
+     "text": "A statue of a Roman grain goddess named Ceres stands atop the capitol dome."
+    },
+    {
+     "hook": "Bluff Capitol",
+     "text": "The capitol sits high on a bluff over a long muddy river."
+    },
+    {
+     "hook": "Bike Trail",
+     "text": "A famous bike trail follows an old railroad track beside the river near here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Giant Arch",
+     "text": "A shiny steel arch 630 feet tall, the tallest monument in the country, stands by the river in St. Louis here."
+    },
+    {
+     "hook": "Show Me",
+     "text": "It is nicknamed the Show-Me State."
+    }
+   ],
+   "funFact": "The capitol's dome is topped by a statue of Ceres, goddess of grain, in a state with plenty of farms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MO",
+    "revealHighlight": "MO",
+    "revealLabel": "Jefferson City"
+   }
+  },
+  {
+   "id": "capstate_026",
+   "answer": "Montana",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Idaho",
+    "Wyoming",
+    "North Dakota",
+    "South Dakota",
+    "Washington",
+    "Colorado"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Helena",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Street",
+     "text": "Gold found in a gulch here in 1864 started a boom, and the main street still follows that gulch."
+    },
+    {
+     "hook": "Boat Gates",
+     "text": "Boats glide down a river north of here between steep cliffs that Lewis and Clark named the Gates of the Mountains."
+    },
+    {
+     "hook": "Small Capital",
+     "text": "This small capital sits in a valley ringed by mountains, and a hiking trail climbs the one right above downtown."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Ice Park",
+     "text": "Glacier National Park is here, right up against the border with Canada."
+    },
+    {
+     "hook": "Big Sky",
+     "text": "It is nicknamed Big Sky Country, and its name comes from the Spanish word for mountain."
+    }
+   ],
+   "funFact": "Gold diggers found a rich gold spot called Last Chance Gulch here in 1864, and the city grew up right on top of it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "MT",
+    "revealHighlight": "MT",
+    "revealLabel": "Helena"
+   }
+  },
+  {
+   "id": "capstate_027",
+   "answer": "Nebraska",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Kansas",
+    "Iowa",
+    "South Dakota",
+    "Oklahoma",
+    "Wyoming",
+    "Missouri"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Lincoln",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Seed Sower",
+     "text": "A statue of a farmer scattering seeds stands on top of a tall tower on the capitol here."
+    },
+    {
+     "hook": "Sea Of Red",
+     "text": "On football days, fans in red fill a huge stadium here, and every game has been sold out since 1962."
+    },
+    {
+     "hook": "Bread Pockets",
+     "text": "Hot bread pockets stuffed with beef and cabbage, called runzas, started at a drive-in restaurant here in 1949."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Corn Fans",
+     "text": "Its state university's football team is called the Cornhuskers."
+    },
+    {
+     "hook": "Two Cities",
+     "text": "Its biggest city is Omaha, and its capital is named after President Lincoln."
+    }
+   ],
+   "funFact": "A farmer statue called the Sower tops a capitol tower about four hundred feet tall, so the building looks like a skyscraper on the plains.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NE",
+    "revealHighlight": "NE",
+    "revealLabel": "Lincoln"
+   }
+  },
+  {
+   "id": "capstate_028",
+   "answer": "Nevada",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Utah",
+    "Arizona",
+    "California",
+    "Idaho",
+    "New Mexico",
+    "Oregon"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Carson City",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Coin Letters",
+     "text": "Coins stamped with the letters CC were made in a mint here more than a hundred years ago."
+    },
+    {
+     "hook": "Steam Trains",
+     "text": "Old steam trains once hauled silver ore here, and a railroad museum now shows them off."
+    },
+    {
+     "hook": "Tahoe Close",
+     "text": "A huge, clear mountain lake with beaches and ski slopes is only a short drive from this small capital."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Giant Dam",
+     "text": "Hoover Dam, a concrete wall as tall as a 60-story building, holds back a river on its border."
+    },
+    {
+     "hook": "Neon City",
+     "text": "Its biggest city, Las Vegas, glows with so many lights that astronauts can spot it from space."
+    }
+   ],
+   "funFact": "Carson City is one of the smallest U.S. state capitals, with about 58,000 people, and it sits at the foot of tall mountains.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NV",
+    "revealHighlight": "NV",
+    "revealLabel": "Carson City"
+   }
+  },
+  {
+   "id": "capstate_029",
+   "answer": "New Hampshire",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Vermont",
+    "Maine",
+    "Massachusetts",
+    "Connecticut",
+    "Rhode Island",
+    "New York"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Concord",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Wild West Wagons",
+     "text": "Famous stagecoaches built here carried passengers across the Wild West in the 1800s."
+    },
+    {
+     "hook": "Gold Eagle",
+     "text": "A shiny gold dome topped with an eagle sits on a state house built of local granite."
+    },
+    {
+     "hook": "River Town",
+     "text": "The Merrimack River winds through this small capital, which is a short drive from lakes and mountains."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Early Voters",
+     "text": "Every four years it holds the first primary election in the race for president."
+    },
+    {
+     "hook": "Granite State",
+     "text": "It is called the Granite State, and its motto is 'Live Free or Die'."
+    }
+   ],
+   "funFact": "The state house here, finished in 1819, is the oldest one where lawmakers still meet in the original rooms.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NH",
+    "revealHighlight": "NH",
+    "revealLabel": "Concord"
+   }
+  },
+  {
+   "id": "capstate_030",
+   "answer": "New Jersey",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New York",
+    "Delaware",
+    "Pennsylvania",
+    "Connecticut",
+    "Maryland",
+    "Rhode Island"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Trenton",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Bridge Sign",
+     "text": "A bridge here carries a giant lit-up sign saying that the world takes what this city makes."
+    },
+    {
+     "hook": "Fancy Dishes",
+     "text": "Fancy china dishes made in a factory here have been served on at the White House."
+    },
+    {
+     "hook": "Falls Stop",
+     "text": "Boats coming upriver from the sea had to stop here, because rapids blocked the way."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Light Bulb Lab",
+     "text": "Thomas Edison invented the phonograph and his light bulb in a laboratory here."
+    },
+    {
+     "hook": "Board Game Streets",
+     "text": "The streets in the game Monopoly are named after real streets in Atlantic City here."
+    }
+   ],
+   "funFact": "A giant sign on a bridge here says the world takes what this city makes, and its big red letters glow at night.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NJ",
+    "revealHighlight": "NJ",
+    "revealLabel": "Trenton"
+   }
+  },
+  {
+   "id": "capstate_031",
+   "answer": "New Mexico",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Arizona",
+    "Colorado",
+    "Texas",
+    "Utah",
+    "Nevada",
+    "Oklahoma"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Santa Fe",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Oldest Capital",
+     "text": "Founded around 1610, this is the oldest state capital in the United States."
+    },
+    {
+     "hook": "Mud Bricks",
+     "text": "Many buildings here are made of mud bricks called adobe, painted in warm earth colors."
+    },
+    {
+     "hook": "Sky High",
+     "text": "At about seven thousand feet above sea level, this is the highest state capital in the country."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Balloon Fiesta",
+     "text": "Every fall, hundreds of hot air balloons float into the sky at a giant festival in Albuquerque."
+    },
+    {
+     "hook": "Not Abroad",
+     "text": "People sometimes forget this is a U.S. state, because its name sounds like the country next door."
+    }
+   ],
+   "funFact": "This city was started around 1610, ten years before the Pilgrims landed at Plymouth Rock.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NM",
+    "revealHighlight": "NM",
+    "revealLabel": "Santa Fe"
+   }
+  },
+  {
+   "id": "capstate_032",
+   "answer": "New York",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Jersey",
+    "Pennsylvania",
+    "Massachusetts",
+    "Connecticut",
+    "Vermont",
+    "Ohio"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Albany",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Giant Egg",
+     "text": "A concert hall here is shaped exactly like a giant egg."
+    },
+    {
+     "hook": "Canal Boats",
+     "text": "A famous canal once met a big river here, so boats could carry goods between the Great Lakes and the sea."
+    },
+    {
+     "hook": "Stone Faces",
+     "text": "A giant staircase inside the capitol here is carved with hundreds of faces."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Thundering Falls",
+     "text": "Niagara Falls crashes down on its border with Canada."
+    },
+    {
+     "hook": "Lady Liberty",
+     "text": "The Statue of Liberty stands in the harbor of its biggest city, nicknamed the Big Apple."
+    }
+   ],
+   "funFact": "The concert hall called the Egg really does look like an egg, and it sits on a plaza with tall towers.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NY",
+    "revealHighlight": "NY",
+    "revealLabel": "Albany"
+   }
+  },
+  {
+   "id": "capstate_033",
+   "answer": "North Carolina",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "South Carolina",
+    "Virginia",
+    "Tennessee",
+    "Georgia",
+    "Kentucky",
+    "West Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Raleigh",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Oak Streets",
+     "text": "Thousands of oak trees line the streets here, which gives this city its nickname."
+    },
+    {
+     "hook": "Acorn Drop",
+     "text": "On New Year's Eve, a giant acorn is lowered over downtown instead of a ball."
+    },
+    {
+     "hook": "Planned Capital",
+     "text": "In 1792 leaders picked an empty forest spot and had this city mapped out before it was built."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "First Flight",
+     "text": "The Wright brothers made the first airplane flight on its windy sand dunes in 1903."
+    },
+    {
+     "hook": "Tar Heels",
+     "text": "People here are nicknamed Tar Heels, and the state shares half its name with its neighbor below."
+    }
+   ],
+   "funFact": "Raleigh is nicknamed the City of Oaks, and its New Year's Eve acorn is 10 feet tall and weighs 1,250 pounds.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "NC",
+    "revealHighlight": "NC",
+    "revealLabel": "Raleigh"
+   }
+  },
+  {
+   "id": "capstate_034",
+   "answer": "North Dakota",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "South Dakota",
+    "Montana",
+    "Minnesota",
+    "Nebraska",
+    "Wyoming",
+    "Iowa"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Bismarck",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Prairie Skyscraper",
+     "text": "A skyscraper-style capitol with nineteen floors towers over the flat grassy plains here."
+    },
+    {
+     "hook": "Paddle Boat",
+     "text": "Visitors can ride a paddle-wheel riverboat on the Missouri River here."
+    },
+    {
+     "hook": "Earth Lodges",
+     "text": "Just across the river, you can step inside round earth lodges like those native villagers built long ago."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Cowboy President",
+     "text": "Teddy Roosevelt was a cowboy here before he became president, and a national park here is named for him."
+    },
+    {
+     "hook": "Twin State",
+     "text": "It became a state on the very same day as its twin just below it, in 1889."
+    }
+   ],
+   "funFact": "In 1873 this town was named for a German leader, hoping to attract people and money from Germany to help build a railroad.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "ND",
+    "revealHighlight": "ND",
+    "revealLabel": "Bismarck"
+   }
+  },
+  {
+   "id": "capstate_035",
+   "answer": "Ohio",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Indiana",
+    "Michigan",
+    "Pennsylvania",
+    "Kentucky",
+    "Illinois",
+    "West Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Columbus",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "First Gorilla",
+     "text": "The first gorilla ever born in a zoo, named Colo, arrived at a zoo here in 1956."
+    },
+    {
+     "hook": "Hedge Painting",
+     "text": "A park here has hedges clipped into people, boats and a dog, copying a famous painting."
+    },
+    {
+     "hook": "Nutty Team",
+     "text": "Fans in scarlet and gray pack a horseshoe-shaped stadium to cheer for a team named after a nut."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Wheel Builders",
+     "text": "Two brothers from this state who ran a bicycle shop built the first successful airplane."
+    },
+    {
+     "hook": "Round Letter",
+     "text": "The white circle with the red middle is also a giant letter: the first and last letter of this state's name."
+    }
+   ],
+   "funFact": "Colo, the first gorilla born in a zoo, was born here, and she lived to be 60 years old.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "OH",
+    "revealHighlight": "OH",
+    "revealLabel": "Columbus"
+   }
+  },
+  {
+   "id": "capstate_036",
+   "answer": "Oklahoma",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Texas",
+    "Kansas",
+    "Arkansas",
+    "New Mexico",
+    "Missouri",
+    "Nebraska"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Oklahoma City",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Instant Town",
+     "text": "In 1889 thousands raced in on horses and wagons to claim land, and a town appeared in a single day."
+    },
+    {
+     "hook": "Oil Lawn",
+     "text": "An oil well once pumped right on the lawn of the state capitol here."
+    },
+    {
+     "hook": "Brick Canal",
+     "text": "Boats cruise a canal lined with old brick warehouses that are now restaurants and shops."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Twister Alley",
+     "text": "It sits in Tornado Alley and gets some of the strongest tornadoes on Earth."
+    },
+    {
+     "hook": "Pan Shape",
+     "text": "On a map it is shaped like a cooking pan with a long handle, sitting right on top of Texas."
+    }
+   ],
+   "funFact": "On April 22, 1889, a town of about ten thousand people appeared here in one day after a giant land race.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "OK",
+    "revealHighlight": "OK",
+    "revealLabel": "Oklahoma City"
+   }
+  },
+  {
+   "id": "capstate_037",
+   "answer": "Oregon",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Washington",
+    "Idaho",
+    "California",
+    "Nevada",
+    "Montana",
+    "Alaska"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Salem",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Golden Pioneer",
+     "text": "A shiny gold statue of a pioneer holding an ax stands on top of the state capitol here."
+    },
+    {
+     "hook": "Volunteer Carousel",
+     "text": "A carousel by the river here has wooden animals carved and painted by local volunteers."
+    },
+    {
+     "hook": "Storybook Park",
+     "text": "Just south of here, a small storybook theme park invites kids into fairy-tale houses."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Wagon Wheels",
+     "text": "The seal shows a covered wagon like the ones pioneers rode on a very long trail west."
+    },
+    {
+     "hook": "Coast Sandwich",
+     "text": "It sits on the Pacific coast, with Washington to the north and California to the south."
+    }
+   ],
+   "funFact": "The carousel here began with 42 wooden horses, each carved and painted by local people over about four years.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "OR",
+    "revealHighlight": "OR",
+    "revealLabel": "Salem"
+   }
+  },
+  {
+   "id": "capstate_038",
+   "answer": "Pennsylvania",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New York",
+    "New Jersey",
+    "Ohio",
+    "Maryland",
+    "Delaware",
+    "Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Harrisburg",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Chocolate Town",
+     "text": "Fifteen miles away is a town where the streetlights are shaped like chocolate kisses."
+    },
+    {
+     "hook": "Dome Copy",
+     "text": "The giant capitol dome here was inspired by a famous church dome in Rome."
+    },
+    {
+     "hook": "River Island",
+     "text": "A river island here has a baseball stadium, a little steam train and a riverboat."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Cracked Bell",
+     "text": "The Liberty Bell, with its famous crack, is on display in its biggest city."
+    },
+    {
+     "hook": "Big Signing",
+     "text": "The Declaration of Independence was signed in Philadelphia here in 1776."
+    }
+   ],
+   "funFact": "When President Theodore Roosevelt opened the capitol here in 1906, he called it the handsomest building he ever saw.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "PA",
+    "revealHighlight": "PA",
+    "revealLabel": "Harrisburg"
+   }
+  },
+  {
+   "id": "capstate_039",
+   "answer": "Rhode Island",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Connecticut",
+    "Delaware",
+    "Massachusetts",
+    "New Jersey",
+    "New Hampshire",
+    "Maryland"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Providence",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Big Blue Bug",
+     "text": "A giant blue bug nearly sixty feet long sits on a rooftop here."
+    },
+    {
+     "hook": "River Bonfires",
+     "text": "On some nights, dozens of bonfires blaze on the rivers downtown while music plays."
+    },
+    {
+     "hook": "Marble Dome",
+     "text": "One of the biggest marble domes in the world tops the white capitol here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Tricky Name",
+     "text": "Its name is tricky, because most of this state is on the mainland."
+    },
+    {
+     "hook": "Smallest State",
+     "text": "It is the smallest state of all, and you can drive across it in about an hour."
+    }
+   ],
+   "funFact": "A giant blue termite statue, 58 feet long, sits on a roof here and greets people driving into town.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "RI",
+    "revealHighlight": "RI",
+    "revealLabel": "Providence"
+   }
+  },
+  {
+   "id": "capstate_040",
+   "answer": "South Carolina",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "North Carolina",
+    "Georgia",
+    "Florida",
+    "Virginia",
+    "Tennessee",
+    "Alabama"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Columbia",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Planned Capital",
+     "text": "In 1786 leaders planned this city from scratch to be a new capital in the middle of the state."
+    },
+    {
+     "hook": "Rooster Mascot",
+     "text": "College teams here are named for roosters, and the mascot is called Cocky."
+    },
+    {
+     "hook": "River Rapids",
+     "text": "Tubers and kayakers can float through river rapids right at the edge of downtown."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "First Shots",
+     "text": "The first shots of the Civil War were fired in 1861 at Fort Sumter in this state's harbor."
+    },
+    {
+     "hook": "Two Halves",
+     "text": "Long ago one big colony was split in two, and this state is the lower half."
+    }
+   ],
+   "funFact": "A national park near this city glows each spring when fireflies there flash their lights all at the same time.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "SC",
+    "revealHighlight": "SC",
+    "revealLabel": "Columbia"
+   }
+  },
+  {
+   "id": "capstate_041",
+   "answer": "South Dakota",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "North Dakota",
+    "Nebraska",
+    "Montana",
+    "Wyoming",
+    "Minnesota",
+    "Iowa"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Pierre",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Tiny Capital",
+     "text": "Only one other state capital has fewer people living in it."
+    },
+    {
+     "hook": "Buried Plate",
+     "text": "In 1913 students found a lead plate here that French explorers had buried in 1743."
+    },
+    {
+     "hook": "Fire Fountain",
+     "text": "A fountain here burns with a flame, because the well water carries natural gas."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Bison Herd",
+     "text": "About 1,300 bison roam a state park in its Black Hills."
+    },
+    {
+     "hook": "Stone Faces",
+     "text": "The faces of four presidents, each 60 feet tall, are carved into a mountain here."
+    }
+   ],
+   "funFact": "Even though it is spelled like a French name, people here say it exactly like the word 'peer'.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "SD",
+    "revealHighlight": "SD",
+    "revealLabel": "Pierre"
+   }
+  },
+  {
+   "id": "capstate_042",
+   "answer": "Tennessee",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Kentucky",
+    "Arkansas",
+    "Mississippi",
+    "Alabama",
+    "Georgia",
+    "Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Nashville",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Radio Show",
+     "text": "A famous radio show with live country music has been broadcast from here since 1925."
+    },
+    {
+     "hook": "Greek Copy",
+     "text": "A full-size copy of an ancient Greek temple stands in a park here."
+    },
+    {
+     "hook": "Fiery Chicken",
+     "text": "A fried chicken so spicy it brings tears to your eyes is the favorite local food."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Graceland",
+     "text": "The King of rock 'n' roll, Elvis, lived in a mansion called Graceland in this state."
+    },
+    {
+     "hook": "Volunteers",
+     "text": "People here are called Volunteers, a nickname from soldiers who eagerly signed up to fight in wars long ago."
+    }
+   ],
+   "funFact": "The Greek temple copy here holds a gold-covered statue of the goddess Athena that is nearly 42 feet tall.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "TN",
+    "revealHighlight": "TN",
+    "revealLabel": "Nashville"
+   }
+  },
+  {
+   "id": "capstate_043",
+   "answer": "Texas",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Oklahoma",
+    "New Mexico",
+    "Louisiana",
+    "Arkansas",
+    "Mississippi",
+    "Florida"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Austin",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Bat Show",
+     "text": "Over a million bats fly out from under a bridge here at sunset to hunt for bugs."
+    },
+    {
+     "hook": "Pink Capitol",
+     "text": "The capitol here is built of pink granite and is taller than the U.S. Capitol."
+    },
+    {
+     "hook": "Cool Springs",
+     "text": "A huge swimming pool here is fed by natural springs and stays cool all year, about 68 degrees."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Space Calls",
+     "text": "Mission control, where people talk to astronauts in space, is based in this state."
+    },
+    {
+     "hook": "Lone Star",
+     "text": "The single white star on the flag gave this state its famous nickname, the Lone Star State."
+    }
+   ],
+   "funFact": "This city calls itself the live music capital of the world, with bands playing in clubs and cafes almost every night.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "TX",
+    "revealHighlight": "TX",
+    "revealLabel": "Austin"
+   }
+  },
+  {
+   "id": "capstate_044",
+   "answer": "Utah",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Colorado",
+    "Nevada",
+    "Idaho",
+    "Wyoming",
+    "Arizona",
+    "New Mexico"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Salt Lake City",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Olympic Snow",
+     "text": "The Winter Olympics came here in 2002, and ski slopes are only a short drive away."
+    },
+    {
+     "hook": "Floating Easy",
+     "text": "A huge nearby body of water is so salty that people float on top of it without trying."
+    },
+    {
+     "hook": "Wide Streets",
+     "text": "The streets here are 132 feet wide, so a team of oxen and a wagon could turn around."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Salty Lake",
+     "text": "A huge lake here is usually saltier than the ocean, so swimmers float on top with no effort."
+    },
+    {
+     "hook": "Winter Games",
+     "text": "Its capital city is named after that salty lake, and it hosted the Winter Olympics in 2002."
+    }
+   ],
+   "funFact": "The water near this city is so salty that only tiny shrimp and a few bugs can live in it.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "UT",
+    "revealHighlight": "UT",
+    "revealLabel": "Salt Lake City"
+   }
+  },
+  {
+   "id": "capstate_045",
+   "answer": "Vermont",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "New Hampshire",
+    "Maine",
+    "Massachusetts",
+    "New York",
+    "Connecticut",
+    "Wisconsin"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Montpelier",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Tiny Capital",
+     "text": "This is the smallest state capital in America, with fewer than nine thousand people."
+    },
+    {
+     "hook": "No Burgers",
+     "text": "It is the only state capital in the country without a McDonald's restaurant."
+    },
+    {
+     "hook": "Grain Goddess",
+     "text": "A statue of the Roman goddess of grain stands on top of the golden dome of the state house here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Pie Law",
+     "text": "A law here says apple pie should be served with cheese, ice cream or a cold glass of milk."
+    },
+    {
+     "hook": "Syrup King",
+     "text": "It makes more maple syrup than any other state."
+    }
+   ],
+   "funFact": "The name of this tiny capital was borrowed from a French city, and people here say it 'mont-PEEL-yer'.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "VT",
+    "revealHighlight": "VT",
+    "revealLabel": "Montpelier"
+   }
+  },
+  {
+   "id": "capstate_046",
+   "answer": "Virginia",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "West Virginia",
+    "North Carolina",
+    "Maryland",
+    "Kentucky",
+    "Pennsylvania",
+    "Delaware"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Richmond",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "City Rapids",
+     "text": "Kayakers paddle through real river rapids right in the middle of this big city."
+    },
+    {
+     "hook": "Jefferson Design",
+     "text": "Thomas Jefferson designed the state capitol here, copying an ancient Roman temple in France."
+    },
+    {
+     "hook": "Raven Writer",
+     "text": "The writer of a famous spooky poem about a raven grew up here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "First Settlement",
+     "text": "Jamestown, the first lasting English town in America, was founded here in 1607."
+    },
+    {
+     "hook": "Washington's Home",
+     "text": "George Washington's home, Mount Vernon, is here, and so is the giant Pentagon building."
+    }
+   ],
+   "funFact": "A park here called Maymont has a Japanese garden, a 45-foot waterfall and a farm where kids can feed goats.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "VA",
+    "revealHighlight": "VA",
+    "revealLabel": "Richmond"
+   }
+  },
+  {
+   "id": "capstate_047",
+   "answer": "Washington",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Oregon",
+    "Idaho",
+    "Montana",
+    "Alaska",
+    "Maine",
+    "Virginia"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Olympia",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Sound's End",
+     "text": "It sits at the very bottom tip of a long, winding saltwater inlet called Puget Sound."
+    },
+    {
+     "hook": "Stone Dome",
+     "text": "A giant stone dome tops the capitol here."
+    },
+    {
+     "hook": "Gooey Duck",
+     "text": "The college here has a mascot that is a giant clam called a geoduck, pronounced 'gooey-duck'."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Boom Mountain",
+     "text": "A volcano here, Mount St. Helens, blew its top in 1980."
+    },
+    {
+     "hook": "President's Name",
+     "text": "It is the only state named after a president, and its biggest city is Seattle."
+    }
+   ],
+   "funFact": "A tiny kind of oyster that lives in the nearby waters is named after this city.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "WA",
+    "revealHighlight": "WA",
+    "revealLabel": "Olympia"
+   }
+  },
+  {
+   "id": "capstate_048",
+   "answer": "West Virginia",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Virginia",
+    "Kentucky",
+    "Pennsylvania",
+    "Maryland",
+    "Ohio",
+    "Tennessee"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Charleston",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Gold Dome",
+     "text": "The state capitol here has a gold-covered dome that is taller than the dome on the U.S. Capitol."
+    },
+    {
+     "hook": "Two Rivers",
+     "text": "Two rivers meet here, in a valley with green hills all around."
+    },
+    {
+     "hook": "Dirty Birds",
+     "text": "The minor league baseball team here has one of the funniest names in sports: the Dirty Birds."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Split State",
+     "text": "It broke away from a bigger state during the Civil War and became its own state in 1863."
+    },
+    {
+     "hook": "Country Roads",
+     "text": "A famous song calls it 'almost heaven' and asks the country roads to take me home."
+    }
+   ],
+   "funFact": "The gold dome here is covered in real gold leaf and stands five feet higher than the dome on the U.S. Capitol.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "WV",
+    "revealHighlight": "WV",
+    "revealLabel": "Charleston"
+   }
+  },
+  {
+   "id": "capstate_049",
+   "answer": "Wisconsin",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Minnesota",
+    "Michigan",
+    "Iowa",
+    "Illinois",
+    "Indiana",
+    "Ohio"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Madison",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Skinny Strip",
+     "text": "Downtown sits on a skinny strip of land between two big lakes."
+    },
+    {
+     "hook": "Sunburst Chairs",
+     "text": "Brightly colored sunburst chairs line a lakeside terrace at the university here."
+    },
+    {
+     "hook": "Granite Dome",
+     "text": "The capitol here has the only granite dome of any state capitol in America."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Cheeseheads",
+     "text": "Football fans here wear foam cheese wedges on their heads to cheer for the Green Bay Packers."
+    },
+    {
+     "hook": "Dairyland",
+     "text": "Its license plates say 'America's Dairyland', and it makes more cheese than any other state."
+    }
+   ],
+   "funFact": "Every Saturday in warm months, a huge farmers' market wraps all the way around the capitol square.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "WI",
+    "revealHighlight": "WI",
+    "revealLabel": "Madison"
+   }
+  },
+  {
+   "id": "capstate_050",
+   "answer": "Wyoming",
+   "acceptedAliases": [],
+   "plausibleDistractors": [
+    "Montana",
+    "Idaho",
+    "Colorado",
+    "Utah",
+    "Nebraska",
+    "South Dakota"
+   ],
+   "prompt": {
+    "lead": "Which state has the capital",
+    "name": "Cheyenne",
+    "tail": "?"
+   },
+   "starterClues": [
+    {
+     "hook": "Rodeo Party",
+     "text": "Every July this city hosts a huge rodeo with bucking broncos, nicknamed the Daddy of 'Em All."
+    },
+    {
+     "hook": "Big Boots",
+     "text": "Dozens of giant cowboy boots, painted by artists, stand in parks and shops around town."
+    },
+    {
+     "hook": "Steam Giant",
+     "text": "A Big Boy, one of the largest steam locomotives ever built, sits on display in a park here."
+    }
+   ],
+   "extraClues": [
+    {
+     "hook": "Rock Tower",
+     "text": "America's first national monument, a giant stone tower, rises up out of the plains here."
+    },
+    {
+     "hook": "Fewest Folks",
+     "text": "Fewer people live here than in any other state."
+    }
+   ],
+   "funFact": "The giant steam locomotives called Big Boys were 132 feet long, and one of them is parked in this city.",
+   "credit": null,
+   "revealCredit": null,
+   "image": null,
+   "revealImage": null,
+   "map": {
+    "highlight": null,
+    "star": "WY",
+    "revealHighlight": "WY",
+    "revealLabel": "Cheyenne"
+   }
+  }
+ ]
+}

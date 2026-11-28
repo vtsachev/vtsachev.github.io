@@ -1,5 +1,10 @@
 [
-  {"id":"flags","title":"U.S. State Flags","emoji":"🚩","blurb":"Which state flies this flag?","file":"data/flags.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
-  {"id":"countries","title":"Flags of the World","emoji":"🌍","blurb":"Which country flies this flag?","file":"data/countries.json","dictionary":"data/dict-countries.json","placeholder":"Type a country…","groupBy":"continent"},
-  {"id":"foods","title":"Mystery Foods: How It Grows!","emoji":"🌱","blurb":"What food is growing here?","file":"data/foods.json","dictionary":"data/dict-foods.json","placeholder":"Type a food…"}
+  {"id":"usmap","type":"mapgame","section":"United States","title":"Fill the Map","emoji":"🗺️","blurb":"Name all 50 states on the map."},
+  {"id":"flags","section":"United States","title":"U.S. State Flags","emoji":"🚩","blurb":"Which state flies this flag?","file":"data/flags.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
+  {"id":"statecaps","section":"United States","title":"State Capitals","emoji":"🏛️","blurb":"Name the capital of each state.","file":"data/capitals-us.json","dictionary":"data/dict-us-cities.json","placeholder":"Type a city…"},
+  {"id":"capstates","section":"United States","title":"Capital to State","emoji":"⭐","blurb":"Which state has this capital?","file":"data/capitals-us-reverse.json","dictionary":"data/dict-flags.json","placeholder":"Type a state…"},
+  {"id":"countries","section":"The World","title":"Flags of the World","emoji":"🌍","blurb":"Which country flies this flag?","file":"data/countries.json","dictionary":"data/dict-countries.json","placeholder":"Type a country…","groupBy":"continent"},
+  {"id":"worldcaps","section":"The World","title":"World Capitals","emoji":"🏙️","blurb":"Name the capital of each country.","file":"data/capitals-world.json","dictionary":"data/dict-world-cities.json","placeholder":"Type a city…","groupBy":"continent"},
+  {"id":"capcountries","section":"The World","title":"Capital to Country","emoji":"🧭","blurb":"Which country has this capital?","file":"data/capitals-world-reverse.json","dictionary":"data/dict-countries.json","placeholder":"Type a country…","groupBy":"continent"},
+  {"id":"foods","section":"Nature","title":"Mystery Foods: How It Grows!","emoji":"🌱","blurb":"What food is growing here?","file":"data/foods.json","dictionary":"data/dict-foods.json","placeholder":"Type a food…"}
 ]
