@@ -1,0 +1,647 @@
+{
+  "id": "candy",
+  "cards": [
+    {
+      "id": "candy_001",
+      "answer": "Skittles",
+      "acceptedAliases": [
+        "skittle",
+        "skittles candy",
+        "the skittles"
+      ],
+      "plausibleDistractors": [
+        "M&M's",
+        "Smarties",
+        "Runts",
+        "Mike and Ike",
+        "SweeTarts",
+        "Jelly Beans"
+      ],
+      "image": "assets/images/candy_001.webp",
+      "revealImage": "assets/images/candy_001_reveal.webp",
+      "imageAlt": "Shiny round fruity-colored candies in red, orange, green, yellow and purple, a few with a tiny white letter on top",
+      "starterClues": [
+        {
+          "hook": "Rainbow ads",
+          "text": "Its famous slogan tells you to taste the rainbow."
+        },
+        {
+          "hook": "Tiny letter",
+          "text": "Each little piece has a single letter printed on one side."
+        },
+        {
+          "hook": "Crunch then chew",
+          "text": "A thin, crunchy shell wraps a soft, chewy center."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "From England",
+          "text": "It was first made in England in the 1970s."
+        },
+        {
+          "hook": "Big family",
+          "text": "Its maker also makes M&M's and Starburst."
+        }
+      ],
+      "funFact": "Skittles were first made in England in 1974, and the colorful candies came to the United States a few years later.",
+      "credit": {
+        "title": "Skittles candies pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skittles-Candies-Pile.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Skittles candies pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skittles-Candies-Pile.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_002",
+      "answer": "Gummy Bears",
+      "acceptedAliases": [
+        "gummi bears",
+        "gummy bear",
+        "gummi bear",
+        "gummies",
+        "gummy",
+        "gummi",
+        "gummybears",
+        "gummy beers"
+      ],
+      "plausibleDistractors": [
+        "Gummy Worms",
+        "Swedish Fish",
+        "Jelly Beans",
+        "Dots",
+        "Mike and Ike",
+        "Airheads"
+      ],
+      "image": "assets/images/candy_002.webp",
+      "revealImage": "assets/images/candy_002_reveal.webp",
+      "imageAlt": "A translucent red squishy candy with a little round face, two round ears and stubby arms and legs",
+      "starterClues": [
+        {
+          "hook": "Born in Germany",
+          "text": "The first ones were made in Germany in the 1920s by a man named Hans Riegel."
+        },
+        {
+          "hook": "Wobbly stuff",
+          "text": "Their squishy bounce comes from an ingredient called gelatin."
+        },
+        {
+          "hook": "Street fairs",
+          "text": "Their inventor was inspired by dancing animals at street fairs."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Look closely",
+          "text": "This treat has a face, two round ears and stubby legs."
+        },
+        {
+          "hook": "Name game",
+          "text": "The company's name comes from the first letters of its founder's name and his hometown, Bonn."
+        }
+      ],
+      "funFact": "The company that first made Gummy Bears is named Haribo, built from the first two letters of Hans Riegel's first and last names plus Bonn, his town.",
+      "credit": {
+        "title": "Shameless Snacks gummy bears",
+        "author": "Mx. Granger",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shameless_Snacks_gummy_bears.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Shameless Snacks gummy bears",
+        "author": "Mx. Granger",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shameless_Snacks_gummy_bears.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_003",
+      "answer": "Candy Corn",
+      "acceptedAliases": [
+        "candycorn",
+        "candy corns",
+        "candy-corn"
+      ],
+      "plausibleDistractors": [
+        "Runts",
+        "Jelly Beans",
+        "Mike and Ike",
+        "Hot Tamales",
+        "Laffy Taffy",
+        "Dots"
+      ],
+      "image": "assets/images/candy_003.webp",
+      "revealImage": "assets/images/candy_003_reveal.webp",
+      "imageAlt": "Pointed waxy-looking pieces striped in glowing yellow, orange and white, piled up tightly",
+      "starterClues": [
+        {
+          "hook": "Harvest look",
+          "text": "Its shape copies a kernel from a tall farm plant that grows ears."
+        },
+        {
+          "hook": "Three stripes",
+          "text": "Each piece has three bands: yellow, orange and white at the tip."
+        },
+        {
+          "hook": "Old-timer",
+          "text": "People have been making it for more than 100 years."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Spooky season",
+          "text": "It is most famously eaten around Halloween."
+        },
+        {
+          "hook": "Barnyard box",
+          "text": "Early boxes called it Chicken Feed."
+        }
+      ],
+      "funFact": "Candy corn was invented in the 1880s, and early boxes marketed it as Chicken Feed.",
+      "credit": {
+        "title": "Candy corn",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candy-Corn.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Candy corn",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candy-Corn.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_004",
+      "answer": "M&M's",
+      "acceptedAliases": [
+        "m&ms",
+        "m and ms",
+        "mms",
+        "m and m",
+        "m&m",
+        "m & m's",
+        "m and m's",
+        "m & ms",
+        "em and ems",
+        "em and em",
+        "m n ms",
+        "emmys"
+      ],
+      "plausibleDistractors": [
+        "Skittles",
+        "Reese's Pieces",
+        "Smarties",
+        "SweeTarts",
+        "Bottle Caps",
+        "Jelly Beans"
+      ],
+      "image": "assets/images/candy_004.webp",
+      "revealImage": "assets/images/candy_004_reveal.webp",
+      "imageAlt": "Smooth glossy colored button-shaped candies in red, orange, blue, green and brown, some with a white letter printed on top",
+      "starterClues": [
+        {
+          "hook": "Mouth, not hand",
+          "text": "Its slogan says it melts in your mouth, not in your hand."
+        },
+        {
+          "hook": "Tiny letter",
+          "text": "Each little piece has one letter printed on it."
+        },
+        {
+          "hook": "Crunchy coat",
+          "text": "A crisp, colorful shell wraps a smooth chocolate center."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Soldier snack",
+          "text": "They went on sale in 1941 and were made for soldiers in World War II."
+        },
+        {
+          "hook": "Two names",
+          "text": "The two letters stand for the last names of two men, Mars and Murrie."
+        }
+      ],
+      "funFact": "M&M's first went on sale in 1941, and the two Ms stand for Forrest Mars and Bruce Murrie.",
+      "credit": {
+        "title": "Plain M&Ms pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plain-M&Ms-Pile.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Plain M&Ms pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plain-M&Ms-Pile.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_005",
+      "answer": "Reese's Cups",
+      "acceptedAliases": [
+        "reeses",
+        "reese's",
+        "reese",
+        "reese cups",
+        "reeses cups",
+        "reese's peanut butter cups",
+        "reeses peanut butter cups",
+        "reese's cup",
+        "reeses cup",
+        "peanut butter cups",
+        "peanut butter cup",
+        "reeses pb cups",
+        "reeses peanut butter cup"
+      ],
+      "plausibleDistractors": [
+        "Butterfinger",
+        "Snickers",
+        "Baby Ruth",
+        "Hershey's Bar",
+        "Tootsie Roll",
+        "Milk Duds"
+      ],
+      "image": "assets/images/candy_005.webp",
+      "revealImage": "assets/images/candy_005_reveal.webp",
+      "imageAlt": "A cut-open chocolate treat showing a thick layer of crumbly tan filling under a smooth brown top",
+      "starterClues": [
+        {
+          "hook": "Perfect pair",
+          "text": "It mixes chocolate with a salty-sweet, nutty spread."
+        },
+        {
+          "hook": "Ruffled edge",
+          "text": "The fancy ruffled edge comes from the little paper cup it is made in."
+        },
+        {
+          "hook": "Farm to factory",
+          "text": "Its inventor was a dairy farmer who once worked at a famous chocolate factory in Pennsylvania."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Crumbly middle",
+          "text": "Cut one in half and you will see a crumbly tan filling under the brown top."
+        },
+        {
+          "hook": "Famous maker",
+          "text": "Today it is made by the same company as Twizzlers."
+        }
+      ],
+      "funFact": "Reese's Cups were invented in the 1920s by H.B. Reese, who had worked for Hershey before starting his own candy company.",
+      "credit": {
+        "title": "Reese's Peanut Butter Cups, one split in half",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reeses-PB-Cups.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Reese's Peanut Butter Cups, one split in half",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reeses-PB-Cups.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_006",
+      "answer": "Twizzlers",
+      "acceptedAliases": [
+        "twizzler",
+        "twizlers",
+        "twizler",
+        "twizzlers twists"
+      ],
+      "plausibleDistractors": [
+        "Red Vines",
+        "Sour Straws",
+        "Gummy Worms",
+        "Airheads",
+        "Laffy Taffy",
+        "Swedish Fish"
+      ],
+      "image": "assets/images/candy_006.webp",
+      "revealImage": "assets/images/candy_006_reveal.webp",
+      "imageAlt": "A bundle of glossy red ropes, each one twisted in a spiral with ridged grooves",
+      "starterClues": [
+        {
+          "hook": "Corkscrew",
+          "text": "Each rope has a spiral twist that runs its whole length."
+        },
+        {
+          "hook": "Chewy rope",
+          "text": "It is soft and chewy, never hard or crunchy."
+        },
+        {
+          "hook": "Fancy straw",
+          "text": "Some people bite off both ends and sip soda through one."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Old company",
+          "text": "Its maker started in Pennsylvania in the 1840s."
+        },
+        {
+          "hook": "Flavors",
+          "text": "The red kind tastes like strawberries, and a black kind tastes like licorice."
+        }
+      ],
+      "funFact": "Twizzlers are made in the United States by a company that began in Lancaster, Pennsylvania, in 1845.",
+      "credit": {
+        "title": "Strawberry Twizzlers pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twizzlers-Pile.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Strawberry Twizzlers pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twizzlers-Pile.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_007",
+      "answer": "Nerds",
+      "acceptedAliases": [
+        "nerd"
+      ],
+      "plausibleDistractors": [
+        "Gobstopper",
+        "SweeTarts",
+        "Smarties",
+        "Pixy Stix",
+        "Hot Tamales",
+        "Fun Dip"
+      ],
+      "image": "assets/images/candy_007.webp",
+      "revealImage": "assets/images/candy_007_reveal.webp",
+      "imageAlt": "Thousands of tiny crunchy lumpy pebbles in pink and purple, heaped together",
+      "starterClues": [
+        {
+          "hook": "Pebble crunch",
+          "text": "Each bite is a bunch of tiny, crunchy, lumpy bits."
+        },
+        {
+          "hook": "Two-in-one",
+          "text": "The box has two flavors in separate sides so you can taste them one at a time."
+        },
+        {
+          "hook": "Chocolate factory",
+          "text": "Its brand is named for a chocolate-factory owner from a Roald Dahl book."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Rope version",
+          "text": "There is a rope version that covers a chewy string with these bits."
+        },
+        {
+          "hook": "Bookworm word",
+          "text": "Its name is also a word for super-smart bookworms."
+        }
+      ],
+      "funFact": "Nerds first appeared in 1983 and are sold under the Wonka brand, named after the chocolate maker in Roald Dahl's book.",
+      "credit": {
+        "title": "Nerds candies pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Nerds candies pile",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_008",
+      "answer": "Kit Kat",
+      "acceptedAliases": [
+        "kitkat",
+        "kit-kat",
+        "kit kats",
+        "kitkats",
+        "kit cat",
+        "kid cat",
+        "kick cat"
+      ],
+      "plausibleDistractors": [
+        "Twix",
+        "Crunch",
+        "Butterfinger",
+        "Whoppers",
+        "Heath",
+        "Snickers"
+      ],
+      "image": "assets/images/candy_008.webp",
+      "revealImage": "assets/images/candy_008_reveal.webp",
+      "imageAlt": "The cut end of a chocolate treat showing thin crispy tan layers stacked inside a milk chocolate coating",
+      "starterClues": [
+        {
+          "hook": "Loud snap",
+          "text": "Break one apart and you will hear a loud snap."
+        },
+        {
+          "hook": "Luck charm",
+          "text": "In Japan, its name sounds like a phrase meaning you will surely win, so students eat it for luck."
+        },
+        {
+          "hook": "Crispy stack",
+          "text": "Inside are thin crispy wafer layers, stacked and covered in chocolate."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Fingers",
+          "text": "It usually comes in bars with two or four snap-apart fingers."
+        },
+        {
+          "hook": "Take five",
+          "text": "Its famous slogan says to have a break."
+        }
+      ],
+      "funFact": "In Japan, Kit Kat sounds like a phrase that means you will surely win, and the bar comes in hundreds of flavors such as matcha green tea.",
+      "credit": {
+        "title": "Kit Kat split in half",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kit-Kat-Split.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Kit Kat split in half",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kit-Kat-Split.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_009",
+      "answer": "Starburst",
+      "acceptedAliases": [
+        "star burst",
+        "starbursts",
+        "star bursts",
+        "starburst candy"
+      ],
+      "plausibleDistractors": [
+        "Laffy Taffy",
+        "Jolly Rancher",
+        "Tootsie Roll",
+        "Airheads",
+        "Hot Tamales",
+        "Mike and Ike"
+      ],
+      "image": "assets/images/candy_009.webp",
+      "revealImage": "assets/images/candy_009_reveal.webp",
+      "imageAlt": "Soft glossy squares in yellow, pink, orange and red, with rough pitted surfaces and wavy sides",
+      "starterClues": [
+        {
+          "hook": "Chewy squares",
+          "text": "Each piece is a soft, chewy square."
+        },
+        {
+          "hook": "Four flavors",
+          "text": "The classic U.S. pack has cherry, lemon, orange and strawberry."
+        },
+        {
+          "hook": "Old name",
+          "text": "In Britain they were once sold as Opal Fruits."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "England debut",
+          "text": "They were first sold in England in 1960."
+        },
+        {
+          "hook": "Big family",
+          "text": "Its maker also makes Skittles and M&M's."
+        }
+      ],
+      "funFact": "In Britain, Starburst was called Opal Fruits until 1998, when the name was changed to match the one used in the United States.",
+      "credit": {
+        "title": "Starburst candies",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Starburst candies",
+        "author": "Evan-Amos",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    },
+    {
+      "id": "candy_010",
+      "answer": "Sour Patch Kids",
+      "acceptedAliases": [
+        "sour patch",
+        "sour patch kid",
+        "sourpatch kids",
+        "sourpatch",
+        "sour patches",
+        "sour patch candy",
+        "sour patch kids candy"
+      ],
+      "plausibleDistractors": [
+        "Swedish Fish",
+        "Gummy Worms",
+        "Gummy Bears",
+        "Jelly Beans",
+        "Dots",
+        "Warheads"
+      ],
+      "image": "assets/images/candy_010.webp",
+      "revealImage": "assets/images/candy_010_reveal.webp",
+      "imageAlt": "A chewy green treat covered in glittering sugar crystals, with a bit of an orange one beside it",
+      "starterClues": [
+        {
+          "hook": "Flip flavor",
+          "text": "First they are tart, then they turn sweet."
+        },
+        {
+          "hook": "Sparkly coat",
+          "text": "They are rolled in tiny sugar crystals that sparkle."
+        },
+        {
+          "hook": "Doll craze",
+          "text": "A popular doll craze in the 1980s inspired its name."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Tiny people",
+          "text": "Each piece looks like a little person with a big head and arms."
+        },
+        {
+          "hook": "Rainbow bunch",
+          "text": "The classic bag mixes red, orange, yellow and green pieces."
+        }
+      ],
+      "funFact": "Sour Patch Kids were first sold under a different name and were renamed in the 1980s, around the time a hugely popular doll line was everywhere.",
+      "credit": {
+        "title": "Sour Patch Kids candies",
+        "author": "Evan-Amos",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg",
+        "changes": "Cropped tightly and resized"
+      },
+      "revealCredit": {
+        "title": "Sour Patch Kids candies",
+        "author": "Evan-Amos",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg",
+        "changes": "Resized (and lightly trimmed)"
+      }
+    }
+  ]
+}

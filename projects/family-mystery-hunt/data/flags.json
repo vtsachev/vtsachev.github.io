@@ -1,0 +1,826 @@
+{
+  "id": "flags",
+  "cards": [
+    {
+      "id": "flag_001",
+      "answer": "New Mexico",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Arizona",
+        "Colorado",
+        "Texas",
+        "Utah",
+        "Nevada",
+        "Oklahoma"
+      ],
+      "image": "assets/images/flag_001.webp",
+      "revealImage": null,
+      "imageAlt": "Bright yellow flag with a small red sun symbol in the middle made of lines and a circle",
+      "starterClues": [
+        {
+          "hook": "Pottery Sun",
+          "text": "This flag's red sun symbol copies a design from an ancient pottery jar made by a nearby pueblo community."
+        },
+        {
+          "hook": "Red or Green?",
+          "text": "When you order food here, you are asked 'red or green?' to pick which spicy chile sauce you want."
+        },
+        {
+          "hook": "Speedy Bird",
+          "text": "The state bird is a long-legged roadrunner that can sprint across the desert faster than a person can run."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Cookie Time",
+          "text": "The official state cookie is the bizcochito, a crunchy treat flavored with cinnamon and anise."
+        },
+        {
+          "hook": "Balloon Fiesta",
+          "text": "Every fall, hundreds of hot air balloons float into the sky at a giant festival in Albuquerque."
+        }
+      ],
+      "funFact": "The red and yellow colors come from Spain, and a 2001 survey of flag experts ranked this flag the best-looking one in North America.",
+      "credit": {
+        "title": "Flag of New Mexico",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Mexico.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_002",
+      "answer": "Maryland",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Delaware",
+        "Virginia",
+        "Pennsylvania",
+        "West Virginia",
+        "New Jersey",
+        "Georgia"
+      ],
+      "image": "assets/images/flag_002.webp",
+      "revealImage": null,
+      "imageAlt": "Flag split into four boxes, two with black and gold zigzag stripes and two with red and white crosses",
+      "starterClues": [
+        {
+          "hook": "Noble Patterns",
+          "text": "The flag's black-and-gold and red-and-white patterns come from the coats of arms of two old English families."
+        },
+        {
+          "hook": "Mallet Feast",
+          "text": "Families here crack steaming blue crabs covered in spicy seasoning using small wooden mallets."
+        },
+        {
+          "hook": "Knights' Sport",
+          "text": "The official state sport is jousting, where riders on galloping horses try to spear tiny rings with a lance."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Giant Bay",
+          "text": "The country's biggest estuary, a huge bay full of crabs and oysters, runs right through the state."
+        },
+        {
+          "hook": "Orange Bird",
+          "text": "The state bird is an orange-and-black oriole, and a famous baseball team in the biggest city shares its name."
+        }
+      ],
+      "funFact": "This flag is based on the coat of arms of Lord Baltimore's family, who founded the colony in 1634.",
+      "credit": {
+        "title": "Flag of Maryland",
+        "author": "Michael Wheeler",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Maryland.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_003",
+      "answer": "Alaska",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Hawaii",
+        "Washington",
+        "Montana",
+        "Wyoming",
+        "Idaho",
+        "Oregon"
+      ],
+      "image": "assets/images/flag_003.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with eight small gold stars, seven of them in a dipper shape and one in the top corner",
+      "starterClues": [
+        {
+          "hook": "Teen Designer",
+          "text": "A 13-year-old boy won a contest in 1927 by drawing this flag, beating more than a hundred other students."
+        },
+        {
+          "hook": "Dipper Stars",
+          "text": "Seven of the stars make the Big Dipper, which stands for strength, and the eighth is the North Star."
+        },
+        {
+          "hook": "Tallest Peak",
+          "text": "The tallest mountain in North America, Denali, rises more than twenty thousand feet in this state."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Biggest of All",
+          "text": "It is the largest U.S. state by area, more than twice as big as the next biggest."
+        },
+        {
+          "hook": "Blue Flower",
+          "text": "The flag's blue stands for the sky and for the state flower, a tiny blue wildflower called the forget-me-not."
+        }
+      ],
+      "funFact": "Benny Benson designed this flag at age 13, and it was chosen in 1927, long before the territory became a state in 1959.",
+      "credit": {
+        "title": "Flag of Alaska",
+        "author": "Benny Benson",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Alaska.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_004",
+      "answer": "Ohio",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Indiana",
+        "Michigan",
+        "Pennsylvania",
+        "Kentucky",
+        "Illinois",
+        "West Virginia"
+      ],
+      "image": "assets/images/flag_004.webp",
+      "revealImage": null,
+      "imageAlt": "A flag shaped like a long pointed pennant with a split end, showing red and white stripes and a blue triangle holding a red circle and white stars",
+      "starterClues": [
+        {
+          "hook": "Odd Shape",
+          "text": "This is the only state flag that is not a rectangle, with a pointed, swallowtail end."
+        },
+        {
+          "hook": "Seventeen Stars",
+          "text": "The flag has seventeen stars because this was the seventeenth state to join the country."
+        },
+        {
+          "hook": "Nutty Nickname",
+          "text": "People here share a nickname with a shiny brown nut that grows on trees and looks like a deer's eye."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Wheel Builders",
+          "text": "Two brothers from this state who ran a bicycle shop built the first successful airplane."
+        },
+        {
+          "hook": "Presidents Galore",
+          "text": "Seven U.S. presidents were born here, more than almost any other state."
+        }
+      ],
+      "funFact": "The white circle with a red center stands for both the letter O and a buckeye nut, and John Eisenmann designed the flag in 1901.",
+      "credit": {
+        "title": "Flag of Ohio",
+        "author": "John Eisenmann",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Ohio.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_005",
+      "answer": "Oregon",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Washington",
+        "Idaho",
+        "California",
+        "Nevada",
+        "Montana",
+        "Alaska"
+      ],
+      "image": "assets/images/flag_005.webp",
+      "revealImage": "assets/images/flag_005_reveal.webp",
+      "imageAlt": "Dark blue flag with a gold shield-shaped seal showing a covered wagon, a ship and a sunrise, with the number 1859 below it",
+      "starterClues": [
+        {
+          "hook": "Two Sides",
+          "text": "This is the only state flag with a different picture on its back, showing a busy dam-building animal."
+        },
+        {
+          "hook": "Wagon Wheels",
+          "text": "The seal shows a covered wagon like the ones pioneers rode on a very long trail west."
+        },
+        {
+          "hook": "Rainy and Dry",
+          "text": "The western part of this state is rainy with tall evergreen forests, while the eastern part is dry desert."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Volcano Lake",
+          "text": "The deepest lake in the United States sits here inside the bowl of an old collapsed volcano."
+        },
+        {
+          "hook": "Birth Year",
+          "text": "The number on the flag, 1859, is the year this land became a state."
+        }
+      ],
+      "funFact": "The flag's back shows a beaver, the state animal, which is why this is called the Beaver State.",
+      "credit": {
+        "title": "Flag of Oregon",
+        "author": "User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; lettering painted over to hide the state name"
+      },
+      "revealCredit": {
+        "title": "Flag of Oregon",
+        "author": "User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      }
+    },
+    {
+      "id": "flag_006",
+      "answer": "South Carolina",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "North Carolina",
+        "Georgia",
+        "Florida",
+        "Virginia",
+        "Tennessee",
+        "Alabama"
+      ],
+      "image": "assets/images/flag_006.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with a white crescent moon in the upper left and a white palm tree in the middle",
+      "starterClues": [
+        {
+          "hook": "Squishy Fort",
+          "text": "In 1776 a fort built from soft palm logs soaked up British cannonballs, and that tree is on this flag."
+        },
+        {
+          "hook": "Cap Badge",
+          "text": "The white crescent copies a badge that soldiers wore on their caps during the Revolutionary War."
+        },
+        {
+          "hook": "First Shots",
+          "text": "The first shots of the Civil War were fired in 1861 at Fort Sumter in this state's harbor."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Peach Surprise",
+          "text": "The state fruit is the peach, and this state grows more of them than the one called the Peach State."
+        },
+        {
+          "hook": "Turtle Beaches",
+          "text": "Giant loggerhead sea turtles, the state reptile, crawl onto its beaches to lay their eggs."
+        }
+      ],
+      "funFact": "Colonel William Moultrie designed the first crescent flag in 1775, and the palmetto tree was added in 1861.",
+      "credit": {
+        "title": "Flag of South Carolina",
+        "author": "Design by South Carolina General Assembly, SVG by Steve Hall",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Carolina.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_007",
+      "answer": "Tennessee",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Kentucky",
+        "Arkansas",
+        "Mississippi",
+        "Alabama",
+        "Georgia",
+        "Virginia"
+      ],
+      "image": "assets/images/flag_007.webp",
+      "revealImage": null,
+      "imageAlt": "Red flag with a blue circle outlined in white holding three white stars, and a blue and white stripe at the far edge",
+      "starterClues": [
+        {
+          "hook": "Three Parts",
+          "text": "The three stars stand for three regions: mountains in the east, hills in the middle, and river land in the west."
+        },
+        {
+          "hook": "Misty Mountains",
+          "text": "The most-visited national park in America, full of misty blue hills, sits partly in this state."
+        },
+        {
+          "hook": "Music Roots",
+          "text": "Country music, the blues and early rock 'n' roll all grew up in this state's cities."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Graceland",
+          "text": "The King of rock 'n' roll, Elvis, lived in a mansion called Graceland in this state."
+        },
+        {
+          "hook": "Volunteers",
+          "text": "People here are called Volunteers, a nickname from soldiers who eagerly signed up to fight in wars long ago."
+        }
+      ],
+      "funFact": "A National Guard officer named LeRoy Reeves designed this flag in 1905, and the three stars are bound together by a circle.",
+      "credit": {
+        "title": "Flag of Tennessee",
+        "author": "-xfi-",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tennessee.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_008",
+      "answer": "Texas",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Oklahoma",
+        "New Mexico",
+        "Louisiana",
+        "Arkansas",
+        "Mississippi",
+        "Florida"
+      ],
+      "image": "assets/images/flag_008.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with a vertical blue stripe holding one big white star on the left and white and red horizontal stripes on the right",
+      "starterClues": [
+        {
+          "hook": "Own Country",
+          "text": "For almost ten years this was its own country, with its own president, before it joined the United States."
+        },
+        {
+          "hook": "Space Calls",
+          "text": "Mission control, where people talk to astronauts in space, is based in this state."
+        },
+        {
+          "hook": "Blue Blossoms",
+          "text": "The state flower is the bluebonnet, a blue wildflower that carpets roadsides every spring."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Lone Star",
+          "text": "The single white star on the flag gave this state its famous nickname, the Lone Star State."
+        },
+        {
+          "hook": "Old Mission",
+          "text": "In 1836 a small group of defenders held an old mission called the Alamo for thirteen days."
+        }
+      ],
+      "funFact": "Red, white and blue stand for bravery, purity and loyalty, and the flag was first used by the Republic in 1839.",
+      "credit": {
+        "title": "Flag of Texas",
+        "author": "Paul B. Joiner",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Texas.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_009",
+      "answer": "Arizona",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New Mexico",
+        "California",
+        "Nevada",
+        "Utah",
+        "Colorado",
+        "Texas"
+      ],
+      "image": "assets/images/flag_009.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with red and gold rays fanning out above a dark blue lower half, with a large copper-colored star in the center",
+      "starterClues": [
+        {
+          "hook": "Copper Star",
+          "text": "The big star in the middle is the color of copper, a metal this state mines more of than any other."
+        },
+        {
+          "hook": "Mile-Deep Gap",
+          "text": "A famous canyon more than a mile deep, carved by a mighty river, stretches across this state."
+        },
+        {
+          "hook": "Prickly Giants",
+          "text": "Tall saguaro cactuses with arms grow here and can live more than a hundred and fifty years."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Sunset Rays",
+          "text": "The thirteen red and gold rays stand for the first thirteen colonies and a desert sunset."
+        },
+        {
+          "hook": "Bird of Fire",
+          "text": "The capital city is named after a legendary bird that rises from its own ashes."
+        }
+      ],
+      "funFact": "The flag was adopted in 1917, and its red and gold colors honor the Spanish explorers who came here long ago.",
+      "credit": {
+        "title": "Flag of Arizona",
+        "author": "Original: Unknown author Vector: Madden",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_010",
+      "answer": "Colorado",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Utah",
+        "Wyoming",
+        "New Mexico",
+        "Nebraska",
+        "Kansas",
+        "Arizona"
+      ],
+      "image": "assets/images/flag_010.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with blue, white and blue stripes and a big red letter C with a gold disk inside it",
+      "starterClues": [
+        {
+          "hook": "Four Colors",
+          "text": "The colors stand for blue skies, white snow, golden sunshine and red earth."
+        },
+        {
+          "hook": "Mile High",
+          "text": "The capital city sits exactly one mile above sea level."
+        },
+        {
+          "hook": "Fourteeners",
+          "text": "More than fifty mountain peaks here are taller than fourteen thousand feet."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Hundred Years",
+          "text": "It joined the country in 1876, one hundred years after the Declaration of Independence, so it is called the Centennial State."
+        },
+        {
+          "hook": "Ski Towns",
+          "text": "People come to ski at resorts like Aspen and Vail, high in the Rocky Mountains."
+        }
+      ],
+      "funFact": "Andrew Carson designed this flag, and it became the state flag in 1911.",
+      "credit": {
+        "title": "Flag of Colorado",
+        "author": "Original: Andrew Carlyle Carson Vector: Fleminra",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_011",
+      "answer": "California",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Nevada",
+        "Oregon",
+        "Arizona",
+        "Washington",
+        "Utah",
+        "Hawaii"
+      ],
+      "image": "assets/images/flag_011.webp",
+      "revealImage": "assets/images/flag_011_reveal.webp",
+      "imageAlt": "White flag with a red stripe along the bottom, a red star in the corner and a large brown bear walking on green grass",
+      "starterClues": [
+        {
+          "hook": "Missing Bear",
+          "text": "The grizzly bear on this flag is the state animal, but no wild ones have lived here since the 1920s."
+        },
+        {
+          "hook": "Shiny Rush",
+          "text": "In 1848 a worker spotted gold flakes at a sawmill, starting a famous rush of people to this state."
+        },
+        {
+          "hook": "Giant Trees",
+          "text": "The world's tallest trees, the coast redwoods, grow here and can top three hundred feet."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Most People",
+          "text": "More people live here than in any other U.S. state."
+        },
+        {
+          "hook": "Bear Rebels",
+          "text": "In 1846 settlers made a flag with a bear and a star, the design that became this one."
+        }
+      ],
+      "funFact": "The bear and star come from a flag made in 1846 by settlers who rebelled against Mexico, and the words 'California Republic' were on it.",
+      "credit": {
+        "title": "Flag of California",
+        "author": "Original: Donald Graeme Kelley Vectorization: Devin Cook",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_California.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; lettering painted over to hide the state name"
+      },
+      "revealCredit": {
+        "title": "Flag of California",
+        "author": "Original: Donald Graeme Kelley Vectorization: Devin Cook",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_California.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      }
+    },
+    {
+      "id": "flag_012",
+      "answer": "Hawaii",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Alaska",
+        "California",
+        "Florida",
+        "Washington",
+        "Oregon",
+        "Louisiana"
+      ],
+      "image": "assets/images/flag_012.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with eight stripes in white, red and blue, and a small cross-patterned flag in the upper left corner",
+      "starterClues": [
+        {
+          "hook": "Eight Stripes",
+          "text": "The eight stripes stand for the eight main islands that make up this chain."
+        },
+        {
+          "hook": "Borrowed Corner",
+          "text": "The red, white and blue cross in the corner copies the flag of the United Kingdom, far across the ocean."
+        },
+        {
+          "hook": "Fire Mountains",
+          "text": "These islands were built by volcanoes, and some of them are still active."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "All Islands",
+          "text": "It is the only U.S. state made up entirely of islands."
+        },
+        {
+          "hook": "Flower Garlands",
+          "text": "People here say 'aloha' for both hello and goodbye, and greet visitors with flower garlands called leis."
+        }
+      ],
+      "funFact": "Before becoming a state in 1959, it was an independent kingdom, and this flag has flown since 1845.",
+      "credit": {
+        "title": "Flag of Hawaii",
+        "author": "Dbenbenn",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_013",
+      "answer": "Wyoming",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Montana",
+        "Idaho",
+        "Colorado",
+        "Utah",
+        "Nebraska",
+        "South Dakota"
+      ],
+      "image": "assets/images/flag_013.webp",
+      "revealImage": "assets/images/flag_013_reveal.webp",
+      "imageAlt": "Dark blue flag with a red and white border and a large white bison with a round blue seal on its side",
+      "starterClues": [
+        {
+          "hook": "Branded Side",
+          "text": "The big white animal wears a copy of the state seal on its side, like a cattle brand."
+        },
+        {
+          "hook": "Votes First",
+          "text": "Women here were allowed to vote in 1869, long before the rest of the country."
+        },
+        {
+          "hook": "Geyser Park",
+          "text": "America's first national park, famous for erupting geysers, is mostly in this state."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Rock Tower",
+          "text": "America's first national monument, a giant stone tower, rises up out of the plains here."
+        },
+        {
+          "hook": "Fewest Folks",
+          "text": "Fewer people live here than in any other state."
+        }
+      ],
+      "funFact": "An artist named Verna Keays designed this flag in 1916 after winning a state contest.",
+      "credit": {
+        "title": "Flag of Wyoming",
+        "author": "User:Dbenbenn",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; lettering painted over to hide the state name"
+      },
+      "revealCredit": {
+        "title": "Flag of Wyoming",
+        "author": "User:Dbenbenn",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      }
+    },
+    {
+      "id": "flag_014",
+      "answer": "Alabama",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Georgia",
+        "Mississippi",
+        "Tennessee",
+        "Florida",
+        "Louisiana",
+        "Arkansas"
+      ],
+      "image": "assets/images/flag_014.webp",
+      "revealImage": null,
+      "imageAlt": "White flag with a large red X stretching from corner to corner",
+      "starterClues": [
+        {
+          "hook": "Rocket Builders",
+          "text": "Rockets that carried astronauts to the Moon were designed and tested in this state."
+        },
+        {
+          "hook": "Peanut Scientist",
+          "text": "A famous scientist taught farmers here to plant peanuts and sweet potatoes to help tired soil recover."
+        },
+        {
+          "hook": "Yellow Wings",
+          "text": "The state bird is a woodpecker called the yellowhammer, which flashes bright yellow under its wings."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Bus Hero",
+          "text": "In 1955 Rosa Parks refused to give up her bus seat in this state's capital, sparking a famous bus boycott."
+        },
+        {
+          "hook": "First Parade",
+          "text": "A port city here claims the first Mardi Gras celebration in America, back in 1703."
+        }
+      ],
+      "funFact": "A law from 1895 says the crimson bars of the cross must be at least six inches wide.",
+      "credit": {
+        "title": "Flag of Alabama",
+        "author": "Steve Hall",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Alabama.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_015",
+      "answer": "Utah",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Colorado",
+        "Nevada",
+        "Idaho",
+        "Wyoming",
+        "Arizona",
+        "New Mexico"
+      ],
+      "image": "assets/images/flag_015.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with white mountains under a dark blue sky, a red stripe at the bottom, and a gold beehive inside a dark hexagon",
+      "starterClues": [
+        {
+          "hook": "Busy Bees",
+          "text": "The beehive is this state's symbol because settlers wanted to show how hard they worked together, like bees."
+        },
+        {
+          "hook": "Salty Lake",
+          "text": "A huge lake here is usually saltier than the ocean, so swimmers float on top with no effort."
+        },
+        {
+          "hook": "Stone Rainbows",
+          "text": "One national park here holds more than two thousand natural sandstone arches."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Mighty Five",
+          "text": "It is home to five national parks, nicknamed the Mighty Five."
+        },
+        {
+          "hook": "Fresh Flag",
+          "text": "This new flag, adopted in 2024, replaced an older flag that showed a seal on a blue background."
+        }
+      ],
+      "funFact": "The pioneers named their land Deseret, a word that means 'honeybee' in the Book of Mormon.",
+      "credit": {
+        "title": "Flag of Utah",
+        "author": "The State of Utah",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Utah.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_016",
+      "answer": "Minnesota",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Wisconsin",
+        "Iowa",
+        "North Dakota",
+        "South Dakota",
+        "Michigan",
+        "Alaska"
+      ],
+      "image": "assets/images/flag_016.webp",
+      "revealImage": null,
+      "imageAlt": "Flag with a dark blue shape on the left holding a white eight-pointed star, and a bright light blue shape on the right",
+      "starterClues": [
+        {
+          "hook": "Northern Star",
+          "text": "The state motto means 'Star of the North', and the bright star on this flag stands for it."
+        },
+        {
+          "hook": "Tiny Beginning",
+          "text": "One of America's biggest rivers starts here as a little stream so small you can step across it."
+        },
+        {
+          "hook": "Wet Wonderland",
+          "text": "The license plates say 'Land of 10,000 Lakes', and there are really more than eleven thousand."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Indoor Coasters",
+          "text": "A giant mall here has an indoor theme park with roller coasters inside."
+        },
+        {
+          "hook": "Giant Lumberjack",
+          "text": "Tall tales say the giant lumberjack Paul Bunyan made its many lakes with his enormous footprints."
+        }
+      ],
+      "funFact": "This flag was chosen in 2024 from thousands of designs sent in by people all over the state.",
+      "credit": {
+        "title": "Flag of Minnesota",
+        "author": "Original: Minnesota State Emblems Redesign Commission Vector: Jamie Eilat, Undertiago",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    }
+  ]
+}

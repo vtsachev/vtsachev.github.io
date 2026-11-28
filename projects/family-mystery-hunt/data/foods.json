@@ -1,0 +1,830 @@
+{
+  "id": "foods",
+  "cards": [
+    {
+      "id": "food_001",
+      "answer": "Chocolate",
+      "acceptedAliases": [
+        "chocolates",
+        "cocoa",
+        "cacao",
+        "cocoa bean",
+        "cocoa beans",
+        "cacao bean",
+        "cacao beans",
+        "cacao pod",
+        "cocoa pod"
+      ],
+      "plausibleDistractors": [
+        "Papaya",
+        "Jackfruit",
+        "Mango",
+        "Avocado",
+        "Starfruit",
+        "Guava"
+      ],
+      "image": "assets/images/food_001.webp",
+      "revealImage": null,
+      "imageAlt": "Bumpy green ridged fruits growing straight out of a thick tree trunk and branch in a leafy forest",
+      "starterClues": [
+        {
+          "hook": "Trunk fruit",
+          "text": "These big ridged fruits sprout straight out of the trunk and thick branches, not from the tips of twigs."
+        },
+        {
+          "hook": "Sticky inside",
+          "text": "Inside are dozens of seeds wrapped in sweet, sticky white pulp that people can suck on."
+        },
+        {
+          "hook": "Bitter start",
+          "text": "The seeds taste bitter at first, so they are fermented, dried and roasted before they become a popular treat."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Ancient money",
+          "text": "Long ago in Mesoamerica, the Aztecs used these seeds as a kind of money."
+        },
+        {
+          "hook": "Sweet bar",
+          "text": "Roast and grind the seeds, add sugar and milk, and you get a sweet brown bar."
+        }
+      ],
+      "funFact": "The cacao tree's scientific name, Theobroma, means 'food of the gods'!",
+      "credit": {
+        "title": "Cacao fruits on a tree",
+        "author": "sarahemcc",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_Fruit_Linne.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_002",
+      "answer": "Peanut",
+      "acceptedAliases": [
+        "peanuts",
+        "groundnut",
+        "groundnuts",
+        "ground nut",
+        "goober",
+        "goobers",
+        "monkey nut"
+      ],
+      "plausibleDistractors": [
+        "Potato",
+        "Hazelnut",
+        "Almond",
+        "Chickpea",
+        "Walnut",
+        "Ginger"
+      ],
+      "image": "assets/images/food_002.webp",
+      "revealImage": null,
+      "imageAlt": "Two farmers sorting a pile of freshly pulled plants with tan, wrinkly pods clinging to their roots at sunset",
+      "starterClues": [
+        {
+          "hook": "Buried treasure",
+          "text": "After the flowers fade, the plant bends its stalks down and pushes its young fruits into the soil to ripen."
+        },
+        {
+          "hook": "Dig it up",
+          "text": "Farmers dig up the whole plant and let it dry in the field for a few days before picking off the shells."
+        },
+        {
+          "hook": "Self-feeder",
+          "text": "Tiny helper bacteria living on its roots pull nitrogen from the air, which feeds the plant and the soil."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pea cousin",
+          "text": "It is not a true nut; it belongs to the same plant family as peas and lentils."
+        },
+        {
+          "hook": "Sandwich buddy",
+          "text": "Roasted and mashed into a creamy spread, it pairs with jelly in a classic lunchbox sandwich."
+        }
+      ],
+      "funFact": "A peanut plant's flower stalk, called a peg, bends down and drills its young fruit into the soil!",
+      "credit": {
+        "title": "Harvesting freshly dug peanut plants",
+        "author": "USDAgov",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vu_Her_and_family_harvesting_peanuts_dynamic_shot.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_003",
+      "answer": "Maple Syrup",
+      "acceptedAliases": [
+        "syrup",
+        "maple",
+        "maple syrups"
+      ],
+      "plausibleDistractors": [
+        "Honey",
+        "Molasses",
+        "Agave Nectar",
+        "Corn Syrup",
+        "Coconut Water",
+        "Birch Syrup"
+      ],
+      "image": "assets/images/food_003.webp",
+      "revealImage": null,
+      "imageAlt": "Two metal buckets with lids hanging on a big tree trunk in a snowy forest",
+      "starterClues": [
+        {
+          "hook": "Late winter",
+          "text": "Farmers collect this watery liquid only in late winter and early spring, when freezing nights are followed by thawing days."
+        },
+        {
+          "hook": "Clear as water",
+          "text": "Straight from the tree the liquid is clear and only faintly sweet, like slightly sugary water."
+        },
+        {
+          "hook": "Boil it down",
+          "text": "It takes about 40 gallons of the watery liquid to boil down into just one gallon of the sweet brown treat."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pancake partner",
+          "text": "Poured warm over pancakes and waffles, this sticky brown treat is a breakfast favorite."
+        },
+        {
+          "hook": "Mostly Canadian",
+          "text": "Canada makes most of the world's supply, and nearly all of that comes from the province of Quebec."
+        }
+      ],
+      "funFact": "Indigenous peoples in North America were collecting and boiling this tree sap long before European settlers arrived.",
+      "credit": {
+        "title": "Sap buckets hanging on a tree",
+        "author": "Jim Sorbie",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckets_of_sap_(2346804880).jpg",
+        "changes": "Cropped, resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_004",
+      "answer": "Cinnamon",
+      "acceptedAliases": [
+        "cinnamon sticks",
+        "cinnamon stick",
+        "cassia"
+      ],
+      "plausibleDistractors": [
+        "Licorice",
+        "Sugar Cane",
+        "Vanilla",
+        "Ginger",
+        "Clove",
+        "Nutmeg"
+      ],
+      "image": "assets/images/food_004.webp",
+      "revealImage": null,
+      "imageAlt": "Curled tan tubes of dried bark laid in rows along thin ropes under a woven palm-leaf roof",
+      "starterClues": [
+        {
+          "hook": "Peeled tree",
+          "text": "Workers peel thin strips of inner bark from the young shoots of a small evergreen tree."
+        },
+        {
+          "hook": "Self-rolling",
+          "text": "As the thin strips dry in the shade, they curl up all by themselves into tight rolls called quills."
+        },
+        {
+          "hook": "Island origin",
+          "text": "A big share of the world's finest kind comes from Sri Lanka, an island just south of India."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Warm and sweet",
+          "text": "Sprinkle this brown powder on toast, oatmeal or apple pie and it adds a warm, sweet smell."
+        },
+        {
+          "hook": "Bakery smell",
+          "text": "Swirled into gooey buns and holiday cookies, it gives them their famous bakery smell."
+        }
+      ],
+      "funFact": "Real cinnamon quills are many thin layers of bark rolled up together, like a scroll.",
+      "credit": {
+        "title": "Cinnamon quills drying on ropes, Sri Lanka",
+        "author": "Peyman Zehtab Fard",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Cinnamon_(16034368614).jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_005",
+      "answer": "Vanilla",
+      "acceptedAliases": [
+        "vanilla bean",
+        "vanilla beans",
+        "vanilla pod",
+        "vanilla extract"
+      ],
+      "plausibleDistractors": [
+        "Green Bean",
+        "Okra",
+        "Banana",
+        "Asparagus",
+        "Chili Pepper",
+        "Cucumber"
+      ],
+      "image": "assets/images/food_005.webp",
+      "revealImage": null,
+      "imageAlt": "A bunch of long, slender green fruits dangling from a vine beside a big flat leaf under a blue sky",
+      "starterClues": [
+        {
+          "hook": "Orchid family",
+          "text": "It grows on a climbing vine, and that vine is a member of the orchid family."
+        },
+        {
+          "hook": "One-day flowers",
+          "text": "Its flowers open for just one day, so farmers often pollinate each one by hand with a tiny stick."
+        },
+        {
+          "hook": "Long wait",
+          "text": "The long green fruits take many months to ripen, then are cured for weeks until they turn dark brown and wrinkly."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pricey flavor",
+          "text": "Because so much hand work is needed, it is among the most expensive flavors in the world."
+        },
+        {
+          "hook": "Cake and cream",
+          "text": "Scrape out the tiny black seeds inside and stir them into custard, cake batter or ice cream."
+        }
+      ],
+      "funFact": "A boy named Edmond Albius, just 12 years old, invented hand pollination of vanilla in 1841 on Reunion Island, and farmers still use his method!",
+      "credit": {
+        "title": "Immature vanilla fruits on the vine",
+        "author": "Forest and Kim Starr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-190807-6786-Vanilla_planifolia-immature_pods_hand_pollinated-Hawea_Pl_Olinda-Maui_(49254803287).jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_006",
+      "answer": "Cashew",
+      "acceptedAliases": [
+        "cashews",
+        "cashew nut",
+        "cashew nuts",
+        "cashew apple"
+      ],
+      "plausibleDistractors": [
+        "Mango",
+        "Peach",
+        "Apricot",
+        "Bell Pepper",
+        "Pear",
+        "Papaya"
+      ],
+      "image": "assets/images/food_006.webp",
+      "revealImage": null,
+      "imageAlt": "Two smooth orange and yellow fruits shaped like small bells hanging from a branch, each with a dark curved knob at the bottom",
+      "starterClues": [
+        {
+          "hook": "Backwards fruit",
+          "text": "The curved seed grows outside the juicy fruit, dangling from its bottom, instead of being tucked inside."
+        },
+        {
+          "hook": "Handle with care",
+          "text": "The hard shell hides an oily liquid that can irritate skin, so it is heated and cracked open carefully."
+        },
+        {
+          "hook": "Juicy partner",
+          "text": "The juicy red or yellow part above it is sweet, but it spoils so fast that it rarely travels far."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Kidney-shaped",
+          "text": "This curvy, kidney-shaped snack is often roasted and salted, and it is a trail mix favorite."
+        },
+        {
+          "hook": "Tree from Brazil",
+          "text": "It first grew in northeastern Brazil, but today it is also farmed in Vietnam, India and parts of Africa."
+        }
+      ],
+      "funFact": "The juicy part is not a true fruit; botanists say the real fruit is the kidney-shaped shell hanging below it!",
+      "credit": {
+        "title": "Cashew apples with nuts hanging below",
+        "author": "Ben Tavener",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_apple_with_nut_-_Caju.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_007",
+      "answer": "Cranberry",
+      "acceptedAliases": [
+        "cranberries"
+      ],
+      "plausibleDistractors": [
+        "Cherry",
+        "Cherry Tomato",
+        "Red Currant",
+        "Raspberry",
+        "Pomegranate",
+        "Lingonberry"
+      ],
+      "image": "assets/images/food_007.webp",
+      "revealImage": null,
+      "imageAlt": "Glossy dark red berries floating in water among small brown and green leaves in low, sparkling sunlight",
+      "starterClues": [
+        {
+          "hook": "Built-in floaties",
+          "text": "Each berry has little air pockets inside, so when farmers flood their fields the ripe fruits bob up to the surface."
+        },
+        {
+          "hook": "Bouncy test",
+          "text": "Fresh, firm ones bounce like tiny rubber balls, and growers use that bounce to sort good fruit from soft."
+        },
+        {
+          "hook": "Holiday sidekick",
+          "text": "A tart, jelly-like side dish made from these berries often sits next to the turkey at Thanksgiving."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Low vines",
+          "text": "The plants grow on low, creeping vines in sandy bogs and are often flooded with water only at harvest time."
+        },
+        {
+          "hook": "Pucker power",
+          "text": "They are so sour that most of the crop becomes sweetened juice, sauce and chewy dried snacks."
+        }
+      ],
+      "funFact": "The name comes from 'craneberry', because early settlers thought the plant's pale-pink flower looked like the head and bill of a crane!",
+      "credit": {
+        "title": "Cranberries floating during a flooded-bog harvest",
+        "author": "USDAgov",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvest_(20191019-NRCS-LSC-2223).jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_008",
+      "answer": "Pistachio",
+      "acceptedAliases": [
+        "pistachios",
+        "pistachio nut",
+        "pistacio",
+        "pistacios"
+      ],
+      "plausibleDistractors": [
+        "Cherry",
+        "Red Grape",
+        "Pomegranate",
+        "Olive",
+        "Date",
+        "Almond"
+      ],
+      "image": "assets/images/food_008.webp",
+      "revealImage": null,
+      "imageAlt": "Dense bunches of small pink-red fruits among leathery green leaves on a branch against a blue sky",
+      "starterClues": [
+        {
+          "hook": "Grape-like bunches",
+          "text": "These seeds grow in hanging bunches, wrapped in a soft husk that turns reddish-pink when ripe."
+        },
+        {
+          "hook": "Girls only",
+          "text": "Trees are either male or female, and only the female trees make the seeds we eat."
+        },
+        {
+          "hook": "Smile!",
+          "text": "When ripe, the hard shell cracks open a little all by itself, making a gap that looks like a smile."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Green treat",
+          "text": "Its bright green kernel flavors ice cream, baklava and sweet pastries around the world."
+        },
+        {
+          "hook": "Hot and dry",
+          "text": "The trees handle hot, dry summers and are grown in places like Iran, Turkey and California."
+        }
+      ],
+      "funFact": "Pistachios are cousins of cashews and mangoes, and the same plant family even includes poison ivy!",
+      "credit": {
+        "title": "Pistachios ripening on a tree",
+        "author": "Plant Industry, CSIRO",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2314_Pistachios_on_a_Tree.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_009",
+      "answer": "Pineapple",
+      "acceptedAliases": [
+        "pineapples",
+        "ananas"
+      ],
+      "plausibleDistractors": [
+        "Banana",
+        "Papaya",
+        "Sugar Cane",
+        "Artichoke",
+        "Jackfruit",
+        "Coconut"
+      ],
+      "image": "assets/images/food_009.webp",
+      "revealImage": null,
+      "imageAlt": "A field of long, spiky green leaves with small yellow-orange fruits wearing leafy crowns nestled between them",
+      "starterClues": [
+        {
+          "hook": "Not a tree",
+          "text": "It does not hang from a tree; it grows from the middle of a low plant with long, spiky leaves."
+        },
+        {
+          "hook": "Only one",
+          "text": "Each plant makes just one of these fruits at a time, and it takes well over a year to be ready."
+        },
+        {
+          "hook": "Flower diamonds",
+          "text": "Each diamond on its skin was once a separate little flower, and they all fused into one big fruit."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Plant the top",
+          "text": "Twist off the leafy green crown, plant it in soil, and it can grow into a whole new plant."
+        },
+        {
+          "hook": "Tongue tingle",
+          "text": "Fresh ones hold an enzyme that breaks down protein, which is why your tongue can tingle after eating lots."
+        }
+      ],
+      "funFact": "In Europe long ago, these fruits were so rare and costly that people rented one just to show off at fancy parties!",
+      "credit": {
+        "title": "Pineapple field, Bukidnon, Philippines",
+        "author": "Obsidian Soul",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Del_Monte_Pineapple_field_at_Camp_Philips,_Bukidnon,_Philippines_01.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_010",
+      "answer": "Brussels Sprouts",
+      "acceptedAliases": [
+        "brussel sprouts",
+        "brussels sprout",
+        "brussel sprout",
+        "sprouts",
+        "sprout",
+        "brussels"
+      ],
+      "plausibleDistractors": [
+        "Cabbage",
+        "Kale",
+        "Broccoli",
+        "Cauliflower",
+        "Lettuce",
+        "Kohlrabi"
+      ],
+      "image": "assets/images/food_010.webp",
+      "revealImage": null,
+      "imageAlt": "Neat rows of leafy plants on dark soil, each on a tall stem with a crown of leaves and tiny green balls near the base",
+      "starterClues": [
+        {
+          "hook": "Cabbage cousins",
+          "text": "These look like mini cabbages, and they belong to the same plant family as cabbage, broccoli and kale."
+        },
+        {
+          "hook": "Stalk buttons",
+          "text": "They grow tightly stacked along a thick, tall stalk, like buttons down a long stick."
+        },
+        {
+          "hook": "Frost helps",
+          "text": "A frosty night makes them taste sweeter, because the plant turns some of its starch into sugar."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Bottom first",
+          "text": "They ripen from the bottom of the stalk upward, so the lowest ones are ready first."
+        },
+        {
+          "hook": "Roast, don't boil",
+          "text": "Boil them too long and they get smelly and bitter, but roasted until crispy they taste sweet and nutty."
+        }
+      ],
+      "funFact": "They are named after Brussels, the capital of Belgium, where they were grown widely hundreds of years ago!",
+      "credit": {
+        "title": "Brussels sprouts field at Magdalene Fields",
+        "author": "Walter Baxter",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Brussels_sprouts_field_at_Magdalene_Fields_-_geograph.org.uk_-_7979350.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_011",
+      "answer": "Black Pepper",
+      "acceptedAliases": [
+        "pepper",
+        "peppercorn",
+        "peppercorns",
+        "black peppercorn",
+        "black peppercorns"
+      ],
+      "plausibleDistractors": [
+        "Green Grape",
+        "Caper",
+        "Green Pea",
+        "Olive",
+        "Juniper Berry",
+        "Cardamom"
+      ],
+      "image": "assets/images/food_011.webp",
+      "revealImage": null,
+      "imageAlt": "Long thin strings of tiny round green berries hanging between big, glossy, heart-shaped leaves",
+      "starterClues": [
+        {
+          "hook": "Climbing vine",
+          "text": "This grows on a vine that climbs up trees and poles, holding on with tiny roots along its stem."
+        },
+        {
+          "hook": "Strings of berries",
+          "text": "Its small round berries hang in long strings, and each berry holds just one seed."
+        },
+        {
+          "hook": "Sun-dried",
+          "text": "Pick the berries while still green and dry them in the sun, and they shrink and turn dark and wrinkly."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Table twin",
+          "text": "It sits in a shaker next to the salt on almost every dinner table."
+        },
+        {
+          "hook": "Sneeze maker",
+          "text": "Its fiery bite comes from a chemical called piperine, and a whiff of the ground powder can make you sneeze."
+        }
+      ],
+      "funFact": "Explorers such as Vasco da Gama sailed all the way to India's pepper coast, because Europeans prized it so highly!",
+      "credit": {
+        "title": "Green peppercorns on the vine",
+        "author": "Vengolis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piper_nigrum_04236.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_012",
+      "answer": "Saffron",
+      "acceptedAliases": [
+        "saffron threads",
+        "saffron crocus"
+      ],
+      "plausibleDistractors": [
+        "Lavender",
+        "Hibiscus",
+        "Turmeric",
+        "Paprika",
+        "Chives",
+        "Elderflower"
+      ],
+      "image": "assets/images/food_012.webp",
+      "revealImage": null,
+      "imageAlt": "A pale purple flower with six striped petals, yellow tips in the middle and long thin red strands curling over bare soil",
+      "starterClues": [
+        {
+          "hook": "Three strands",
+          "text": "Each flower makes only three bright red strands, and every one is picked by hand."
+        },
+        {
+          "hook": "Dawn picking",
+          "text": "The purple flowers bloom for only a few weeks each autumn, and they are picked by hand at dawn."
+        },
+        {
+          "hook": "No seeds",
+          "text": "These plants cannot make seeds, so farmers grow them by planting little underground stems called corms."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Priciest food",
+          "text": "It takes thousands upon thousands of flowers to fill a small jar, so it ranks among the priciest foods in the world."
+        },
+        {
+          "hook": "Golden rice",
+          "text": "Just a pinch turns rice, soup and sweet buns a bright golden yellow."
+        }
+      ],
+      "funFact": "A tiny pinch of saffron is strong enough to color a whole pot of rice golden yellow!",
+      "credit": {
+        "title": "Saffron crocus flower with red stigmas",
+        "author": "Emilie40",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crocus_sativus,_saffron_(35).jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_013",
+      "answer": "Kiwi",
+      "acceptedAliases": [
+        "kiwifruit",
+        "kiwi fruit",
+        "kiwis",
+        "chinese gooseberry"
+      ],
+      "plausibleDistractors": [
+        "Peach",
+        "Fig",
+        "Potato",
+        "Coconut",
+        "Date",
+        "Quince"
+      ],
+      "image": "assets/images/food_013.webp",
+      "revealImage": null,
+      "imageAlt": "Hundreds of small, fuzzy, brown oval things dangling from woody vines overhead in a sunlit, leafy orchard",
+      "starterClues": [
+        {
+          "hook": "Giant berry",
+          "text": "Botanists call this fuzzy brown thing a berry, even though it is about as big as an egg."
+        },
+        {
+          "hook": "Overhead vines",
+          "text": "It grows on a woody climbing vine, so farmers build tall frames to hold up the heavy, hanging berries."
+        },
+        {
+          "hook": "Boys and girls",
+          "text": "Vines come as males and females, and only the females make the berries, so growers plant a few males too."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Green inside",
+          "text": "Cut one open and you find bright green flesh with a ring of tiny black seeds you can eat."
+        },
+        {
+          "hook": "Fuzzy namesake",
+          "text": "People in New Zealand named it after a brown, fuzzy-looking flightless bird that is their national symbol."
+        }
+      ],
+      "funFact": "It started in China and was called Chinese gooseberry, until New Zealand growers renamed it kiwifruit in the 1950s!",
+      "credit": {
+        "title": "Kiwifruit orchard in New Zealand",
+        "author": "Pseudopanax at English Wikipedia",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_across_kiwifruit_orchard_under_vines_full_with_kiwifruit.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_014",
+      "answer": "Artichoke",
+      "acceptedAliases": [
+        "artichokes",
+        "globe artichoke"
+      ],
+      "plausibleDistractors": [
+        "Broccoli",
+        "Cauliflower",
+        "Cabbage",
+        "Pineapple",
+        "Kale",
+        "Fennel"
+      ],
+      "image": "assets/images/food_014.webp",
+      "revealImage": null,
+      "imageAlt": "A fluffy, spiky purple flower on a scaly green bud and thick stem, with a second closed bud below, among leafy plants",
+      "starterClues": [
+        {
+          "hook": "Thistle cousin",
+          "text": "What we eat is the closed flower bud of a big, prickly thistle plant."
+        },
+        {
+          "hook": "Let it bloom",
+          "text": "If nobody picks it, the bud opens into a big, fuzzy, bright purple flower that bees love."
+        },
+        {
+          "hook": "Scale armor",
+          "text": "The bud is covered in overlapping pointed scales, and you only eat the soft, meaty base of each one."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Hairy center",
+          "text": "Under the scales sits a fuzzy, hairy patch you must scrape away before eating the tender middle."
+        },
+        {
+          "hook": "Sweet water trick",
+          "text": "A natural chemical in it, called cynarin, can make plain water taste sweet right after you eat some."
+        }
+      ],
+      "funFact": "Most U.S. ones grow in California, where the town of Castroville calls itself the Artichoke Center of the World!",
+      "credit": {
+        "title": "Globe artichoke in flower",
+        "author": "M J Richardson",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globe_Artichoke_at_Cockenzie_House_-_geograph.org.uk_-_5122704.jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "food_015",
+      "answer": "Sesame",
+      "acceptedAliases": [
+        "sesame seed",
+        "sesame seeds",
+        "benne",
+        "gingelly"
+      ],
+      "plausibleDistractors": [
+        "Poppy Seed",
+        "Flaxseed",
+        "Chia",
+        "Wheat",
+        "Oats",
+        "Rice"
+      ],
+      "image": "assets/images/food_015.webp",
+      "revealImage": null,
+      "imageAlt": "A fuzzy brown dried pod split open at the top, showing little cream-colored oval grains, beside thin dry stalks",
+      "starterClues": [
+        {
+          "hook": "Pop open!",
+          "text": "Ripe pods can pop open and spill their tiny contents, so farmers must harvest at just the right time."
+        },
+        {
+          "hook": "Bell flowers",
+          "text": "Before its pods form, the plant has pretty white or pale-pink flowers shaped like little bells."
+        },
+        {
+          "hook": "Tough plant",
+          "text": "It keeps growing in heat and dry spells that would wilt many other crops."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Bun topper",
+          "text": "Sprinkled on hamburger buns and bagels, the tiny pale grains get toasted in the oven."
+        },
+        {
+          "hook": "Hummus helper",
+          "text": "Ground into a smooth paste called tahini, it is a key ingredient in hummus."
+        }
+      ],
+      "funFact": "Some people think the magic words 'Open sesame!' in the story of Ali Baba come from the way ripe pods pop open!",
+      "credit": {
+        "title": "Opened sesame pod on a dry stalk",
+        "author": "USDAgov",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schirmer_Farms_-_Sesame_Harvest_(20201031-NRCS-LSC-0049).jpg",
+        "changes": "Resized and converted to WebP"
+      },
+      "revealCredit": null
+    }
+  ]
+}
