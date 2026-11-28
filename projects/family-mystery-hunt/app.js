@@ -159,6 +159,12 @@
     return hit || titleCase(String(raw).replace(/[\s.,!?;:]+$/, '')).slice(0, 30);
   }
 
+  var PRAISE_WON = ['You got it!', "That's correct!", 'Nailed it!', 'Great detective work!', 'Brilliant!',
+    'Yes! Well spotted!', 'Super sleuth!', 'Right on!', 'Boom! Correct!', 'Awesome guess!',
+    'You cracked it!', 'Mystery solved!', 'Exactly right!', 'Sharp eyes!'];
+  var PRAISE_REVEALED = ['Now you know!', 'Tricky one!', 'Good try!', 'That was a tough one!', 'Mystery revealed!'];
+  function pick(list) { return list[Math.floor(Math.random() * list.length)]; }
+
   function starsFor(usedChoices, extraShown) {
     return usedChoices ? 1 : (extraShown ? 2 : 3);
   }
@@ -689,33 +695,40 @@
 
     function buildResult(won, stars, usedRevealImage) {
       var isLast = run.idx >= run.queue.length - 1;
-      var head = h('div', { class: 'answer-head' + (won ? '' : ' revealed'), tabindex: '-1' },
-        h('h2', { text: (won ? 'You got it! ' : 'It was… ') + card.answer }));
+      var praise = pick(won ? PRAISE_WON : PRAISE_REVEALED);
+      var head = h('div', { class: 'answer-head' + (won ? '' : ' revealed'), tabindex: '-1' });
+      var headText = h('div', { class: 'answer-text' },
+        h('div', { class: 'praise', text: (won ? '🎉 ' : '') + praise }),
+        h('h2', { text: card.answer }));
+      head.appendChild(headText);
       if (won) {
-        var starRow = h('div', { class: 'stars', 'aria-hidden': 'true' });
+        // Small inline stars: the score matters less than the facts below.
+        var starRow = h('div', { class: 'stars', role: 'img', 'aria-label': pluralize(stars, 'star') + ' earned' });
         for (var i = 1; i <= 3; i++) starRow.appendChild(h('span', { class: i <= stars ? '' : 'off', text: '★' }));
         head.appendChild(starRow);
-        head.appendChild(h('div', { class: 'stars-text', text: pluralize(stars, 'star') + ' earned' }));
-      } else {
-        head.appendChild(h('div', { class: 'stars-text', text: 'Now you know! No stars this time.' }));
       }
       r.result.appendChild(head);
 
-      if (card.funFact) {
-        r.result.appendChild(h('div', { class: 'fact-card' },
-          h('h3', { text: 'Did You Know?' }), h('p', { text: card.funFact })));
+      // One "Did you know?" card: the fun fact plus any clues not yet shown,
+      // so all the learning sits right under the picture.
+      var facts = [];
+      if (card.funFact) facts.push(h('p', { text: card.funFact }));
+      if (!cs.extraShown && card.extraClues) {
+        card.extraClues.forEach(function (c) {
+          facts.push(h('p', {}, h('b', { text: c.hook + ': ' }), c.text));
+        });
       }
-      if (!cs.extraShown && card.extraClues && card.extraClues.length) {
-        var ul = h('ul', {});
-        card.extraClues.forEach(function (c) { ul.appendChild(h('li', {}, h('b', { text: c.hook + ': ' }), c.text)); });
-        r.result.appendChild(h('div', { class: 'fact-card' }, h('h3', { text: 'More cool facts' }), ul));
+      if (facts.length) {
+        var factCard = h('div', { class: 'fact-card' }, h('h3', { text: 'Did you know?' }));
+        facts.forEach(function (f) { factCard.appendChild(f); });
+        r.result.appendChild(factCard);
       }
       var cr = usedRevealImage && card.revealCredit ? card.revealCredit : card.credit;
+      var line = null;
       if (cr) {
-        var line = h('p', { class: 'img-credit' }, 'Photo: ' + (cr.author || 'Unknown') + ' · ');
+        line = h('p', { class: 'img-credit' }, 'Picture: ' + (cr.author || 'Unknown') + ' · ');
         if (cr.licenseUrl) line.appendChild(h('a', { href: cr.licenseUrl, target: '_blank', rel: 'noopener', text: cr.license || 'Licence' }));
         else line.appendChild(document.createTextNode(cr.license || ''));
-        r.result.appendChild(line);
       }
       var next = h('button', { class: 'btn big', type: 'button', text: isLast ? 'See results →' : 'Next Mystery →' });
       next.addEventListener('click', function () {
@@ -723,6 +736,9 @@
         if (run.idx >= run.queue.length) renderSummary(); else startCard();
       });
       r.result.appendChild(next);
+      // The picture credit goes at the very bottom, below the clues.
+      if (line) r.revealWrap.insertAdjacentElement('afterend', line);
+      r.tried.hidden = true;
       r.result.hidden = false;
       try { head.focus({ preventScroll: true }); } catch (e) { /* old browsers */ }
       // Show the result right under the (reveal) picture, above the clues,

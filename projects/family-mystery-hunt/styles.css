@@ -89,7 +89,7 @@ button { cursor: pointer; }
 }
 .btn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0, 0, 0, .2); }
 .btn.secondary { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); box-shadow: none; }
-.btn.big { width: 100%; min-height: 58px; font-size: 20px; }
+.btn.big { width: 100%; min-height: 52px; font-size: 19px; }
 .btn[disabled] { opacity: .5; cursor: default; }
 
 .link-btn {
@@ -360,25 +360,30 @@ button { cursor: pointer; }
 .reveal-wrap .link-btn { color: var(--muted); font-size: 16px; }
 .reveal-wrap .link-btn.armed { color: var(--bad); font-weight: 700; }
 
-/* ---------- Result ---------- */
-.result { margin-top: 14px; display: grid; gap: 12px; }
+/* ---------- Result (compact: answer, then the facts, right under the picture) ---------- */
+.result { margin-top: 8px; display: grid; gap: 8px; }
 .answer-head {
-  padding: 14px 16px;
-  border-radius: var(--radius);
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 14px;
   border: 2px solid var(--good);
   background: var(--good-bg);
 }
 .answer-head.revealed { border-color: var(--line); background: #f1ece0; }
-.answer-head h2 { font-size: 26px; line-height: 1.15; overflow-wrap: anywhere; }
-.answer-head .stars { font-size: 28px; letter-spacing: 4px; color: #e69500; margin-top: 4px; }
+.answer-head .answer-text { min-width: 0; }
+.answer-head .praise { font-size: 14px; font-weight: 800; color: var(--good); line-height: 1.2; }
+.answer-head.revealed .praise { color: var(--muted); }
+.answer-head h2 { font-size: 22px; line-height: 1.15; overflow-wrap: anywhere; margin: 0; }
+.answer-head .stars { font-size: 16px; letter-spacing: 1px; color: #e69500; white-space: nowrap; flex: none; }
 .answer-head .stars .off { color: #c9c2b2; }
-.answer-head .stars-text { color: var(--muted); font-size: 16px; font-weight: 600; }
-.fact-card { background: #fff; border: 2px solid var(--primary); border-radius: var(--radius); padding: 14px 16px; }
-.fact-card h3 { font-size: 15px; letter-spacing: .08em; color: var(--primary); margin-bottom: 4px; text-transform: uppercase; }
-.fact-card ul { margin: 0; padding-left: 20px; }
-.fact-card li + li { margin-top: 6px; }
-.img-credit { text-align: center; font-size: 14px; color: var(--muted); }
+.fact-card { background: #fff; border: 2px solid var(--primary); border-radius: 14px; padding: 10px 12px; font-size: 17px; line-height: 1.4; }
+.fact-card h3 { font-size: 13px; letter-spacing: .08em; color: var(--primary); margin: 0 0 2px; text-transform: uppercase; }
+.fact-card p { margin: 0; }
+.fact-card p + p { margin-top: 6px; }
+.img-credit { text-align: center; font-size: 12px; margin: 14px 0 0; color: var(--muted); }
 .img-credit a { color: var(--muted); }
 
 /* ---------- Summary ---------- */
@@ -412,3 +417,31 @@ button { cursor: pointer; }
 
 /* Confetti layer sits above everything and never takes taps. */
 #confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+
+/* ---------- Phone space savers ---------- */
+@media (max-width: 559px) { .app { padding-top: 8px; } }
+.section-label { margin: 10px 0 4px; font-size: 12px; }
+.clues { gap: 6px; }
+.clues li { padding: 8px 10px 8px 40px; font-size: 17px; line-height: 1.35; border-radius: 12px; }
+.clues li::before { left: 8px; top: 8px; width: 24px; height: 24px; font-size: 14px; }
+.clues li b { display: inline; }
+.clues li b::after { content: ": "; }
+/* Keep the guess box in reach: while typing, it sticks to the bottom of the screen. */
+.play-area:has(> div:first-child:not([hidden])) {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  background: var(--bg);
+  margin: 0 -16px;
+  padding: 6px 16px calc(6px + env(safe-area-inset-bottom));
+  box-shadow: 0 -8px 12px -8px rgba(27, 36, 48, .18);
+}
+@media (max-width: 559px) {
+  .section-label { display: none; }
+  .clues { margin-top: 8px; }
+  .play-head { margin-bottom: 6px; }
+  .pill-stat, .play-head .back { min-height: 32px; font-size: 15px; }
+}
+/* The suggestion row only takes space when it has pills (the sticky bar floats, so nothing jumps). */
+.typeahead:empty { height: 0; margin: 0; }
+.play-area + .lifelines { margin-top: 6px; }
