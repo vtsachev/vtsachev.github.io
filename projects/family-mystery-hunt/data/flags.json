@@ -821,6 +821,1860 @@
         "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
       },
       "revealCredit": null
+    },
+    {
+      "id": "flag_017",
+      "answer": "Arkansas",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Tennessee",
+        "Mississippi",
+        "Missouri",
+        "Oklahoma",
+        "Louisiana",
+        "Texas"
+      ],
+      "image": "assets/images/flag_017.webp",
+      "revealImage": "assets/images/flag_017_reveal.webp",
+      "imageAlt": "Red flag with a white diamond edged in blue with white stars, and four blue stars inside the diamond",
+      "starterClues": [
+        {
+          "hook": "Finders Keepers",
+          "text": "At one state park here you can dig for real diamonds and keep any you find."
+        },
+        {
+          "hook": "Hot Water",
+          "text": "A national park here is famous for steaming hot springs that people have soaked in for centuries."
+        },
+        {
+          "hook": "Giant Store",
+          "text": "Walmart, the biggest store chain in the world, started in a small town here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Natural State",
+          "text": "It is nicknamed the Natural State, and its capital is called Little Rock."
+        },
+        {
+          "hook": "Silent Ending",
+          "text": "Its name ends just like its neighbor Kansas, but here the last S is silent."
+        }
+      ],
+      "funFact": "The big diamond on the flag is there because this is the only state where the public can dig for diamonds. The 25 stars mean it was the 25th state.",
+      "credit": {
+        "title": "Flag of Arkansas",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Arkansas.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the state name in the white diamond painted over with white"
+      },
+      "revealCredit": {
+        "title": "Flag of Arkansas",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Arkansas.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_018",
+      "answer": "Connecticut",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Rhode Island",
+        "Massachusetts",
+        "New Jersey",
+        "Delaware",
+        "New Hampshire",
+        "Vermont"
+      ],
+      "image": "assets/images/flag_018.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with a white shield showing three grapevines with purple grapes, above a white ribbon with Latin words",
+      "starterClues": [
+        {
+          "hook": "Flying Pie Tins",
+          "text": "College students here tossed empty pie tins from the Frisbie bakery for fun, which inspired the Frisbee."
+        },
+        {
+          "hook": "Word Collector",
+          "text": "Noah Webster, who wrote America's most famous dictionary, was born here."
+        },
+        {
+          "hook": "Deep Diver",
+          "text": "The world's first nuclear-powered submarine was built and launched here in 1954."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Burger Birthplace",
+          "text": "A tiny lunch counter in New Haven here says it served the very first hamburger sandwich, back in 1900."
+        },
+        {
+          "hook": "New England Corner",
+          "text": "It is the southernmost state in New England, tucked between New York and Rhode Island."
+        }
+      ],
+      "funFact": "The three grapevines on the flag stand for the colony's first settlements, and the Latin motto means 'He who transplanted still sustains'.",
+      "credit": {
+        "title": "Flag of Connecticut",
+        "author": "Jean-Pierre Demailly, xrmap authors, Commons users (SVG)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Connecticut.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_019",
+      "answer": "Delaware",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Maryland",
+        "New Jersey",
+        "Rhode Island",
+        "Connecticut",
+        "Pennsylvania",
+        "Virginia"
+      ],
+      "image": "assets/images/flag_019.webp",
+      "revealImage": null,
+      "imageAlt": "Teal flag with a tan diamond holding a farmer, a soldier and a shield with an ox, above a date",
+      "starterClues": [
+        {
+          "hook": "Chicken Land",
+          "text": "Chickens outnumber people here by about 200 to 1."
+        },
+        {
+          "hook": "Tiny Size",
+          "text": "Only one state is smaller than this one, and it has just three counties."
+        },
+        {
+          "hook": "Blue Hens",
+          "text": "Its state bird is a chicken called the Blue Hen, and the university's teams are the Fightin' Blue Hens."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "President's Home",
+          "text": "President Joe Biden has lived here since he was a boy."
+        },
+        {
+          "hook": "Number One",
+          "text": "It was the very first state to approve the U.S. Constitution, so it is nicknamed the First State."
+        }
+      ],
+      "funFact": "The date on the flag, December 7, 1787, is the day Delaware became the first state to approve the Constitution.",
+      "credit": {
+        "title": "Flag of Delaware",
+        "author": "xrmap flag collection",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Delaware.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_020",
+      "answer": "Florida",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Georgia",
+        "Alabama",
+        "Louisiana",
+        "Hawaii",
+        "Texas",
+        "South Carolina"
+      ],
+      "image": "assets/images/flag_020.webp",
+      "revealImage": "assets/images/flag_020_reveal.webp",
+      "imageAlt": "White flag with a red diagonal cross and a gold seal of a woman, a palm tree and a ship",
+      "starterClues": [
+        {
+          "hook": "Gators and Crocs",
+          "text": "This is the only place in the world where wild alligators and wild crocodiles live side by side."
+        },
+        {
+          "hook": "Real Mermaids",
+          "text": "Since 1947, performers dressed as mermaids have put on underwater shows in a natural spring here."
+        },
+        {
+          "hook": "Sea Cows",
+          "text": "Gentle manatees, which can weigh more than 1,000 pounds, swim into its warm springs every winter."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Rocket Coast",
+          "text": "Rockets carrying astronauts to space blast off from Cape Canaveral here."
+        },
+        {
+          "hook": "Mouse House",
+          "text": "Walt Disney World is here, in the Sunshine State."
+        }
+      ],
+      "funFact": "Florida's name comes from the Spanish for 'full of flowers'. Explorers arrived at Easter time, which Spain called the Feast of Flowers.",
+      "credit": {
+        "title": "Flag of Florida",
+        "author": "Brendon Tiana (listed on the file page as 'Template:Brendon Tiana')",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Florida.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the lettering ring of the seal (name text and motto) painted over with solid gold"
+      },
+      "revealCredit": {
+        "title": "Flag of Florida",
+        "author": "Brendon Tiana (listed on the file page as 'Template:Brendon Tiana')",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Florida.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_021",
+      "answer": "Georgia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Florida",
+        "Alabama",
+        "South Carolina",
+        "North Carolina",
+        "Tennessee",
+        "Mississippi"
+      ],
+      "image": "assets/images/flag_021.webp",
+      "revealImage": null,
+      "imageAlt": "Red and white stripes with a dark blue corner showing a ring of white stars around a golden arch",
+      "starterClues": [
+        {
+          "hook": "Fizzy Secret",
+          "text": "Coca-Cola was invented in a pharmacy here in 1886, and its recipe is still locked in a vault."
+        },
+        {
+          "hook": "Shaky Swamp",
+          "text": "A giant swamp here has a name meaning 'land of trembling earth', and it is full of alligators."
+        },
+        {
+          "hook": "Sweet Onions",
+          "text": "Vidalia onions, grown only here, are so sweet that some people eat them like apples."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Dream Speaker",
+          "text": "Martin Luther King Jr. was born and grew up in its capital city."
+        },
+        {
+          "hook": "Peach State",
+          "text": "It is nicknamed the Peach State, and its capital is Atlanta."
+        }
+      ],
+      "funFact": "Georgia was the last of the 13 original colonies, and it is named after King George II of England.",
+      "credit": {
+        "title": "Flag of Georgia (U.S. state)",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia_(U.S._state).svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_022",
+      "answer": "Idaho",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Montana",
+        "Wyoming",
+        "Oregon",
+        "Washington",
+        "Utah",
+        "Nevada"
+      ],
+      "image": "assets/images/flag_022.webp",
+      "revealImage": "assets/images/flag_022_reveal.webp",
+      "imageAlt": "Dark blue flag with a round gold seal of a miner and a woman, above an empty red ribbon",
+      "starterClues": [
+        {
+          "hook": "Made-Up Name",
+          "text": "This state's name was simply made up, though people once claimed it meant 'gem of the mountains'."
+        },
+        {
+          "hook": "Deepest Gorge",
+          "text": "A river canyon on its border, called Hells Canyon, is even deeper than the Grand Canyon."
+        },
+        {
+          "hook": "Gem Hunt",
+          "text": "It is called the Gem State, and rare star garnets are found here and almost nowhere else."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Spud King",
+          "text": "It grows more potatoes than any other state."
+        },
+        {
+          "hook": "Tater Plates",
+          "text": "Its license plates proudly say 'Famous Potatoes'."
+        }
+      ],
+      "funFact": "Emma Edwards designed the seal on the flag in 1891, when she was in her teens. It is the only state seal designed by a woman.",
+      "credit": {
+        "title": "Flag of Idaho",
+        "author": "Paul B. Evans, based on a work by the Adjutant General of Idaho and Emma Edwards Green",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Idaho.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the lettering ring of the seal painted over with solid gold, and the state name removed from the red banner (banner left plain red)"
+      },
+      "revealCredit": {
+        "title": "Flag of Idaho",
+        "author": "Paul B. Evans, based on a work by the Adjutant General of Idaho and Emma Edwards Green",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Idaho.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_023",
+      "answer": "Illinois",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Indiana",
+        "Iowa",
+        "Wisconsin",
+        "Missouri",
+        "Michigan",
+        "Ohio"
+      ],
+      "image": "assets/images/flag_023.webp",
+      "revealImage": "assets/images/flag_023_reveal.webp",
+      "imageAlt": "White flag with an eagle on a rock and a shield, a rising sun, a red ribbon and two dates",
+      "starterClues": [
+        {
+          "hook": "First Skyscraper",
+          "text": "The world's first skyscraper was built in its biggest city in 1885."
+        },
+        {
+          "hook": "Mother Road",
+          "text": "The famous highway Route 66 begins here and runs all the way to California."
+        },
+        {
+          "hook": "Monster Fossil",
+          "text": "Its state fossil is the Tully monster, a strange sea creature with eyes on stalks, found only here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Deep Dish",
+          "text": "Its biggest city, on the shore of Lake Michigan, is famous for deep-dish pizza and is nicknamed the Windy City."
+        },
+        {
+          "hook": "Lincoln's Land",
+          "text": "Abraham Lincoln lived here before he became president, and the license plates say 'Land of Lincoln'."
+        }
+      ],
+      "funFact": "The eagle on the flag holds a ribbon with the state motto. The state's name was added in 1970 so that people could tell whose flag it was.",
+      "credit": {
+        "title": "Flag of Illinois",
+        "author": "User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the state name printed under the emblem painted over with white"
+      },
+      "revealCredit": {
+        "title": "Flag of Illinois",
+        "author": "User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_024",
+      "answer": "Indiana",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Illinois",
+        "Ohio",
+        "Kentucky",
+        "Michigan",
+        "Iowa",
+        "Wisconsin"
+      ],
+      "image": "assets/images/flag_024.webp",
+      "revealImage": "assets/images/flag_024_reveal.webp",
+      "imageAlt": "Dark blue flag with a golden torch in the middle, surrounded by gold stars, with a larger star above",
+      "starterClues": [
+        {
+          "hook": "Brickyard Race",
+          "text": "A famous 500-mile car race is held here every May on a track nicknamed the Brickyard."
+        },
+        {
+          "hook": "Hoop Crazy",
+          "text": "Basketball is such a big deal here that some high school gyms hold more people than the whole town."
+        },
+        {
+          "hook": "Santa's Mail",
+          "text": "A town here is named Santa Claus, and it gets thousands of letters to Santa every Christmas."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Hoosiers",
+          "text": "People from this state are called Hoosiers, and nobody is quite sure why."
+        },
+        {
+          "hook": "Capital Clue",
+          "text": "Its capital city's name is just the state's own name with 'polis' added on the end."
+        }
+      ],
+      "funFact": "The torch on the flag stands for liberty and learning, and the 19 stars show that Indiana was the 19th state.",
+      "credit": {
+        "title": "Flag of Indiana",
+        "author": "Paul Hadley (flag design, 1917); SVG by Zscout370 with modifications by HoosierMan1816",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Indiana.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the state name printed in an arc above the large star painted over with navy"
+      },
+      "revealCredit": {
+        "title": "Flag of Indiana",
+        "author": "Paul Hadley (flag design, 1917); SVG by Zscout370 with modifications by HoosierMan1816",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Indiana.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_025",
+      "answer": "Iowa",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Illinois",
+        "Nebraska",
+        "Minnesota",
+        "Missouri",
+        "Kansas",
+        "Ohio"
+      ],
+      "image": "assets/images/flag_025.webp",
+      "revealImage": "assets/images/flag_025_reveal.webp",
+      "imageAlt": "Blue, white and red vertical stripes; the white stripe shows an eagle holding blue ribbons with a motto",
+      "starterClues": [
+        {
+          "hook": "Pig Country",
+          "text": "Pigs outnumber people here by about seven to one."
+        },
+        {
+          "hook": "Butter Cow",
+          "text": "Every year at its state fair, a life-size cow is sculpted out of butter."
+        },
+        {
+          "hook": "First Computer",
+          "text": "The first electronic digital computer was built at a college here in the 1930s."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "River Sandwich",
+          "text": "Its east and west borders are both big rivers: the Mississippi and the Missouri."
+        },
+        {
+          "hook": "Corn King",
+          "text": "It grows more corn than any other state, and its capital is Des Moines."
+        }
+      ],
+      "funFact": "The flag's blue, white and red stripes remember the time this land belonged to France. Dixie Cornell Gebhardt designed it in 1917.",
+      "credit": {
+        "title": "Flag of Iowa",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the state name printed under the eagle painted over with white"
+      },
+      "revealCredit": {
+        "title": "Flag of Iowa",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_026",
+      "answer": "Kansas",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Nebraska",
+        "Oklahoma",
+        "Missouri",
+        "Iowa",
+        "Colorado",
+        "Arkansas"
+      ],
+      "image": "assets/images/flag_026.webp",
+      "revealImage": "assets/images/flag_026_reveal.webp",
+      "imageAlt": "Dark blue flag with a sunflower above a round seal of farmland, a steamboat and covered wagons",
+      "starterClues": [
+        {
+          "hook": "Pizza Start",
+          "text": "Pizza Hut began here in 1958, when two brothers borrowed $600 from their mom."
+        },
+        {
+          "hook": "Giant Twine",
+          "text": "A small town here keeps one of the world's biggest balls of twine, and visitors can add to it."
+        },
+        {
+          "hook": "Balloon Gas",
+          "text": "Helium was first found in natural gas here in 1903, after a gas well refused to burn."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Sunflower State",
+          "text": "It is nicknamed the Sunflower State, and it sits right in the middle of the country."
+        },
+        {
+          "hook": "Dorothy's Home",
+          "text": "In The Wizard of Oz, a tornado carries Dorothy and Toto away from their farm in this state."
+        }
+      ],
+      "funFact": "The sunflower above the seal is the state flower, and the seal's 34 stars show that Kansas was the 34th state.",
+      "credit": {
+        "title": "Flag of Kansas",
+        "author": "Xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the large state name under the seal painted over with navy"
+      },
+      "revealCredit": {
+        "title": "Flag of Kansas",
+        "author": "Xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_027",
+      "answer": "Kentucky",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Tennessee",
+        "West Virginia",
+        "Virginia",
+        "Ohio",
+        "Indiana",
+        "Missouri"
+      ],
+      "image": "assets/images/flag_027.webp",
+      "revealImage": "assets/images/flag_027_reveal.webp",
+      "imageAlt": "Dark blue flag with a white circle showing two men shaking hands, framed by gold and green sprigs",
+      "starterClues": [
+        {
+          "hook": "Longest Cave",
+          "text": "The longest cave system in the world, with more than 400 miles of mapped tunnels, is here."
+        },
+        {
+          "hook": "Night Rainbow",
+          "text": "A waterfall here is one of the few places on Earth where you can see a rainbow made by moonlight."
+        },
+        {
+          "hook": "Gold Vault",
+          "text": "A huge pile of America's gold is locked in a famous vault at Fort Knox here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Run for Roses",
+          "text": "The most famous horse race in America is run here on the first Saturday in May."
+        },
+        {
+          "hook": "Fried Chicken",
+          "text": "Colonel Sanders first served his famous fried chicken here, and his restaurants are named after this state."
+        }
+      ],
+      "funFact": "The two men shaking hands on the flag go with the state motto: 'United we stand, divided we fall'.",
+      "credit": {
+        "title": "Flag of Kentucky",
+        "author": "Commonwealth of Kentucky",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kentucky.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the curved state-name lettering above the circle painted over with navy"
+      },
+      "revealCredit": {
+        "title": "Flag of Kentucky",
+        "author": "Commonwealth of Kentucky",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kentucky.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_028",
+      "answer": "Louisiana",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Mississippi",
+        "Alabama",
+        "Texas",
+        "Florida",
+        "Arkansas",
+        "Georgia"
+      ],
+      "image": "assets/images/flag_028.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with a white pelican feeding three chicks in a nest, above a ribbon with a motto",
+      "starterClues": [
+        {
+          "hook": "Hot Sauce Island",
+          "text": "Tabasco sauce has been made on a small island here since 1868."
+        },
+        {
+          "hook": "Mudbugs",
+          "text": "People here boil crawfish by the pound and call them mudbugs."
+        },
+        {
+          "hook": "Jazz Birthplace",
+          "text": "Jazz music was born in its most famous city."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Parade Beads",
+          "text": "At Mardi Gras in New Orleans here, people on parade floats toss beads to the crowd."
+        },
+        {
+          "hook": "Boot Shape",
+          "text": "On a map this state is shaped like a boot, right where the Mississippi River meets the sea."
+        }
+      ],
+      "funFact": "The flag shows a mother pelican feeding her chicks. The brown pelican is the state bird, and Louisiana is called the Pelican State.",
+      "credit": {
+        "title": "Flag of Louisiana",
+        "author": "Curtis Vann, Jr.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Louisiana.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_029",
+      "answer": "Maine",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New Hampshire",
+        "Vermont",
+        "Massachusetts",
+        "Alaska",
+        "Washington",
+        "Michigan"
+      ],
+      "image": "assets/images/flag_029.webp",
+      "revealImage": "assets/images/flag_029_reveal.webp",
+      "imageAlt": "Dark blue flag with a pine tree and moose shield, a farmer and a sailor, and an empty ribbon",
+      "starterClues": [
+        {
+          "hook": "First Sunrise",
+          "text": "From a mountaintop here you can be one of the first people in the country to see the sunrise."
+        },
+        {
+          "hook": "Blueberry Boss",
+          "text": "Almost all of America's wild blueberries are picked here."
+        },
+        {
+          "hook": "Lobster Traps",
+          "text": "More lobsters are caught here than in any other state."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "One Neighbor",
+          "text": "It is the only state that touches exactly one other state."
+        },
+        {
+          "hook": "Top Corner",
+          "text": "It is the state in the far top right corner of the map, next to Canada."
+        }
+      ],
+      "funFact": "The flag shows a farmer, a sailor, a moose and a pine tree under the North Star. The motto 'Dirigo' means 'I lead'.",
+      "credit": {
+        "title": "Flag of Maine",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Maine.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP; lettering painted over to hide the state name: the state name removed from the light-blue ribbon (ribbon left plain)"
+      },
+      "revealCredit": {
+        "title": "Flag of Maine",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Maine.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      }
+    },
+    {
+      "id": "flag_030",
+      "answer": "Massachusetts",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Connecticut",
+        "Rhode Island",
+        "New Hampshire",
+        "Maine",
+        "New York",
+        "Pennsylvania"
+      ],
+      "image": "assets/images/flag_030.webp",
+      "revealImage": null,
+      "imageAlt": "White flag with a dark blue shield of a Native American man with a bow, under a raised sword arm",
+      "starterClues": [
+        {
+          "hook": "Hoop Inventor",
+          "text": "Basketball was invented here in 1891, using a soccer ball and two peach baskets."
+        },
+        {
+          "hook": "Cookie Accident",
+          "text": "The chocolate chip cookie was invented at an inn here in the 1930s."
+        },
+        {
+          "hook": "Frozen Food",
+          "text": "Frozen food as we know it began here in the 1920s, when Clarence Birdseye quick-froze fish."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pilgrim Landing",
+          "text": "The Pilgrims landed here on the Mayflower in 1620 and later held a famous Thanksgiving feast."
+        },
+        {
+          "hook": "Tea Party",
+          "text": "In 1773 angry colonists dumped chests of tea into the harbor of its capital city, Boston."
+        }
+      ],
+      "funFact": "Massachusetts is home to Harvard, the oldest college in the United States, which opened in 1636.",
+      "credit": {
+        "title": "Flag of Massachusetts",
+        "author": "State of Massachusetts",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Massachusetts.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_031",
+      "answer": "Michigan",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Wisconsin",
+        "Ohio",
+        "Minnesota",
+        "Indiana",
+        "Illinois",
+        "New York"
+      ],
+      "image": "assets/images/flag_031.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with a shield held by an elk and a moose, with an eagle above",
+      "starterClues": [
+        {
+          "hook": "Traffic Light",
+          "text": "The first red, yellow and green traffic light was invented by a police officer here."
+        },
+        {
+          "hook": "Cereal City",
+          "text": "Corn flakes were invented in a town here that is still nicknamed Cereal City."
+        },
+        {
+          "hook": "No Cars Allowed",
+          "text": "Cars are banned on a little island here, so people get around by bicycle and horse."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Motor City",
+          "text": "Henry Ford built his cars here, and its biggest city, Detroit, is called Motor City."
+        },
+        {
+          "hook": "Mitten Map",
+          "text": "It looks like a mitten on the map and touches four of the five Great Lakes."
+        }
+      ],
+      "funFact": "The flag shows an elk and a moose holding a shield. One of its Latin mottos means 'If you seek a pleasant peninsula, look about you'.",
+      "credit": {
+        "title": "Flag of Michigan",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Michigan.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_032",
+      "answer": "Mississippi",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Alabama",
+        "Louisiana",
+        "Arkansas",
+        "Tennessee",
+        "Georgia",
+        "Missouri"
+      ],
+      "image": "assets/images/flag_032.webp",
+      "revealImage": null,
+      "imageAlt": "Red flag with gold stripes and a dark blue center holding a white flower inside a ring of white stars",
+      "starterClues": [
+        {
+          "hook": "Root Beer",
+          "text": "Barq's root beer was invented in a beach town here in 1898."
+        },
+        {
+          "hook": "Teddy's Bear",
+          "text": "The teddy bear got its name after President Teddy Roosevelt refused to shoot a bear on a hunt here."
+        },
+        {
+          "hook": "Blues Birthplace",
+          "text": "Blues music was born in its flat farmland, called the Delta."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Frog Maker",
+          "text": "Jim Henson, who created Kermit the Frog and the Muppets, was born here."
+        },
+        {
+          "hook": "Spelling Champ",
+          "text": "Its name has four S's, four I's and two P's, and it shares that name with a mighty river."
+        }
+      ],
+      "funFact": "Voters chose this magnolia flag in 2020, making it one of the newest state flags. The magnolia is the state flower.",
+      "credit": {
+        "title": "Flag of Mississippi",
+        "author": "Rocky Vaughn, Sue Anna Joe, Dominique Pugh, Clay Moss, Kara Giles, Micah Whitson and the Mississippi Department of Archives and History",
+        "license": "Copyrighted free use (design owned by the State of Mississippi and freely usable by the public, per the Commons file page)",
+        "licenseUrl": "https://mdah.ms.gov/msflag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mississippi.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_033",
+      "answer": "Missouri",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Kansas",
+        "Illinois",
+        "Arkansas",
+        "Iowa",
+        "Kentucky",
+        "Oklahoma"
+      ],
+      "image": "assets/images/flag_033.webp",
+      "revealImage": null,
+      "imageAlt": "Red, white and blue horizontal stripes with a round seal of two bears and a ring of white stars",
+      "starterClues": [
+        {
+          "hook": "Cave State",
+          "text": "It is nicknamed the Cave State because it has more than 6,000 caves."
+        },
+        {
+          "hook": "Fair Treat",
+          "text": "A World's Fair here in 1904 made the ice cream cone famous."
+        },
+        {
+          "hook": "River Stories",
+          "text": "Mark Twain grew up in a river town here, which inspired his stories about Tom Sawyer."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Giant Arch",
+          "text": "A shiny steel arch 630 feet tall, the tallest monument in the country, stands by the river in St. Louis here."
+        },
+        {
+          "hook": "Show Me",
+          "text": "It is nicknamed the Show-Me State."
+        }
+      ],
+      "funFact": "The two grizzly bears on the flag stand for strength and bravery, and the 24 stars show that Missouri was the 24th state.",
+      "credit": {
+        "title": "Flag of Missouri",
+        "author": "Marie Watkins Oliver",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Missouri.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG (1280 px wide), resized to 800 px and converted to lossless WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_034",
+      "answer": "Montana",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Idaho",
+        "Wyoming",
+        "North Dakota",
+        "South Dakota",
+        "Washington",
+        "Colorado"
+      ],
+      "image": "assets/images/flag_034.webp",
+      "revealImage": "assets/images/flag_034_reveal.webp",
+      "imageAlt": "Blue flag with a round seal of mountains, waterfalls, trees, a plough and pick, and a ribbon below.",
+      "starterClues": [
+        {
+          "hook": "First T. Rex",
+          "text": "The first Tyrannosaurus rex skeleton ever found was dug up here in 1902."
+        },
+        {
+          "hook": "Dino Parents",
+          "text": "Fossil nests found here first proved that some dinosaurs took care of their babies."
+        },
+        {
+          "hook": "Shortest River",
+          "text": "It claims one of the shortest rivers in the world, the Roe River, only about 200 feet long."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Ice Park",
+          "text": "Glacier National Park is here, right up against the border with Canada."
+        },
+        {
+          "hook": "Big Sky",
+          "text": "It is nicknamed Big Sky Country, and its name comes from the Spanish word for mountain."
+        }
+      ],
+      "funFact": "The Spanish words on the seal, 'Oro y Plata', mean 'gold and silver', the treasures miners came here looking for.",
+      "credit": {
+        "title": "Flag of Montana",
+        "author": "xrmap flag collection (author not named on the file page)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering above the seal with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Montana",
+        "author": "xrmap flag collection (author not named on the file page)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_035",
+      "answer": "Nebraska",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Kansas",
+        "Iowa",
+        "South Dakota",
+        "Oklahoma",
+        "Wyoming",
+        "Missouri"
+      ],
+      "image": "assets/images/flag_035.webp",
+      "revealImage": "assets/images/flag_035_reveal.webp",
+      "imageAlt": "Dark blue flag with a big gold-rimmed seal showing a blacksmith at an anvil, a steamboat, a train and mountains.",
+      "starterClues": [
+        {
+          "hook": "Drink Powder",
+          "text": "Kool-Aid was invented here in 1927 by a man who turned a fruit drink into powder."
+        },
+        {
+          "hook": "Car Stonehenge",
+          "text": "A copy of Stonehenge here is built out of old cars painted gray."
+        },
+        {
+          "hook": "Ash Rhinos",
+          "text": "Whole skeletons of ancient rhinos and camels, buried by volcano ash, were found here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Corn Fans",
+          "text": "Its state university's football team is called the Cornhuskers."
+        },
+        {
+          "hook": "Two Cities",
+          "text": "Its biggest city is Omaha, and its capital is named after President Lincoln."
+        }
+      ],
+      "funFact": "Nebraska's name comes from a Native American word meaning 'flat water', after the wide, shallow Platte River.",
+      "credit": {
+        "title": "Flag of Nebraska",
+        "author": "Unknown author (file page credits the xrmap flag collection)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nebraska.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the inscription running around the seal ring (everything except the date at the bottom) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Nebraska",
+        "author": "Unknown author (file page credits the xrmap flag collection)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nebraska.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_036",
+      "answer": "Nevada",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Utah",
+        "Arizona",
+        "California",
+        "Idaho",
+        "New Mexico",
+        "Oregon"
+      ],
+      "image": "assets/images/flag_036.webp",
+      "revealImage": "assets/images/flag_036_reveal.webp",
+      "imageAlt": "Cobalt blue flag with a small emblem in the top corner: a white star, gold banner and green sagebrush.",
+      "starterClues": [
+        {
+          "hook": "Wild Horses",
+          "text": "More than half of America's wild horses roam free here."
+        },
+        {
+          "hook": "Sea Monster",
+          "text": "Its state fossil is a giant swimming reptile, the ichthyosaur, even though this is the driest state."
+        },
+        {
+          "hook": "Secret Base",
+          "text": "A top secret air base here, called Area 51, is famous for stories about aliens."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Giant Dam",
+          "text": "Hoover Dam, a concrete wall as tall as a 60-story building, holds back a river on its border."
+        },
+        {
+          "hook": "Neon City",
+          "text": "Its biggest city, Las Vegas, glows with so many lights that astronauts can spot it from space."
+        }
+      ],
+      "funFact": "The words 'Battle Born' on the flag are there because Nevada became a state during the Civil War, in 1864.",
+      "credit": {
+        "title": "Flag of Nevada",
+        "author": "Caleb Moore",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering under the star with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Nevada",
+        "author": "Caleb Moore",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_037",
+      "answer": "New Hampshire",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Vermont",
+        "Maine",
+        "Massachusetts",
+        "Connecticut",
+        "Rhode Island",
+        "New York"
+      ],
+      "image": "assets/images/flag_037.webp",
+      "revealImage": "assets/images/flag_037_reveal.webp",
+      "imageAlt": "Dark blue flag with a round seal of a sailing warship in a laurel wreath, ringed by gold stars.",
+      "starterClues": [
+        {
+          "hook": "Wild Wind",
+          "text": "A mountain here once recorded a wind gust of 231 miles per hour, a world record for many years."
+        },
+        {
+          "hook": "First Game Console",
+          "text": "The first home video game system was invented here in the 1960s."
+        },
+        {
+          "hook": "Space First",
+          "text": "Alan Shepard, the first American in space, grew up here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Early Voters",
+          "text": "Every four years it holds the first primary election in the race for president."
+        },
+        {
+          "hook": "Granite State",
+          "text": "It is called the Granite State, and its motto is 'Live Free or Die'."
+        }
+      ],
+      "funFact": "The ship on the flag is the Raleigh, a warship built in Portsmouth in 1776 for the Revolutionary War.",
+      "credit": {
+        "title": "Flag of New Hampshire",
+        "author": "Xrmap flag collection",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Hampshire.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the inscription in the seal ring (the year 1776 and its two stars were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of New Hampshire",
+        "author": "Xrmap flag collection",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Hampshire.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_038",
+      "answer": "New Jersey",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New York",
+        "Delaware",
+        "Pennsylvania",
+        "Connecticut",
+        "Maryland",
+        "Rhode Island"
+      ],
+      "image": "assets/images/flag_038.webp",
+      "revealImage": null,
+      "imageAlt": "Tan flag with a blue shield held by two women, a horse head above, and a ribbon below.",
+      "starterClues": [
+        {
+          "hook": "First Boardwalk",
+          "text": "The world's first boardwalk was built along a beach here in 1870."
+        },
+        {
+          "hook": "Elephant House",
+          "text": "A six-story building shaped like an elephant, named Lucy, has stood by its shore since 1881."
+        },
+        {
+          "hook": "Car Movies",
+          "text": "The first drive-in movie theater opened here in 1933."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Light Bulb Lab",
+          "text": "Thomas Edison invented the phonograph and his light bulb in a laboratory here."
+        },
+        {
+          "hook": "Board Game Streets",
+          "text": "The streets in the game Monopoly are named after real streets in Atlantic City here."
+        }
+      ],
+      "funFact": "New Jersey is called the Garden State, and the three plows on its flag stand for its farms.",
+      "credit": {
+        "title": "Flag of New Jersey",
+        "author": "author of xrmap, with modifications by Denelson83 and ChrisRuvolo",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Jersey.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_039",
+      "answer": "New York",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New Jersey",
+        "Pennsylvania",
+        "Massachusetts",
+        "Connecticut",
+        "Vermont",
+        "Ohio"
+      ],
+      "image": "assets/images/flag_039.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with two women holding a shield of sun and mountains, an eagle on a globe.",
+      "starterClues": [
+        {
+          "hook": "Wobbly Dessert",
+          "text": "Jell-O was invented in a small town here in 1897."
+        },
+        {
+          "hook": "Spicy Wings",
+          "text": "Buffalo wings are named after the city here where they were first cooked in 1964."
+        },
+        {
+          "hook": "Cookie Factory",
+          "text": "The very first Oreo cookies were baked here in 1912."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Thundering Falls",
+          "text": "Niagara Falls crashes down on its border with Canada."
+        },
+        {
+          "hook": "Lady Liberty",
+          "text": "The Statue of Liberty stands in the harbor of its biggest city, nicknamed the Big Apple."
+        }
+      ],
+      "funFact": "New York City was the first capital of the United States, and George Washington became president there in 1789.",
+      "credit": {
+        "title": "Flag of New York",
+        "author": "State of New York",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_York.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_040",
+      "answer": "North Carolina",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "South Carolina",
+        "Virginia",
+        "Tennessee",
+        "Georgia",
+        "Kentucky",
+        "West Virginia"
+      ],
+      "image": "assets/images/flag_040.webp",
+      "revealImage": "assets/images/flag_040_reveal.webp",
+      "imageAlt": "Flag with a blue stripe holding a white star and two gold ribbons, beside red and white stripes.",
+      "starterClues": [
+        {
+          "hook": "Bug-Eating Plant",
+          "text": "The Venus flytrap grows wild only in a small patch of boggy land here and just next door."
+        },
+        {
+          "hook": "Doughnut Window",
+          "text": "Krispy Kreme began here in 1937, selling hot doughnuts through a hole in the wall."
+        },
+        {
+          "hook": "Cola Birthplace",
+          "text": "Pepsi was invented in a drugstore here in the 1890s."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "First Flight",
+          "text": "The Wright brothers made the first airplane flight on its windy sand dunes in 1903."
+        },
+        {
+          "hook": "Tar Heels",
+          "text": "People here are nicknamed Tar Heels, and the state shares half its name with its neighbor below."
+        }
+      ],
+      "funFact": "The two dates on the flag mark days in 1775 and 1776 when North Carolina's leaders called for independence from Britain.",
+      "credit": {
+        "title": "Flag of North Carolina",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Carolina.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the two gold initials on either side of the star (the star and both dated ribbons were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of North Carolina",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Carolina.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_041",
+      "answer": "North Dakota",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "South Dakota",
+        "Montana",
+        "Minnesota",
+        "Nebraska",
+        "Wyoming",
+        "Iowa"
+      ],
+      "image": "assets/images/flag_041.webp",
+      "revealImage": "assets/images/flag_041_reveal.webp",
+      "imageAlt": "Dark blue flag with a bald eagle holding arrows and an olive branch, a star sunburst, empty red banner.",
+      "starterClues": [
+        {
+          "hook": "Snow Angels",
+          "text": "Almost 9,000 people here once lay down in the snow together to set a snow angel world record."
+        },
+        {
+          "hook": "Giant Cow",
+          "text": "A fiberglass cow 38 feet tall, named Salem Sue, watches over a highway here."
+        },
+        {
+          "hook": "Middle Point",
+          "text": "A stone marker in a little town here claims to be the exact center of the whole continent."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Cowboy President",
+          "text": "Teddy Roosevelt was a cowboy here before he became president, and a national park here is named for him."
+        },
+        {
+          "hook": "Twin State",
+          "text": "It became a state on the very same day as its twin just below it, in 1889."
+        }
+      ],
+      "funFact": "North Dakota's flag is almost a copy of the banner its soldiers carried in the Philippines in 1898.",
+      "credit": {
+        "title": "Flag of North Dakota",
+        "author": "Unknown author (file page credits the State Historical Society of North Dakota)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Dakota.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering on the red banner with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of North Dakota",
+        "author": "Unknown author (file page credits the State Historical Society of North Dakota)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Dakota.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_042",
+      "answer": "Oklahoma",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Texas",
+        "Kansas",
+        "Arkansas",
+        "New Mexico",
+        "Missouri",
+        "Nebraska"
+      ],
+      "image": "assets/images/flag_042.webp",
+      "revealImage": "assets/images/flag_042_reveal.webp",
+      "imageAlt": "Sky blue flag with a tan round shield trimmed with feathers, a green olive branch and a long peace pipe.",
+      "starterClues": [
+        {
+          "hook": "Cart Inventor",
+          "text": "The shopping cart was invented by a grocery store owner here in 1937."
+        },
+        {
+          "hook": "Coin Parking",
+          "text": "The world's first parking meter was put in here in 1935."
+        },
+        {
+          "hook": "Oil Capitol",
+          "text": "Its capitol building has an oil well right on its grounds."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Twister Alley",
+          "text": "It sits in Tornado Alley and gets some of the strongest tornadoes on Earth."
+        },
+        {
+          "hook": "Pan Shape",
+          "text": "On a map it is shaped like a cooking pan with a long handle, sitting right on top of Texas."
+        }
+      ],
+      "funFact": "The flag shows an Osage warrior's buffalo-skin shield, crossed by a peace pipe and an olive branch, two symbols of peace.",
+      "credit": {
+        "title": "Flag of Oklahoma",
+        "author": "xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering under the shield with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Oklahoma",
+        "author": "xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_043",
+      "answer": "Pennsylvania",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New York",
+        "New Jersey",
+        "Ohio",
+        "Maryland",
+        "Delaware",
+        "Virginia"
+      ],
+      "image": "assets/images/flag_043.webp",
+      "revealImage": null,
+      "imageAlt": "Dark blue flag with two black horses holding a shield of a ship, plough and wheat, eagle on top.",
+      "starterClues": [
+        {
+          "hook": "Weather Groundhog",
+          "text": "Every February 2, a groundhog named Phil here predicts how long winter will last."
+        },
+        {
+          "hook": "Snot Otter",
+          "text": "Its state amphibian is a giant salamander nicknamed the snot otter and the lasagna lizard."
+        },
+        {
+          "hook": "Sweetest Town",
+          "text": "A town here named Hershey smells like chocolate and has streetlights shaped like chocolate kisses."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Cracked Bell",
+          "text": "The Liberty Bell, with its famous crack, is on display in its biggest city."
+        },
+        {
+          "hook": "Big Signing",
+          "text": "The Declaration of Independence was signed in Philadelphia here in 1776."
+        }
+      ],
+      "funFact": "Pennsylvania means 'Penn's woods'. It was named for the father of William Penn, who founded the colony.",
+      "credit": {
+        "title": "Flag of Pennsylvania",
+        "author": "Simtropolitan, Jean-Pierre Demailly (old version)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Pennsylvania.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_044",
+      "answer": "Rhode Island",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Connecticut",
+        "Delaware",
+        "Massachusetts",
+        "New Jersey",
+        "New Hampshire",
+        "Maryland"
+      ],
+      "image": "assets/images/flag_044.webp",
+      "revealImage": null,
+      "imageAlt": "White flag with a gold anchor circled by a ring of gold stars and a blue ribbon reading Hope.",
+      "starterClues": [
+        {
+          "hook": "Giant Bug",
+          "text": "A 58-foot blue termite, hundreds of times bigger than a real one, sits on a roof beside a highway here."
+        },
+        {
+          "hook": "Oldest Carousel",
+          "text": "The oldest carousel in the country, with horses that hang from chains, still spins by the beach here."
+        },
+        {
+          "hook": "Coffee Milk",
+          "text": "The official state drink is coffee milk, made by stirring sweet coffee syrup into cold milk."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Tricky Name",
+          "text": "Its name is tricky, because most of this state is on the mainland."
+        },
+        {
+          "hook": "Smallest State",
+          "text": "It is the smallest state of all, and you can drive across it in about an hour."
+        }
+      ],
+      "funFact": "The anchor and the word 'Hope' have been Rhode Island's symbols since the 1600s. The 13 stars stand for the 13 original colonies.",
+      "credit": {
+        "title": "Flag of Rhode Island",
+        "author": "Xrmap flag collection 2.7",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhode_Island.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP"
+      },
+      "revealCredit": null
+    },
+    {
+      "id": "flag_045",
+      "answer": "South Dakota",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "North Dakota",
+        "Nebraska",
+        "Montana",
+        "Wyoming",
+        "Minnesota",
+        "Iowa"
+      ],
+      "image": "assets/images/flag_045.webp",
+      "revealImage": "assets/images/flag_045_reveal.webp",
+      "imageAlt": "Sky blue flag with a round white seal showing a river valley, surrounded by a ring of yellow sun rays.",
+      "starterClues": [
+        {
+          "hook": "Best T. Rex",
+          "text": "One of the biggest and most complete T. rex skeletons ever found, nicknamed Sue, was dug up here in 1990."
+        },
+        {
+          "hook": "Corn Palace",
+          "text": "A building here is decorated every year with giant pictures made from thousands of ears of corn."
+        },
+        {
+          "hook": "Moon Land",
+          "text": "Its Badlands look like another planet and are packed with fossils of saber-toothed cats."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Bison Herd",
+          "text": "About 1,300 bison roam a state park in its Black Hills."
+        },
+        {
+          "hook": "Stone Faces",
+          "text": "The faces of four presidents, each 60 feet tall, are carved into a mountain here."
+        }
+      ],
+      "funFact": "South Dakota calls itself the Mount Rushmore State, and those words are written right on its flag.",
+      "credit": {
+        "title": "Flag of South Dakota",
+        "author": "xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Dakota.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the gold lettering around the sun (state name and nickname) and the state-name part of the inscription in the seal ring (GREAT SEAL and 1889 were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of South Dakota",
+        "author": "xrmap",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Dakota.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_046",
+      "answer": "Vermont",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "New Hampshire",
+        "Maine",
+        "Massachusetts",
+        "New York",
+        "Connecticut",
+        "Wisconsin"
+      ],
+      "image": "assets/images/flag_046.webp",
+      "revealImage": "assets/images/flag_046_reveal.webp",
+      "imageAlt": "Dark blue flag with a shield showing a pine tree and cow, a stag head above, and a red ribbon.",
+      "starterClues": [
+        {
+          "hook": "No Golden Arches",
+          "text": "Its capital is the only state capital in the country without a McDonald's."
+        },
+        {
+          "hook": "Snowflake Man",
+          "text": "A farmer here took the first close-up photos of snowflakes and showed how different each one is."
+        },
+        {
+          "hook": "Flavor Graveyard",
+          "text": "An ice cream factory here has a graveyard with tombstones for flavors that are no longer made."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Pie Law",
+          "text": "A law here says apple pie should be served with cheese, ice cream or a cold glass of milk."
+        },
+        {
+          "hook": "Syrup King",
+          "text": "It makes more maple syrup than any other state."
+        }
+      ],
+      "funFact": "Vermont's name comes from French words meaning 'green mountain', and it is called the Green Mountain State.",
+      "credit": {
+        "title": "Flag of Vermont",
+        "author": "User:Simtropolitan, original by User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vermont.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name word on the middle of the red ribbon (the motto words on the side ribbons were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Vermont",
+        "author": "User:Simtropolitan, original by User:Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vermont.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_047",
+      "answer": "Virginia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "West Virginia",
+        "North Carolina",
+        "Maryland",
+        "Kentucky",
+        "Pennsylvania",
+        "Delaware"
+      ],
+      "image": "assets/images/flag_047.webp",
+      "revealImage": "assets/images/flag_047_reveal.webp",
+      "imageAlt": "Dark blue flag with a white round seal of a woman in armor standing over a fallen man.",
+      "starterClues": [
+        {
+          "hook": "Old Accent",
+          "text": "People on a tiny island in its bay still speak with an accent that sounds like old England."
+        },
+        {
+          "hook": "Wild Ponies",
+          "text": "Wild ponies live on an island off its coast, and every summer they swim across a channel."
+        },
+        {
+          "hook": "President Maker",
+          "text": "Eight U.S. presidents were born here, more than in any other state."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "First Settlement",
+          "text": "Jamestown, the first lasting English town in America, was founded here in 1607."
+        },
+        {
+          "hook": "Washington's Home",
+          "text": "George Washington's home, Mount Vernon, is here, and so is the giant Pentagon building."
+        }
+      ],
+      "funFact": "Virginia's flag shows the goddess Virtue standing over a defeated king. The Latin motto means 'Thus always to tyrants'.",
+      "credit": {
+        "title": "Flag of Virginia",
+        "author": "LadyofHats with additional editing by 痛 and Patrickneil / Charles Keck",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Virginia.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering above the figure (the Latin motto below was kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Virginia",
+        "author": "LadyofHats with additional editing by 痛 and Patrickneil / Charles Keck",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Virginia.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_048",
+      "answer": "Washington",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Oregon",
+        "Idaho",
+        "Montana",
+        "Alaska",
+        "Maine",
+        "Virginia"
+      ],
+      "image": "assets/images/flag_048.webp",
+      "revealImage": "assets/images/flag_048_reveal.webp",
+      "imageAlt": "Green flag with a round gold-rimmed seal showing a man with white curly hair against a bright blue circle.",
+      "starterClues": [
+        {
+          "hook": "Paddle Game",
+          "text": "Pickleball was invented on an island here in 1965 by families looking for something to do."
+        },
+        {
+          "hook": "Bigfoot Law",
+          "text": "One county here has a law that protects Bigfoot."
+        },
+        {
+          "hook": "Biggest Building",
+          "text": "The largest building in the world by volume is an airplane factory here."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Boom Mountain",
+          "text": "A volcano here, Mount St. Helens, blew its top in 1980."
+        },
+        {
+          "hook": "President's Name",
+          "text": "It is the only state named after a president, and its biggest city is Seattle."
+        }
+      ],
+      "funFact": "This is the only state flag with a green background, and the only one that shows a real person: George Washington.",
+      "credit": {
+        "title": "Flag of Washington",
+        "author": "WA Secretary of State",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the inscription in the gold seal ring (the year 1889 was kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Washington",
+        "author": "WA Secretary of State",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_049",
+      "answer": "West Virginia",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Virginia",
+        "Kentucky",
+        "Pennsylvania",
+        "Maryland",
+        "Ohio",
+        "Tennessee"
+      ],
+      "image": "assets/images/flag_049.webp",
+      "revealImage": "assets/images/flag_049_reveal.webp",
+      "imageAlt": "White flag with a dark blue border, showing two men beside a rock, framed by green leaves and red flowers.",
+      "starterClues": [
+        {
+          "hook": "Golden Apple",
+          "text": "The Golden Delicious apple was first found growing on a farm here."
+        },
+        {
+          "hook": "Sound Barrier",
+          "text": "Chuck Yeager, the first pilot to fly faster than sound, grew up here."
+        },
+        {
+          "hook": "Bridge Jump",
+          "text": "One day each year, people parachute off a giant bridge here, 876 feet above a river."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Split State",
+          "text": "It broke away from a bigger state during the Civil War and became its own state in 1863."
+        },
+        {
+          "hook": "Country Roads",
+          "text": "A famous song calls it 'almost heaven' and asks the country roads to take me home."
+        }
+      ],
+      "funFact": "West Virginia is the only state that lies completely inside the Appalachian Mountains, so it is called the Mountain State.",
+      "credit": {
+        "title": "Flag of West Virginia",
+        "author": "Militaryace, Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_West_Virginia.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the state-name lettering on the top ribbon (the lower motto ribbon and the date on the rock were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of West Virginia",
+        "author": "Militaryace, Denelson83",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_West_Virginia.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
+    },
+    {
+      "id": "flag_050",
+      "answer": "Wisconsin",
+      "acceptedAliases": [],
+      "plausibleDistractors": [
+        "Minnesota",
+        "Michigan",
+        "Iowa",
+        "Illinois",
+        "Indiana",
+        "Ohio"
+      ],
+      "image": "assets/images/flag_050.webp",
+      "revealImage": "assets/images/flag_050_reveal.webp",
+      "imageAlt": "Dark blue flag, a shield held by a sailor and a miner, a badger above, and 1848 below.",
+      "starterClues": [
+        {
+          "hook": "First Kindergarten",
+          "text": "The first kindergarten in America opened here in 1856."
+        },
+        {
+          "hook": "Doll's Hometown",
+          "text": "Barbie's make-believe hometown, Willows, is in this state."
+        },
+        {
+          "hook": "Space Crash",
+          "text": "A chunk of a Soviet satellite fell from space and landed on a street here in 1962."
+        }
+      ],
+      "extraClues": [
+        {
+          "hook": "Cheeseheads",
+          "text": "Football fans here wear foam cheese wedges on their heads to cheer for the Green Bay Packers."
+        },
+        {
+          "hook": "Dairyland",
+          "text": "Its license plates say 'America's Dairyland', and it makes more cheese than any other state."
+        }
+      ],
+      "funFact": "The badger on the flag is the state animal. Wisconsin is the Badger State because early miners dug homes into hillsides like badgers.",
+      "credit": {
+        "title": "Flag of Wisconsin",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP; for the guessing image, painted over the large state-name lettering at the top (the year 1848 and the motto ribbon were kept) with the surrounding colour"
+      },
+      "revealCredit": {
+        "title": "Flag of Wisconsin",
+        "author": "Not stated on the file page (official state design)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg",
+        "changes": "Wikimedia Commons PNG rendering of the SVG, resized to 800 px and converted to WebP (unaltered flag, shown after the answer)"
+      }
     }
   ]
 }
