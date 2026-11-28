@@ -169,7 +169,78 @@
     return usedChoices ? 1 : (extraShown ? 2 : 3);
   }
 
+  // ---- Grouping (play by continent, etc.) ----
+  var GROUP_ORDER = { continent: ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'] };
+  var GROUP_EMOJI = {
+    'Africa': '\uD83C\uDF0D', 'Asia': '\uD83C\uDF0F', 'Europe': '\uD83C\uDFF0',
+    'North America': '\uD83D\uDDFD', 'South America': '\uD83C\uDF0E', 'Oceania': '\uD83C\uDFDD\uFE0F'
+  };
+
+  // "North America" -> "north-america"
+  function slugify(s) {
+    return normalizeCore(s).replace(/\s+/g, '-');
+  }
+
+  // Groups that have at least one card: [{name, slug, cards}]. Known fields
+  // (continent) follow their fixed order; anything else comes after, A to Z.
+  function groupsOf(cards, field) {
+    var byName = Object.create(null), names = [];
+    (cards || []).forEach(function (c) {
+      var v = c ? c[field] : null;
+      if (v == null || v === '') return;
+      v = String(v);
+      if (!byName[v]) { byName[v] = []; names.push(v); }
+      byName[v].push(c);
+    });
+    var order = GROUP_ORDER[field] || [];
+    names.sort(function (a, b) {
+      var ia = order.indexOf(a), ib = order.indexOf(b);
+      if (ia === -1 && ib === -1) { a = a.toLowerCase(); b = b.toLowerCase(); return a < b ? -1 : (a > b ? 1 : 0); }
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
+    return names.map(function (n) { return { name: n, slug: slugify(n), cards: byName[n] }; });
+  }
+
+  // Cards for a group slug; 'all' is every card. null when the slug is unknown.
+  function cardsInGroup(cards, field, slug) {
+    if (slug === 'all') return (cards || []).slice();
+    var hit = groupsOf(cards, field).filter(function (g) { return g.slug === slug; })[0];
+    return hit ? hit.cards : null;
+  }
+
+  // Progress of a list of cards against the deck's seen ids.
+  function groupProgress(cards, seenIds) {
+    var ids = {};
+    (cards || []).forEach(function (c) { ids[c.id] = 1; });
+    var seen = {}, n = 0;
+    (seenIds || []).forEach(function (id) { if (ids[id] && !seen[id]) { seen[id] = 1; n++; } });
+    var total = (cards || []).length;
+    return { seen: n, total: total, done: total > 0 && n >= total };
+  }
+
+  function groupEmoji(name) { return GROUP_EMOJI[name] || '\uD83C\uDF10'; }
+
+  // "All countries" from a placeholder like "Type a country…".
+  function allLabel(placeholder) {
+    var m = /^type an? (.+?)\s*[\u2026.]*$/i.exec(String(placeholder || '').trim());
+    var noun = m ? m[1].toLowerCase() : 'cards';
+    if (m) {
+      if (/[^aeiou]y$/.test(noun)) noun = noun.slice(0, -1) + 'ies';
+      else if (/(s|x|ch|sh)$/.test(noun)) noun += 'es';
+      else noun += 's';
+    }
+    return 'All ' + noun;
+  }
+
   var FMH = {
+    slugify: slugify,
+    groupsOf: groupsOf,
+    cardsInGroup: cardsInGroup,
+    groupProgress: groupProgress,
+    groupEmoji: groupEmoji,
+    allLabel: allLabel,
     normalize: normalize,
     normalizeCore: normalizeCore,
     levenshtein: levenshtein,
@@ -302,7 +373,7 @@
     var token = ++routeToken;
     var hash = window.location.hash || '#/';
     var m;
-    if ((m = hash.match(/^#\/deck\/([\w-]+)/))) openDeck(m[1], token);
+    if ((m = hash.match(/^#\/deck\/([\w-]+)(?:\/([\w-]+))?/))) openDeck(m[1], m[2] ? m[2].toLowerCase() : '', token);
     else if (hash.indexOf('#/credits') === 0) renderCredits(token);
     else renderHome(token);
   }
@@ -435,7 +506,7 @@
   // ---------------------------------------------------------------------
   var run = null; // {meta, cards, dict, queue, idx, bestStreak}
 
-  function openDeck(id, token) {
+  function openDeck(id, slug, token) {
     mount(h('p', { class: 'notice', text: 'Loading…' }));
     loadDecksMeta().then(function (metas) {
       var meta = metas.filter(function (m) { return m.id === id; })[0];
@@ -443,11 +514,23 @@
       return loadDeck(meta).then(function (d) { return { meta: meta, data: d }; });
     }).then(function (res) {
       if (token !== routeToken) return;
+      var field = res.meta.groupBy;
+      var groupCards = res.data.cards, groupName = res.meta.title, groupSlug = 'all';
+      if (field) {
+        var found = slug ? cardsInGroup(res.data.cards, field, slug) : null;
+        if (!found) { renderChooser(res.meta, res.data); return; }
+        groupCards = found;
+        groupSlug = slug;
+        if (slug !== 'all') {
+          groupName = groupsOf(res.data.cards, field).filter(function (g) { return g.slug === slug; })[0].name;
+        }
+      }
       var seen = {};
       deckState(res.meta.id).seen.forEach(function (x) { seen[x] = 1; });
-      var unseen = res.data.cards.filter(function (c) { return !seen[c.id]; });
+      var unseen = groupCards.filter(function (c) { return !seen[c.id]; });
       run = {
         meta: res.meta, cards: res.data.cards, dict: res.data.dict,
+        grouped: !!field, groupCards: groupCards, groupName: groupName, groupSlug: groupSlug,
         queue: shuffle(unseen), idx: 0, bestStreak: 0
       };
       if (!run.queue.length) renderSummary();
@@ -459,9 +542,30 @@
   }
 
   function seenCount() {
-    var ids = {};
-    run.cards.forEach(function (c) { ids[c.id] = 1; });
-    return deckState(run.meta.id).seen.filter(function (x) { return ids[x]; }).length;
+    return groupProgress(run.groupCards, deckState(run.meta.id).seen).seen;
+  }
+
+  // ---------------------------------------------------------------------
+  // Chooser (decks with groupBy): All + one card per group
+  // ---------------------------------------------------------------------
+  function renderChooser(meta, data) {
+    var seenIds = deckState(meta.id).seen;
+    function chooseCard(slug, emoji, name, cards) {
+      var p = groupProgress(cards, seenIds);
+      return h('a', { class: 'deck-card' + (p.done ? ' done' : ''), href: '#/deck/' + meta.id + '/' + slug },
+        h('span', { class: 'emoji', 'aria-hidden': 'true', text: emoji }),
+        h('h2', { text: name }),
+        h('p', { class: 'progress', text: (p.done ? '\u2713 ' : '') + p.seen + '/' + p.total + ' played' }));
+    }
+    var list = h('div', { class: 'deck-list' },
+      chooseCard('all', groupEmoji(''), allLabel(meta.placeholder), data.cards));
+    groupsOf(data.cards, meta.groupBy).forEach(function (g) {
+      list.appendChild(chooseCard(g.slug, groupEmoji(g.name), g.name, g.cards));
+    });
+    mount(h('section', { class: 'chooser' },
+      h('a', { class: 'back-btn', href: '#/', text: '\u2190 Decks' }),
+      h('h1', { text: meta.title }),
+      list));
   }
 
   function preload(card) {
@@ -494,12 +598,12 @@
     var card = cs.card, meta = run.meta;
     var r = {}; // element refs
 
-    var total = run.cards.length;
+    var total = run.groupCards.length;
     r.streak = h('span', { class: 'pill-stat', title: 'Cards in a row without peeking' });
     r.count = h('span', { class: 'pill-stat', text: Math.min(seenCount() + 1, total) + '/' + total });
     var header = h('header', { class: 'play-head' },
-      h('a', { class: 'back-btn', href: '#/', text: '← Decks' }),
-      h('span', { class: 'title', text: meta.title }),
+      h('a', { class: 'back-btn', href: run.grouped ? '#/deck/' + meta.id : '#/', text: run.grouped ? '← Back' : '← Decks' }),
+      h('span', { class: 'title', text: run.grouped ? run.groupName : meta.title }),
       r.streak, r.count);
 
     r.img = h('img', { src: card.image, alt: card.imageAlt || '', decoding: 'async' });
@@ -783,26 +887,39 @@
     clearTimers();
     var ds = deckState(run.meta.id);
     var earned = 0;
-    run.cards.forEach(function (c) { earned += ds.stars[c.id] || 0; });
-    var possible = run.cards.length * 3;
-    if (earned > ds.bestTotal) { ds.bestTotal = earned; saveDeckState(run.meta.id, ds); }
+    run.groupCards.forEach(function (c) { earned += ds.stars[c.id] || 0; });
+    var possible = run.groupCards.length * 3;
+    var wholeDeck = !run.grouped || run.groupSlug === 'all';
+    if (wholeDeck && earned > ds.bestTotal) { ds.bestTotal = earned; saveDeckState(run.meta.id, ds); }
 
     var again = h('button', { class: 'btn big', type: 'button', text: 'Play again' });
     again.addEventListener('click', function () {
       var d = deckState(run.meta.id);
-      d.seen = []; d.stars = {};
+      if (wholeDeck) {
+        d.seen = []; d.stars = {};
+      } else {
+        var ids = {};
+        run.groupCards.forEach(function (c) { ids[c.id] = 1; delete d.stars[c.id]; });
+        d.seen = d.seen.filter(function (x) { return !ids[x]; });
+      }
       saveDeckState(run.meta.id, d);
       route();
     });
+    var actions = h('div', { class: 'actions' }, again);
+    if (run.grouped) {
+      actions.appendChild(h('a', { class: 'btn secondary big', href: '#/deck/' + run.meta.id, text: 'Choose another ' + run.meta.groupBy }));
+      actions.appendChild(h('a', { class: 'link-btn', href: '#/', text: 'All decks' }));
+    } else {
+      actions.appendChild(h('a', { class: 'btn secondary big', href: '#/', text: 'Choose another deck' }));
+    }
     mount(h('section', { class: 'summary' },
       h('div', { class: 'big-emoji', 'aria-hidden': 'true', text: earned >= possible * 0.8 ? '🏆' : '🎉' }),
-      h('h1', { text: 'Deck complete!' }),
-      h('p', { text: run.meta.title }),
+      h('h1', { text: run.grouped ? run.groupName + ' complete!' : 'Deck complete!' }),
+      run.grouped && run.groupSlug === 'all' ? null : h('p', { text: run.meta.title }),
       h('div', { class: 'stats' },
         h('div', { class: 'stat-box' }, h('div', { class: 'num', text: '★ ' + earned + '/' + possible }), h('div', { class: 'lbl', text: 'stars earned' })),
         h('div', { class: 'stat-box' }, h('div', { class: 'num', text: '🔥 ' + run.bestStreak }), h('div', { class: 'lbl', text: 'best streak' }))),
-      h('div', { class: 'actions' }, again,
-        h('a', { class: 'btn secondary big', href: '#/', text: 'Choose another deck' }))));
+      actions));
   }
 
   // ---------------------------------------------------------------------

@@ -445,3 +445,10 @@ button { cursor: pointer; }
 /* The suggestion row only takes space when it has pills (the sticky bar floats, so nothing jumps). */
 .typeahead:empty { height: 0; margin: 0; }
 .play-area + .lifelines { margin-top: 6px; }
+
+/* ---------- Group chooser + grouped summary ---------- */
+.chooser h1 { font-size: 28px; line-height: 1.15; margin: 12px 0 4px; }
+.chooser .deck-card { min-height: 72px; }
+.chooser .deck-card .emoji { grid-row: span 2; }
+.chooser .deck-card h2 { overflow-wrap: anywhere; }
+.summary .actions .link-btn { justify-self: center; display: inline-flex; align-items: center; justify-content: center; }
