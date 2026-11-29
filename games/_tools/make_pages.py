@@ -188,8 +188,11 @@ lines += ['', '## Details', '', '- Audience: families playing together as a grou
 open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(lines))
 
 today = datetime.date.today().isoformat()
-open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
-    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join('  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, today) for u in urls) + '</urlset>\n')
+def sitemap(us):
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+            ''.join('  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, today) for u in us) + '</urlset>\n')
+open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(sitemap(urls))
+# Same list limited to /games/, for search consoles where the site is registered as tsachev.us/games/.
+open(os.path.join(ROOT, 'games', 'sitemap.xml'), 'w').write(sitemap([u for u in urls if '/games/' in u]))
 open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' % SITE)
 print('sitemap', len(urls), 'urls; release v=' + ver)
