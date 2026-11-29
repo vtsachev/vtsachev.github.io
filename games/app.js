@@ -1562,7 +1562,13 @@
 
     // ---- wiring ----
     r.form.addEventListener('submit', function (e) { e.preventDefault(); submitGuess(r.input.value); });
-    r.input.addEventListener('input', renderTypeahead);
+    r.input.addEventListener('input', function (e) {
+      // A fully typed right answer wins at once, no Enter needed. Exact names only
+      // (case, accents and punctuation ignored), so a near miss never ends the card early.
+      if (!cs.over && !(e && e.isComposing) &&
+          cardTargets(card).indexOf(normalize(r.input.value)) !== -1) { finish('won'); return; }
+      renderTypeahead();
+    });
     r.moreBtn.addEventListener('click', showExtras);
     r.choiceBtn.addEventListener('click', function () { setMode('choices'); });
     r.switchBtn.addEventListener('click', function () { setMode('typing'); });
