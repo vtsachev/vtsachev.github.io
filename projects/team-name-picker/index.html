@@ -96,14 +96,17 @@ input[type=text],input[type=search],select,textarea{background:var(--surface);bo
 .tab:not([aria-current="true"]){border-color:var(--line);background:var(--surface)}
 .bd{background:var(--star);color:var(--star-ink);border-radius:999px;padding:0 7px;font:700 .8rem/1.5 var(--body);font-variant-numeric:tabular-nums}
 
-.filters{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.filters{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.tabsel{display:none;margin-bottom:10px;font-family:var(--display);font-weight:800;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
+@media (max-width:600px){#tabs{display:none}.tabsel{display:block}}
 .frow{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center}
 .flabel{font:800 1rem var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);min-width:4.4rem;flex:0 0 auto}
 .fchip{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:600}
 .fchip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:700}
 .frow select{width:auto;min-width:9rem}
-.frow input[type=search]{width:auto;flex:0 1 14rem;min-width:8rem}
-.fstat{display:flex;gap:12px;align-items:center;flex-wrap:wrap;min-height:20px}
+.frow input[type=search]{width:auto;flex:1 1 7rem;min-width:6rem;max-width:14rem}
+.fstat{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.fstat:not(:has(#resCount:not(:empty))):not(:has(#clearF:not([hidden]))){display:none}
 #resCount{font-weight:700}
 .linkbtn{background:none;border:0;text-decoration:underline;text-underline-offset:3px;font-weight:600;padding:0 4px}
 
@@ -204,7 +207,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       <h1>Team Name Picker</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
-    <p class="lede">Ideas for any team: sports, work or trivia. Star the names you like, narrow them by vibe or audience, then pick a winner.</p>
+    <p class="lede">Ideas for any team: sports, work or trivia. Star the names you like, then pick a winner.</p>
   </header>
 
   <main id="main">
@@ -220,28 +223,16 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 
     <h2 class="sr">Categories and filters</h2>
     <div class="top">
+      <select id="tabSel" class="tabsel" aria-label="Category"></select>
       <nav id="tabs" aria-label="Name collections"></nav>
     </div>
 
     <div class="filters" id="filters">
-      <div class="frow" role="group" aria-labelledby="fvl">
-        <span class="flabel" id="fvl">Vibe</span>
+      <div class="frow" role="group" aria-label="Narrow the list">
         <span id="vibes" style="display:contents"></span>
-      </div>
-      <div class="frow">
-        <label class="flabel" for="aud">Audience</label>
-        <select id="aud">
-          <option value="any">Anyone</option>
-          <option value="kids">Kids</option>
-          <option value="work">Work</option>
-          <option value="trivia">Trivia</option>
-        </select>
-        <button type="button" class="fchip" id="fam" aria-pressed="false">Family-friendly only</button>
-        <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred only</button>
-      </div>
-      <div class="frow">
-        <label class="flabel" for="q">Search</label>
-        <input type="search" id="q" placeholder="A word, like fox" autocomplete="off" spellcheck="false">
+        <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred</button>
+        <label class="sr" for="q">Search names</label>
+        <input type="search" id="q" placeholder="Search" autocomplete="off" spellcheck="false">
         <button type="button" class="fchip" id="surprise">Surprise me</button>
       </div>
       <div class="fstat">
@@ -469,7 +460,7 @@ function lsDel(k){try{localStorage.removeItem(k);}catch(e){}}
 var DB=C.merge(window.TNP_PACKS||[]);
 var STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
 var CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>';
-var VIBES=[["fierce","Fierce"],["funny","Funny"],["classy","Classy"],["cute","Cute"],["nerdy","Nerdy"],["short","Short"]];
+var VIBES=[["fierce","Fierce"],["funny","Funny"],["cute","Cute"],["short","Short"]];
 var state={tab:"popular",q:"",vibes:{},aud:"any",fam:false,starOnly:false,favs:[],prefix:"",winner:""};
 var col={},ideaName="",pending=null,searchTimer=0,lastPopBtn=null;
 
@@ -606,7 +597,10 @@ function updateTabs(){
     var bd=b.querySelector(".bd");
     if(c>0){if(!bd){bd=document.createElement("span");bd.className="bd";b.appendChild(bd);}bd.innerHTML=c+'<span class="sr"> starred</span>';}
     else if(bd) b.removeChild(bd);
+    var o=$("tabSel").options[i];
+    if(o) o.text=b.firstChild.nodeValue+(c>0?" ("+c+" starred)":"");
   }
+  $("tabSel").value=state.tab;
 }
 function centerTab(){
   var nav=$("tabs"),b=nav.querySelector('[aria-current="true"]');
@@ -614,6 +608,7 @@ function centerTab(){
 }
 function buildTabs(){
   $("tabs").innerHTML=TABS.map(function(t){return '<button type="button" class="tab" data-t="'+t[0]+'">'+esc(t[1])+'</button>';}).join("");
+  $("tabSel").innerHTML=TABS.map(function(t){return '<option value="'+t[0]+'">'+esc(t[1])+'</option>';}).join("");
 }
 function buildVibes(){
   $("vibes").innerHTML=VIBES.map(function(v){return '<button type="button" class="fchip" data-v="'+v[0]+'" aria-pressed="false"'+(v[0]==="short"?' title="One word, 8 letters or fewer"':'')+'>'+v[1]+'</button>';}).join("");
@@ -851,12 +846,16 @@ document.addEventListener("keydown",function(e){if((e.key==="Escape"||e.key==="E
 window.addEventListener("resize",function(){closePop();});
 
 /* events */
+function goTab(id){
+  state.tab=id;state.q="";$("q").value="";
+  render();
+  var vt=$("viewTitle");if(vt.getBoundingClientRect().top<0) vt.scrollIntoView({block:"start"});
+}
 $("tabs").addEventListener("click",function(e){
   var b=e.target.closest(".tab");if(!b) return;
-  state.tab=b.getAttribute("data-t");state.q="";$("q").value="";
-  render();centerTab();
-  var vt=$("viewTitle");if(vt.getBoundingClientRect().top<0) vt.scrollIntoView({block:"start"});
+  goTab(b.getAttribute("data-t"));
 });
+$("tabSel").addEventListener("change",function(){goTab(this.value);});
 $("names").addEventListener("click",function(e){
   var g=e.target.closest(".gbtn");
   if(g){
@@ -878,13 +877,12 @@ $("vibes").addEventListener("click",function(e){
   var k=b.getAttribute("data-v");state.vibes[k]=!state.vibes[k];
   b.setAttribute("aria-pressed",state.vibes[k]?"true":"false");render();
 });
-$("aud").addEventListener("change",function(){state.aud=this.value;render();});
-["fam","starOnly"].forEach(function(id){
+["starOnly"].forEach(function(id){
   $(id).addEventListener("click",function(){state[id]=!state[id];this.setAttribute("aria-pressed",state[id]?"true":"false");render();});
 });
 $("clearF").addEventListener("click",function(){
   state.vibes={};state.aud="any";state.fam=false;state.starOnly=false;
-  $("aud").value="any";$("fam").setAttribute("aria-pressed","false");$("starOnly").setAttribute("aria-pressed","false");
+  $("starOnly").setAttribute("aria-pressed","false");
   var vs=$("vibes").querySelectorAll("[data-v]");for(var i=0;i<vs.length;i++) vs[i].setAttribute("aria-pressed","false");
   render();
   if(vs.length) vs[0].focus(); else $("q").focus();
