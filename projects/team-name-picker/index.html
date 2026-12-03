@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Team Name Picker</title>
+<title>Team Name Ideas</title>
 <meta name="description" content="Get inspiration for team names from pro and college teams around the world, plus animals, myths and puns. Star the ones you like to keep track of your favorites.">
 <link rel="canonical" href="https://tsachev.us/projects/team-name-picker/">
-<meta property="og:title" content="Team Name Picker">
+<meta property="og:title" content="Team Name Ideas">
 <meta property="og:description" content="Get inspiration for team names from pro and college teams around the world. Star the ones you like to keep track of your favorites.">
 <meta property="og:url" content="https://tsachev.us/projects/team-name-picker/">
 <meta property="og:type" content="website">
@@ -201,11 +201,11 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 </style>
 </head>
 <body data-tab="popular">
-<noscript><p class="nojs"><strong>Team Name Picker needs JavaScript.</strong> Turn it on for this site to browse names, star favourites and pick a winner.</p></noscript>
+<noscript><p class="nojs"><strong>Team Name Ideas needs JavaScript.</strong> Turn it on for this site to browse names, star favourites and pick a winner.</p></noscript>
 <div class="wrap">
   <header class="hd">
     <div class="hrow">
-      <h1>Team Name Picker</h1>
+      <h1>Team Name Ideas</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
     <p class="lede">Get inspiration for team names from pro and college teams around the world, plus animals, myths and puns. Star the ones you like to keep track of your favorites.</p>
@@ -694,7 +694,7 @@ function renderPoster(){
   var h="";
   if(state.winner) h+='<p class="pk">Team name</p><p class="pw">'+esc(full(state.winner))+'</p>';
   if(state.favs.length) h+='<h2>Shortlist</h2><ol>'+state.favs.map(function(f){return '<li>'+esc(full(f))+'</li>';}).join("")+'</ol>';
-  h+='<p class="pf">Made with Team Name Picker, tsachev.us/projects/team-name-picker</p>';
+  h+='<p class="pf">Made with Team Name Ideas, tsachev.us/projects/team-name-picker</p>';
   $("poster").innerHTML=h;
 }
 function addOwn(){
