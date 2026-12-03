@@ -630,12 +630,28 @@ function syncChips(){
 function sync(){
   save();syncChips();updateTabs();renderList();syncIdea();
 }
+/* Anonymous usage counts (GoatCounter: no cookies, no personal data).
+   Only fixed event names are sent: which category, which button. Never the names
+   people star or type, their town, or their search words. */
+var trackQueue=[],tracked={};
+function track(path){
+  var v={path:"picker/"+path,title:"picker/"+path,event:true};
+  try{
+    var g=window.goatcounter;
+    if(g&&typeof g.count==="function") g.count(v);
+    else if(trackQueue.length<40) trackQueue.push(v);
+  }catch(e){}
+}
+function trackOnce(path){if(!tracked[path]){tracked[path]=1;track(path);}}
+window.TNPFlushTrack=function(){var q=trackQueue;trackQueue=[];q.forEach(function(v){try{window.goatcounter.count(v);}catch(e){}});};
+var STAR_MILESTONES={1:1,5:1,10:1,25:1};
+function trackStars(){var n=state.favs.length;if(STAR_MILESTONES[n]) trackOnce("starred/"+n);}
 function toggleName(n){
   var i=favIdx(n);
   if(i>-1){state.favs.splice(i,1);if(state.winner&&state.winner.toLowerCase()===n.toLowerCase()) state.winner="";}
   else{
     if(state.favs.length>=200){say("ownMsg","Your list is full at 200 names. Remove one to add another.");return;}
-    state.favs.push(n);
+    state.favs.push(n);trackStars();
   }
   sync();
 }
@@ -680,7 +696,7 @@ function addOwn(){
   var ex=DB.byKey[v.toLowerCase()];if(ex) v=ex.n;
   if(isFav(v)){say("ownMsg",v+" is already on your list.");return;}
   if(state.favs.length>=200){say("ownMsg","Your list is full at 200 names.");return;}
-  state.favs.push(v);$("own").value="";
+  state.favs.push(v);$("own").value="";track("own-idea");trackStars();
   say("ownMsg","Added "+v+" to your list.");sync();
 }
 function burst(host){
@@ -709,6 +725,7 @@ function revealWinner(){
 }
 function setWinner(n){
   state.winner=n;save();
+  if(n) track("winner");
   renderList();
   if(n) revealWinner();
 }
@@ -738,6 +755,7 @@ function baseUrl(){
 }
 function shareLink(){
   var url=baseUrl()+"#l="+C.encodeState(state);
+  track("share-link");
   $("fb").hidden=true;
   if(navigator.share){
     navigator.share({title:"My team name shortlist",text:"My team name shortlist",url:url}).then(function(){say("listMsg","Shared.");},function(err){
@@ -751,7 +769,7 @@ function shareLink(){
 /* Printing is blocked inside embedded frames, so the buttons are hidden there. */
 var FRAMED=false;try{FRAMED=window.self!==window.top;}catch(e){FRAMED=true;}
 if(FRAMED){["printW","print"].forEach(function(id){var b=document.getElementById(id);if(b) b.hidden=true;});}
-function doPrint(){try{window.print();}catch(e){say("listMsg","Printing is not available here.");}}
+function doPrint(){track("print");try{window.print();}catch(e){say("listMsg","Printing is not available here.");}}
 
 /* shared list banner */
 function readHash(){
@@ -760,7 +778,7 @@ function readHash(){
   var m=/^#l=([A-Za-z0-9_-]+)$/.exec(h),d=m?C.decodeState(m[1]):null;
   try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
   if(d&&d.favs.length){
-    pending=d;
+    pending=d;track("shared/opened");
     $("sharedText").textContent="Someone shared a list of "+d.favs.length+(d.favs.length===1?" name":" names");
     $("shared").hidden=false;
   }
@@ -776,13 +794,13 @@ $("shAdd").addEventListener("click",function(){
   state.favs=C.cleanList(state.favs.concat(d.favs));
   if(!state.prefix&&d.prefix) state.prefix=d.prefix;
   if(!state.winner&&d.winner) state.winner=d.winner;
-  var added=state.favs.length-before;
+  var added=state.favs.length-before;track("shared/add");
   sync();if(state.starOnly) render();
   endShared("Added "+added+(added===1?" new name":" new names")+" to your list.",$("mlh"));
 });
 $("shRep").addEventListener("click",function(){
   var d=pending;if(!d) return;
-  state.favs=d.favs.slice();state.prefix=d.prefix;state.winner=d.winner;
+  state.favs=d.favs.slice();state.prefix=d.prefix;state.winner=d.winner;track("shared/replace");
   $("prefix").value=state.prefix;
   sync();if(state.starOnly) render();
   endShared("Your list now has the "+d.favs.length+" shared names.",$("mlh"));
@@ -805,6 +823,7 @@ function syncIdea(){
   b.setAttribute("aria-label",(on?"Starred: ":"Star ")+full(ideaName));
 }
 function surprise(){
+  track("surprise");
   var pass=passFn(),pool=DB.names.filter(pass);
   if(!pool.length){
     ideaName="";
@@ -847,6 +866,7 @@ window.addEventListener("resize",function(){closePop();});
 
 /* events */
 function goTab(id){
+  track("category/"+id);
   state.tab=id;state.q="";$("q").value="";
   render();
   var vt=$("viewTitle");if(vt.getBoundingClientRect().top<0) vt.scrollIntoView({block:"start"});
@@ -870,15 +890,15 @@ $("names").addEventListener("click",function(e){
 });
 $("q").addEventListener("input",function(){
   clearTimeout(searchTimer);
-  searchTimer=setTimeout(function(){state.q=$("q").value.replace(/^\s+|\s+$/g,"");render();},120);
+  searchTimer=setTimeout(function(){state.q=$("q").value.replace(/^\s+|\s+$/g,"");if(state.q) trackOnce("search");render();},120);
 });
 $("vibes").addEventListener("click",function(e){
   var b=e.target.closest("[data-v]");if(!b) return;
-  var k=b.getAttribute("data-v");state.vibes[k]=!state.vibes[k];
+  var k=b.getAttribute("data-v");state.vibes[k]=!state.vibes[k];if(state.vibes[k]) track("filter/"+k);
   b.setAttribute("aria-pressed",state.vibes[k]?"true":"false");render();
 });
 ["starOnly"].forEach(function(id){
-  $(id).addEventListener("click",function(){state[id]=!state[id];this.setAttribute("aria-pressed",state[id]?"true":"false");render();});
+  $(id).addEventListener("click",function(){state[id]=!state[id];if(state[id]) track("filter/starred");this.setAttribute("aria-pressed",state[id]?"true":"false");render();});
 });
 $("clearF").addEventListener("click",function(){
   state.vibes={};state.aud="any";state.fam=false;state.starOnly=false;
@@ -910,7 +930,7 @@ $("again").addEventListener("click",function(){
 $("printW").addEventListener("click",doPrint);
 $("print").addEventListener("click",doPrint);
 $("share").addEventListener("click",shareLink);
-$("copy").addEventListener("click",function(){copyOut(listText(),"List copied.","Select and copy your list");});
+$("copy").addEventListener("click",function(){track("copy-text");copyOut(listText(),"List copied.","Select and copy your list");});
 $("prefix").addEventListener("input",function(){
   state.prefix=C.cleanName(this.value)||"";save();renderList();
   var s=$("ideaName");if(s&&ideaName) s.textContent=full(ideaName)+"?";
@@ -929,8 +949,9 @@ if(loadErr||!DB.names.length){
   $("notice").textContent=DB.names.length?"Some name lists did not load, so you may see fewer names. Reload the page to try again.":"The name lists did not load. Reload the page to try again. You can still build a list with Add your own idea.";
 }
 render();renderList();centerTab();readHash();
+if(state.favs.length) track("returned-with-picks");
 })();
 </script>
-<script data-goatcounter="https://tsachev.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tsachev.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="window.TNPFlushTrack && window.TNPFlushTrack()"></script>
 </body>
 </html>
