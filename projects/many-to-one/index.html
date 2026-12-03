@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Many to One</title>
-<meta name="description" content="A short guide and a working tool for getting a group from a long list of names to one that everyone can live with: private votes, a ranked ballot and a final check.">
+<meta name="description" content="How a team picks one name that everybody is okay with. Simple steps, a worked example, and a tool to run the vote.">
 <link rel="canonical" href="https://tsachev.us/projects/many-to-one/">
 <meta property="og:title" content="Many to One">
-<meta property="og:description" content="How a group gets from a long list to one name everyone can live with. A short guide and a tool you can run with your team.">
+<meta property="og:description" content="How a team picks one name that everybody is okay with. Simple steps, a worked example, and a tool to run the vote.">
 <meta property="og:url" content="https://tsachev.us/projects/many-to-one/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
@@ -72,6 +72,11 @@ button{cursor:pointer;touch-action:manipulation;min-height:44px}
 .why h3 span{color:var(--muted);margin-right:6px}
 .why .pit{color:var(--muted);margin-top:6px}
 .why .pit b{color:var(--ink)}
+.why p+p{margin-top:8px}
+.eg{background:var(--surface2);border-left:6px solid var(--star);border-radius:6px;padding:8px 12px;margin-top:10px}
+.eg p+p,.eg .table{margin-top:6px}
+.eg .table th{font-weight:600}
+.why .eg+.pit,.why .pit{margin-top:10px}
 .cards{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
 .cards li{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:10px 12px;min-width:0}
 .cards h3{font-size:1.2rem;margin-bottom:4px}
@@ -106,6 +111,7 @@ label.lbl,.fld{display:flex;flex-direction:column;gap:4px;font-weight:700;font-s
 .msg{color:var(--muted);font-size:.92rem;min-height:1.3em;margin-top:6px}
 .msg.warn,.warn{color:var(--bad);font-weight:600}
 .note{color:var(--muted);font-size:.95rem}
+.table th[scope=row]{font-weight:600}
 .card{border:2px solid var(--line);border-radius:8px;padding:12px;margin-top:14px;background:var(--bg)}
 .card h4:first-child{margin-top:0}
 .sublist{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
@@ -127,7 +133,7 @@ label.lbl,.fld{display:flex;flex-direction:column;gap:4px;font-weight:700;font-s
 .bars .rn.in{color:var(--ink)}
 .track{height:14px;background:var(--surface2);border:1px solid var(--edge);border-radius:7px;overflow:hidden}
 .track i{display:block;height:100%;background:var(--acc)}
-.rc{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rc{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
 .chk{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
 .chk input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--ink)}
 .res{margin-top:16px;border-top:3px solid var(--ink);padding-top:6px}
@@ -157,39 +163,41 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .talk .nm{font:800 1.2rem var(--display);text-transform:uppercase;overflow-wrap:anywhere;min-width:0;flex:1 1 100px}
 .talk button{min-width:9em}
 .nojs{padding:16px;max-width:36em;margin:0 auto}
+.plain{margin:6px 0 8px 1.2em;padding:0}
+.plain li{margin:2px 0}
 </style>
 </head>
 <body>
-<noscript><p class="nojs"><strong>Many to One needs JavaScript</strong> for the group tool. The guide below still reads fine, but the voting tool will not run until you turn it on.</p></noscript>
+<noscript><p class="nojs"><strong>The vote tool needs JavaScript.</strong> How a team picks one name that everybody is okay with. Simple steps, a worked example, and a tool to run the vote. The steps below still read fine, but the tool will not run until you turn JavaScript on.</p></noscript>
 <div class="wrap">
   <header class="hd">
     <div class="hrow">
       <h1>Many to One</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
-    <p class="lede" id="lede">How a group gets from a long list to one name everyone can live with.</p>
+    <p class="lede" id="lede">How a team picks one name that everybody is okay with.</p>
   </header>
 
   <main id="guide">
     <section class="sec" aria-labelledby="h-short">
-      <h2 id="h-short">The short version</h2>
-      <p style="margin-top:8px">The example here is a team of 15 choosing a team name. The same steps work for any many-to-one choice: a project name, an offsite location, a logo.</p>
+      <h2 id="h-short">How it works</h2>
+      <p style="margin-top:8px">Say your team has 15 players and a big list of name ideas. Here is how to get down to one name without a fight. The same steps work for picking other things too, like a mascot or a team color.</p>
       <ol class="short">
-        <li>Agree on the rules first: who decides, and what the name must do.</li>
-        <li>Collect ideas quietly, before anyone sees anyone else's.</li>
-        <li>Clean up the list: merge duplicates, drop what breaks a rule.</li>
-        <li>Narrow with private multivoting. Keep the top 3 to 5.</li>
-        <li>Talk about the finalists, then rank them privately.</li>
-        <li>Check that everyone can live with the winner. Then announce it.</li>
+        <li>Agree on the rules first.</li>
+        <li>Everyone writes down ideas without talking.</li>
+        <li>Tidy up the list.</li>
+        <li>Everyone votes for a few favorites in secret. The top 4 go to a final vote.</li>
+        <li>Talk about the top 4. Then everyone puts them in order.</li>
+        <li>Check that nobody has a real problem with the winner.</li>
       </ol>
     </section>
 
     <section class="sec" aria-labelledby="h-tool">
-      <h2 id="h-tool">Run it with your group</h2>
-      <p style="margin:8px 0 12px">You run this on one screen. People can vote by passing the device around, or on their own phones. Your progress is saved in this browser only.</p>
+      <h2 id="h-tool">Do it with your team</h2>
+      <p style="margin:8px 0 12px">This runs on one phone, tablet or computer. Pass it around so each person can vote in secret. If you close the page by mistake, your votes are still there when you come back.</p>
       <div id="tool">
         <div class="toolbar">
-          <span class="note">You are the organizer.</span>
+          <span class="note">You are running this vote.</span>
           <span id="soWrap"><button class="btn ghost" id="soBtn" type="button">Start over</button></span>
         </div>
         <p class="msg" id="soMsg" role="status" aria-live="polite"></p>
@@ -200,59 +208,104 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
     </section>
 
     <section class="sec" aria-labelledby="h-why">
-      <h2 id="h-why">Why these steps</h2>
+      <h2 id="h-why">The steps, with an example</h2>
+      <p style="margin-top:8px">Meet Riverside, a team of 15 players with no name yet. Here is what they did.</p>
       <article class="why"><h3><span>1</span>Agree on the rules first</h3>
-        <p>Before anyone argues for a name, settle who decides: the group by vote, or one person such as the captain or coach after hearing the group. Then pick two or three things the name must do. For example: easy to say and shout, fits on a shirt, nobody is embarrassed to wear it.</p>
-        <p class="pit"><b>Pitfall avoided:</b> fighting about the process halfway through. Groups that set the decision rule up front avoid that.</p></article>
-      <article class="why"><h3><span>2</span>Collect ideas quietly</h3>
-        <p>Everyone adds names on their own before seeing anyone else's. This is the core of the nominal group technique (Delbecq, Van de Ven and Gustafson): silent writing first, then sharing.</p>
-        <p class="pit"><b>Pitfall avoided:</b> anchoring. The first loud suggestion no longer sets the direction for everyone.</p></article>
-      <article class="why"><h3><span>3</span>Clean up the list</h3>
-        <p>Merge duplicates and near-duplicates, because they split votes. Make sure everyone understands each name. Drop anything that breaks a rule from step 1. No debating taste yet.</p>
-        <p class="pit"><b>Pitfall avoided:</b> two spellings of one name each getting half the support, and votes for names nobody understood.</p></article>
-      <article class="why"><h3><span>4</span>Narrow with private multivoting</h3>
-        <p>Each person gets several votes, one per name. A common rule of thumb is about one third as many votes as there are names. ASQ's multivoting guidance suggests around five, up to ten for long lists. Vote privately and reveal all at once. Keep the top 3 to 5.</p>
-        <p class="pit"><b>Pitfall avoided:</b> following the crowd. When people can see dots pile up, they follow them. Nielsen Norman Group lists social bias, choice overload and choice imbalance as the usual dot-voting problems.</p></article>
-      <article class="why"><h3><span>5</span>Talk, then rank the finalists</h3>
-        <p>Give each finalist one minute: someone says why it works, and anyone can raise a real concern. Then everyone ranks the finalists privately. Count with a Borda count. With 4 finalists, 1st is 3 points, 2nd is 2, 3rd is 1 and last is 0. It rewards names with broad support. No voting method is best in every situation, so also check the head-to-head result: does the winner beat each other finalist one on one?</p>
-        <p class="pit"><b>Pitfall avoided:</b> plain "pick one" voting can crown a name that 4 of 15 love and the rest dislike.</p></article>
-      <article class="why"><h3><span>6</span>Check that people can live with it</h3>
-        <p>This is not another vote. It is a poll: love it, fine by me, can live with it, I object. It borrows from Sam Kaner's gradients of agreement and from consent decision-making, where a decision stands when nobody has a real objection. An objection means "this will cause a problem", not "it was not my favorite". If there are objections, hear them. Then either fix the issue or move to the runner-up. Then announce it and stop reopening it.</p>
-        <p class="pit"><b>Pitfall avoided:</b> a winner that sails through the count but that part of the group quietly resents.</p></article>
-      <article class="why"><h3>One person is accountable?</h3>
-        <p>In a design sprint the group does a silent straw poll, and then one Decider makes the binding call. That is the right shape when one person is accountable for the result. Use the same steps up to the ranking, then let that person decide.</p></article>
+        <p>Before anyone shouts out a name, decide two things.</p>
+        <p><b>Who picks?</b> Choose one. The team votes and the vote decides. Or the team votes and the coach decides at the end.</p>
+        <p><b>What makes a good name?</b> Pick two or three rules. For example: it is easy to shout, it fits on a shirt, and nobody would be embarrassed to wear it.</p>
+        <p class="pit"><b>Why:</b> If you set the rules first, nobody can change them later to help their favorite.</p></article>
+      <article class="why"><h3><span>2</span>Everyone writes down ideas without talking</h3>
+        <p>Give everyone a slip of paper. Each player writes one or two names. No talking and no peeking. Then collect the slips.</p>
+        <p class="eg"><b>Riverside:</b> The players handed in 23 slips.</p>
+        <p class="pit"><b>Why:</b> When ideas are shouted out, the first loud one sticks in everyone's head. Writing first means quiet players get heard too.</p></article>
+      <article class="why"><h3><span>3</span>Tidy up the list</h3>
+        <p>Read the slips out loud. Write each name once on a big sheet everyone can see.</p>
+        <p>If two names are almost the same, like Wolves and Wolf Pack, keep the one more players like. Cross out any name that breaks a rule. Do not argue yet about which name is best.</p>
+        <p class="eg"><b>Riverside:</b> They ended up with 12 names: Thunder, Foxes, Wolves, Comets, Sharks, Dragons, Lightning, Honey Badgers, Night Owls, Storm, Banana Slugs and Cheetahs.</p>
+        <p class="pit"><b>Why:</b> If Wolves and Wolf Pack are both on the list, their votes get split in two. Then neither name gets enough.</p></article>
+      <article class="why"><h3><span>4</span>Vote for a few favorites in secret</h3>
+        <p>Each player gets a few votes. A good number is one vote for every three names:</p>
+        <ul class="plain"><li>6 names: 2 votes each</li><li>9 names: 3 votes each</li><li>12 names: 4 votes each</li><li>15 names: 5 votes each</li></ul>
+        <p>If your number is in between, use the closest one. Give a name no more than one vote.</p>
+        <p>Vote in secret. Wait until everyone has voted. Then count. The tool above does the counting. On paper, each player writes their names on a slip and folds it.</p>
+        <div class="eg"><p><b>Riverside:</b></p>
+        <table class="table">
+          <thead><tr><th scope="col">Name</th><th scope="col">Votes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Thunder</th><td class="n">11</td></tr>
+            <tr><th scope="row">Foxes</th><td class="n">10</td></tr>
+            <tr><th scope="row">Dragons</th><td class="n">8</td></tr>
+            <tr><th scope="row">Honey Badgers</th><td class="n">8</td></tr>
+            <tr><th scope="row">Sharks</th><td class="n">6</td></tr>
+            <tr><th scope="row">Wolves</th><td class="n">5</td></tr>
+            <tr><th scope="row">Lightning</th><td class="n">4</td></tr>
+            <tr><th scope="row">Comets</th><td class="n">3</td></tr>
+            <tr><th scope="row">Storm</th><td class="n">2</td></tr>
+            <tr><th scope="row">Night Owls</th><td class="n">2</td></tr>
+            <tr><th scope="row">Cheetahs</th><td class="n">1</td></tr>
+            <tr><th scope="row">Banana Slugs</th><td class="n">0</td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin-top:8px">The top 4 go to the final vote: Thunder, Foxes, Dragons and Honey Badgers. If two names tie for the last spot, keep both.</p>
+        <p class="pit"><b>Why:</b> If people can see the votes pile up, they start copying. Secret votes show what each person really thinks.</p></article>
+      <article class="why"><h3><span>5</span>Talk, then put the top 4 in order</h3>
+        <p>Give each name one minute. One player says why it is a good name. Anyone can point out a real problem.</p>
+        <p>Then each player puts all four names in order, from favorite to least favorite. This is secret too.</p>
+        <p>Now count points. First place gets 3 points. Second place gets 2. Third place gets 1. Last place gets 0.</p>
+        <p>Example: Maya's order was Foxes, Thunder, Dragons, Honey Badgers. So Maya gave Foxes 3 points, Thunder 2, Dragons 1 and Honey Badgers 0.</p>
+        <div class="eg"><p><b>Riverside:</b></p>
+        <table class="table">
+          <thead><tr><th scope="col">Name</th><th scope="col">First-place votes</th><th scope="col">Points</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Foxes</th><td class="n">6</td><td class="n">31</td></tr>
+            <tr><th scope="row">Thunder</th><td class="n">7</td><td class="n">29</td></tr>
+            <tr><th scope="row">Dragons</th><td class="n">1</td><td class="n">17</td></tr>
+            <tr><th scope="row">Honey Badgers</th><td class="n">1</td><td class="n">13</td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin-top:8px">Thunder got the most first-place votes (7). But 6 players put Thunder third or last. Foxes was first or second for almost everyone. So Foxes got more points and won.</p>
+        <p>The tool above adds up the points for you. If two names tie on points, vote again with just those two.</p>
+        <p class="pit"><b>Why:</b> With one vote each, a name can win even if many players do not like it. Putting names in order shows which name most players are happy with.</p></article>
+      <article class="why"><h3><span>6</span>Check that nobody has a real problem</h3>
+        <p>Say the winner out loud. Then ask four questions. Each player puts a hand up only once.</p>
+        <ul class="plain"><li>Who loves it?</li><li>Who thinks it's fine?</li><li>Who says: not my favorite, but okay?</li><li>Who sees a real problem?</li></ul>
+        <p>A real problem is something like "Another team we play against is already called the Foxes." "I wanted Sharks" is not a real problem.</p>
+        <p>If there is a real problem, listen to it. Fix it if you can. If you can't, take the name that came second in the final vote. Then do this check again with that name.</p>
+        <p class="eg"><b>Riverside:</b> 9 players loved it, 4 said it's fine and 2 said it was not their favorite, but okay. Nobody had a real problem. They are the Riverside Foxes.</p>
+        <p>Once it is picked, it is picked. No do-overs next week.</p>
+        <p class="pit"><b>Why:</b> A name can win the count and still really bother someone. This is the moment to find out.</p></article>
+      <article class="why"><h3>If the coach decides</h3>
+        <p>Do steps 1 to 5 the same way. The coach sees how the team voted and then picks. Tell everyone this in step 1, so nobody is surprised.</p></article>
     </section>
 
     <section class="sec" aria-labelledby="h-other">
-      <h2 id="h-other">Other ways to decide</h2>
+      <h2 id="h-other">Quicker ways, and when they work</h2>
       <ul class="cards">
-        <li><h3>Dot voting / multivoting</h3><p>Everyone spreads a few votes over the list. The names with the most votes move on.</p><p class="fit">Fits: cutting a long list down to a few.</p></li>
-        <li><h3>Nominal group technique</h3><p>Write silently, share ideas in turn, clarify, then vote or rank in private.</p><p class="fit">Fits: when a few voices tend to dominate.</p></li>
-        <li><h3>Ranked ballot (Borda count)</h3><p>Everyone ranks all the finalists. Ranks turn into points and the most points wins.</p><p class="fit">Fits: a short list where broad support matters.</p></li>
-        <li><h3>Approval voting</h3><p>Each person marks every name they would accept. The most approvals wins.</p><p class="fit">Fits: a quick pick of something nobody dislikes.</p></li>
-        <li><h3>Straw poll + one decider</h3><p>The group votes silently, then one accountable person makes the binding call. This is the design sprint way.</p><p class="fit">Fits: when one person owns the outcome.</p></li>
-        <li><h3>Consent</h3><p>Someone proposes a name and asks "any real objections?" The decision stands if there are none.</p><p class="fit">Fits: a small group that is already close.</p></li>
-        <li><h3>Gradients of agreement</h3><p>People show how strongly they support a proposal on a scale, not just yes or no.</p><p class="fit">Fits: when you need to know how strong the support is.</p></li>
+        <li><h3>Hands up for every name you like</h3><p>Read each name out. Put your hand up for every name you would be happy with. The name with the most hands wins.</p><p class="fit">Use this when: you are in a hurry.</p></li>
+        <li><h3>One vote each</h3><p>Everybody picks one name. It is fast, but with a long list the winner might only get a few votes.</p><p class="fit">Use this when: there are only 2 or 3 names left.</p></li>
+        <li><h3>Any real problems?</h3><p>One person suggests a name and asks if anyone has a real problem with it. If nobody does, you are done.</p><p class="fit">Use this when: the team already mostly agrees.</p></li>
+        <li><h3>Vote, then the coach picks</h3><p>The team votes in secret. Then the coach decides.</p><p class="fit">Use this when: one grown-up is in charge of the choice.</p></li>
       </ul>
     </section>
 
     <section class="sec" aria-labelledby="h-src">
-      <h2 id="h-src">Sources</h2>
+      <h2 id="h-src">Where these steps come from</h2>
+      <p style="margin-top:8px">These steps are not new. People who run meetings and workshops have used them for a long time. If you want to read more:</p>
       <ul class="src" style="margin-top:10px">
-        <li><a href="https://en.wikipedia.org/wiki/Nominal_group_technique">Nominal group technique (Wikipedia)</a></li>
-        <li><a href="https://www.cdc.gov/healthyyouth/evaluation/pdf/brief7.pdf">CDC brief on the nominal group technique</a></li>
-        <li><a href="https://asq.org/quality-resources/multivoting">ASQ, Multivoting</a></li>
-        <li><a href="https://www.nngroup.com/videos/dot-voting-problems/">Nielsen Norman Group, Dot Voting: 3 Common Problems</a></li>
-        <li><a href="https://guides.18f.gov/methods/discover/dot-voting">18F Methods, Dot voting</a></li>
-        <li>thoughtbot design sprint playbook: <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/straw-poll">Straw poll</a> and <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/super-vote">Super vote</a></li>
-        <li><a href="https://en.wikipedia.org/wiki/Gradients_of_agreement_scale">Gradients of agreement scale (Wikipedia)</a></li>
-        <li><a href="https://www.canr.msu.edu/news/gradients_of_agreement_can_help_move_groups_forward">Michigan State University Extension, Gradients of Agreement</a></li>
-        <li><a href="https://www.sociocracyforall.org/consent-decision-making/">Sociocracy For All, Consent decision-making</a></li>
-        <li><a href="https://plato.stanford.edu/entries/voting-methods/">Stanford Encyclopedia of Philosophy, Voting Methods</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Nominal_group_technique">Writing ideas down before sharing them</a> (Wikipedia)</li>
+        <li><a href="https://www.cdc.gov/healthyyouth/evaluation/pdf/brief7.pdf">A short guide to that method</a> (CDC)</li>
+        <li><a href="https://asq.org/quality-resources/multivoting">Giving everyone a few votes to shorten a list</a> (ASQ)</li>
+        <li><a href="https://www.nngroup.com/videos/dot-voting-problems/">What goes wrong when people can see each other's votes</a> (Nielsen Norman Group)</li>
+        <li><a href="https://guides.18f.gov/methods/discover/dot-voting">Voting with sticker dots</a> (18F)</li>
+        <li>The team votes, then one person decides: <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/straw-poll">straw poll</a> and <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/super-vote">super vote</a> (thoughtbot)</li>
+        <li>Asking how strongly people agree: <a href="https://en.wikipedia.org/wiki/Gradients_of_agreement_scale">Wikipedia</a> and <a href="https://www.canr.msu.edu/news/gradients_of_agreement_can_help_move_groups_forward">Michigan State University</a></li>
+        <li><a href="https://www.sociocracyforall.org/consent-decision-making/">Deciding when nobody has a real problem</a> (Sociocracy For All)</li>
+        <li><a href="https://plato.stanford.edu/entries/voting-methods/">Different ways to count votes</a> (Stanford Encyclopedia of Philosophy)</li>
       </ul>
     </section>
 
-    <p class="foot"><a href="https://tsachev.us/projects/team-name-picker/">Need ideas first? Team Name Picker</a></p>
+    <p class="foot"><a href="https://tsachev.us/projects/team-name-picker/">Need name ideas first? Try the Team Name Picker</a></p>
   </main>
 
   <main id="voter" hidden>
@@ -437,7 +490,7 @@ function applyTheme(t){
   var r=document.documentElement;
   if(t==="light"||t==="dark") r.setAttribute("data-theme",t); else r.removeAttribute("data-theme");
   $("theme").textContent="Theme: "+t.charAt(0).toUpperCase()+t.slice(1);
-  $("theme").setAttribute("aria-label","Theme: "+t+". Activate to change.");
+  $("theme").setAttribute("aria-label","Theme is "+t+". Tap to change.");
 }
 var theme=lsGet(THEME_KEY);if(THEMES.indexOf(theme)<0) theme="auto";
 $("theme").addEventListener("click",function(){theme=THEMES[(THEMES.indexOf(theme)+1)%3];lsSet(THEME_KEY,theme);applyTheme(theme);});
@@ -501,12 +554,13 @@ function Ballot(host,cfg){
   for(i=0;i<m;i++) order.push(i);
   shuffle(order);
   host.innerHTML=
-    '<label class="lbl" for="'+id+'-who">Your name or initials</label>'+
+    '<label class="lbl" for="'+id+'-who">Your first name</label>'+
     '<input type="text" id="'+id+'-who" maxlength="30" autocomplete="off" spellcheck="false">'+
+    (cfg.hint?'<p class="note" style="margin-top:8px">'+esc(cfg.hint)+'</p>':'')+
     '<p class="ct" id="'+id+'-ct" aria-live="polite"></p>'+
-    '<div class="opts" id="'+id+'-opts" role="group" aria-label="'+(rank?"Tap the names in order, first choice first":"Tap the names you vote for")+'">'+
+    '<div class="opts" id="'+id+'-opts" role="group" aria-label="'+(rank?"Tap the names in order. Tap your favorite first.":"Tap the names you like")+'">'+
     order.map(function(ix){return '<button type="button" class="opt" data-i="'+ix+'" aria-pressed="false"><span class="ord" aria-hidden="true"></span><span class="on">'+esc(cfg.options[ix])+'</span></button>';}).join("")+'</div>'+
-    '<div class="acts"><button type="button" class="btn" id="'+id+'-go">'+esc(cfg.submit||"Submit")+'</button>'+(rank?'<button type="button" class="btn ghost" id="'+id+'-clr">Clear ranking</button>':'')+'</div>'+
+    '<div class="acts"><button type="button" class="btn" id="'+id+'-go">'+esc(cfg.submit||"Send my vote")+'</button>'+(rank?'<button type="button" class="btn ghost" id="'+id+'-clr">Clear my picks</button>':'')+'</div>'+
     '<p class="msg" id="'+id+'-msg" role="status" aria-live="polite"></p>';
   var opts=$(id+"-opts"),who=$(id+"-who");
   function setMsg(t){$(id+"-msg").textContent=t||"";}
@@ -516,16 +570,16 @@ function Ballot(host,cfg){
       b=bs[j];ix=+b.getAttribute("data-i");pos=sel.indexOf(ix);
       b.setAttribute("aria-pressed",pos>-1?"true":"false");
       b.querySelector(".ord").textContent=pos>-1?(rank?String(pos+1):"✓"):"";
-      if(rank&&pos>-1) b.setAttribute("aria-label",cfg.options[ix]+", rank "+(pos+1)); else b.removeAttribute("aria-label");
+      if(rank&&pos>-1) b.setAttribute("aria-label",cfg.options[ix]+", number "+(pos+1)); else b.removeAttribute("aria-label");
     }
-    $(id+"-ct").textContent=rank?(sel.length+" of "+m+" ranked"):(sel.length+" of "+cfg.k+" votes used");
+    $(id+"-ct").textContent=rank?(sel.length+" of "+m+" in order"):(sel.length+" of "+cfg.k+" votes used");
   }
   opts.addEventListener("click",function(e){
     var b=e.target.closest?e.target.closest(".opt"):null;if(!b) return;
     var ix=+b.getAttribute("data-i"),pos=sel.indexOf(ix);
     if(pos>-1) sel.splice(pos,1);
     else{
-      if(!rank&&sel.length>=cfg.k){setMsg("All "+cfg.k+" votes are used. Tap a chosen name to take its vote back.");return;}
+      if(!rank&&sel.length>=cfg.k){setMsg("You used all "+cfg.k+" votes. Tap a name you picked to take its vote back.");return;}
       sel.push(ix);
     }
     setMsg("");paint();
@@ -533,9 +587,9 @@ function Ballot(host,cfg){
   if(rank) $(id+"-clr").addEventListener("click",function(){sel=[];setMsg("");paint();});
   $(id+"-go").addEventListener("click",function(){
     var name=M.cleanName(who.value,30);
-    if(!name){setMsg("Enter your name or initials first.");who.focus();return;}
-    if(rank&&sel.length<m){setMsg("Rank every name. "+(m-sel.length)+" left.");return;}
-    if(!rank&&!sel.length){setMsg("Pick at least one name.");return;}
+    if(!name){setMsg("Type your first name first.");who.focus();return;}
+    if(rank&&sel.length<m){setMsg("Put all the names in order first.");return;}
+    if(!rank&&!sel.length){setMsg("Tap at least one name.");return;}
     var res=cfg.onSubmit(name,sel.slice());
     if(cfg.clearAfter){sel=[];who.value="";paint();}
     setMsg(res||"");
@@ -547,18 +601,18 @@ function Ballot(host,cfg){
 function voterMode(poll){
   document.body.setAttribute("data-mode","voter");
   $("guide").hidden=true;$("voter").hidden=false;
-  $("lede").textContent="You are voting in a group decision.";
+  $("lede").textContent="Your team is picking a name. It is your turn to vote.";
   track("ballot/voter-opened");
   var rank=poll.t==="rank";
   $("vbody").innerHTML=
     '<p><strong>'+esc(poll.q)+'</strong></p>'+
     '<p class="note" style="margin-top:6px">'+(rank?
-      "Tap the names in your order of preference, first choice first. Tap a name again to take it out. You need to rank all of them.":
-      "Tap up to "+poll.k+" names you vote for. Nobody sees your choices until the organizer reveals the totals.")+'</p>'+
+      "Tap the names in order. Tap your favorite first. Tap a name again to take it out. Put all the names in order.":
+      "Tap up to "+poll.k+" names you like. Nobody sees what you picked until the person running the vote shows the results.")+'</p>'+
     '<div id="vb" class="card"></div>'+
     '<div id="vcode" class="card" hidden>'+
       '<h4 id="vch" tabindex="-1">Your code</h4>'+
-      '<p>Send this code back to whoever is organizing.</p>'+
+      '<p>Send this code back to the person running the vote.</p>'+
       '<textarea id="vtext" readonly rows="3" aria-label="Your vote code" style="margin-top:8px"></textarea>'+
       '<div class="acts"><button class="btn" id="vcopy" type="button">Copy my vote</button>'+
       '<button class="btn ghost" id="vshare" type="button" hidden>Share</button>'+
@@ -572,16 +626,16 @@ function voterMode(poll){
     return "";
   }});
   $("vtext").addEventListener("focus",function(){try{this.select();}catch(e){}});
-  $("vcopy").addEventListener("click",function(){copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");});
+  $("vcopy").addEventListener("click",function(){copyOut(code,"vmsg","Copied. Send it to the person running the vote.","Select and copy your code");});
   if(navigator.share){
     $("vshare").hidden=false;
     $("vshare").addEventListener("click",function(){
       try{
         navigator.share({title:"My vote",text:code}).then(function(){$("vmsg").textContent="Shared.";},function(err){
           if(err&&err.name==="AbortError") return;
-          copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");
+          copyOut(code,"vmsg","Copied. Send it to the person running the vote.","Select and copy your code");
         });
-      }catch(e){copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");}
+      }catch(e){copyOut(code,"vmsg","Copied. Send it to the person running the vote.","Select and copy your code");}
     });
   }
   $("vchange").addEventListener("click",function(){$("vcode").hidden=true;$("vb").hidden=false;var b=$("vb").querySelector(".opt");if(b) b.focus();});
@@ -589,7 +643,7 @@ function voterMode(poll){
 function badLink(){
   document.body.setAttribute("data-mode","voter");
   $("guide").hidden=true;$("voter").hidden=false;
-  $("vbody").innerHTML='<p class="warn" role="alert">This ballot link could not be read. Ask the organizer to send it again.</p><p style="margin-top:10px"><a href="'+CANON+'">What is Many to One?</a></p>';
+  $("vbody").innerHTML='<p class="warn" role="alert">This vote link did not work. Ask the person running the vote to send it again.</p><p style="margin-top:10px"><a href="'+CANON+'">What is Many to One?</a></p>';
 }
 var hash=location.hash||"";
 window.addEventListener("hashchange",function(){if(/^#b=/.test(location.hash||"")) location.reload();});
@@ -601,7 +655,7 @@ if(/^#b=/.test(hash)){
 
 /* ---------- organizer ---------- */
 var DEF_TITLE="Our team name";
-var EXAMPLE=["Night Owls","Thunder Pigeons","Red Comets","Quiet Storm","The Usual Suspects","Blue Herons","Snack Attack","Copper Foxes"];
+var EXAMPLE=["Thunder","Foxes","Wolves","Comets","Sharks","Dragons","Lightning","Honey Badgers","Night Owls","Storm","Banana Slugs","Cheetahs"];
 function fresh(){return {stage:1,max:1,title:DEF_TITLE,group:15,text:"",names:[],sig:"",k:0,cut:4,
   m:{id:"",b:[],rev:false},fin:[],pick:null,r:{id:"",b:[],rev:false},runoff:false,cand:"",tried:[],cnt:[0,0,0,0]};}
 var state=fresh();
@@ -662,12 +716,12 @@ function resetRounds(){
 function newRankRound(){state.r={id:rid6(),b:[],rev:false};state.runoff=false;state.cand="";state.tried=[];state.cnt=[0,0,0,0];}
 
 /* stepper + stage switching */
-var STAGES=["Setup","Narrow","Rank","Check","Done"];
+var STAGES=["Names","First vote","Final vote","Check","Done"];
 function skipped2(){return state.names.length>0&&state.names.length<=5;}
 function drawSteps(){
   $("steps").innerHTML=STAGES.map(function(s,i){
     var n=i+1,cur=state.stage===n,dis=n>state.max||(n===2&&skipped2());
-    return '<li><button type="button" class="step" data-s="'+n+'"'+(cur?' aria-current="step"':'')+(dis?' disabled':'')+'>'+n+". "+s+(n===2&&skipped2()&&state.max>1?' <span class="sk">(skipped)</span>':'')+'</button></li>';
+    return '<li><button type="button" class="step" data-s="'+n+'"'+(cur?' aria-current="step"':'')+(dis?' disabled':'')+'>'+n+" "+s+(n===2&&skipped2()&&state.max>1?' <span class="sk">(skipped)</span>':'')+'</button></li>';
   }).join("");
 }
 $("steps").addEventListener("click",function(e){
@@ -695,14 +749,14 @@ function renderAll(focusHead){
   else{p.innerHTML=panel5();bind5();}
   if(focusHead){var h=$("stageH");if(h) h.focus();}
 }
-function head(n,title,why){return '<h3 id="stageH" tabindex="-1">'+n+". "+title+'</h3><p class="why1">'+why+'</p>';}
+function head(n,title,why){return '<h3 id="stageH" tabindex="-1">'+n+" "+title+'</h3><p class="why1">'+why+'</p>';}
 
 /* start over, inline confirm */
 function askStartOver(){
-  $("soWrap").innerHTML='<span role="alert" class="note">Clear everything and start over?</span> <button class="btn" id="soYes" type="button">Yes, start over</button> <button class="btn ghost" id="soNo" type="button">Keep going</button>';
+  $("soWrap").innerHTML='<span role="alert" class="note">Erase everything and start over?</span> <button class="btn" id="soYes" type="button">Yes, start over</button> <button class="btn ghost" id="soNo" type="button">Keep going</button>';
   $("soYes").focus();
   $("soYes").addEventListener("click",function(){
-    state=fresh();lsDel(KEY);resetSoBtn(false);$("soMsg").textContent="Started over. Everything is cleared.";$("notice").textContent="";renderAll(true);
+    state=fresh();lsDel(KEY);resetSoBtn(false);$("soMsg").textContent="Started over. Everything is erased.";$("notice").textContent="";renderAll(true);
   });
   $("soNo").addEventListener("click",function(){resetSoBtn(true);});
 }
@@ -715,29 +769,29 @@ $("soBtn").addEventListener("click",askStartOver);
 
 /* ---------- stage 1: setup ---------- */
 function panel1(){
-  return head(1,"Set up","Settle who decides and what the name must do, then get the options in one place.")+
-  '<div class="card"><h4>Before you start</h4><p>Agree on two things out loud. Who decides: the group by vote, or one person after hearing the group? And what must the name do? For example: easy to say and shout, fits on a shirt, nobody is embarrassed to wear it.</p></div>'+
-  '<div class="row2"><label class="fld" for="titleIn">Question or title (optional)<input type="text" id="titleIn" maxlength="80" autocomplete="off" value="'+esc(state.title)+'" placeholder="'+DEF_TITLE+'"></label>'+
-  '<label class="fld" for="groupIn">Group size<input type="number" id="groupIn" min="1" max="999" value="'+state.group+'"></label></div>'+
-  '<div class="row2"><label class="fld" for="namesIn">Names, one per line<textarea id="namesIn" rows="9" spellcheck="false" placeholder="One name per line">'+esc(state.text)+'</textarea></label></div>'+
+  return head(1,"Names","Agree on the rules, then put all the names in one list.")+
+  '<div class="card"><h4>Before you start</h4><p>Before you start, agree on two things. Who picks: the whole team, or the coach after the team votes? And what makes a good name? For example: easy to shout, fits on a shirt, nobody would be embarrassed to wear it.</p></div>'+
+  '<div class="row2"><label class="fld" for="titleIn">What are you picking? (you can skip this)<input type="text" id="titleIn" maxlength="80" autocomplete="off" value="'+esc(state.title)+'" placeholder="'+DEF_TITLE+'"></label>'+
+  '<label class="fld" for="groupIn">How many people are voting?<input type="number" id="groupIn" min="1" max="999" value="'+state.group+'"></label></div>'+
+  '<div class="row2"><label class="fld" for="namesIn">Names, one on each line<textarea id="namesIn" rows="9" spellcheck="false" placeholder="Type a name, then press Enter">'+esc(state.text)+'</textarea></label></div>'+
   '<p class="note" id="nCount" role="status" aria-live="polite"></p>'+
   '<div id="nWarn" class="note"></div>'+
-  '<div class="acts"><button class="btn star" id="s1go" type="button">Continue</button><button class="btn ghost" id="ex" type="button">Use 8 example names</button></div>'+
+  '<div class="acts"><button class="btn star" id="s1go" type="button">Next</button><button class="btn ghost" id="ex" type="button">Use the 12 example names</button></div>'+
   '<p class="msg" id="s1msg" role="status" aria-live="polite"></p>';
 }
 function parsedNow(){return M.parseNames($("namesIn").value);}
 function updateSetupInfo(){
   var p=parsedNow(),bits=[];
-  var info=plural(p.names.length,"name");
-  if(p.dupes) info+=", "+plural(p.dupes,"exact duplicate")+" removed";
-  if(p.cut) info+=", "+plural(p.cut,"name")+" shortened to "+M.MAXLEN+" characters";
-  if(p.over) info+=", "+plural(p.over,"name")+" over the limit of "+M.MAXN+" left out";
-  $("nCount").textContent=info+".";
+  var info=plural(p.names.length,"name")+".";
+  if(p.dupes) info+=" "+plural(p.dupes,"repeat")+" removed.";
+  if(p.cut) info+=" "+plural(p.cut,"name")+" cut down to "+M.MAXLEN+" letters.";
+  if(p.over) info+=" "+plural(p.over,"name")+" left out. The limit is "+M.MAXN+".";
+  $("nCount").textContent=info;
   var nd=M.nearDups(p.names);
   nd.forEach(function(g){bits.push('<li>'+g.map(function(x){return "“"+esc(x)+"”";}).join(", ")+'</li>');});
   var w="";
-  if(bits.length) w+='<p class="warn">These look alike and may split votes. Merge them, or keep both on purpose.</p><ul>'+bits.join("")+'</ul>';
-  if(state.sig&&p.names.join("\n")!==state.sig&&(state.m.b.length||state.r.b.length)) w+='<p class="warn">Ballots are already in. Changing this list and continuing clears them.</p>';
+  if(bits.length) w+='<p class="warn">These look a lot alike and may split the votes. Keep just one, or keep both on purpose.</p><ul>'+bits.join("")+'</ul>';
+  if(state.sig&&p.names.join("\n")!==state.sig&&(state.m.b.length||state.r.b.length)) w+='<p class="warn">Votes are already in. If you change this list and go on, they are erased.</p>';
   $("nWarn").innerHTML=w;
 }
 function bind1(){
@@ -745,10 +799,10 @@ function bind1(){
   ta.addEventListener("input",function(){state.text=ta.value;save();updateSetupInfo();});
   $("titleIn").addEventListener("input",function(){state.title=M.cleanName(this.value,80)||"";save();});
   $("groupIn").addEventListener("input",function(){var g=intIn(this.value,1,999,0);if(g){state.group=g;save();}});
-  $("ex").addEventListener("click",function(){ta.value=EXAMPLE.join("\n");state.text=ta.value;save();updateSetupInfo();ta.focus();});
+  var exArmed=false;$("ex").addEventListener("click",function(){if(ta.value.replace(/\s/g,"")&&ta.value!==EXAMPLE.join("\n")&&!exArmed){exArmed=true;this.textContent="Replace your list? Tap again";return;}exArmed=false;this.textContent="Use the 12 example names";ta.value=EXAMPLE.join("\n");state.text=ta.value;save();updateSetupInfo();ta.focus();});
   $("s1go").addEventListener("click",function(){
     var p=parsedNow();
-    if(p.names.length<2){$("s1msg").textContent="Add at least 2 names, one per line.";ta.focus();return;}
+    if(p.names.length<2){$("s1msg").textContent="Add at least 2 names, one on each line.";ta.focus();return;}
     trackOnce("tool/started");
     state.title=M.cleanName($("titleIn").value,80)||"";
     state.group=intIn($("groupIn").value,1,999,state.group);
@@ -771,24 +825,24 @@ function bind1(){
 function panelCollect(round){
   var multi=round==="multi",n=roundOpts(round).length,B=R(round),locked=B.b.length>0;
   var h;
-  if(multi) h=head(2,"Narrow the list","Private votes cut a long list down fast, and nobody follows the crowd.");
-  else h=head(3,"Rank the finalists","Ranking shows broad support, not just who has the loudest fans.");
+  if(multi) h=head(2,"First vote","Secret votes shorten a long list fast, and nobody copies anybody.");
+  else h=head(3,"Final vote","Putting names in order finds the name most of the team likes.");
   var s=h;
   if(!multi){
-    s+='<div class="card"><h4>Talk first</h4><p>Give each finalist one minute. Someone says why it works. Anyone can raise a real concern. Keep it to that.'+(state.runoff?' This is a runoff between two names that tied.':'')+' The timer is optional.</p><ul class="talk">'+
+    s+='<div class="card"><h4>Talk first</h4><p>Give each name one minute. Someone says why it is a good name. Anyone can point out a real problem.'+(state.runoff?' This is a tie-breaker vote between two names that tied.':'')+' Use the timer if you want.</p><ul class="talk">'+
     state.fin.map(function(f,i){return '<li><span class="nm">'+esc(f)+'</span><button type="button" class="mini" id="tb'+i+'" data-t="'+i+'">Start 1:00</button></li>';}).join("")+'</ul><p class="msg" id="timerMsg" role="status" aria-live="polite"></p></div>';
   }else{
-    s+='<div class="row2"><label class="fld" for="kIn">Votes per person<input type="number" id="kIn" min="1" max="'+(n-1)+'" value="'+state.k+'"'+(locked?' disabled':'')+'></label></div>'+
-    '<p class="note">'+(locked?'Locked while ballots are in. Remove them all to change it.':'Rule of thumb: about a third as many votes as names. You have '+plural(n,"name")+'.')+'</p>';
+    s+='<div class="row2"><label class="fld" for="kIn">How many votes does each person get?<input type="number" id="kIn" min="1" max="'+(n-1)+'" value="'+state.k+'"'+(locked?' disabled':'')+'></label></div>'+
+    '<p class="note">'+(locked?'You cannot change this while votes are in. Remove all the votes to change it.':'A good number is one vote for every three names. You have '+plural(n,"name")+'.')+'</p>';
   }
-  s+='<div class="card"><h4>Pass this device</h4><div id="pd"></div></div>'+
-  '<div class="card"><h4>Everyone on their own phone</h4><p>Copy a ballot link and send it to the group. Each person opens it, votes, and sends you back a short code.</p>'+
-  '<div class="acts"><button class="btn" id="linkBtn" type="button">Copy ballot link</button></div><p class="msg" id="linkMsg" role="status" aria-live="polite"></p>'+
-  '<h4>Paste votes</h4><label class="fld" for="pasteIn"><span class="sr">Paste votes</span></label>'+
-  '<textarea id="pasteIn" rows="3" placeholder="Paste codes or whole chat messages here" spellcheck="false"></textarea>'+
-  '<div class="acts"><button class="btn" id="pasteBtn" type="button">Add votes</button></div><p class="msg" id="pasteMsg" role="status" aria-live="polite"></p></div>'+
-  '<div class="card"><h4>Ballots in</h4><div id="bl"></div>'+
-  '<div class="acts"><button class="btn star" id="revealBtn" type="button">Reveal results</button></div></div>'+
+  s+='<div class="card"><h4>Pass it around</h4><div id="pd"></div></div>'+
+  '<details class="card"><summary>Voting on your own phones instead?</summary><p>Send this link to the team. Each person votes on their own phone and sends you back a short code. Paste the codes here.</p>'+
+  '<div class="acts"><button class="btn" id="linkBtn" type="button">Copy the link</button></div><p class="msg" id="linkMsg" role="status" aria-live="polite"></p>'+
+  '<label class="fld" for="pasteIn" style="margin-top:8px">Paste the codes</label>'+
+  '<textarea id="pasteIn" rows="3" placeholder="Paste the codes or whole messages here" spellcheck="false"></textarea>'+
+  '<div class="acts"><button class="btn" id="pasteBtn" type="button">Add votes</button></div><p class="msg" id="pasteMsg" role="status" aria-live="polite"></p></details>'+
+  '<div class="card"><h4>Votes so far</h4><div id="bl"></div>'+
+  '<div class="acts"><button class="btn star" id="revealBtn" type="button">Show results</button></div><p class="msg" id="revMsg" role="status" aria-live="polite"></p></div>'+
   '<div id="res" class="res" hidden></div>'+
   '<div class="acts"><button class="btn ghost" id="backBtn" type="button">Back</button></div>';
   return s;
@@ -796,14 +850,15 @@ function panelCollect(round){
 function drawPD(round){
   var B=R(round),host=$("pd");
   if(B.rev){
-    host.innerHTML='<p class="note">Results are showing, so the ballot is hidden. Hide the results before you pass the device.</p>';
+    host.innerHTML='<p class="note">Results are showing, so voting is hidden. Tap Hide results before you pass it around.</p>';
     return;
   }
-  host.innerHTML='<p class="note">Each person votes alone. Nobody\'s choices or totals show on this screen.</p><div id="pdb"></div>';
-  Ballot($("pdb"),{round:round,options:roundOpts(round),k:roundK(round),submit:"Submit",clearAfter:true,onSubmit:function(name,c){
+  host.innerHTML='<div id="pdb"></div>';
+  var hint=round==="rank"?"Tap the names in order. Tap your favorite first. Tap a name again to take it out.":"Tap the names you like. You have "+plural(roundK(round),"vote")+".";
+  Ballot($("pdb"),{round:round,options:roundOpts(round),k:roundK(round),hint:hint,submit:"Send my vote",clearAfter:true,onSubmit:function(name,c){
     var rep=addBallot(round,name,c);
     drawBL(round);
-    return (rep?"Replaced the earlier ballot from "+name+". ":"")+"Thanks. Hand it to the next person.";
+    return (rep?"Replaced the earlier vote from "+name+". ":"")+"Thanks! Pass it to the next person.";
   }});
 }
 function addBallot(round,name,c){
@@ -819,15 +874,14 @@ function ballotsChanged(round){
 }
 function drawBL(round){
   var B=R(round),host=$("bl");if(!host) return;
-  host.innerHTML='<p><strong>Ballots in: '+B.b.length+' of '+state.group+'</strong></p>'+
-    (B.b.length?'<ul class="sublist">'+B.b.map(function(b,i){return '<li><span class="nm">'+esc(b.v)+'</span><button type="button" class="mini" data-rm="'+i+'" aria-label="Remove ballot from '+esc(b.v)+'">Remove</button></li>';}).join("")+'</ul>':'<p class="note">No ballots yet.</p>')+
-    '<p class="note" style="margin-top:6px">Only voter names show here, never their choices.</p>';
+  host.innerHTML='<p><strong>Votes so far: '+B.b.length+' of '+state.group+'</strong></p>'+
+    (B.b.length?'<details><summary>Who has voted</summary><ul class="sublist">'+B.b.map(function(b,i){return '<li><span class="nm">'+esc(b.v)+'</span><button type="button" class="mini" data-rm="'+i+'" aria-label="Remove the vote from '+esc(b.v)+'">Remove</button></li>';}).join("")+'</ul><p class="note" style="margin-top:6px">Only names show here, never what people picked.</p></details>':'<p class="note">No votes yet.</p>');
   var rb=$("revealBtn");if(rb) rb.disabled=false;
 }
 function bindCollect(round){
   var multi=round==="multi",B=R(round);
   drawPD(round);drawBL(round);
-  $("revealBtn").textContent=B.rev?"Hide results":"Reveal results";
+  $("revealBtn").textContent=B.rev?"Hide results":"Show results";
   drawRes(round);
   if(multi){
     $("kIn").addEventListener("change",function(){
@@ -847,19 +901,27 @@ function bindCollect(round){
     $("bl").setAttribute("tabindex","-1");
     var nb=$("bl").querySelector("[data-rm]");
     if(nb) nb.focus(); else $("revealBtn").focus();
-    $("linkMsg").textContent="Removed the ballot from "+nm+".";
+    $("linkMsg").textContent="Removed the vote from "+nm+".";
   });
   $("linkBtn").addEventListener("click",function(){
     var url=baseUrl()+"#b="+M.encodePoll({i:B.id,q:titleOf(),t:round,k:roundK(round),o:roundOpts(round)});
     track("ballot/link-copied");
-    copyOut(url,"linkMsg","Link copied. Send it to the group.","Select and copy this link");
+    copyOut(url,"linkMsg","Link copied. Send it to the team.","Select and copy this link");
   });
   $("pasteBtn").addEventListener("click",function(){pasteVotes(round);});
+  var revArmed=false;
   $("revealBtn").addEventListener("click",function(){
+    var rm=$("revMsg");
+    if(!B.rev&&B.b.length<state.group&&!revArmed){
+      revArmed=true;
+      if(rm) rm.textContent="Only "+B.b.length+" of "+state.group+" have voted. Wait until everyone is done. To show the results anyway, tap again.";
+      return;
+    }
+    revArmed=false;if(rm) rm.textContent="";
     B.rev=!B.rev;
     if(B.rev) track("round/"+round+"/revealed");
     if(round==="multi") state.pick=null;
-    save();this.textContent=B.rev?"Hide results":"Reveal results";
+    save();this.textContent=B.rev?"Hide results":"Show results";
     drawPD(round);drawRes(round);
     if(B.rev&&$("res")) $("res").scrollIntoView({block:"nearest"});
   });
@@ -868,7 +930,7 @@ function bindCollect(round){
 function pasteVotes(round){
   var B=R(round),m=roundOpts(round).length,k=roundK(round),text=$("pasteIn").value,codes=M.extractCodes(text);
   var msg=$("pasteMsg");
-  if(!codes.length){msg.textContent="No M2O codes found in what you pasted.";return;}
+  if(!codes.length){msg.textContent="No vote codes found in what you pasted.";return;}
   var added=0,rep=0,wrong=0,bad=0;
   codes.forEach(function(cd){
     var o=M.decodeCode(cd);
@@ -879,12 +941,12 @@ function pasteVotes(round){
     if(addBallot(round,v,o.c.slice())) rep++; else added++;
   });
   var parts=[];
-  parts.push("Added "+added+(rep?", replaced "+rep:"")+".");
+  parts.push("Added "+plural(added,"vote")+(rep?", replaced "+rep:"")+".");
   if(wrong||bad){
     var why=[];
-    if(wrong) why.push(wrong+(wrong===1?" was":" were")+" for a different poll or round");
-    if(bad) why.push(bad+" could not be read or did not fit this ballot");
-    parts.push("Ignored "+(wrong+bad)+": "+why.join("; ")+".");
+    if(wrong) why.push(wrong+(wrong===1?" was":" were")+" for a different vote");
+    if(bad) why.push(bad+" could not be read");
+    parts.push("Skipped "+(wrong+bad)+": "+why.join("; ")+".");
   }
   msg.textContent=parts.join(" ");
   if(added||rep){track("votes/pasted");$("pasteIn").value="";ballotsChanged(round);}
@@ -895,7 +957,7 @@ function drawRes(round){
   var B=R(round);
   if(!B.rev){host.hidden=true;host.innerHTML="";return;}
   host.hidden=false;
-  if(!B.b.length){host.innerHTML='<h4 style="margin-top:8px">Results</h4><p class="note">No ballots yet.</p>';return;}
+  if(!B.b.length){host.innerHTML='<h4 style="margin-top:8px">Results</h4><p class="note">No votes yet.</p>';return;}
   if(round==="multi") drawResMulti(host);else drawResRank(host);
 }
 function drawResMulti(host){
@@ -904,21 +966,21 @@ function drawResMulti(host){
   if(!state.pick) state.pick=pf.sel.slice();
   var idx=[],i;for(i=0;i<n;i++) idx.push(i);
   idx.sort(function(a,b){return counts[b]-counts[a]||a-b;});
-  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(B.b.length,"ballot")+' in. Names with the most votes first.</p>';
-  s+='<div class="row2"><label class="fld" for="cutIn">Finalists to keep<input type="number" id="cutIn" min="2" max="'+(n-1)+'" value="'+state.cut+'"></label></div>';
+  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(B.b.length,"vote")+' in. Names with the most votes are first.</p>';
+  s+='<div class="row2"><label class="fld" for="cutIn">How many names go to the final vote?<input type="number" id="cutIn" min="2" max="'+(n-1)+'" value="'+state.cut+'"></label></div>';
   if(pf.cross&&sameSet(state.pick,pf.sel)){
-    s+='<p class="note" style="margin-top:6px" role="status">Tie at the cut line: '+pf.tied.map(function(x){return esc(state.names[x]);}).join(", ")+' each have '+plural(pf.value,"vote")+', so they are all included'+(pf.capped?', but only the first ones on your list fit in the limit of 6. Untick any you want to drop':'')+'.</p>';
+    s+='<p class="note" style="margin-top:6px" role="status">Tie at the cut line: '+pf.tied.map(function(x){return esc(state.names[x]);}).join(", ")+' each have '+plural(pf.value,"vote")+', so they all go to the final'+(pf.capped?', but only the first few fit. The limit is 6. Untick any you want to drop':'')+'.</p>';
   }
   s+='<ul class="bars">'+idx.map(function(x){
     var on=state.pick.indexOf(x)>-1;
-    return '<li><span class="rn"><label class="chk"><input type="checkbox" data-x="'+x+'"'+(on?' checked':'')+'><span>'+esc(state.names[x])+(on?' <span class="note">(finalist)</span>':'')+'</span></label></span>'+bar(counts[x]/B.b.length*100)+'<span class="rc">'+plural(counts[x],"vote")+'</span></li>';
+    return '<li><span class="rn"><label class="chk"><input type="checkbox" data-x="'+x+'"'+(on?' checked':'')+'><span>'+esc(state.names[x])+(on?' <span class="note">(in the final vote)</span>':'')+'</span></label></span>'+bar(counts[x]/B.b.length*100)+'<span class="rc">'+plural(counts[x],"vote")+'</span></li>';
   }).join("")+'</ul>';
   s+='<p class="note" id="pickCt" role="status" aria-live="polite"></p><div class="acts"><button class="btn star" id="finGo" type="button">Continue</button></div><p class="msg" id="finMsg" role="status" aria-live="polite"></p>';
   host.innerHTML=s;
   function upd(){
     var c=state.pick.length;
-    $("pickCt").textContent=plural(c,"finalist")+" ticked."+(c>6?" That is a long list to rank. 3 to 5 works best.":"");
-    $("finGo").textContent="Continue with "+plural(c,"finalist");
+    $("pickCt").textContent=plural(c,"name")+" chosen."+(c>6?" That is a lot to put in order. 3 to 5 is best.":"");
+    $("finGo").textContent="Go to the final vote with these "+c+" names";
   }
   upd();
   $("cutIn").addEventListener("change",function(){
@@ -931,7 +993,7 @@ function drawResMulti(host){
     state.pick=out;save();upd();
   };
   $("finGo").addEventListener("click",function(){
-    if(state.pick.length<2){$("finMsg").textContent="Tick at least 2 finalists.";return;}
+    if(state.pick.length<2){$("finMsg").textContent="Tick at least 2 names.";return;}
     var fin=state.pick.slice().sort(function(a,b){return a-b;}).map(function(x){return state.names[x];});
     if(fin.join("\n")!==state.fin.join("\n")){state.fin=fin;newRankRound();}
     go(3);
@@ -941,31 +1003,32 @@ function finalNames(){return state.fin;}
 function rankData(){return M.rankAll(state.fin.length,state.r.b);}
 function drawResRank(host){
   var m=state.fin.length,B=state.r,d=rankData(),nb=B.b.length,maxPts=(m-1)*nb;
-  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(nb,"ballot")+' in.</p>';
+  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(nb,"vote")+' in.</p>';
   if(d.tie){
     var a=d.order[0],b=d.order[1];
-    s+='<div class="win"><p class="wl">Result</p><p class="wn" style="font-size:2rem">A tie</p><p class="sm">'+esc(state.fin[a])+' and '+esc(state.fin[b])+' are level on points, head-to-head and first choices. Run a quick runoff between the two.</p></div>'+
-       '<div class="acts"><button class="btn star" id="runoff" type="button">Start a runoff: '+esc(state.fin[a])+' vs '+esc(state.fin[b])+'</button></div>';
+    s+='<div class="win"><p class="wl">Result</p><p class="wn" style="font-size:2rem">A tie</p><p class="sm">'+esc(state.fin[a])+' and '+esc(state.fin[b])+' have the same points and the same first-place votes. Hold a tie-breaker vote between the two.</p></div>'+
+       '<div class="acts"><button class="btn star" id="runoff" type="button">Start a tie-breaker vote: '+esc(state.fin[a])+' vs '+esc(state.fin[b])+'</button></div>';
   }else{
     var w=d.winner;
-    s+='<div class="win"><p class="wl">Top of the ranking</p><p class="wn">'+esc(state.fin[w])+'</p><p class="sm">'+(d.via?'Tied on points. Broken by '+d.via+'.':'Most Borda points.')+'</p></div>';
+    s+='<div class="win"><p class="wl">The winner so far</p><p class="wn">'+esc(state.fin[w])+'</p><p class="sm">'+(d.via?'Tied on points. The tie was broken by '+(d.via==="head-to-head"?'comparing the two names':'first-place votes')+'.':'Most points.')+'</p></div>';
   }
-  s+='<h4>Borda points</h4><p class="note">1st place is worth '+(m-1)+' point'+(m-1===1?'':'s')+', then one less each place, last is 0.</p><ul class="bars">'+d.order.map(function(x){
-    return '<li><span class="rn">'+esc(state.fin[x])+'</span>'+bar(maxPts?d.pts[x]/maxPts*100:0)+'<span class="rc">'+plural(d.pts[x],"pt")+', '+d.firsts[x]+' first</span></li>';
+  s+='<h4>Points</h4><p class="note">'+(function(){var a=[];for(var q=0;q<m;q++) a.push((q===m-1?"last place":["1st place","2nd place","3rd place","4th place","5th place"][q])+" = "+(m-1-q));return a.join(", ")+" points.";})()+'</p><ul class="bars">'+d.order.map(function(x){
+    return '<li><span class="rn">'+esc(state.fin[x])+'</span>'+bar(maxPts?d.pts[x]/maxPts*100:0)+'<span class="rc">'+plural(d.pts[x],"point")+', '+plural(d.firsts[x],"first-place vote")+'</span></li>';
   }).join("")+'</ul>';
   var h2h;
-  if(d.cond>-1) h2h=esc(state.fin[d.cond])+" beats every other finalist one on one.";
-  else h2h="No name beats all the others head to head.";
-  s+='<h4>Head to head</h4><p><strong>'+h2h+'</strong></p>';
-  if(d.cond>-1&&!d.tie&&d.cond!==d.winner) s+='<p class="warn">The top Borda name and the head-to-head winner are different. Talk about that before you decide.</p>';
+  if(d.cond>-1) h2h=esc(state.fin[d.cond])+(d.cond===d.winner?" also wins":" wins")+" against every other name when you compare just two at a time.";
+  else h2h="No name beats all the others when you compare just two at a time.";
+  var mostFirst=0,fi;for(fi=1;fi<m;fi++) if(d.firsts[fi]>d.firsts[mostFirst]) mostFirst=fi;
+  if(!d.tie&&d.firsts[mostFirst]>d.firsts[d.winner]) s+='<p><strong>'+esc(state.fin[mostFirst])+' got the most first-place votes. '+esc(state.fin[d.winner])+' wins because more players put it near the top.</strong></p>';
+  if(d.cond>-1&&!d.tie&&d.cond!==d.winner) s+='<p class="warn">This one is very close. '+esc(state.fin[d.cond])+' beats every other name when you compare just two at a time. Talk about it before you decide.</p>';
   var rows=[],i,j;
   for(i=0;i<m;i++) for(j=i+1;j<m;j++){
     var x=i,y=j;if(d.pw[j][i]>d.pw[i][j]){x=j;y=i;}
     var even=d.pw[i][j]===d.pw[j][i];
-    rows.push('<tr><td>'+esc(state.fin[x])+' vs '+esc(state.fin[y])+'</td><td class="n">'+d.pw[x][y]+' to '+d.pw[y][x]+'</td><td>'+(even?'Level':esc(state.fin[x])+' ahead')+'</td></tr>');
+    rows.push('<tr><td>'+esc(state.fin[x])+' vs '+esc(state.fin[y])+'</td><td class="n">'+d.pw[x][y]+' to '+d.pw[y][x]+'</td><td>'+(even?'Level':esc(state.fin[x])+' is ahead')+'</td></tr>');
   }
-  s+='<details'+(d.cond>-1?'':' open')+'><summary>Every pair</summary><table class="table"><thead><tr><th scope="col">Pair</th><th scope="col">Ballots</th><th scope="col">Result</th></tr></thead><tbody>'+rows.join("")+'</tbody></table></details>';
-  if(!d.tie) s+='<div class="acts"><button class="btn star" id="toCheck" type="button">Check that everyone can live with it</button></div>';
+  s+='<details><summary>More about the count</summary><p>'+h2h+'</p><p class="note">This compares the names two at a time.</p><table class="table"><thead><tr><th scope="col">Two names</th><th scope="col">Votes</th><th scope="col">Result</th></tr></thead><tbody>'+rows.join("")+'</tbody></table></details>';
+  if(!d.tie) s+='<div class="acts"><button class="btn star" id="toCheck" type="button">Check that nobody has a real problem</button></div>';
   host.innerHTML=s;
   if(d.tie){
     $("runoff").addEventListener("click",function(){
@@ -994,7 +1057,7 @@ function tick(){
 }
 
 /* ---------- stage 4: can everyone live with it ---------- */
-var LABELS=[["Love it","I would be glad to wear it."],["Fine by me","Happy enough."],["Can live with it","Not my pick, but no problem."],["I object","I think this will cause a real problem."]];
+var LABELS=[["Love it","I would be glad to wear it."],["It's fine","Happy enough."],["Not my favorite, but okay","No problem with it."],["There is a real problem","For example: another team already has this name."]];
 function runnerUp(){
   if(!state.r.b.length) return "";
   var d=rankData(),i;
@@ -1005,35 +1068,37 @@ function runnerUp(){
   return "";
 }
 function panel4(){
-  return head(4,"Can everyone live with it?","A decision stands when nobody has a real objection. It does not need everyone to love it.")+
-  '<div class="big"><p class="note">Candidate</p><p class="wn">'+esc(state.cand)+'</p></div>'+
-  '<p>Ask the group and count hands. Each person gets one answer.</p>'+
+  return head(4,"Check","Find out now if anyone has a real problem with it.")+
+  '<div class="big"><p class="note">The winner so far</p><p class="wn">'+esc(state.cand)+'</p></div>'+
+  '<p>Say the name out loud. Then ask each question below. Each player puts a hand up only once. Tap + for each hand.</p>'+
   '<ul class="cnt">'+LABELS.map(function(l,i){
     return '<li><span class="cl"><b>'+l[0]+'</b><span>'+l[1]+'</span></span><span class="ctl"><button type="button" data-c="'+i+'" data-d="-1" aria-label="One less: '+l[0]+'">−</button><span class="v" id="cv'+i+'" aria-label="'+l[0]+' count">'+state.cnt[i]+'</span><button type="button" data-c="'+i+'" data-d="1" aria-label="One more: '+l[0]+'">+</button></span></li>';
   }).join("")+'</ul>'+
   '<p class="ct" id="cTot" role="status" aria-live="polite"></p>'+
   '<div id="cGuide" class="guide" aria-live="polite"></div>'+
-  '<div class="acts"><button class="btn ghost" id="backBtn" type="button">Back to the ranking</button></div>';
+  '<div class="acts"><button class="btn ghost" id="backBtn" type="button">Back to the final vote</button></div>';
 }
 function drawGuide(){
   var c=state.cnt,tot=c[0]+c[1]+c[2]+c[3],g=state.group,s="",ru=runnerUp();
   $("cTot").textContent=tot+" of "+g+" counted";
   if(tot===0){
-    s='<p>Count hands for each option. When everyone is counted you will see what to do next.</p>';
+    s='<p>Count the hands for each answer. When everyone is counted, you will see what to do next.</p>';
   }else if(c[3]===0){
-    s='<strong class="ok">That\'s your name.</strong><p style="margin-top:6px">Nobody objects.'+(tot<g?' You have counted '+tot+' of '+g+', so check the rest of the group is fine with it.':'')+'</p>';
-    s+='<div class="acts"><button class="btn star" id="accept" type="button">Accept it and finish</button></div>';
+    s='<strong class="ok">Nobody has a real problem.</strong><p style="margin-top:6px">'+(tot<g?'You have counted '+tot+' of '+g+'. Ask the rest of the team too.':'Great, you are ready to finish.')+'</p>';
+    s+='<div class="acts"><button class="btn star" id="accept" type="button">That\'s our name</button></div>';
   }else{
-    s='<p><strong>'+plural(c[3],"objection")+'.</strong> An objection means "this will cause a problem", not "it was not my favorite". Hear each one. Then either fix the issue, or move to the runner-up.</p>';
-    if(ru) s+='<div class="acts"><button class="btn" id="runnerUp" type="button">Switch to runner-up: '+esc(ru)+'</button></div>';
-    else s+='<p class="note" style="margin-top:6px">There is no runner-up left. Fix the issue, or go back and run the ranking again.</p>';
+    s='<p><strong>'+plural(c[3],"real problem")+'.</strong> A real problem is something like "another team already has this name". "I wanted a different one" is not a real problem. Listen to each one. Then fix it if you can, or switch to second place.</p>';
+    if(ru) s+='<div class="acts"><button class="btn" id="runnerUp" type="button">Switch to second place: '+esc(ru)+'</button></div>';
+    else s+='<p class="note" style="margin-top:6px">There is no second place left. Fix the problem, or go back and do the final vote again.</p>';
   }
-  if(tot>g) s+='<p class="warn" style="margin-top:6px">You have counted more people than the group size of '+g+'.</p>';
+  if(tot>g) s+='<p class="warn" style="margin-top:6px">You counted more people than the '+g+' who are voting.</p>';
   $("cGuide").innerHTML=s;
   var a=$("accept");
   if(a) a.addEventListener("click",function(){track("consent/checked");trackOnce("done");state.stage=5;state.max=5;save();renderAll(true);});
   var r=$("runnerUp");
+  var ruArmed=false;
   if(r) r.addEventListener("click",function(){
+    if(!ruArmed){ruArmed=true;this.textContent="Switch to "+ru+"? Tap again";return;}
     track("consent/checked");track("runner-up");
     state.tried.push(state.cand);state.cand=ru;state.cnt=[0,0,0,0];save();renderAll(true);
   });
@@ -1053,29 +1118,29 @@ function bind4(){
 function summaryText(){
   var t=[],n=state.names.length,c=state.cnt,d=state.fin.length?rankData():null;
   t.push("Many to One: "+titleOf());
-  t.push("Final choice: "+state.cand);
-  t.push("Names considered: "+n);
-  if(n>5) t.push("Narrowing round: "+plural(state.m.b.length,"ballot")+", "+plural(state.k,"vote")+" each. Finalists: "+state.fin.join(", ")+".");
-  else t.push("Narrowing round: skipped (5 or fewer names).");
+  t.push("Our name: "+state.cand);
+  t.push("Names to start: "+n);
+  if(n>5) t.push("First vote: "+plural(state.m.b.length,"vote")+" in, "+plural(state.k,"vote")+" each. Names in the final: "+state.fin.join(", ")+".");
+  else t.push("First vote: skipped (5 or fewer names).");
   if(d){
-    t.push("Ranking round: "+plural(state.r.b.length,"ballot")+(state.runoff?" (runoff)":"")+". Borda points: "+d.order.map(function(x){return state.fin[x]+" "+d.pts[x];}).join(", ")+".");
+    t.push("Final vote: "+plural(state.r.b.length,"vote")+" in"+(state.runoff?" (tie-breaker vote)":"")+". Points: "+d.order.map(function(x){return state.fin[x]+" "+d.pts[x];}).join(", ")+".");
   }
-  t.push("Final check ("+state.group+" in the group): love it "+c[0]+", fine by me "+c[1]+", can live with it "+c[2]+", I object "+c[3]+".");
-  if(state.tried.length) t.push("Set aside after objections: "+state.tried.join(", ")+".");
+  t.push("Check ("+state.group+" people): love it "+c[0]+", it's fine "+c[1]+", okay "+c[2]+", real problem "+c[3]+".");
+  if(state.tried.length) t.push("Set aside because of a real problem: "+state.tried.join(", ")+".");
   return t.join("\n");
 }
 function panel5(){
   var c=state.cnt,d=rankData(),rows="";
   rows=d.order.map(function(x){return '<tr><td>'+esc(state.fin[x])+'</td><td class="n">'+d.pts[x]+'</td><td class="n">'+d.firsts[x]+'</td></tr>';}).join("");
-  return head(5,"Done","Announce it, and stop reopening it.")+
-  '<div class="win"><p class="wl">Our choice</p><p class="wn">'+esc(state.cand)+'</p></div>'+
+  return head(5,"Done","Tell everyone the name. Once it is picked, it is picked.")+
+  '<div class="win"><p class="wl">Our name</p><p class="wn">'+esc(state.cand)+'</p></div>'+
   '<h4>Summary</h4><ul>'+
-  '<li>'+plural(state.names.length,"name")+' considered.</li>'+
-  '<li>'+(state.names.length>5?'Narrowing round: '+plural(state.m.b.length,"ballot")+', '+plural(state.k,"vote")+' each.':'Narrowing round skipped, 5 or fewer names.')+'</li>'+
-  '<li>Ranking round: '+plural(state.r.b.length,"ballot")+(state.runoff?' (runoff)':'')+'.</li>'+
-  '<li>Final check: love it '+c[0]+', fine by me '+c[1]+', can live with it '+c[2]+', I object '+c[3]+'.</li>'+
-  (state.tried.length?'<li>Set aside after objections: '+state.tried.map(esc).join(", ")+'.</li>':'')+'</ul>'+
-  '<table class="table"><thead><tr><th scope="col">Finalist</th><th scope="col">Borda points</th><th scope="col">First choices</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+  '<li>'+plural(state.names.length,"name")+' to start.</li>'+
+  '<li>'+(state.names.length>5?'First vote: '+plural(state.m.b.length,"vote")+' in, '+plural(state.k,"vote")+' each.':'First vote skipped, 5 or fewer names.')+'</li>'+
+  '<li>Final vote: '+plural(state.r.b.length,"vote")+' in'+(state.runoff?' (tie-breaker vote)':'')+'.</li>'+
+  '<li>Check: love it '+c[0]+', it\'s fine '+c[1]+', okay '+c[2]+', real problem '+c[3]+'.</li>'+
+  (state.tried.length?'<li>Set aside because of a real problem: '+state.tried.map(esc).join(", ")+'.</li>':'')+'</ul>'+
+  '<table class="table"><thead><tr><th scope="col">Name</th><th scope="col">Points</th><th scope="col">First-place votes</th></tr></thead><tbody>'+rows+'</tbody></table>'+
   '<div class="acts"><button class="btn" id="copySum" type="button">Copy summary</button><button class="btn ghost" id="again" type="button">Start over</button></div>'+
   '<p class="msg" id="sumMsg" role="status" aria-live="polite"></p>';
 }
@@ -1099,7 +1164,7 @@ function readOrganizerHash(){
     state.text=all.join("\n");
     if(state.stage!==1){state.stage=1;}
     save();
-    $("notice").textContent="Loaded "+plural(names.length,"name")+" from the link into your list.";
+    $("notice").textContent="Added "+plural(names.length,"name")+" from the link to your list.";
   }
 }
 load();
