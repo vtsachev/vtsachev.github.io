@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Team Name Ideas</title>
 <meta name="description" content="Get inspiration for team names from pro and college teams around the world, plus animals, myths and puns. Star the ones you like to keep track of your favorites.">
-<link rel="canonical" href="https://tsachev.us/projects/team-name-picker/">
+<link rel="canonical" href="https://tsachev.us/projects/team-name-ideas/">
 <meta property="og:title" content="Team Name Ideas">
 <meta property="og:description" content="Get inspiration for team names from pro and college teams around the world. Star the ones you like to keep track of your favorites.">
-<meta property="og:url" content="https://tsachev.us/projects/team-name-picker/">
+<meta property="og:url" content="https://tsachev.us/projects/team-name-ideas/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="light dark">
@@ -272,7 +272,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       <div class="listfoot" id="listfoot">
         <button class="btn" id="share" type="button">Share my list</button>
         <button class="btn ghost" id="copy" type="button">Copy as text</button>
-        <a class="btn ghost" id="decide" href="https://tsachev.us/projects/many-to-one/">Decide as a group</a>
+        <a class="btn ghost" id="decide" href="https://tsachev.us/projects/team-name-vote/">Decide as a group</a>
         <button class="btn ghost" id="print" type="button">Print</button>
       </div>
       <p class="msg" id="listMsg" role="status" aria-live="polite"></p>
@@ -449,7 +449,7 @@ root.TNPCore={TABS:TABS,fold:fold,rootOf:rootOf,merge:merge,search:search,passes
 (function(){
 var C=window.TNPCore;
 var KEY="tsachev.team-name-picker.v1",OLD="team-name-picker",THEME_KEY="tsachev.team-name-picker.theme";
-var CANON="https://tsachev.us/projects/team-name-picker/";
+var CANON="https://tsachev.us/projects/team-name-ideas/";
 var $=function(id){return document.getElementById(id);};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function escRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");}
@@ -684,7 +684,7 @@ function renderList(forceKey){
   try{
     var names=state.favs.map(full).slice(0,60);
     var enc=btoa(unescape(encodeURIComponent(JSON.stringify(names)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
-    $("decide").href=baseUrl().replace(/team-name-picker\/?(index\.html)?$/,"many-to-one/")+"#o="+enc;
+    $("decide").href=baseUrl().replace(/team-name-ideas\/?(index\.html)?$/,"team-name-vote/")+"#o="+enc;
   }catch(e){}
   if(key) focusKey(key);
   renderPoster();
@@ -694,7 +694,7 @@ function renderPoster(){
   var h="";
   if(state.winner) h+='<p class="pk">Team name</p><p class="pw">'+esc(full(state.winner))+'</p>';
   if(state.favs.length) h+='<h2>Shortlist</h2><ol>'+state.favs.map(function(f){return '<li>'+esc(full(f))+'</li>';}).join("")+'</ol>';
-  h+='<p class="pf">Made with Team Name Ideas, tsachev.us/projects/team-name-picker</p>';
+  h+='<p class="pf">Made with Team Name Ideas, tsachev.us/projects/team-name-ideas</p>';
   $("poster").innerHTML=h;
 }
 function addOwn(){

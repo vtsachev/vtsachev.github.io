@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Many to One</title>
+<title>Team Name Vote</title>
 <meta name="description" content="How a team picks one name that everybody is okay with. Simple steps, a worked example, and a tool to run the vote.">
-<link rel="canonical" href="https://tsachev.us/projects/many-to-one/">
-<meta property="og:title" content="Many to One">
+<link rel="canonical" href="https://tsachev.us/projects/team-name-vote/">
+<meta property="og:title" content="Team Name Vote">
 <meta property="og:description" content="How a team picks one name that everybody is okay with. Simple steps, a worked example, and a tool to run the vote.">
-<meta property="og:url" content="https://tsachev.us/projects/many-to-one/">
+<meta property="og:url" content="https://tsachev.us/projects/team-name-vote/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@ventsi">
@@ -173,7 +173,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 <div class="wrap">
   <header class="hd">
     <div class="hrow">
-      <h1>Many to One</h1>
+      <h1>Team Name Vote</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
     <p class="lede" id="lede">How a team picks one name that everybody is okay with.</p>
@@ -311,7 +311,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
       </ul>
     </section>
 
-    <p class="foot"><a href="https://tsachev.us/projects/team-name-picker/">Need name ideas first? Try Team Name Ideas</a></p>
+    <p class="foot"><a href="https://tsachev.us/projects/team-name-ideas/">Need name ideas first? Try Team Name Ideas</a></p>
   </main>
 
   <main id="voter" hidden>
@@ -482,7 +482,7 @@ root.M2OCore={b64e:b64e,b64d:b64d,cleanName:cleanName,parseNames:parseNames,simK
 (function(){
 var M=window.M2OCore;
 var KEY="tsachev.many-to-one.v1",THEME_KEY="tsachev.many-to-one.theme";
-var CANON="https://tsachev.us/projects/many-to-one/";
+var CANON="https://tsachev.us/projects/team-name-vote/";
 var $=function(id){return document.getElementById(id);};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
@@ -506,7 +506,7 @@ applyTheme(theme);
    Never names, voter names or votes. */
 var trackQueue=[],tracked={};
 function track(path){
-  var v={path:"many-to-one/"+path,title:"many-to-one/"+path,event:true};
+  var v={path:"team-name-vote/"+path,title:"team-name-vote/"+path,event:true};
   try{
     var g=window.goatcounter;
     if(g&&typeof g.count==="function") g.count(v);
@@ -649,7 +649,7 @@ function voterMode(poll){
 function badLink(){
   document.body.setAttribute("data-mode","voter");
   $("guide").hidden=true;$("voter").hidden=false;
-  $("vbody").innerHTML='<p class="warn" role="alert">This vote link did not work. Ask the person running the vote to send it again.</p><p style="margin-top:10px"><a href="'+CANON+'">What is Many to One?</a></p>';
+  $("vbody").innerHTML='<p class="warn" role="alert">This vote link did not work. Ask the person running the vote to send it again.</p><p style="margin-top:10px"><a href="'+CANON+'">What is Team Name Vote?</a></p>';
 }
 var hash=location.hash||"";
 window.addEventListener("hashchange",function(){if(/^#b=/.test(location.hash||"")) location.reload();});
@@ -1123,7 +1123,7 @@ function bind4(){
 /* ---------- stage 5: done ---------- */
 function summaryText(){
   var t=[],n=state.names.length,c=state.cnt,d=state.fin.length?rankData():null;
-  t.push("Many to One: "+titleOf());
+  t.push("Team Name Vote: "+titleOf());
   t.push("Our name: "+state.cand);
   t.push("Names to start: "+n);
   if(n>5) t.push("First vote: "+plural(state.m.b.length,"vote")+" in, "+plural(state.k,"vote")+" each. Names in the final: "+state.fin.join(", ")+".");
