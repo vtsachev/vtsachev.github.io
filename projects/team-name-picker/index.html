@@ -88,6 +88,7 @@ button{cursor:pointer;touch-action:manipulation;min-height:44px}
 input[type=text],input[type=search],select,textarea{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:9px 12px;min-height:44px;width:100%}
 .btn{background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:8px 16px;font-weight:700}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--edge)}
+a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .tools .btn{flex:0 0 auto}
 #tabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 12px}
 @media (max-width:480px){.tab{font-size:1rem;padding:4px 10px}}
@@ -271,6 +272,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       <div class="listfoot" id="listfoot">
         <button class="btn" id="share" type="button">Share my list</button>
         <button class="btn ghost" id="copy" type="button">Copy as text</button>
+        <a class="btn ghost" id="decide" href="https://tsachev.us/projects/many-to-one/">Decide as a group</a>
         <button class="btn ghost" id="print" type="button">Print</button>
       </div>
       <p class="msg" id="listMsg" role="status" aria-live="polite"></p>
@@ -679,6 +681,11 @@ function renderList(forceKey){
       '<button type="button" class="mini" data-fk="rm:'+esc(f)+'" data-rm="'+esc(f)+'" aria-label="Remove '+esc(nm)+'">Remove</button></li>';
   }).join("");
   $("listfoot").hidden=!n;
+  try{
+    var names=state.favs.map(full).slice(0,60);
+    var enc=btoa(unescape(encodeURIComponent(JSON.stringify(names)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+    $("decide").href=baseUrl().replace(/team-name-picker\/?(index\.html)?$/,"many-to-one/")+"#o="+enc;
+  }catch(e){}
   if(key) focusKey(key);
   renderPoster();
   return wasHidden&&!!w;
@@ -930,6 +937,7 @@ $("again").addEventListener("click",function(){
 $("printW").addEventListener("click",doPrint);
 $("print").addEventListener("click",doPrint);
 $("share").addEventListener("click",shareLink);
+$("decide").addEventListener("click",function(){track("decide-as-group");});
 $("copy").addEventListener("click",function(){track("copy-text");copyOut(listText(),"List copied.","Select and copy your list");});
 $("prefix").addEventListener("input",function(){
   state.prefix=C.cleanName(this.value)||"";save();renderList();

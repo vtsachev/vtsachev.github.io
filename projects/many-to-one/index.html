@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Many to One</title>
+<meta name="description" content="A short guide and a working tool for getting a group from a long list of names to one that everyone can live with: private votes, a ranked ballot and a final check.">
+<link rel="canonical" href="https://tsachev.us/projects/many-to-one/">
+<meta property="og:title" content="Many to One">
+<meta property="og:description" content="How a group gets from a long list to one name everyone can live with. A short guide and a tool you can run with your team.">
+<meta property="og:url" content="https://tsachev.us/projects/many-to-one/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@ventsi">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e131a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1620'/%3E%3Cpath d='M5 8h10l7 8M5 24h10l7-8M5 16h17' stroke='%23ffd23f' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='26' cy='16' r='3' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Sibling of Team Name Picker: same fonts, tokens and chip/button styles. */
+:root{
+  --bg:#eef1f5; --surface:#ffffff; --surface2:#e1e7ee; --ink:#0f1620; --muted:#4a5565;
+  --edge:#76828f; --line:#cdd5df; --star:#ffd23f; --star-ink:#1a1400; --focus:#0b5fff;
+  --acc:#1d5fa8; --bad:#a3231b; --good:#1b6b3a;
+  --display:"Big Shoulders Display","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e131a; --surface:#18202a; --surface2:#242f3c; --ink:#eef2f7; --muted:#a9b4c2;
+    --edge:#7f8c9b; --line:#2c3846; --focus:#8ab8ff; --acc:#7db7ff; --bad:#ff8a80; --good:#6fd391;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e131a; --surface:#18202a; --surface2:#242f3c; --ink:#eef2f7; --muted:#a9b4c2;
+  --edge:#7f8c9b; --line:#2c3846; --focus:#8ab8ff; --acc:#7db7ff; --bad:#ff8a80; --good:#6fd391;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.45;overflow-wrap:break-word}
+.wrap{max-width:900px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right)) 28px max(16px,env(safe-area-inset-left))}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(2rem,10vw,3.6rem);font-weight:800}
+h2{font-size:1.8rem;font-weight:800;border-bottom:4px solid var(--star);display:inline-block;padding-bottom:4px}
+h3{font-size:1.4rem;font-weight:800}
+h4{font-size:1.15rem;font-weight:800;margin:18px 0 6px}
+p{margin:0}
+p+p{margin-top:8px}
+a{color:var(--acc);text-underline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.hd{border-bottom:4px solid var(--ink);padding-bottom:12px}
+.hrow{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.lede{color:var(--muted);margin-top:8px;max-width:36em}
+.tbtn{flex:0 0 auto;background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:6px 12px;font-weight:700;font-size:.85rem;min-width:44px}
+.sec{margin-top:34px}
+.sec>h2{margin-bottom:12px}
+.sec>p{max-width:40em}
+.short{margin:10px 0 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:8px;max-width:40em}
+.short li{counter-increment:s;display:flex;gap:10px;align-items:baseline}
+.short li::before{content:counter(s);flex:0 0 auto;font:800 1.4rem var(--display);color:var(--bg);background:var(--ink);border-radius:6px;min-width:1.9em;text-align:center;line-height:1.5}
+.why{background:var(--surface);border:2px solid var(--edge);border-left:8px solid var(--acc);border-radius:6px;padding:12px 14px;margin-top:12px}
+.why h3 span{color:var(--muted);margin-right:6px}
+.why .pit{color:var(--muted);margin-top:6px}
+.why .pit b{color:var(--ink)}
+.cards{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.cards li{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:10px 12px;min-width:0}
+.cards h3{font-size:1.2rem;margin-bottom:4px}
+.cards p{font-size:.95rem}
+.cards .fit{color:var(--muted);margin-top:4px}
+.src{padding-left:1.2em;max-width:44em}
+.src li{margin-bottom:6px}
+.foot{margin-top:34px;padding-top:14px;border-top:4px solid var(--ink)}
+
+/* tool */
+#tool{background:var(--surface);border:2px solid var(--ink);border-radius:8px;padding:16px 14px}
+.toolbar{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 14px;padding:0}
+.step{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:2px solid var(--line);border-radius:6px;padding:4px 10px;font-family:var(--display);font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.step[aria-current="step"]{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:inset 0 -4px 0 var(--star)}
+.step:disabled{opacity:.55;cursor:default}
+.step .sk{font:600 .72rem var(--body);text-transform:none;letter-spacing:0}
+.why1{color:var(--muted);margin:6px 0 12px}
+.btn{background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:8px 16px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--edge)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.star{background:var(--star);color:var(--star-ink);border-color:var(--star-ink)}
+.mini{background:transparent;border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:700;font-size:.9rem;min-width:44px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+input[type=text],input[type=number],textarea{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:9px 12px;min-height:44px;width:100%}
+textarea{resize:vertical}
+::placeholder{color:var(--muted);opacity:1}
+label.lbl,.fld{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.92rem}
+.row2{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.row2>.fld{flex:1 1 220px;min-width:0}
+.fld input[type=number]{max-width:9em}
+.msg{color:var(--muted);font-size:.92rem;min-height:1.3em;margin-top:6px}
+.msg.warn,.warn{color:var(--bad);font-weight:600}
+.note{color:var(--muted);font-size:.95rem}
+.card{border:2px solid var(--line);border-radius:8px;padding:12px;margin-top:14px;background:var(--bg)}
+.card h4:first-child{margin-top:0}
+.sublist{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.sublist li{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:2px solid var(--line);border-radius:6px;padding:4px 8px 4px 12px;background:var(--surface)}
+.sublist .nm{flex:1 1 120px;min-width:0;font-weight:600;overflow-wrap:anywhere}
+.fb{margin-top:8px}
+.fb label{display:block;font-weight:700;margin-bottom:4px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:8px}
+.opt{position:relative;display:flex;align-items:center;gap:8px;text-align:left;background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:7px 10px;min-height:52px;min-width:0;font-weight:600}
+.opt .on{min-width:0;overflow-wrap:anywhere;font-family:var(--display);font-weight:800;font-size:1.15rem;line-height:1.1;text-transform:uppercase}
+.opt .ord{flex:0 0 auto;display:none;min-width:1.7em;height:1.7em;border-radius:50%;background:var(--star-ink);color:var(--star);font:800 .95rem/1.7em var(--body);text-align:center}
+.opt[aria-pressed="true"]{background:var(--star);border-color:var(--star-ink);color:var(--star-ink)}
+.opt[aria-pressed="true"] .ord{display:inline-block}
+.ct{font-weight:700;margin-top:10px;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){.opt:active{transform:scale(.97)}}
+.bars{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.bars li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.bars .rn{grid-column:1/-1;font-weight:700;overflow-wrap:anywhere}
+.bars .rn.in{color:var(--ink)}
+.track{height:14px;background:var(--surface2);border:1px solid var(--edge);border-radius:7px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--acc)}
+.rc{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.chk input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--ink)}
+.res{margin-top:16px;border-top:3px solid var(--ink);padding-top:6px}
+.win{background:var(--star);color:var(--star-ink);border:3px solid var(--star-ink);border-radius:8px;padding:14px;text-align:center;margin:12px 0}
+.win .wl{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.win .wn{font:800 clamp(2.2rem,11vw,3.6rem)/1 var(--display);text-transform:uppercase;overflow-wrap:anywhere;margin:4px 0}
+.win p.sm{font-size:.95rem}
+.table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:6px}
+.table th,.table td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.table th{font-weight:700}
+.table td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.cnt{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.cnt li{display:flex;gap:10px;align-items:center;justify-content:space-between;border:2px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--surface)}
+.cnt .cl{min-width:0}
+.cnt .cl b{display:block}
+.cnt .cl span{font-size:.88rem;color:var(--muted)}
+.cnt .ctl{display:flex;gap:6px;align-items:center;flex:0 0 auto}
+.cnt .ctl button{width:44px;font-size:1.3rem;font-weight:800;border:2px solid var(--edge);border-radius:6px;background:var(--surface)}
+.cnt .v{min-width:2ch;text-align:center;font:800 1.5rem var(--display);font-variant-numeric:tabular-nums}
+.big{background:var(--surface2);border-left:8px solid var(--star);border-radius:6px;padding:10px 14px;margin:8px 0;text-align:center}
+.big .wn{font:800 clamp(2.2rem,11vw,3.6rem)/1 var(--display);text-transform:uppercase;overflow-wrap:anywhere}
+.guide{border:2px solid var(--ink);border-radius:8px;padding:12px 14px;margin-top:12px;background:var(--bg)}
+.guide strong.ok{font:800 1.8rem var(--display);text-transform:uppercase}
+.talk{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.talk li{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.talk .nm{font:800 1.2rem var(--display);text-transform:uppercase;overflow-wrap:anywhere;min-width:0;flex:1 1 100px}
+.talk button{min-width:9em}
+.nojs{padding:16px;max-width:36em;margin:0 auto}
+</style>
+</head>
+<body>
+<noscript><p class="nojs"><strong>Many to One needs JavaScript</strong> for the group tool. The guide below still reads fine, but the voting tool will not run until you turn it on.</p></noscript>
+<div class="wrap">
+  <header class="hd">
+    <div class="hrow">
+      <h1>Many to One</h1>
+      <button class="tbtn" id="theme" type="button">Theme: Auto</button>
+    </div>
+    <p class="lede" id="lede">How a group gets from a long list to one name everyone can live with.</p>
+  </header>
+
+  <main id="guide">
+    <section class="sec" aria-labelledby="h-short">
+      <h2 id="h-short">The short version</h2>
+      <p style="margin-top:8px">The example here is a team of 15 choosing a team name. The same steps work for any many-to-one choice: a project name, an offsite location, a logo.</p>
+      <ol class="short">
+        <li>Agree on the rules first: who decides, and what the name must do.</li>
+        <li>Collect ideas quietly, before anyone sees anyone else's.</li>
+        <li>Clean up the list: merge duplicates, drop what breaks a rule.</li>
+        <li>Narrow with private multivoting. Keep the top 3 to 5.</li>
+        <li>Talk about the finalists, then rank them privately.</li>
+        <li>Check that everyone can live with the winner. Then announce it.</li>
+      </ol>
+    </section>
+
+    <section class="sec" aria-labelledby="h-tool">
+      <h2 id="h-tool">Run it with your group</h2>
+      <p style="margin:8px 0 12px">You run this on one screen. People can vote by passing the device around, or on their own phones. Your progress is saved in this browser only.</p>
+      <div id="tool">
+        <div class="toolbar">
+          <span class="note">You are the organizer.</span>
+          <span id="soWrap"><button class="btn ghost" id="soBtn" type="button">Start over</button></span>
+        </div>
+        <p class="msg" id="soMsg" role="status" aria-live="polite"></p>
+        <div id="notice" class="note" role="status" aria-live="polite"></div>
+        <ol class="steps" id="steps" aria-label="Stages"></ol>
+        <div id="panel"></div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-why">
+      <h2 id="h-why">Why these steps</h2>
+      <article class="why"><h3><span>1</span>Agree on the rules first</h3>
+        <p>Before anyone argues for a name, settle who decides: the group by vote, or one person such as the captain or coach after hearing the group. Then pick two or three things the name must do. For example: easy to say and shout, fits on a shirt, nobody is embarrassed to wear it.</p>
+        <p class="pit"><b>Pitfall avoided:</b> fighting about the process halfway through. Groups that set the decision rule up front avoid that.</p></article>
+      <article class="why"><h3><span>2</span>Collect ideas quietly</h3>
+        <p>Everyone adds names on their own before seeing anyone else's. This is the core of the nominal group technique (Delbecq, Van de Ven and Gustafson): silent writing first, then sharing.</p>
+        <p class="pit"><b>Pitfall avoided:</b> anchoring. The first loud suggestion no longer sets the direction for everyone.</p></article>
+      <article class="why"><h3><span>3</span>Clean up the list</h3>
+        <p>Merge duplicates and near-duplicates, because they split votes. Make sure everyone understands each name. Drop anything that breaks a rule from step 1. No debating taste yet.</p>
+        <p class="pit"><b>Pitfall avoided:</b> two spellings of one name each getting half the support, and votes for names nobody understood.</p></article>
+      <article class="why"><h3><span>4</span>Narrow with private multivoting</h3>
+        <p>Each person gets several votes, one per name. A common rule of thumb is about one third as many votes as there are names. ASQ's multivoting guidance suggests around five, up to ten for long lists. Vote privately and reveal all at once. Keep the top 3 to 5.</p>
+        <p class="pit"><b>Pitfall avoided:</b> following the crowd. When people can see dots pile up, they follow them. Nielsen Norman Group lists social bias, choice overload and choice imbalance as the usual dot-voting problems.</p></article>
+      <article class="why"><h3><span>5</span>Talk, then rank the finalists</h3>
+        <p>Give each finalist one minute: someone says why it works, and anyone can raise a real concern. Then everyone ranks the finalists privately. Count with a Borda count. With 4 finalists, 1st is 3 points, 2nd is 2, 3rd is 1 and last is 0. It rewards names with broad support. No voting method is best in every situation, so also check the head-to-head result: does the winner beat each other finalist one on one?</p>
+        <p class="pit"><b>Pitfall avoided:</b> plain "pick one" voting can crown a name that 4 of 15 love and the rest dislike.</p></article>
+      <article class="why"><h3><span>6</span>Check that people can live with it</h3>
+        <p>This is not another vote. It is a poll: love it, fine by me, can live with it, I object. It borrows from Sam Kaner's gradients of agreement and from consent decision-making, where a decision stands when nobody has a real objection. An objection means "this will cause a problem", not "it was not my favorite". If there are objections, hear them. Then either fix the issue or move to the runner-up. Then announce it and stop reopening it.</p>
+        <p class="pit"><b>Pitfall avoided:</b> a winner that sails through the count but that part of the group quietly resents.</p></article>
+      <article class="why"><h3>One person is accountable?</h3>
+        <p>In a design sprint the group does a silent straw poll, and then one Decider makes the binding call. That is the right shape when one person is accountable for the result. Use the same steps up to the ranking, then let that person decide.</p></article>
+    </section>
+
+    <section class="sec" aria-labelledby="h-other">
+      <h2 id="h-other">Other ways to decide</h2>
+      <ul class="cards">
+        <li><h3>Dot voting / multivoting</h3><p>Everyone spreads a few votes over the list. The names with the most votes move on.</p><p class="fit">Fits: cutting a long list down to a few.</p></li>
+        <li><h3>Nominal group technique</h3><p>Write silently, share ideas in turn, clarify, then vote or rank in private.</p><p class="fit">Fits: when a few voices tend to dominate.</p></li>
+        <li><h3>Ranked ballot (Borda count)</h3><p>Everyone ranks all the finalists. Ranks turn into points and the most points wins.</p><p class="fit">Fits: a short list where broad support matters.</p></li>
+        <li><h3>Approval voting</h3><p>Each person marks every name they would accept. The most approvals wins.</p><p class="fit">Fits: a quick pick of something nobody dislikes.</p></li>
+        <li><h3>Straw poll + one decider</h3><p>The group votes silently, then one accountable person makes the binding call. This is the design sprint way.</p><p class="fit">Fits: when one person owns the outcome.</p></li>
+        <li><h3>Consent</h3><p>Someone proposes a name and asks "any real objections?" The decision stands if there are none.</p><p class="fit">Fits: a small group that is already close.</p></li>
+        <li><h3>Gradients of agreement</h3><p>People show how strongly they support a proposal on a scale, not just yes or no.</p><p class="fit">Fits: when you need to know how strong the support is.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec" aria-labelledby="h-src">
+      <h2 id="h-src">Sources</h2>
+      <ul class="src" style="margin-top:10px">
+        <li><a href="https://en.wikipedia.org/wiki/Nominal_group_technique">Nominal group technique (Wikipedia)</a></li>
+        <li><a href="https://www.cdc.gov/healthyyouth/evaluation/pdf/brief7.pdf">CDC brief on the nominal group technique</a></li>
+        <li><a href="https://asq.org/quality-resources/multivoting">ASQ, Multivoting</a></li>
+        <li><a href="https://www.nngroup.com/videos/dot-voting-problems/">Nielsen Norman Group, Dot Voting: 3 Common Problems</a></li>
+        <li><a href="https://guides.18f.gov/methods/discover/dot-voting">18F Methods, Dot voting</a></li>
+        <li>thoughtbot design sprint playbook: <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/straw-poll">Straw poll</a> and <a href="https://thoughtbot.com/playbook/strategy/design-sprints/05-converge-exercises/super-vote">Super vote</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Gradients_of_agreement_scale">Gradients of agreement scale (Wikipedia)</a></li>
+        <li><a href="https://www.canr.msu.edu/news/gradients_of_agreement_can_help_move_groups_forward">Michigan State University Extension, Gradients of Agreement</a></li>
+        <li><a href="https://www.sociocracyforall.org/consent-decision-making/">Sociocracy For All, Consent decision-making</a></li>
+        <li><a href="https://plato.stanford.edu/entries/voting-methods/">Stanford Encyclopedia of Philosophy, Voting Methods</a></li>
+      </ul>
+    </section>
+
+    <p class="foot"><a href="https://tsachev.us/projects/team-name-picker/">Need ideas first? Team Name Picker</a></p>
+  </main>
+
+  <main id="voter" hidden>
+    <section class="sec" style="margin-top:18px" aria-labelledby="vh">
+      <h2 id="vh" tabindex="-1">Your vote</h2>
+      <div id="vbody" style="margin-top:12px"></div>
+    </section>
+  </main>
+</div>
+
+<script>
+/* Core: pure functions, no DOM. */
+(function(root){
+var MAXN=60, MAXLEN=40;
+function b64e(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+function b64d(s){s=String(s).replace(/-/g,"+").replace(/_/g,"/");while(s.length%4) s+="=";return decodeURIComponent(escape(atob(s)));}
+function tidy(s){return String(s).replace(/[\u0000-\u001f\u007f]/g," ").replace(/\s+/g," ").replace(/^ | $/g,"");}
+function cleanName(s,max){
+  if(typeof s!=="string") return null;
+  s=tidy(s); max=max||MAXLEN;
+  if(s.length>max) s=s.slice(0,max).replace(/ $/,"");
+  return s||null;
+}
+function parseNames(text){
+  var lines=String(text||"").split(/\r?\n/),out=[],seen={},dupes=0,cut=0,over=0,i,t,n,k;
+  for(i=0;i<lines.length;i++){
+    t=tidy(lines[i]); if(!t) continue;
+    if(t.length>MAXLEN) cut++;
+    n=cleanName(t); k=n.toLowerCase();
+    if(seen[k]){dupes++;continue;}
+    if(out.length>=MAXN){over++;continue;}
+    seen[k]=1; out.push(n);
+  }
+  return {names:out,dupes:dupes,cut:cut,over:over};
+}
+function simKey(n){
+  var s=String(n).toLowerCase();
+  if(s.normalize) s=s.normalize("NFD").replace(/[̀-ͯ]/g,"");
+  s=s.replace(/[\s\-_.,'’"\/&()!?:;+*#@$%^=<>\[\]{}|\\~`]+/g,"");
+  if(s.length>1) s=s.replace(/s$/,"");
+  return s||String(n).toLowerCase();
+}
+function nearDups(names){
+  var g={},order=[],out=[];
+  names.forEach(function(n){var k=simKey(n);if(!g[k]){g[k]=[];order.push(k);}g[k].push(n);});
+  order.forEach(function(k){if(g[k].length>1) out.push(g[k]);});
+  return out;
+}
+function defaultVotes(n){return Math.max(2,Math.min(10,Math.round(n/3)));}
+function tally(n,ballots){
+  var c=[],i;for(i=0;i<n;i++) c.push(0);
+  ballots.forEach(function(b){b.c.forEach(function(ix){if(ix>=0&&ix<n) c[ix]++;});});
+  return c;
+}
+/* Pick finalists from vote counts. Names with zero votes never qualify.
+   A tie that crosses the cut line includes every tied name, up to cap in total. */
+function pickFinalists(counts,n,cap){
+  var idx=[],i;
+  for(i=0;i<counts.length;i++) if(counts[i]>0) idx.push(i);
+  idx.sort(function(a,b){return counts[b]-counts[a]||a-b;});
+  if(idx.length<=n) return {sel:idx.slice().sort(function(a,b){return a-b;}),tied:[],cross:false,capped:false};
+  var th=counts[idx[n-1]],above=[],tied=[];
+  idx.forEach(function(ix){if(counts[ix]>th) above.push(ix);else if(counts[ix]===th) tied.push(ix);});
+  var cross=counts[idx[n]]===th;
+  if(!cross) return {sel:idx.slice(0,n).sort(function(a,b){return a-b;}),tied:[],cross:false,capped:false};
+  cap=Math.max(cap||6,n);
+  var room=Math.max(0,cap-above.length),take=tied.slice(0,room);
+  return {sel:above.concat(take).sort(function(a,b){return a-b;}),tied:tied,cross:true,capped:tied.length>take.length,value:th};
+}
+/* Ranking ballots: c is an array of option indices, best first. */
+function rankAll(m,ballots){
+  var pts=[],firsts=[],pw=[],i,j;
+  for(i=0;i<m;i++){pts.push(0);firsts.push(0);pw.push([]);for(j=0;j<m;j++) pw[i].push(0);}
+  ballots.forEach(function(b){
+    var pos=[],p;
+    for(p=0;p<b.c.length;p++){pts[b.c[p]]+=m-1-p;pos[b.c[p]]=p;}
+    if(b.c.length) firsts[b.c[0]]++;
+    for(i=0;i<m;i++) for(j=0;j<m;j++) if(i!==j&&pos[i]<pos[j]) pw[i][j]++;
+  });
+  var hw=[],idx=[];
+  for(i=0;i<m;i++){
+    var w=0;for(j=0;j<m;j++) if(j!==i&&pts[j]===pts[i]&&pw[i][j]>pw[j][i]) w++;
+    hw.push(w);idx.push(i);
+  }
+  idx.sort(function(a,b){return pts[b]-pts[a]||hw[b]-hw[a]||firsts[b]-firsts[a]||a-b;});
+  var cond=-1;
+  for(i=0;i<m&&cond<0;i++){
+    var all=true;for(j=0;j<m;j++) if(j!==i&&!(pw[i][j]>pw[j][i])) all=false;
+    if(all) cond=i;
+  }
+  var a=idx[0],b2=idx[1],tie=false,via="";
+  if(ballots.length&&m>1){
+    if(pts[a]===pts[b2]){
+      if(hw[a]===hw[b2]){ if(firsts[a]===firsts[b2]) tie=true; else via="first-choice counts"; }
+      else via="head-to-head";
+    }
+  }
+  return {pts:pts,firsts:firsts,pw:pw,order:idx,cond:cond,tie:tie,via:via,winner:(ballots.length&&!tie)?a:-1,n:ballots.length};
+}
+function makeCode(i,t,v,c){return "M2O-"+b64e(JSON.stringify({i:i,t:t,v:v,c:c}));}
+function extractCodes(text){return String(text||"").match(/M2O-[A-Za-z0-9_-]+/g)||[];}
+function decodeCode(code){
+  try{
+    var o=JSON.parse(b64d(String(code).replace(/^M2O-/,"")));
+    if(!o||typeof o.i!=="string"||(o.t!=="multi"&&o.t!=="rank")||typeof o.v!=="string"||!Array.isArray(o.c)) return null;
+    return o;
+  }catch(e){return null;}
+}
+function okChoices(c,m,round,k){
+  if(!Array.isArray(c)) return false;
+  var seen={},i;
+  for(i=0;i<c.length;i++){
+    var x=c[i];
+    if(typeof x!=="number"||x%1!==0||x<0||x>=m||seen[x]) return false;
+    seen[x]=1;
+  }
+  return round==="rank"?c.length===m:(c.length>=1&&c.length<=k);
+}
+function encodePoll(p){return b64e(JSON.stringify({i:p.i,q:p.q,t:p.t,k:p.k,o:p.o}));}
+function decodePoll(s){
+  try{
+    var o=JSON.parse(b64d(s));
+    if(!o||typeof o!=="object"||typeof o.i!=="string"||!/^[A-Za-z0-9_-]{1,12}$/.test(o.i)) return null;
+    if(o.t!=="multi"&&o.t!=="rank") return null;
+    if(!Array.isArray(o.o)||o.o.length<2||o.o.length>MAXN) return null;
+    var opts=[],i;
+    for(i=0;i<o.o.length;i++){var n=cleanName(o.o[i]);if(!n) return null;opts.push(n);}
+    var k=parseInt(o.k,10);
+    if(o.t==="rank") k=opts.length;
+    if(!(k>=1&&k<=opts.length)) return null;
+    return {i:o.i,q:cleanName(typeof o.q==="string"?o.q:"",80)||"Our team name",t:o.t,k:k,o:opts};
+  }catch(e){return null;}
+}
+function selfTest(){
+  var f=[];
+  function eq(a,b,msg){if(JSON.stringify(a)!==JSON.stringify(b)) f.push(msg+": got "+JSON.stringify(a)+" want "+JSON.stringify(b));}
+  eq(b64d(b64e("héllo ✓ ~?>")),"héllo ✓ ~?>","b64 roundtrip");
+  eq(decodeCode(makeCode("abc123","rank","Al",[2,0,1])).c,[2,0,1],"code roundtrip");
+  eq(extractCodes("hi "+makeCode("a","multi","B",[1])+". and M2O-xyz_9! ok").length,2,"extract");
+  eq(parseNames(" Wolves \nwolves\n\nFalcons  Fc ").names,["Wolves","Falcons Fc"],"parse dedupe");
+  eq(parseNames("a".repeat(50)).cut,1,"parse cut");
+  eq(nearDups(["Wolves","Wolf","Eagle Eyes","eagle-eyes","Eagle  Eye"]),[["Eagle Eyes","eagle-eyes","Eagle  Eye"]],"near dups");
+  eq(nearDups(["Red Hawks","Red Hawk"]),[["Red Hawks","Red Hawk"]],"trailing s");
+  eq([defaultVotes(15),defaultVotes(6),defaultVotes(60)],[5,2,10],"default votes");
+  eq(tally(3,[{c:[0,1]},{c:[1]}]),[1,2,0],"tally");
+  eq(pickFinalists([5,4,4,4,1,0],3,6).sel,[0,1,2,3],"tie crosses cut");
+  eq(pickFinalists([5,4,4,4,4,4,4,4],2,6).sel.length,6,"tie capped at 6");
+  eq(pickFinalists([5,4,3,2,1],3,6).cross,false,"no tie");
+  var r=rankAll(4,[{c:[0,1,2,3]},{c:[0,1,2,3]},{c:[1,0,2,3]}]);
+  eq([r.pts,r.firsts],[[8,7,3,0],[2,1,0,0]],"borda");
+  eq(r.cond,0,"condorcet"); eq(r.winner,0,"winner");
+  var t=rankAll(3,[{c:[0,1,2]},{c:[1,2,0]},{c:[2,0,1]}]);
+  eq([t.tie,t.cond],[true,-1],"cycle is a tie");
+  var h=rankAll(3,[{c:[0,1,2]},{c:[0,1,2]},{c:[1,2,0]}]);
+  eq(h.pts,[4,4,1],"borda tie"); eq([h.order[0],h.via,h.winner],[0,"head-to-head",0],"h2h breaks tie");
+  var s=rankAll(2,[{c:[0,1]},{c:[1,0]}]);
+  eq(s.tie,true,"two-name tie");
+  eq(okChoices([0,1],3,"multi",2),true,"ok multi"); eq(okChoices([0,0],3,"multi",2),false,"dup choice");
+  eq(okChoices([0,1],3,"rank",3),false,"incomplete rank");
+  eq(decodePoll(encodePoll({i:"abc123",q:"Q",t:"rank",k:9,o:["A","B","C"]})).k,3,"poll k for rank");
+  eq(decodePoll("!!!"),null,"bad poll");
+  return f;
+}
+root.M2OCore={b64e:b64e,b64d:b64d,cleanName:cleanName,parseNames:parseNames,simKey:simKey,nearDups:nearDups,defaultVotes:defaultVotes,tally:tally,pickFinalists:pickFinalists,rankAll:rankAll,makeCode:makeCode,extractCodes:extractCodes,decodeCode:decodeCode,okChoices:okChoices,encodePoll:encodePoll,decodePoll:decodePoll,selfTest:selfTest,MAXN:MAXN,MAXLEN:MAXLEN};
+})(window);
+</script>
+<script>
+(function(){
+var M=window.M2OCore;
+var KEY="tsachev.many-to-one.v1",THEME_KEY="tsachev.many-to-one.theme";
+var CANON="https://tsachev.us/projects/many-to-one/";
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+function lsDel(k){try{localStorage.removeItem(k);}catch(e){}}
+function plural(n,w){return n+" "+w+(n===1?"":"s");}
+
+/* theme */
+var THEMES=["auto","light","dark"];
+function applyTheme(t){
+  var r=document.documentElement;
+  if(t==="light"||t==="dark") r.setAttribute("data-theme",t); else r.removeAttribute("data-theme");
+  $("theme").textContent="Theme: "+t.charAt(0).toUpperCase()+t.slice(1);
+  $("theme").setAttribute("aria-label","Theme: "+t+". Activate to change.");
+}
+var theme=lsGet(THEME_KEY);if(THEMES.indexOf(theme)<0) theme="auto";
+$("theme").addEventListener("click",function(){theme=THEMES[(THEMES.indexOf(theme)+1)%3];lsSet(THEME_KEY,theme);applyTheme(theme);});
+applyTheme(theme);
+
+/* Anonymous usage counts (GoatCounter). Only fixed event names are sent.
+   Never names, voter names or votes. */
+var trackQueue=[],tracked={};
+function track(path){
+  var v={path:"many-to-one/"+path,title:"many-to-one/"+path,event:true};
+  try{
+    var g=window.goatcounter;
+    if(g&&typeof g.count==="function") g.count(v);
+    else if(trackQueue.length<40) trackQueue.push(v);
+  }catch(e){}
+}
+function trackOnce(p){if(!tracked[p]){tracked[p]=1;track(p);}}
+window.M2OFlushTrack=function(){var q=trackQueue;trackQueue=[];q.forEach(function(v){try{window.goatcounter.count(v);}catch(e){}});};
+
+/* helpers */
+function rid6(){
+  var a="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789",s="",i,r=null;
+  try{r=new Uint8Array(6);window.crypto.getRandomValues(r);}catch(e){r=null;}
+  for(i=0;i<6;i++) s+=a.charAt((r?r[i]:Math.floor(Math.random()*256))%a.length);
+  return s;
+}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function baseUrl(){
+  var h=location.hostname||"";
+  if(/tsachev\.us$/.test(h)||h==="localhost"||h==="127.0.0.1") return location.origin+location.pathname;
+  return CANON;
+}
+function sameSet(a,b){
+  if(!a||!b||a.length!==b.length) return false;
+  var x=a.slice().sort(function(p,q){return p-q;}),y=b.slice().sort(function(p,q){return p-q;}),i;
+  for(i=0;i<x.length;i++) if(x[i]!==y[i]) return false;
+  return true;
+}
+/* Clipboard, only from click handlers, failures caught. Falls back to a select-and-copy box. */
+function copyOut(text,msgId,okMsg,label){
+  var msg=$(msgId),old=$(msgId+"Fb");
+  if(!msg) return;
+  if(old&&old.parentNode) old.parentNode.removeChild(old);
+  function ok(){msg.textContent=okMsg;}
+  function fail(){
+    msg.textContent="";
+    var d=document.createElement("div");d.className="fb";d.id=msgId+"Fb";
+    d.innerHTML='<label for="'+msgId+'Ta">'+esc(label)+'</label><textarea id="'+msgId+'Ta" readonly rows="4"></textarea>';
+    msg.parentNode.insertBefore(d,msg.nextSibling);
+    var t=$(msgId+"Ta");t.value=text;t.focus();try{t.select();}catch(e){}
+  }
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,fail);return;}
+  }catch(e){}
+  fail();
+}
+
+/* Ballot widget: toggle chips (multi) or tap-in-order chips (rank). */
+function Ballot(host,cfg){
+  var sel=[],m=cfg.options.length,order=[],i,id=host.id,rank=cfg.round==="rank";
+  for(i=0;i<m;i++) order.push(i);
+  shuffle(order);
+  host.innerHTML=
+    '<label class="lbl" for="'+id+'-who">Your name or initials</label>'+
+    '<input type="text" id="'+id+'-who" maxlength="30" autocomplete="off" spellcheck="false">'+
+    '<p class="ct" id="'+id+'-ct" aria-live="polite"></p>'+
+    '<div class="opts" id="'+id+'-opts" role="group" aria-label="'+(rank?"Tap the names in order, first choice first":"Tap the names you vote for")+'">'+
+    order.map(function(ix){return '<button type="button" class="opt" data-i="'+ix+'" aria-pressed="false"><span class="ord" aria-hidden="true"></span><span class="on">'+esc(cfg.options[ix])+'</span></button>';}).join("")+'</div>'+
+    '<div class="acts"><button type="button" class="btn" id="'+id+'-go">'+esc(cfg.submit||"Submit")+'</button>'+(rank?'<button type="button" class="btn ghost" id="'+id+'-clr">Clear ranking</button>':'')+'</div>'+
+    '<p class="msg" id="'+id+'-msg" role="status" aria-live="polite"></p>';
+  var opts=$(id+"-opts"),who=$(id+"-who");
+  function setMsg(t){$(id+"-msg").textContent=t||"";}
+  function paint(){
+    var bs=opts.querySelectorAll(".opt"),b,ix,pos,j;
+    for(j=0;j<bs.length;j++){
+      b=bs[j];ix=+b.getAttribute("data-i");pos=sel.indexOf(ix);
+      b.setAttribute("aria-pressed",pos>-1?"true":"false");
+      b.querySelector(".ord").textContent=pos>-1?(rank?String(pos+1):"✓"):"";
+      if(rank&&pos>-1) b.setAttribute("aria-label",cfg.options[ix]+", rank "+(pos+1)); else b.removeAttribute("aria-label");
+    }
+    $(id+"-ct").textContent=rank?(sel.length+" of "+m+" ranked"):(sel.length+" of "+cfg.k+" votes used");
+  }
+  opts.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):null;if(!b) return;
+    var ix=+b.getAttribute("data-i"),pos=sel.indexOf(ix);
+    if(pos>-1) sel.splice(pos,1);
+    else{
+      if(!rank&&sel.length>=cfg.k){setMsg("All "+cfg.k+" votes are used. Tap a chosen name to take its vote back.");return;}
+      sel.push(ix);
+    }
+    setMsg("");paint();
+  });
+  if(rank) $(id+"-clr").addEventListener("click",function(){sel=[];setMsg("");paint();});
+  $(id+"-go").addEventListener("click",function(){
+    var name=M.cleanName(who.value,30);
+    if(!name){setMsg("Enter your name or initials first.");who.focus();return;}
+    if(rank&&sel.length<m){setMsg("Rank every name. "+(m-sel.length)+" left.");return;}
+    if(!rank&&!sel.length){setMsg("Pick at least one name.");return;}
+    var res=cfg.onSubmit(name,sel.slice());
+    if(cfg.clearAfter){sel=[];who.value="";paint();}
+    setMsg(res||"");
+  });
+  paint();
+}
+
+/* ---------- voter view (#b=...) ---------- */
+function voterMode(poll){
+  document.body.setAttribute("data-mode","voter");
+  $("guide").hidden=true;$("voter").hidden=false;
+  $("lede").textContent="You are voting in a group decision.";
+  track("ballot/voter-opened");
+  var rank=poll.t==="rank";
+  $("vbody").innerHTML=
+    '<p><strong>'+esc(poll.q)+'</strong></p>'+
+    '<p class="note" style="margin-top:6px">'+(rank?
+      "Tap the names in your order of preference, first choice first. Tap a name again to take it out. You need to rank all of them.":
+      "Tap up to "+poll.k+" names you vote for. Nobody sees your choices until the organizer reveals the totals.")+'</p>'+
+    '<div id="vb" class="card"></div>'+
+    '<div id="vcode" class="card" hidden>'+
+      '<h4 id="vch" tabindex="-1">Your code</h4>'+
+      '<p>Send this code back to whoever is organizing.</p>'+
+      '<textarea id="vtext" readonly rows="3" aria-label="Your vote code" style="margin-top:8px"></textarea>'+
+      '<div class="acts"><button class="btn" id="vcopy" type="button">Copy my vote</button>'+
+      '<button class="btn ghost" id="vshare" type="button" hidden>Share</button>'+
+      '<button class="btn ghost" id="vchange" type="button">Change my vote</button></div>'+
+      '<p class="msg" id="vmsg" role="status" aria-live="polite"></p></div>';
+  var code="";
+  Ballot($("vb"),{round:poll.t,options:poll.o,k:poll.k,submit:"Done",clearAfter:false,onSubmit:function(name,c){
+    code=M.makeCode(poll.i,poll.t,name,c);
+    $("vtext").value=code;$("vb").hidden=true;$("vcode").hidden=false;$("vmsg").textContent="";
+    $("vch").focus();track("ballot/voter-done");
+    return "";
+  }});
+  $("vtext").addEventListener("focus",function(){try{this.select();}catch(e){}});
+  $("vcopy").addEventListener("click",function(){copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");});
+  if(navigator.share){
+    $("vshare").hidden=false;
+    $("vshare").addEventListener("click",function(){
+      try{
+        navigator.share({title:"My vote",text:code}).then(function(){$("vmsg").textContent="Shared.";},function(err){
+          if(err&&err.name==="AbortError") return;
+          copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");
+        });
+      }catch(e){copyOut(code,"vmsg","Copied. Send it to the organizer.","Select and copy your code");}
+    });
+  }
+  $("vchange").addEventListener("click",function(){$("vcode").hidden=true;$("vb").hidden=false;var b=$("vb").querySelector(".opt");if(b) b.focus();});
+}
+function badLink(){
+  document.body.setAttribute("data-mode","voter");
+  $("guide").hidden=true;$("voter").hidden=false;
+  $("vbody").innerHTML='<p class="warn" role="alert">This ballot link could not be read. Ask the organizer to send it again.</p><p style="margin-top:10px"><a href="'+CANON+'">What is Many to One?</a></p>';
+}
+var hash=location.hash||"";
+window.addEventListener("hashchange",function(){if(/^#b=/.test(location.hash||"")) location.reload();});
+if(/^#b=/.test(hash)){
+  var poll=M.decodePoll(hash.slice(3));
+  if(poll) voterMode(poll); else badLink();
+  return;
+}
+
+/* ---------- organizer ---------- */
+var DEF_TITLE="Our team name";
+var EXAMPLE=["Night Owls","Thunder Pigeons","Red Comets","Quiet Storm","The Usual Suspects","Blue Herons","Snack Attack","Copper Foxes"];
+function fresh(){return {stage:1,max:1,title:DEF_TITLE,group:15,text:"",names:[],sig:"",k:0,cut:4,
+  m:{id:"",b:[],rev:false},fin:[],pick:null,r:{id:"",b:[],rev:false},runoff:false,cand:"",tried:[],cnt:[0,0,0,0]};}
+var state=fresh();
+var ID_RE=/^[A-Za-z0-9_-]{6}$/;
+function intIn(x,lo,hi,d){x=parseInt(x,10);return (x>=lo&&x<=hi)?x:d;}
+function cleanBallots(arr,m,round,k){
+  var out=[],seen={};
+  if(!Array.isArray(arr)) return out;
+  arr.forEach(function(b){
+    if(!b||typeof b.v!=="string") return;
+    var v=M.cleanName(b.v,30);if(!v||seen[v.toLowerCase()]) return;
+    if(!M.okChoices(b.c,m,round,k)) return;
+    seen[v.toLowerCase()]=1;out.push({v:v,c:b.c.slice()});
+  });
+  return out;
+}
+function load(){
+  var raw=lsGet(KEY),s;
+  if(!raw) return;
+  try{s=JSON.parse(raw);}catch(e){return;}
+  if(!s||typeof s!=="object") return;
+  var f=fresh();
+  f.title=typeof s.title==="string"?(M.cleanName(s.title,80)||""):DEF_TITLE;
+  f.group=intIn(s.group,1,999,15);
+  f.text=typeof s.text==="string"?s.text.slice(0,8000):"";
+  var names=M.parseNames((Array.isArray(s.names)?s.names:[]).join("\n")).names;
+  f.names=names;f.sig=names.join("\n");
+  f.k=names.length?intIn(s.k,1,Math.max(1,names.length-1),M.defaultVotes(names.length)):0;
+  f.cut=intIn(s.cut,2,12,4);
+  var mm=s.m||{},rr=s.r||{};
+  f.m={id:ID_RE.test(mm.id)?mm.id:rid6(),b:cleanBallots(mm.b,names.length,"multi",f.k),rev:!!mm.rev};
+  var fin=[];
+  if(Array.isArray(s.fin)) s.fin.forEach(function(n){if(typeof n==="string"&&names.indexOf(n)>-1&&fin.indexOf(n)<0) fin.push(n);});
+  f.fin=fin;
+  if(Array.isArray(s.pick)){var pk=[];s.pick.forEach(function(x){if(typeof x==="number"&&x>=0&&x<names.length&&pk.indexOf(x)<0) pk.push(x);});f.pick=pk;}
+  f.r={id:ID_RE.test(rr.id)?rr.id:rid6(),b:cleanBallots(rr.b,fin.length,"rank",fin.length),rev:!!rr.rev};
+  f.runoff=!!s.runoff;
+  f.cand=typeof s.cand==="string"&&fin.indexOf(s.cand)>-1?s.cand:"";
+  f.tried=(Array.isArray(s.tried)?s.tried:[]).filter(function(n){return typeof n==="string"&&fin.indexOf(n)>-1;});
+  if(Array.isArray(s.cnt)&&s.cnt.length===4) f.cnt=s.cnt.map(function(x){return intIn(x,0,999,0);});
+  var st=intIn(s.stage,1,5,1);
+  if(names.length<2) st=1;
+  if(st>=3&&fin.length<2) st=names.length>5?2:1;
+  if(st>=4&&!f.cand) st=3;
+  f.stage=st;f.max=Math.max(st,intIn(s.max,1,5,st));
+  if(f.max>1&&names.length<2) f.max=1;
+  state=f;
+}
+function save(){lsSet(KEY,JSON.stringify(state));}
+function titleOf(){return state.title||DEF_TITLE;}
+function R(round){return round==="multi"?state.m:state.r;}
+function roundOpts(round){return round==="multi"?state.names:state.fin;}
+function roundK(round){return round==="multi"?state.k:state.fin.length;}
+function resetRounds(){
+  state.m={id:rid6(),b:[],rev:false};state.fin=[];state.pick=null;
+  state.r={id:rid6(),b:[],rev:false};state.runoff=false;state.cand="";state.tried=[];state.cnt=[0,0,0,0];
+}
+function newRankRound(){state.r={id:rid6(),b:[],rev:false};state.runoff=false;state.cand="";state.tried=[];state.cnt=[0,0,0,0];}
+
+/* stepper + stage switching */
+var STAGES=["Setup","Narrow","Rank","Check","Done"];
+function skipped2(){return state.names.length>0&&state.names.length<=5;}
+function drawSteps(){
+  $("steps").innerHTML=STAGES.map(function(s,i){
+    var n=i+1,cur=state.stage===n,dis=n>state.max||(n===2&&skipped2());
+    return '<li><button type="button" class="step" data-s="'+n+'"'+(cur?' aria-current="step"':'')+(dis?' disabled':'')+'>'+n+". "+s+(n===2&&skipped2()&&state.max>1?' <span class="sk">(skipped)</span>':'')+'</button></li>';
+  }).join("");
+}
+$("steps").addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest(".step"):null;if(!b||b.disabled) return;
+  go(+b.getAttribute("data-s"));
+});
+function go(n){
+  $("notice").textContent="";
+  state.stage=n;state.max=Math.max(state.max,n);save();renderAll(true);
+}
+var timer={i:-1,end:0,iv:0};
+function stopTimer(){
+  if(timer.iv) clearInterval(timer.iv);
+  timer.iv=0;
+  if(timer.i>-1){var b=$("tb"+timer.i);if(b) b.textContent="Start 1:00";}
+  timer.i=-1;
+}
+function renderAll(focusHead){
+  stopTimer();drawSteps();
+  var p=$("panel");
+  if(state.stage===1){p.innerHTML=panel1();bind1();}
+  else if(state.stage===2){p.innerHTML=panelCollect("multi");bindCollect("multi");}
+  else if(state.stage===3){p.innerHTML=panelCollect("rank");bindCollect("rank");}
+  else if(state.stage===4){p.innerHTML=panel4();bind4();}
+  else{p.innerHTML=panel5();bind5();}
+  if(focusHead){var h=$("stageH");if(h) h.focus();}
+}
+function head(n,title,why){return '<h3 id="stageH" tabindex="-1">'+n+". "+title+'</h3><p class="why1">'+why+'</p>';}
+
+/* start over, inline confirm */
+function askStartOver(){
+  $("soWrap").innerHTML='<span role="alert" class="note">Clear everything and start over?</span> <button class="btn" id="soYes" type="button">Yes, start over</button> <button class="btn ghost" id="soNo" type="button">Keep going</button>';
+  $("soYes").focus();
+  $("soYes").addEventListener("click",function(){
+    state=fresh();lsDel(KEY);resetSoBtn(false);$("soMsg").textContent="Started over. Everything is cleared.";$("notice").textContent="";renderAll(true);
+  });
+  $("soNo").addEventListener("click",function(){resetSoBtn(true);});
+}
+function resetSoBtn(focus){
+  $("soWrap").innerHTML='<button class="btn ghost" id="soBtn" type="button">Start over</button>';
+  $("soBtn").addEventListener("click",askStartOver);
+  if(focus) $("soBtn").focus();
+}
+$("soBtn").addEventListener("click",askStartOver);
+
+/* ---------- stage 1: setup ---------- */
+function panel1(){
+  return head(1,"Set up","Settle who decides and what the name must do, then get the options in one place.")+
+  '<div class="card"><h4>Before you start</h4><p>Agree on two things out loud. Who decides: the group by vote, or one person after hearing the group? And what must the name do? For example: easy to say and shout, fits on a shirt, nobody is embarrassed to wear it.</p></div>'+
+  '<div class="row2"><label class="fld" for="titleIn">Question or title (optional)<input type="text" id="titleIn" maxlength="80" autocomplete="off" value="'+esc(state.title)+'" placeholder="'+DEF_TITLE+'"></label>'+
+  '<label class="fld" for="groupIn">Group size<input type="number" id="groupIn" min="1" max="999" value="'+state.group+'"></label></div>'+
+  '<div class="row2"><label class="fld" for="namesIn">Names, one per line<textarea id="namesIn" rows="9" spellcheck="false" placeholder="One name per line">'+esc(state.text)+'</textarea></label></div>'+
+  '<p class="note" id="nCount" role="status" aria-live="polite"></p>'+
+  '<div id="nWarn" class="note"></div>'+
+  '<div class="acts"><button class="btn star" id="s1go" type="button">Continue</button><button class="btn ghost" id="ex" type="button">Use 8 example names</button></div>'+
+  '<p class="msg" id="s1msg" role="status" aria-live="polite"></p>';
+}
+function parsedNow(){return M.parseNames($("namesIn").value);}
+function updateSetupInfo(){
+  var p=parsedNow(),bits=[];
+  var info=plural(p.names.length,"name");
+  if(p.dupes) info+=", "+plural(p.dupes,"exact duplicate")+" removed";
+  if(p.cut) info+=", "+plural(p.cut,"name")+" shortened to "+M.MAXLEN+" characters";
+  if(p.over) info+=", "+plural(p.over,"name")+" over the limit of "+M.MAXN+" left out";
+  $("nCount").textContent=info+".";
+  var nd=M.nearDups(p.names);
+  nd.forEach(function(g){bits.push('<li>'+g.map(function(x){return "“"+esc(x)+"”";}).join(", ")+'</li>');});
+  var w="";
+  if(bits.length) w+='<p class="warn">These look alike and may split votes. Merge them, or keep both on purpose.</p><ul>'+bits.join("")+'</ul>';
+  if(state.sig&&p.names.join("\n")!==state.sig&&(state.m.b.length||state.r.b.length)) w+='<p class="warn">Ballots are already in. Changing this list and continuing clears them.</p>';
+  $("nWarn").innerHTML=w;
+}
+function bind1(){
+  var ta=$("namesIn");
+  ta.addEventListener("input",function(){state.text=ta.value;save();updateSetupInfo();});
+  $("titleIn").addEventListener("input",function(){state.title=M.cleanName(this.value,80)||"";save();});
+  $("groupIn").addEventListener("input",function(){var g=intIn(this.value,1,999,0);if(g){state.group=g;save();}});
+  $("ex").addEventListener("click",function(){ta.value=EXAMPLE.join("\n");state.text=ta.value;save();updateSetupInfo();ta.focus();});
+  $("s1go").addEventListener("click",function(){
+    var p=parsedNow();
+    if(p.names.length<2){$("s1msg").textContent="Add at least 2 names, one per line.";ta.focus();return;}
+    trackOnce("tool/started");
+    state.title=M.cleanName($("titleIn").value,80)||"";
+    state.group=intIn($("groupIn").value,1,999,state.group);
+    state.text=ta.value;
+    var sig=p.names.join("\n");
+    state.names=p.names;
+    if(sig!==state.sig){state.sig=sig;resetRounds();state.max=1;state.k=M.defaultVotes(p.names.length);state.cut=Math.min(4,Math.max(2,p.names.length-1));}
+    if(!state.m.id) state.m.id=rid6();
+    if(!state.r.id) state.r.id=rid6();
+    state.k=Math.min(Math.max(1,state.k||M.defaultVotes(p.names.length)),Math.max(1,p.names.length-1));
+    if(p.names.length<=5){
+      if(state.fin.join("\n")!==sig){state.fin=p.names.slice();newRankRound();}
+      go(3);
+    }else go(2);
+  });
+  updateSetupInfo();
+}
+
+/* ---------- stages 2 and 3: collect ballots ---------- */
+function panelCollect(round){
+  var multi=round==="multi",n=roundOpts(round).length,B=R(round),locked=B.b.length>0;
+  var h;
+  if(multi) h=head(2,"Narrow the list","Private votes cut a long list down fast, and nobody follows the crowd.");
+  else h=head(3,"Rank the finalists","Ranking shows broad support, not just who has the loudest fans.");
+  var s=h;
+  if(!multi){
+    s+='<div class="card"><h4>Talk first</h4><p>Give each finalist one minute. Someone says why it works. Anyone can raise a real concern. Keep it to that.'+(state.runoff?' This is a runoff between two names that tied.':'')+' The timer is optional.</p><ul class="talk">'+
+    state.fin.map(function(f,i){return '<li><span class="nm">'+esc(f)+'</span><button type="button" class="mini" id="tb'+i+'" data-t="'+i+'">Start 1:00</button></li>';}).join("")+'</ul><p class="msg" id="timerMsg" role="status" aria-live="polite"></p></div>';
+  }else{
+    s+='<div class="row2"><label class="fld" for="kIn">Votes per person<input type="number" id="kIn" min="1" max="'+(n-1)+'" value="'+state.k+'"'+(locked?' disabled':'')+'></label></div>'+
+    '<p class="note">'+(locked?'Locked while ballots are in. Remove them all to change it.':'Rule of thumb: about a third as many votes as names. You have '+plural(n,"name")+'.')+'</p>';
+  }
+  s+='<div class="card"><h4>Pass this device</h4><div id="pd"></div></div>'+
+  '<div class="card"><h4>Everyone on their own phone</h4><p>Copy a ballot link and send it to the group. Each person opens it, votes, and sends you back a short code.</p>'+
+  '<div class="acts"><button class="btn" id="linkBtn" type="button">Copy ballot link</button></div><p class="msg" id="linkMsg" role="status" aria-live="polite"></p>'+
+  '<h4>Paste votes</h4><label class="fld" for="pasteIn"><span class="sr">Paste votes</span></label>'+
+  '<textarea id="pasteIn" rows="3" placeholder="Paste codes or whole chat messages here" spellcheck="false"></textarea>'+
+  '<div class="acts"><button class="btn" id="pasteBtn" type="button">Add votes</button></div><p class="msg" id="pasteMsg" role="status" aria-live="polite"></p></div>'+
+  '<div class="card"><h4>Ballots in</h4><div id="bl"></div>'+
+  '<div class="acts"><button class="btn star" id="revealBtn" type="button">Reveal results</button></div></div>'+
+  '<div id="res" class="res" hidden></div>'+
+  '<div class="acts"><button class="btn ghost" id="backBtn" type="button">Back</button></div>';
+  return s;
+}
+function drawPD(round){
+  var B=R(round),host=$("pd");
+  if(B.rev){
+    host.innerHTML='<p class="note">Results are showing, so the ballot is hidden. Hide the results before you pass the device.</p>';
+    return;
+  }
+  host.innerHTML='<p class="note">Each person votes alone. Nobody\'s choices or totals show on this screen.</p><div id="pdb"></div>';
+  Ballot($("pdb"),{round:round,options:roundOpts(round),k:roundK(round),submit:"Submit",clearAfter:true,onSubmit:function(name,c){
+    var rep=addBallot(round,name,c);
+    drawBL(round);
+    return (rep?"Replaced the earlier ballot from "+name+". ":"")+"Thanks. Hand it to the next person.";
+  }});
+}
+function addBallot(round,name,c){
+  var B=R(round),k=name.toLowerCase(),i,rep=false;
+  for(i=0;i<B.b.length;i++) if(B.b[i].v.toLowerCase()===k){B.b[i]={v:name,c:c};rep=true;break;}
+  if(!rep) B.b.push({v:name,c:c});
+  save();
+  return rep;
+}
+function ballotsChanged(round){
+  if(round==="multi") state.pick=null;
+  save();drawBL(round);drawRes(round);
+}
+function drawBL(round){
+  var B=R(round),host=$("bl");if(!host) return;
+  host.innerHTML='<p><strong>Ballots in: '+B.b.length+' of '+state.group+'</strong></p>'+
+    (B.b.length?'<ul class="sublist">'+B.b.map(function(b,i){return '<li><span class="nm">'+esc(b.v)+'</span><button type="button" class="mini" data-rm="'+i+'" aria-label="Remove ballot from '+esc(b.v)+'">Remove</button></li>';}).join("")+'</ul>':'<p class="note">No ballots yet.</p>')+
+    '<p class="note" style="margin-top:6px">Only voter names show here, never their choices.</p>';
+  var rb=$("revealBtn");if(rb) rb.disabled=false;
+}
+function bindCollect(round){
+  var multi=round==="multi",B=R(round);
+  drawPD(round);drawBL(round);
+  $("revealBtn").textContent=B.rev?"Hide results":"Reveal results";
+  drawRes(round);
+  if(multi){
+    $("kIn").addEventListener("change",function(){
+      var k=intIn(this.value,1,state.names.length-1,state.k);this.value=k;state.k=k;save();drawPD(round);
+    });
+  }else{
+    $("panel").querySelector(".talk").addEventListener("click",function(e){
+      var b=e.target.closest?e.target.closest("[data-t]"):null;if(!b) return;
+      var i=+b.getAttribute("data-t");
+      if(timer.i===i){stopTimer();$("timerMsg").textContent="";}else{startTimer(i);}
+    });
+  }
+  $("bl").addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest("[data-rm]"):null;if(!b) return;
+    var i=+b.getAttribute("data-rm"),nm=B.b[i]?B.b[i].v:"";
+    B.b.splice(i,1);ballotsChanged(round);
+    $("bl").setAttribute("tabindex","-1");
+    var nb=$("bl").querySelector("[data-rm]");
+    if(nb) nb.focus(); else $("revealBtn").focus();
+    $("linkMsg").textContent="Removed the ballot from "+nm+".";
+  });
+  $("linkBtn").addEventListener("click",function(){
+    var url=baseUrl()+"#b="+M.encodePoll({i:B.id,q:titleOf(),t:round,k:roundK(round),o:roundOpts(round)});
+    track("ballot/link-copied");
+    copyOut(url,"linkMsg","Link copied. Send it to the group.","Select and copy this link");
+  });
+  $("pasteBtn").addEventListener("click",function(){pasteVotes(round);});
+  $("revealBtn").addEventListener("click",function(){
+    B.rev=!B.rev;
+    if(B.rev) track("round/"+round+"/revealed");
+    if(round==="multi") state.pick=null;
+    save();this.textContent=B.rev?"Hide results":"Reveal results";
+    drawPD(round);drawRes(round);
+    if(B.rev&&$("res")) $("res").scrollIntoView({block:"nearest"});
+  });
+  $("backBtn").addEventListener("click",function(){go(round==="multi"?1:(skipped2()?1:2));});
+}
+function pasteVotes(round){
+  var B=R(round),m=roundOpts(round).length,k=roundK(round),text=$("pasteIn").value,codes=M.extractCodes(text);
+  var msg=$("pasteMsg");
+  if(!codes.length){msg.textContent="No M2O codes found in what you pasted.";return;}
+  var added=0,rep=0,wrong=0,bad=0;
+  codes.forEach(function(cd){
+    var o=M.decodeCode(cd);
+    if(!o){bad++;return;}
+    if(o.i!==B.id||o.t!==round){wrong++;return;}
+    var v=M.cleanName(o.v,30);
+    if(!v||!M.okChoices(o.c,m,round,k)){bad++;return;}
+    if(addBallot(round,v,o.c.slice())) rep++; else added++;
+  });
+  var parts=[];
+  parts.push("Added "+added+(rep?", replaced "+rep:"")+".");
+  if(wrong||bad){
+    var why=[];
+    if(wrong) why.push(wrong+(wrong===1?" was":" were")+" for a different poll or round");
+    if(bad) why.push(bad+" could not be read or did not fit this ballot");
+    parts.push("Ignored "+(wrong+bad)+": "+why.join("; ")+".");
+  }
+  msg.textContent=parts.join(" ");
+  if(added||rep){track("votes/pasted");$("pasteIn").value="";ballotsChanged(round);}
+}
+function bar(pct){return '<span class="track"><i style="width:'+Math.max(0,Math.min(100,pct))+'%"></i></span>';}
+function drawRes(round){
+  var host=$("res");if(!host) return;
+  var B=R(round);
+  if(!B.rev){host.hidden=true;host.innerHTML="";return;}
+  host.hidden=false;
+  if(!B.b.length){host.innerHTML='<h4 style="margin-top:8px">Results</h4><p class="note">No ballots yet.</p>';return;}
+  if(round==="multi") drawResMulti(host);else drawResRank(host);
+}
+function drawResMulti(host){
+  var n=state.names.length,B=state.m,counts=M.tally(n,B.b);
+  var pf=M.pickFinalists(counts,state.cut,6);
+  if(!state.pick) state.pick=pf.sel.slice();
+  var idx=[],i;for(i=0;i<n;i++) idx.push(i);
+  idx.sort(function(a,b){return counts[b]-counts[a]||a-b;});
+  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(B.b.length,"ballot")+' in. Names with the most votes first.</p>';
+  s+='<div class="row2"><label class="fld" for="cutIn">Finalists to keep<input type="number" id="cutIn" min="2" max="'+(n-1)+'" value="'+state.cut+'"></label></div>';
+  if(pf.cross&&sameSet(state.pick,pf.sel)){
+    s+='<p class="note" style="margin-top:6px" role="status">Tie at the cut line: '+pf.tied.map(function(x){return esc(state.names[x]);}).join(", ")+' each have '+plural(pf.value,"vote")+', so they are all included'+(pf.capped?', but only the first ones on your list fit in the limit of 6. Untick any you want to drop':'')+'.</p>';
+  }
+  s+='<ul class="bars">'+idx.map(function(x){
+    var on=state.pick.indexOf(x)>-1;
+    return '<li><span class="rn"><label class="chk"><input type="checkbox" data-x="'+x+'"'+(on?' checked':'')+'><span>'+esc(state.names[x])+(on?' <span class="note">(finalist)</span>':'')+'</span></label></span>'+bar(counts[x]/B.b.length*100)+'<span class="rc">'+plural(counts[x],"vote")+'</span></li>';
+  }).join("")+'</ul>';
+  s+='<p class="note" id="pickCt" role="status" aria-live="polite"></p><div class="acts"><button class="btn star" id="finGo" type="button">Continue</button></div><p class="msg" id="finMsg" role="status" aria-live="polite"></p>';
+  host.innerHTML=s;
+  function upd(){
+    var c=state.pick.length;
+    $("pickCt").textContent=plural(c,"finalist")+" ticked."+(c>6?" That is a long list to rank. 3 to 5 works best.":"");
+    $("finGo").textContent="Continue with "+plural(c,"finalist");
+  }
+  upd();
+  $("cutIn").addEventListener("change",function(){
+    state.cut=intIn(this.value,2,n-1,state.cut);state.pick=null;save();drawResMulti(host);$("cutIn").focus();
+  });
+  host.onchange=function(e){
+    if(!e.target||!e.target.getAttribute||e.target.getAttribute("data-x")===null) return;
+    var out=[],cs=host.querySelectorAll("input[data-x]"),j;
+    for(j=0;j<cs.length;j++) if(cs[j].checked) out.push(+cs[j].getAttribute("data-x"));
+    state.pick=out;save();upd();
+  };
+  $("finGo").addEventListener("click",function(){
+    if(state.pick.length<2){$("finMsg").textContent="Tick at least 2 finalists.";return;}
+    var fin=state.pick.slice().sort(function(a,b){return a-b;}).map(function(x){return state.names[x];});
+    if(fin.join("\n")!==state.fin.join("\n")){state.fin=fin;newRankRound();}
+    go(3);
+  });
+}
+function finalNames(){return state.fin;}
+function rankData(){return M.rankAll(state.fin.length,state.r.b);}
+function drawResRank(host){
+  var m=state.fin.length,B=state.r,d=rankData(),nb=B.b.length,maxPts=(m-1)*nb;
+  var s='<h4 style="margin-top:8px">Results</h4><p class="note">'+plural(nb,"ballot")+' in.</p>';
+  if(d.tie){
+    var a=d.order[0],b=d.order[1];
+    s+='<div class="win"><p class="wl">Result</p><p class="wn" style="font-size:2rem">A tie</p><p class="sm">'+esc(state.fin[a])+' and '+esc(state.fin[b])+' are level on points, head-to-head and first choices. Run a quick runoff between the two.</p></div>'+
+       '<div class="acts"><button class="btn star" id="runoff" type="button">Start a runoff: '+esc(state.fin[a])+' vs '+esc(state.fin[b])+'</button></div>';
+  }else{
+    var w=d.winner;
+    s+='<div class="win"><p class="wl">Top of the ranking</p><p class="wn">'+esc(state.fin[w])+'</p><p class="sm">'+(d.via?'Tied on points. Broken by '+d.via+'.':'Most Borda points.')+'</p></div>';
+  }
+  s+='<h4>Borda points</h4><p class="note">1st place is worth '+(m-1)+' point'+(m-1===1?'':'s')+', then one less each place, last is 0.</p><ul class="bars">'+d.order.map(function(x){
+    return '<li><span class="rn">'+esc(state.fin[x])+'</span>'+bar(maxPts?d.pts[x]/maxPts*100:0)+'<span class="rc">'+plural(d.pts[x],"pt")+', '+d.firsts[x]+' first</span></li>';
+  }).join("")+'</ul>';
+  var h2h;
+  if(d.cond>-1) h2h=esc(state.fin[d.cond])+" beats every other finalist one on one.";
+  else h2h="No name beats all the others head to head.";
+  s+='<h4>Head to head</h4><p><strong>'+h2h+'</strong></p>';
+  if(d.cond>-1&&!d.tie&&d.cond!==d.winner) s+='<p class="warn">The top Borda name and the head-to-head winner are different. Talk about that before you decide.</p>';
+  var rows=[],i,j;
+  for(i=0;i<m;i++) for(j=i+1;j<m;j++){
+    var x=i,y=j;if(d.pw[j][i]>d.pw[i][j]){x=j;y=i;}
+    var even=d.pw[i][j]===d.pw[j][i];
+    rows.push('<tr><td>'+esc(state.fin[x])+' vs '+esc(state.fin[y])+'</td><td class="n">'+d.pw[x][y]+' to '+d.pw[y][x]+'</td><td>'+(even?'Level':esc(state.fin[x])+' ahead')+'</td></tr>');
+  }
+  s+='<details'+(d.cond>-1?'':' open')+'><summary>Every pair</summary><table class="table"><thead><tr><th scope="col">Pair</th><th scope="col">Ballots</th><th scope="col">Result</th></tr></thead><tbody>'+rows.join("")+'</tbody></table></details>';
+  if(!d.tie) s+='<div class="acts"><button class="btn star" id="toCheck" type="button">Check that everyone can live with it</button></div>';
+  host.innerHTML=s;
+  if(d.tie){
+    $("runoff").addEventListener("click",function(){
+      state.fin=[state.fin[d.order[0]],state.fin[d.order[1]]];
+      state.r={id:rid6(),b:[],rev:false};state.runoff=true;state.cand="";state.tried=[];state.cnt=[0,0,0,0];
+      go(3);
+    });
+  }else{
+    $("toCheck").addEventListener("click",function(){
+      var wn=state.fin[d.winner];
+      if(!state.cand||!state.tried.length){if(state.cand!==wn) state.cnt=[0,0,0,0];state.cand=wn;state.tried=[];}
+      go(4);
+    });
+  }
+}
+function startTimer(i){
+  stopTimer();timer.i=i;timer.end=Date.now()+60000;$("timerMsg").textContent="";
+  tick();timer.iv=setInterval(tick,250);
+}
+function tick(){
+  var b=$("tb"+timer.i);
+  if(!b){stopTimer();return;}
+  var left=Math.max(0,Math.ceil((timer.end-Date.now())/1000));
+  if(left<=0){var nm=state.fin[timer.i];stopTimer();$("timerMsg").textContent="Time is up for "+nm+".";return;}
+  b.textContent=Math.floor(left/60)+":"+(left%60<10?"0":"")+(left%60)+" left. Tap to stop";
+}
+
+/* ---------- stage 4: can everyone live with it ---------- */
+var LABELS=[["Love it","I would be glad to wear it."],["Fine by me","Happy enough."],["Can live with it","Not my pick, but no problem."],["I object","I think this will cause a real problem."]];
+function runnerUp(){
+  if(!state.r.b.length) return "";
+  var d=rankData(),i;
+  for(i=0;i<d.order.length;i++){
+    var n=state.fin[d.order[i]];
+    if(n!==state.cand&&state.tried.indexOf(n)<0) return n;
+  }
+  return "";
+}
+function panel4(){
+  return head(4,"Can everyone live with it?","A decision stands when nobody has a real objection. It does not need everyone to love it.")+
+  '<div class="big"><p class="note">Candidate</p><p class="wn">'+esc(state.cand)+'</p></div>'+
+  '<p>Ask the group and count hands. Each person gets one answer.</p>'+
+  '<ul class="cnt">'+LABELS.map(function(l,i){
+    return '<li><span class="cl"><b>'+l[0]+'</b><span>'+l[1]+'</span></span><span class="ctl"><button type="button" data-c="'+i+'" data-d="-1" aria-label="One less: '+l[0]+'">−</button><span class="v" id="cv'+i+'" aria-label="'+l[0]+' count">'+state.cnt[i]+'</span><button type="button" data-c="'+i+'" data-d="1" aria-label="One more: '+l[0]+'">+</button></span></li>';
+  }).join("")+'</ul>'+
+  '<p class="ct" id="cTot" role="status" aria-live="polite"></p>'+
+  '<div id="cGuide" class="guide" aria-live="polite"></div>'+
+  '<div class="acts"><button class="btn ghost" id="backBtn" type="button">Back to the ranking</button></div>';
+}
+function drawGuide(){
+  var c=state.cnt,tot=c[0]+c[1]+c[2]+c[3],g=state.group,s="",ru=runnerUp();
+  $("cTot").textContent=tot+" of "+g+" counted";
+  if(tot===0){
+    s='<p>Count hands for each option. When everyone is counted you will see what to do next.</p>';
+  }else if(c[3]===0){
+    s='<strong class="ok">That\'s your name.</strong><p style="margin-top:6px">Nobody objects.'+(tot<g?' You have counted '+tot+' of '+g+', so check the rest of the group is fine with it.':'')+'</p>';
+    s+='<div class="acts"><button class="btn star" id="accept" type="button">Accept it and finish</button></div>';
+  }else{
+    s='<p><strong>'+plural(c[3],"objection")+'.</strong> An objection means "this will cause a problem", not "it was not my favorite". Hear each one. Then either fix the issue, or move to the runner-up.</p>';
+    if(ru) s+='<div class="acts"><button class="btn" id="runnerUp" type="button">Switch to runner-up: '+esc(ru)+'</button></div>';
+    else s+='<p class="note" style="margin-top:6px">There is no runner-up left. Fix the issue, or go back and run the ranking again.</p>';
+  }
+  if(tot>g) s+='<p class="warn" style="margin-top:6px">You have counted more people than the group size of '+g+'.</p>';
+  $("cGuide").innerHTML=s;
+  var a=$("accept");
+  if(a) a.addEventListener("click",function(){track("consent/checked");trackOnce("done");state.stage=5;state.max=5;save();renderAll(true);});
+  var r=$("runnerUp");
+  if(r) r.addEventListener("click",function(){
+    track("consent/checked");track("runner-up");
+    state.tried.push(state.cand);state.cand=ru;state.cnt=[0,0,0,0];save();renderAll(true);
+  });
+}
+function bind4(){
+  drawGuide();
+  $("panel").querySelector(".cnt").addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest("[data-c]"):null;if(!b) return;
+    var i=+b.getAttribute("data-c"),d=+b.getAttribute("data-d");
+    state.cnt[i]=Math.max(0,Math.min(999,state.cnt[i]+d));
+    $("cv"+i).textContent=state.cnt[i];save();drawGuide();
+  });
+  $("backBtn").addEventListener("click",function(){go(3);});
+}
+
+/* ---------- stage 5: done ---------- */
+function summaryText(){
+  var t=[],n=state.names.length,c=state.cnt,d=state.fin.length?rankData():null;
+  t.push("Many to One: "+titleOf());
+  t.push("Final choice: "+state.cand);
+  t.push("Names considered: "+n);
+  if(n>5) t.push("Narrowing round: "+plural(state.m.b.length,"ballot")+", "+plural(state.k,"vote")+" each. Finalists: "+state.fin.join(", ")+".");
+  else t.push("Narrowing round: skipped (5 or fewer names).");
+  if(d){
+    t.push("Ranking round: "+plural(state.r.b.length,"ballot")+(state.runoff?" (runoff)":"")+". Borda points: "+d.order.map(function(x){return state.fin[x]+" "+d.pts[x];}).join(", ")+".");
+  }
+  t.push("Final check ("+state.group+" in the group): love it "+c[0]+", fine by me "+c[1]+", can live with it "+c[2]+", I object "+c[3]+".");
+  if(state.tried.length) t.push("Set aside after objections: "+state.tried.join(", ")+".");
+  return t.join("\n");
+}
+function panel5(){
+  var c=state.cnt,d=rankData(),rows="";
+  rows=d.order.map(function(x){return '<tr><td>'+esc(state.fin[x])+'</td><td class="n">'+d.pts[x]+'</td><td class="n">'+d.firsts[x]+'</td></tr>';}).join("");
+  return head(5,"Done","Announce it, and stop reopening it.")+
+  '<div class="win"><p class="wl">Our choice</p><p class="wn">'+esc(state.cand)+'</p></div>'+
+  '<h4>Summary</h4><ul>'+
+  '<li>'+plural(state.names.length,"name")+' considered.</li>'+
+  '<li>'+(state.names.length>5?'Narrowing round: '+plural(state.m.b.length,"ballot")+', '+plural(state.k,"vote")+' each.':'Narrowing round skipped, 5 or fewer names.')+'</li>'+
+  '<li>Ranking round: '+plural(state.r.b.length,"ballot")+(state.runoff?' (runoff)':'')+'.</li>'+
+  '<li>Final check: love it '+c[0]+', fine by me '+c[1]+', can live with it '+c[2]+', I object '+c[3]+'.</li>'+
+  (state.tried.length?'<li>Set aside after objections: '+state.tried.map(esc).join(", ")+'.</li>':'')+'</ul>'+
+  '<table class="table"><thead><tr><th scope="col">Finalist</th><th scope="col">Borda points</th><th scope="col">First choices</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+  '<div class="acts"><button class="btn" id="copySum" type="button">Copy summary</button><button class="btn ghost" id="again" type="button">Start over</button></div>'+
+  '<p class="msg" id="sumMsg" role="status" aria-live="polite"></p>';
+}
+function bind5(){
+  $("copySum").addEventListener("click",function(){copyOut(summaryText(),"sumMsg","Summary copied.","Select and copy the summary");});
+  $("again").addEventListener("click",function(){$("soBtn").scrollIntoView({block:"center"});askStartOver();});
+}
+
+/* ---------- init ---------- */
+function readOrganizerHash(){
+  var h=location.hash||"";
+  if(!/^#o=/.test(h)) return;
+  var names=[];
+  try{
+    var arr=JSON.parse(M.b64d(h.slice(3)));
+    if(Array.isArray(arr)) names=M.parseNames(arr.filter(function(x){return typeof x==="string";}).join("\n")).names;
+  }catch(e){}
+  try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+  if(names.length){
+    var cur=M.parseNames(state.text).names,all=M.parseNames(cur.concat(names).join("\n")).names;
+    state.text=all.join("\n");
+    if(state.stage!==1){state.stage=1;}
+    save();
+    $("notice").textContent="Loaded "+plural(names.length,"name")+" from the link into your list.";
+  }
+}
+load();
+readOrganizerHash();
+renderAll(false);
+window.addEventListener("hashchange",function(){if(/^#o=/.test(location.hash||"")){readOrganizerHash();renderAll(false);}});
+})();
+</script>
+<script data-goatcounter="https://tsachev.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="window.M2OFlushTrack && window.M2OFlushTrack()"></script>
+</body>
+</html>
