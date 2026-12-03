@@ -566,7 +566,7 @@
     try { if (g && typeof g.unmount === 'function') g.unmount(); } catch (e) { /* never block navigation */ }
   }
 
-  // ---- Anonymous usage counts (GoatCounter: no cookies, no personal data) ----
+  // ---- Anonymous usage counts (GoatCounter) ----
   // Only fixed names are sent: which screen, which game, how many cards. Never guesses.
   var trackQueue = [];
   var playCounts = {};
