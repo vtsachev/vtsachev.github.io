@@ -60,9 +60,8 @@ body[data-tab="college"]{--acc:var(--a-college)}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:136px;scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+html{-webkit-text-size-adjust:100%;scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (max-height:520px){html{scroll-padding-top:0}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.45;overflow-wrap:break-word}
 .wrap{max-width:900px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left))}
 h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;text-transform:uppercase;letter-spacing:.01em}
@@ -83,16 +82,15 @@ button{cursor:pointer;touch-action:manipulation;min-height:44px}
 .shared p{font-weight:700}
 .shared .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 
-.top{position:sticky;top:0;z-index:15;background:var(--bg);margin:0 -16px;padding:10px 16px 0;border-bottom:1px solid var(--line)}
-@media (max-height:520px){.top{position:static}}
+.top{padding-top:10px;border-bottom:1px solid var(--line)}
 .tools{display:flex;gap:8px}
 .tools input{flex:1 1 auto;min-width:0}
 input[type=text],input[type=search],select,textarea{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:9px 12px;min-height:44px;width:100%}
 .btn{background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:8px 16px;font-weight:700}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--edge)}
 .tools .btn{flex:0 0 auto}
-#tabs{position:relative;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:10px 0 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-#tabs::-webkit-scrollbar{display:none}
+#tabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 12px}
+@media (max-width:480px){.tab{font-size:1rem;padding:4px 10px}}
 .tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;background:transparent;border:2px solid transparent;border-radius:6px;padding:4px 12px;font-family:var(--display);font-weight:800;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
 .tab[aria-current="true"]{background:var(--ink);color:var(--bg);box-shadow:inset 0 -4px 0 var(--acc)}
 .tab:not([aria-current="true"]){border-color:var(--line);background:var(--surface)}
@@ -104,6 +102,7 @@ input[type=text],input[type=search],select,textarea{background:var(--surface);bo
 .fchip{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:600}
 .fchip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:700}
 .frow select{width:auto;min-width:9rem}
+.frow input[type=search]{width:auto;flex:0 1 14rem;min-width:8rem}
 .fstat{display:flex;gap:12px;align-items:center;flex-wrap:wrap;min-height:20px}
 #resCount{font-weight:700}
 .linkbtn{background:none;border:0;text-decoration:underline;text-underline-offset:3px;font-weight:600;padding:0 4px}
@@ -219,13 +218,8 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       </div>
     </section>
 
-    <h2 class="sr">Search and filters</h2>
+    <h2 class="sr">Categories and filters</h2>
     <div class="top">
-      <div class="tools">
-        <label class="sr" for="q">Search names</label>
-        <input type="search" id="q" placeholder="Search names" autocomplete="off" spellcheck="false">
-        <button class="btn ghost" id="surprise" type="button">Surprise me</button>
-      </div>
       <nav id="tabs" aria-label="Name collections"></nav>
     </div>
 
@@ -244,6 +238,11 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
         </select>
         <button type="button" class="fchip" id="fam" aria-pressed="false">Family-friendly only</button>
         <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred only</button>
+      </div>
+      <div class="frow">
+        <label class="flabel" for="q">Search</label>
+        <input type="search" id="q" placeholder="A word, like fox" autocomplete="off" spellcheck="false">
+        <button type="button" class="fchip" id="surprise">Surprise me</button>
       </div>
       <div class="fstat">
         <span id="resCount" role="status" aria-live="polite"></span>
