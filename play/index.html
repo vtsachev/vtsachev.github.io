@@ -81,6 +81,9 @@
     <p>
       Yes. Everything is free, with no sign-up, no tracking, and no central game server storing your moves. Devices introduce each other using encrypted public relays and communicate directly peer-to-peer.
     </p>
+    <p>
+      If two devices can't reach each other directly (for example on the same home router, or on cellular data), moves are passed through a Cloudflare relay instead. A quick, automatic Cloudflare Turnstile check confirms a real browser is asking before the relay is used.
+    </p>
   </section>
 
   <script type="module" src="./app.js"></script>

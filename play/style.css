@@ -433,3 +433,10 @@ button:disabled {
 .about strong {
   color: var(--text);
 }
+.ts-widget {
+  position: fixed;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
