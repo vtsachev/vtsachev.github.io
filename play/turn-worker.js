@@ -11,14 +11,22 @@
 //      It also calls revoke on outstanding credentials, but tested 2026-12-05: a revoked credential could
 //      still open new relay connections minutes later, so revoke is best-effort only. The reliable
 //      cut-off for credentials already handed out is deleting the TURN key.
+//   6. Key kill: when the automatic shut-off trips on usage, or the manual kill key exists, the timed
+//      check deletes the TURN key itself through the Cloudflare API. The relay then stays off until a
+//      new TURN key is created and TURN_KEY_ID / TURN_KEY_API_TOKEN are updated.
+//      Tested 2026-12-05: the key was deleted (API 200), yet a credential issued before could still open
+//      new relay connections at least 7 minutes later. Treat this as stopping new credentials for good,
+//      not as an instant cut-off of ones already handed out.
 // Secrets (Worker > Settings > Variables and Secrets):
 //   TURN_KEY_ID, TURN_KEY_API_TOKEN   from Realtime > TURN Server
 //   TURNSTILE_SECRET                  from Turnstile > play-turn widget
 //   CF_ANALYTICS_TOKEN                API token with Account Analytics: Read
+//   CF_REALTIME_TOKEN                 API token that can edit Realtime (Calls); used only to delete the TURN key
 // Bindings (Worker > Settings > Bindings): LIMITS = KV namespace play-turn-limits;
 //   RATE_IP = rate limiter 1001, 3 per 60 s; RATE_ALL = rate limiter 1002, 10 per 60 s
 // Trigger (Worker > Settings > Trigger events): cron */2 * * * *
 // Manual stop: add a key named  stop  (any value) to the play-turn-limits KV namespace; delete it to resume.
+// Manual kill: add a key named  kill  (any value) there; the next timed check deletes the TURN key.
 // Last resort: delete the TURN key in the dashboard.
 const ACCOUNT_ID = 'c10bdc6181cf50e6dd8299c878a9a778';
 const CAP_GB = 500;
@@ -111,9 +119,32 @@ export default {
         day = await egressBytes(env, today(), today());
         month = await monthEgressBytes(env);
       } catch { return; }
-      if (day < DAILY_GB * 1e9 && month < CAP_GB * 1e9) return;
-      await env.LIMITS.put('tripped:' + today(), '1', { expirationTtl: 172800 });
+      if (day >= DAILY_GB * 1e9 || month >= CAP_GB * 1e9) {
+        await env.LIMITS.put('tripped:' + today(), '1', { expirationTtl: 172800 });
+        await env.LIMITS.put('pendingkill', env.TURN_KEY_ID);
+      }
     }
+    let pending = await env.LIMITS.get('pendingkill');
+    if ((await env.LIMITS.get('kill')) !== null) {
+      pending = env.TURN_KEY_ID;
+      await env.LIMITS.put('pendingkill', pending);
+      await env.LIMITS.delete('kill');
+    }
+    if (pending !== null) {
+      if (pending !== env.TURN_KEY_ID) {
+        await env.LIMITS.delete('pendingkill');
+      } else if (!env.CF_REALTIME_TOKEN) {
+        console.log('key kill wanted but CF_REALTIME_TOKEN is not set');
+      } else {
+        const d = await fetch(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/calls/turn_keys/${env.TURN_KEY_ID}`, {
+          method: 'DELETE',
+          headers: { Authorization: `Bearer ${env.CF_REALTIME_TOKEN}` }
+        });
+        console.log('key kill', d.status, (await d.text()).slice(0, 200));
+        if (d.ok || d.status === 404) await env.LIMITS.delete('pendingkill');
+      }
+    }
+    if (!(await isPaused(env))) return;
     const list = await env.LIMITS.list({ prefix: 'cred:', limit: 15 });
     for (const k of list.keys) {
       const user = encodeURIComponent(k.name.slice(5));
