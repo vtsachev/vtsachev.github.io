@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Two-Player Board Games · tsachev.us</title>
+  <meta name="description" content="Play Tic-Tac-Toe and Connect Four live across two phones, iPads, or computers with a single shared link. Free, peer-to-peer, no sign-up.">
+  <link rel="canonical" href="https://tsachev.us/play/">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="arena" aria-label="Game Table">
+    <header class="topbar">
+      <div class="room-pill">
+        <span class="room-dot" id="conn-dot" aria-hidden="true"></span>
+        <span class="room-code" id="room-badge">…</span>
+        <button type="button" class="ghost-btn" id="new-room-btn" title="Start a fresh room">New room</button>
+      </div>
+      <button type="button" class="primary-btn" id="invite-btn">Invite</button>
+    </header>
+
+    <nav class="game-selector" id="game-selector" aria-label="Choose game">
+      <button type="button" class="seg-btn active" data-game="tictactoe">Tic-Tac-Toe</button>
+      <button type="button" class="seg-btn" data-game="connect4">Connect Four</button>
+    </nav>
+
+    <div class="score-bar" id="score-bar" aria-live="polite">
+      <div class="seat-card" id="seat-0">
+        <span class="seat-marker" id="seat-0-marker">X</span>
+        <span class="seat-label" id="seat-0-label">Player 1</span>
+        <strong class="seat-score" id="seat-0-score">0</strong>
+      </div>
+      <div class="score-divider">·</div>
+      <div class="seat-card" id="seat-1">
+        <strong class="seat-score" id="seat-1-score">0</strong>
+        <span class="seat-label" id="seat-1-label">Player 2</span>
+        <span class="seat-marker" id="seat-1-marker">O</span>
+      </div>
+    </div>
+
+    <p class="status-banner" id="status-banner" role="status" aria-live="polite">
+      Setting up room…
+    </p>
+
+    <main id="board" class="board-ttt" aria-label="Game board"></main>
+
+    <footer class="arena-footer">
+      <div class="footer-links">
+        <a href="/">← tsachev.us</a>
+        <span aria-hidden="true">·</span>
+        <a href="/games/">Guessing games</a>
+      </div>
+      <button type="button" class="secondary-btn" id="rematch-btn">Rematch</button>
+    </footer>
+  </section>
+
+  <section class="about">
+    <h1>About Two-Player Board Games</h1>
+    <p>
+      Play classic turn-based board games with family or friends across two separate devices—iPhone, iPad, Mac, or PC—without accounts, downloads, or ads.
+    </p>
+
+    <h2>Games</h2>
+    <ul>
+      <li><strong>Tic-Tac-Toe:</strong> Classic 3×3 grid. Line up three X’s or O’s horizontally, vertically, or diagonally.</li>
+      <li><strong>Connect Four:</strong> 7×6 drop grid. Tap any column to drop a disc and connect four in a row in any direction.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <h3>How do you play?</h3>
+    <p>
+      Tap <strong>Invite</strong> and send the link by iMessage, WhatsApp, or email. As soon as the other person opens that link in their browser, both screens connect and you can play—and switch games or rematch anytime in the same room.
+    </p>
+
+    <h3>What if someone refreshes the page?</h3>
+    <p>
+      Your seat, current board, and session score stay intact if you accidentally reload Safari or briefly switch apps to reply to a message.
+    </p>
+
+    <h3>Is it free and private?</h3>
+    <p>
+      Yes. Everything is free, with no sign-up, no tracking, and no central game server storing your moves. Devices introduce each other using encrypted public relays and communicate directly peer-to-peer.
+    </p>
+  </section>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
