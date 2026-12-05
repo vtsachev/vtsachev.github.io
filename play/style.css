@@ -748,3 +748,9 @@ button:disabled {
 .name-chip[hidden] {
   display: none;
 }
+
+.name-roll {
+  width: 33px;
+  height: 33px;
+  font-size: 1rem;
+}
