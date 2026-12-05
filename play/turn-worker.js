@@ -1,7 +1,7 @@
 // Cloudflare Worker "play-turn" (https://play-turn.ventsy.workers.dev).
 // Kept here for reference; it is deployed from the Cloudflare dashboard, not from this repo.
 // Hands short-lived Cloudflare TURN credentials to the /play/ page, with three guards:
-//   1. Turnstile: only a real browser on tsachev.us (or localhost) gets credentials.
+//   1. Turnstile: only a real browser on tsachev.us gets credentials.
 //   2. Monthly cap: stops issuing once this month's TURN egress passes CAP_GB (fails closed).
 //   3. Credentials expire after one hour.
 // Secrets (Worker > Settings > Variables and Secrets):
@@ -12,8 +12,8 @@
 const ACCOUNT_ID = 'c10bdc6181cf50e6dd8299c878a9a778';
 const CAP_GB = 500;
 const TTL_SECONDS = 3600;
-const ALLOWED = /^(https:\/\/tsachev\.us|http:\/\/(localhost|127\.0\.0\.1)(:\d+)?)$/;
-const HOSTS = ['tsachev.us', 'localhost', '127.0.0.1'];
+const ALLOWED = /^https:\/\/tsachev\.us$/;
+const HOSTS = ['tsachev.us'];
 let usageCache = { at: 0, bytes: null };
 
 async function monthEgressBytes(env) {
