@@ -9,6 +9,36 @@ const WIN_LINES = [
   [2, 4, 6]
 ];
 
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+function createMarkSvg(seat) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 64 64');
+  svg.setAttribute('class', 'ttt-mark');
+  svg.setAttribute('aria-hidden', 'true');
+
+  if (seat === 0) {
+    const p1 = document.createElementNS(SVG_NS, 'path');
+    p1.setAttribute('d', 'M 14 14 L 50 50');
+    p1.setAttribute('class', 'ttt-stroke stroke-1');
+
+    const p2 = document.createElementNS(SVG_NS, 'path');
+    p2.setAttribute('d', 'M 50 14 L 14 50');
+    p2.setAttribute('class', 'ttt-stroke stroke-2');
+
+    svg.append(p1, p2);
+  } else {
+    const circle = document.createElementNS(SVG_NS, 'circle');
+    circle.setAttribute('cx', '32');
+    circle.setAttribute('cy', '32');
+    circle.setAttribute('r', '20');
+    circle.setAttribute('class', 'ttt-stroke stroke-1');
+    svg.appendChild(circle);
+  }
+
+  return svg;
+}
+
 export const TicTacToe = {
   id: 'tictactoe',
   name: 'Tic-Tac-Toe',
@@ -20,7 +50,8 @@ export const TicTacToe = {
       cells: Array(9).fill(null),
       turn: startingSeat,
       winner: null,
-      winLine: null
+      winLine: null,
+      lastMove: null
     };
   },
 
@@ -52,12 +83,15 @@ export const TicTacToe = {
       cells,
       turn: winner === null ? 1 - seat : seat,
       winner,
-      winLine
+      winLine,
+      lastMove: cellIndex
     };
   },
 
-  render(containerEl, board, _mySeat, canAct, onMove) {
-    containerEl.className = 'board-ttt';
+  render(containerEl, board, _mySeat, canAct, onMove, opts = {}) {
+    containerEl.classList.remove('board-c4');
+    containerEl.classList.add('board-ttt');
+
     if (containerEl.children.length !== 9 || containerEl.dataset.engine !== 'tictactoe') {
       containerEl.dataset.engine = 'tictactoe';
       containerEl.innerHTML = '';
@@ -66,21 +100,41 @@ export const TicTacToe = {
         btn.type = 'button';
         btn.className = 'ttt-cell';
         btn.dataset.index = String(i);
+        btn.dataset.renderedVal = '';
         btn.addEventListener('click', () => onMove(i));
         containerEl.appendChild(btn);
       }
     }
 
-    const winSet = new Set(board.winLine || []);
+    const winLine = board.winLine || [];
     const buttons = containerEl.children;
 
     for (let i = 0; i < 9; i++) {
       const val = board.cells[i];
+      const strVal = val === null ? '' : String(val);
       const btn = buttons[i];
-      btn.textContent = val === 0 ? 'X' : val === 1 ? 'O' : '';
+
+      if (btn.dataset.renderedVal !== strVal) {
+        btn.dataset.renderedVal = strVal;
+        btn.innerHTML = '';
+        if (val === 0 || val === 1) {
+          btn.appendChild(createMarkSvg(val));
+        }
+      }
+
+      const winIdx = winLine.indexOf(i);
+      const isJustPlaced = Boolean(opts.animateLast && board.lastMove === i && val !== null);
+
       btn.classList.toggle('seat-0', val === 0);
       btn.classList.toggle('seat-1', val === 1);
-      btn.classList.toggle('win-cell', winSet.has(i));
+      btn.classList.toggle('just-placed', isJustPlaced);
+      btn.classList.toggle('win-cell', winIdx !== -1);
+      if (winIdx !== -1) {
+        btn.style.setProperty('--win-idx', String(winIdx));
+      } else {
+        btn.style.removeProperty('--win-idx');
+      }
+
       btn.disabled = !canAct || val !== null;
       btn.setAttribute(
         'aria-label',

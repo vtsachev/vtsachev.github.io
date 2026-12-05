@@ -1,10 +1,10 @@
 const COLS = 7;
 const ROWS = 6;
 const AXES = [
-  [0, 1],  // Horizontal
-  [1, 0],  // Vertical
-  [1, 1],  // Diagonal down-right
-  [-1, 1]  // Diagonal up-right
+  [0, 1],
+  [1, 0],
+  [1, 1],
+  [-1, 1]
 ];
 
 function collectAxis(cells, row, col, dRow, dCol, seat) {
@@ -27,6 +27,13 @@ function collectAxis(cells, row, col, dRow, dCol, seat) {
   return line;
 }
 
+function findLandingRow(cells, col) {
+  for (let r = ROWS - 1; r >= 0; r--) {
+    if (cells[r * COLS + col] === null) return r;
+  }
+  return -1;
+}
+
 export const Connect4 = {
   id: 'connect4',
   name: 'Connect Four',
@@ -47,13 +54,7 @@ export const Connect4 = {
     if (board.winner !== null || board.turn !== seat) return null;
     if (!Number.isInteger(colIndex) || colIndex < 0 || colIndex >= COLS) return null;
 
-    let targetRow = -1;
-    for (let r = ROWS - 1; r >= 0; r--) {
-      if (board.cells[r * COLS + colIndex] === null) {
-        targetRow = r;
-        break;
-      }
-    }
+    const targetRow = findLandingRow(board.cells, colIndex);
     if (targetRow < 0) return null;
 
     const cells = [...board.cells];
@@ -85,23 +86,48 @@ export const Connect4 = {
     };
   },
 
-  render(containerEl, board, _mySeat, canAct, onMove) {
-    containerEl.className = 'board-c4';
+  render(containerEl, board, _mySeat, canAct, onMove, opts = {}) {
+    containerEl.classList.remove('board-ttt');
+    containerEl.classList.add('board-c4');
+
     if (containerEl.children.length !== ROWS * COLS || containerEl.dataset.engine !== 'connect4') {
       containerEl.dataset.engine = 'connect4';
       containerEl.innerHTML = '';
+
+      const clearColHover = () => {
+        for (const child of containerEl.children) {
+          child.classList.remove('col-hover');
+        }
+      };
+
       for (let i = 0; i < ROWS * COLS; i++) {
         const col = i % COLS;
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'c4-cell';
         btn.dataset.col = String(col);
+
+        const disc = document.createElement('span');
+        disc.className = 'c4-disc';
+        btn.appendChild(disc);
+
         btn.addEventListener('click', () => onMove(col));
+        btn.addEventListener('pointerenter', e => {
+          if (e.pointerType !== 'mouse' || btn.disabled) return;
+          clearColHover();
+          const landingRow = findLandingRow(Connect4._latestCells || [], col);
+          if (landingRow >= 0) {
+            containerEl.children[landingRow * COLS + col]?.classList.add('col-hover');
+          }
+        });
+        btn.addEventListener('pointerleave', clearColHover);
+
         containerEl.appendChild(btn);
       }
     }
 
-    const winSet = new Set(board.winLine || []);
+    Connect4._latestCells = board.cells;
+    const winLine = board.winLine || [];
     const buttons = containerEl.children;
 
     for (let i = 0; i < ROWS * COLS; i++) {
@@ -110,11 +136,35 @@ export const Connect4 = {
       const val = board.cells[i];
       const columnHasSpace = board.cells[col] === null;
       const btn = buttons[i];
+      const winIdx = winLine.indexOf(i);
+      const isJustDropped = Boolean(opts.animateLast && board.lastMove === i && val !== null);
+
+      if (!canAct || val !== null) {
+        btn.classList.remove('col-hover');
+      }
 
       btn.classList.toggle('seat-0', val === 0);
       btn.classList.toggle('seat-1', val === 1);
       btn.classList.toggle('last-move', board.lastMove === i);
-      btn.classList.toggle('win-cell', winSet.has(i));
+      btn.classList.toggle('win-cell', winIdx !== -1);
+
+      if (isJustDropped) {
+        btn.style.setProperty('--drop-rows', String(row + 1));
+        // Retrigger drop animation cleanly when cell updates
+        btn.classList.remove('just-dropped');
+        void btn.offsetWidth;
+        btn.classList.add('just-dropped');
+      } else if (board.lastMove !== i) {
+        btn.classList.remove('just-dropped');
+        btn.style.removeProperty('--drop-rows');
+      }
+
+      if (winIdx !== -1) {
+        btn.style.setProperty('--win-idx', String(winIdx));
+      } else {
+        btn.style.removeProperty('--win-idx');
+      }
+
       btn.disabled = !canAct || !columnHasSpace;
       btn.setAttribute(
         'aria-label',
