@@ -7,6 +7,7 @@ import {
   playMoveSound,
   playWinSound,
   playDrawSound,
+  playCheckSound,
   isMuted,
   toggleMute
 } from './audio.js';
@@ -536,7 +537,10 @@ function renderUI() {
       ? Math.floor(current.board.lastMove / 7) + 1
       : 1;
 
-    playMoveSound(current.gameId, moverSeat, dropRows);
+    playMoveSound(current.gameId, moverSeat, dropRows, Boolean(current.board.lastMove?.isCapture));
+    if (current.gameId === 'chess' && current.board.inCheck && current.board.winner === null) {
+      playCheckSound();
+    }
 
     if (current.board.winner === 0 || current.board.winner === 1) {
       playWinSound();

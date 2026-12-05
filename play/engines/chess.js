@@ -30,7 +30,7 @@ function indexToSquare(idx) {
 function createPieceSvg(color, type) {
   const svg = document.createElementNS(SVG_NS, 'svg');
   svg.setAttribute('viewBox', '0 0 48 48');
-  svg.setAttribute('class', `chess-piece piece-${color}`);
+  svg.setAttribute('class', `chess-piece piece-${color} piece-type-${type}`);
   svg.setAttribute('aria-hidden', 'true');
 
   const addShape = (tag, attrs) => {
@@ -43,36 +43,58 @@ function createPieceSvg(color, type) {
   };
 
   if (type === 'p') {
-    addShape('circle', { cx: 24, cy: 17, r: 7.2 });
-    addShape('path', { d: 'M 14 38 C 15 29 19 25 24 25 C 29 25 33 29 34 38 Z' });
-    addShape('rect', { x: 11, y: 37, width: 26, height: 4, rx: 2 });
+    // Collared pawn soldier
+    addShape('path', {
+      d: 'M 14 38 C 14.5 30 18.5 26.5 24 26.5 C 29.5 26.5 33.5 30 34 38 Z'
+    });
+    addShape('rect', { x: 17, y: 23.5, width: 14, height: 3.5, rx: 1.75 });
+    addShape('circle', { cx: 24, cy: 16.5, r: 6.8 });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   } else if (type === 'r') {
-    addShape('rect', { x: 13, y: 12, width: 22, height: 6, rx: 1.5 });
-    addShape('rect', { x: 15, y: 18, width: 18, height: 19, rx: 1.5 });
-    addShape('rect', { x: 11, y: 37, width: 26, height: 4, rx: 2 });
+    // Tapered castle tower with 3 merlons
+    addShape('path', {
+      d: 'M 12 11 H 17 V 15 H 21.5 V 11 H 26.5 V 15 H 31 V 11 H 36 V 19 L 33 21 L 34 38 H 14 L 15 21 L 12 19 Z'
+    });
+    addShape('line', { x1: 15, y1: 21.5, x2: 33, y2: 21.5, class: 'chess-detail' });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   } else if (type === 'n') {
+    // Expressive horse head profile with ear, snout, and mane
     addShape('path', {
-      d: 'M 15 37 L 16 25 C 16 18 22 12 30 11 L 34 15 L 31 20 L 36 24 L 32 28 L 32 37 Z'
+      d: 'M 14 38 L 15.5 28.5 C 16 24 19.5 21 21 18.5 L 18 15 L 22.5 13.5 L 25 8.5 L 28.5 13.5 C 33.5 15 36.5 19.5 35.5 24.5 C 34.8 27.5 31.5 29 29 29.5 L 32.5 38 Z'
     });
-    addShape('rect', { x: 12, y: 37, width: 24, height: 4, rx: 2 });
+    addShape('path', {
+      d: 'M 28.5 14.5 C 31.5 17 32.5 21 31.5 25.5',
+      class: 'chess-detail'
+    });
+    addShape('circle', { cx: 24.5, cy: 16.5, r: 1.5, class: 'chess-eye' });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   } else if (type === 'b') {
-    addShape('circle', { cx: 24, cy: 10, r: 3 });
+    // Pointed bishop mitre with diagonal cleft
+    addShape('circle', { cx: 24, cy: 8.5, r: 2.6 });
     addShape('path', {
-      d: 'M 24 14 C 16 19 15 28 18 37 L 30 37 C 33 28 32 19 24 14 Z'
+      d: 'M 24 11.5 C 16.5 16.5 15 24.5 17.5 32.5 L 14 38 H 34 L 30.5 32.5 C 33 24.5 31.5 16.5 24 11.5 Z'
     });
-    addShape('rect', { x: 12, y: 37, width: 24, height: 4, rx: 2 });
+    addShape('line', { x1: 20.5, y1: 20, x2: 27.5, y2: 25.5, class: 'chess-detail' });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   } else if (type === 'q') {
+    // Crowned queen with 5-point coronet
     addShape('path', {
-      d: 'M 12 36 L 10 16 L 18 24 L 24 12 L 30 24 L 38 16 L 36 36 Z'
+      d: 'M 13 37.5 L 10.5 16.5 L 17.5 24 L 24 11 L 30.5 24 L 37.5 16.5 L 35 37.5 Z'
     });
-    addShape('rect', { x: 11, y: 36, width: 26, height: 5, rx: 2 });
+    addShape('circle', { cx: 24, cy: 9.5, r: 2.1 });
+    addShape('circle', { cx: 10.5, cy: 15, r: 1.7 });
+    addShape('circle', { cx: 37.5, cy: 15, r: 1.7 });
+    addShape('line', { x1: 14, y1: 33.5, x2: 34, y2: 33.5, class: 'chess-detail' });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   } else if (type === 'k') {
-    addShape('rect', { x: 22, y: 7, width: 4, height: 10, rx: 1 });
-    addShape('rect', { x: 18.5, y: 10.5, width: 11, height: 4, rx: 1 });
+    // Tall king with cross finial and sturdy robe
+    addShape('rect', { x: 22.3, y: 5.5, width: 3.4, height: 9, rx: 1 });
+    addShape('rect', { x: 19, y: 8.5, width: 10, height: 3.2, rx: 1 });
     addShape('path', {
-      d: 'M 15 37 C 14 27 17 19 24 19 C 31 19 34 27 33 37 Z'
+      d: 'M 13.5 37.5 C 13 27 16.5 18 24 18 C 31.5 18 35 27 34.5 37.5 Z'
     });
-    addShape('rect', { x: 11, y: 37, width: 26, height: 4, rx: 2 });
+    addShape('line', { x1: 15, y1: 33.5, x2: 33, y2: 33.5, class: 'chess-detail' });
+    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
   }
 
   return svg;
@@ -178,7 +200,7 @@ export const ChessEngine = {
       fen: game.fen(),
       turn: outcome.winner === null ? outcome.turn : seat,
       winner: outcome.winner,
-      lastMove: { from: applied.from, to: applied.to },
+      lastMove: { from: applied.from, to: applied.to, isCapture: Boolean(applied.captured) },
       inCheck: outcome.inCheck,
       checkSquare: outcome.checkSquare,
       winLine: winSquares
@@ -221,6 +243,7 @@ export const ChessEngine = {
     const winSet = new Set(board.winLine || []);
     const lastFrom = board.lastMove?.from || null;
     const lastTo = board.lastMove?.to || null;
+    const lastWasCapture = Boolean(board.lastMove?.isCapture);
 
     const handleSquareClick = sq => {
       if (!canAct) return;
@@ -284,6 +307,13 @@ export const ChessEngine = {
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'chess-sq';
+          const rankEl = document.createElement('span');
+          rankEl.className = 'chess-coord chess-rank';
+          rankEl.setAttribute('aria-hidden', 'true');
+          const fileEl = document.createElement('span');
+          fileEl.className = 'chess-coord chess-file';
+          fileEl.setAttribute('aria-hidden', 'true');
+          btn.append(rankEl, fileEl);
           btn.addEventListener('click', () => {
             const sq = btn.dataset.square;
             if (sq) ChessEngine._ui.handler?.(sq);
@@ -301,6 +331,13 @@ export const ChessEngine = {
         const isLight = (row + col) % 2 === 0;
         const piece = game.get(sq);
         const btn = squareEls[slot];
+        // Edge labels follow the board orientation: ranks down the left, files along the bottom.
+        const rankText = slot % 8 === 0 ? RANKS[row] : '';
+        const fileText = Math.floor(slot / 8) === 7 ? FILES[col] : '';
+        const rankEl = btn.querySelector('.chess-rank');
+        const fileEl = btn.querySelector('.chess-file');
+        if (rankEl && rankEl.textContent !== rankText) rankEl.textContent = rankText;
+        if (fileEl && fileEl.textContent !== fileText) fileEl.textContent = fileText;
 
         btn.dataset.square = sq;
         btn.classList.toggle('light', isLight);
@@ -317,6 +354,7 @@ export const ChessEngine = {
 
         const isJustArrived = Boolean(opts.animateLast && sq === lastTo && piece);
         btn.classList.toggle('just-placed', isJustArrived);
+        btn.classList.toggle('capture-hit', isJustArrived && lastWasCapture);
 
         const sig = piece ? `${piece.color}-${piece.type}` : '';
         if (btn.dataset.pieceSig !== sig) {
