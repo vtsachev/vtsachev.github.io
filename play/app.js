@@ -182,18 +182,28 @@ const match = room.makeState('match', loadSavedMatch() || createInitialMatch(), 
   validate: isValidMatch
 });
 
-// Don't write the shared match until we have either received a real copy of it
-// (getMeta() is non-null) or waited long enough to know nobody else holds one.
-// Writing earlier would replace the other player's board and seats with our blank state.
-const SYNC_GRACE_MS = 3000;
-const startedAt = Date.now();
+// Don't write the shared match until it has synced: either a real copy exists
+// (getMeta() is non-null) or the other player has been connected for a few seconds
+// without sending one (so neither of us has a game yet). Never write while alone:
+// writing early replaces the other player's board, scores and seats with our blank state.
+const SYNC_GRACE_MS = 4000;
+let peerSince = 0;
 function stateSettled() {
-  return match.getMeta() !== null || Date.now() - startedAt >= SYNC_GRACE_MS;
+  if (match.getMeta() !== null) return true;
+  return peerSince > 0 && Date.now() - peerSince >= SYNC_GRACE_MS;
 }
-setTimeout(() => {
-  tryClaimSeat();
-  renderUI();
-}, SYNC_GRACE_MS + 100);
+function notePeers() {
+  const hasPeer = Object.keys(room.getPeers()).length > 0;
+  if (hasPeer && !peerSince) {
+    peerSince = Date.now();
+    setTimeout(() => {
+      tryClaimSeat();
+      renderUI();
+    }, SYNC_GRACE_MS + 100);
+  } else if (!hasPeer) {
+    peerSince = 0;
+  }
+}
 
 let myId = null;
 let roomFullBlocked = false;
@@ -376,11 +386,13 @@ match.onChange(value => {
 
 room.onUserJoin(() => {
   connectFailed = false;
+  notePeers();
   tryClaimSeat();
   renderUI();
 });
 
 room.onUserLeave(() => {
+  notePeers();
   renderUI();
 });
 
