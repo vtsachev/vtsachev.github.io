@@ -674,3 +674,77 @@ button:disabled {
 #rematch-btn.hidden-for-result {
   visibility: hidden;
 }
+
+/* Pencil on your own card: shows the name is editable */
+.seat-edit {
+  display: none;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.seat-card.is-me .seat-edit {
+  display: inline;
+}
+
+.seat-card.is-me .seat-label {
+  text-decoration: none;
+}
+
+/* Optional name field (shown while waiting, or when you tap your card) */
+.name-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.name-row[hidden] {
+  display: none;
+}
+
+.name-row label {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  white-space: nowrap;
+}
+
+.name-row input {
+  font: inherit;
+  /* 16px or larger stops iOS Safari zooming the page on focus */
+  font-size: 16px;
+  width: 9.5em;
+  min-width: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.name-row input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.name-save {
+  padding: 6px 14px;
+}
+
+.name-chip {
+  justify-self: center;
+  align-self: center;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  padding: 2px 8px;
+}
+
+.name-chip:hover {
+  color: var(--text);
+}
+
+.name-chip[hidden] {
+  display: none;
+}
