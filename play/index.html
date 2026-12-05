@@ -45,6 +45,11 @@
       Setting up room…
     </p>
 
+    <div class="result-row" id="result-row" hidden>
+      <button type="button" class="primary-btn result-btn" id="result-rematch">Rematch</button>
+      <span class="result-hint" id="result-hint"></span>
+    </div>
+
     <main id="board" class="board-ttt" aria-label="Game board"></main>
 
     <footer class="arena-footer">
@@ -57,8 +62,9 @@
     </footer>
   </section>
 
-  <section class="about">
-    <h1>About Two-Player Board Games</h1>
+  <!-- Open in the HTML for search engines and no-JS visitors; app.js folds it once the game starts. -->
+  <details class="about" open>
+    <summary><h1>About Two-Player Board Games</h1></summary>
     <p>
       Play classic turn-based board games with family or friends across two separate devices—iPhone, iPad, Mac, or PC—without accounts, downloads, or ads.
     </p>
@@ -87,7 +93,7 @@
     <p>
       If two devices can't reach each other directly (for example on the same home router, or on cellular data), moves are passed through a Cloudflare relay instead. A quick, automatic Cloudflare Turnstile check confirms a real browser is asking before the relay is used.
     </p>
-  </section>
+  </details>
 
   <script type="module" src="./app.js"></script>
 </body>

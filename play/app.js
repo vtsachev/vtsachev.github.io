@@ -213,6 +213,13 @@ const selectorEl = document.getElementById('game-selector');
 const statusEl = document.getElementById('status-banner');
 const boardEl = document.getElementById('board');
 const rematchBtn = document.getElementById('rematch-btn');
+const resultRow = document.getElementById('result-row');
+const resultRematchBtn = document.getElementById('result-rematch');
+const resultHint = document.getElementById('result-hint');
+
+// Fold the About text away once the game is running (same as /games/). It stays one tap away.
+const aboutEl = document.querySelector('details.about');
+if (aboutEl) aboutEl.open = false;
 
 const seatEls = [
   {
@@ -515,9 +522,9 @@ function renderUI() {
     statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
     statusEl.classList.add('muted');
   } else if (current.board.winner === 'draw') {
-    statusEl.textContent = "It's a draw! Tap Rematch to play again.";
+    statusEl.textContent = "It's a draw!";
   } else if (current.board.winner === mySeat) {
-    statusEl.textContent = 'You win!';
+    statusEl.textContent = 'You win! 🎉';
   } else if (current.board.winner !== null) {
     statusEl.textContent = `${oppDisplay} wins!`;
   } else if (current.board.turn === mySeat) {
@@ -544,6 +551,20 @@ function renderUI() {
   engine.render(boardEl, current.board, mySeat, canAct, handleMove, { animateLast: moveAdvanced });
 
   rematchBtn.disabled = isBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
+
+  // Game over: show a big Rematch button right under the result, and say who goes first next.
+  const gameOver = bothSeated && !isBlocked && current.board.winner !== null;
+  resultRow.hidden = !gameOver;
+  rematchBtn.classList.toggle('hidden-for-result', gameOver);
+  if (gameOver) {
+    const nextStarter = 1 - current.startingSeat;
+    const starterName = nextStarter === mySeat
+      ? 'You go'
+      : `${sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '') || 'Opponent'} goes`;
+    resultHint.textContent = `${starterName} first next`;
+    resultRematchBtn.disabled = mySeat === -1 || !opponentOnline;
+    resultRematchBtn.title = opponentOnline ? '' : 'Waiting for the other player to come back';
+  }
 }
 
 // Subscribe to live updates
@@ -642,11 +663,14 @@ selectorEl.addEventListener('click', e => {
   });
 });
 
-rematchBtn.addEventListener('click', () => {
+function startRematch() {
   if (roomFullBlocked) return;
   const current = match.get();
   if (getMySeat(current.seats) === -1) return;
   if (!stateSettled()) return;
+  if (current.moveCount > 0 && current.board.winner === null) {
+    if (!confirm('End this game and start a new one?')) return;
+  }
   const nextStarter = 1 - current.startingSeat;
   const engine = GAMES[current.gameId];
 
@@ -656,7 +680,10 @@ rematchBtn.addEventListener('click', () => {
     moveCount: 0,
     board: engine.initialState(nextStarter)
   });
-});
+}
+
+rematchBtn.addEventListener('click', startRematch);
+resultRematchBtn.addEventListener('click', startRematch);
 
 // iOS Safari background freeze/thaw recovery
 document.addEventListener('visibilitychange', () => {
