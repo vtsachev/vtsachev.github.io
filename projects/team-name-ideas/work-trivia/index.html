@@ -60,12 +60,15 @@ body[data-tab="college"]{--acc:var(--a-college)}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%;scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+html{-webkit-text-size-adjust:100%}
+html.hasbar{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+html.hasbar body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.45;overflow-wrap:break-word}
-.wrap{max-width:900px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:900px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left))}
+@media (min-width:1100px){.wrap{max-width:1120px}}
 h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;text-transform:uppercase;letter-spacing:.01em}
-h1{font-size:clamp(2rem,10vw,3.6rem);font-weight:800}
+h1{font-size:clamp(1.8rem,8vw,2.7rem);font-weight:800}
 h2{font-size:1.7rem;font-weight:800}
 h3{font-size:1.3rem;font-weight:800}
 p{margin:0}
@@ -73,35 +76,43 @@ p{margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;touch-action:manipulation;min-height:44px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.hd{border-bottom:4px solid var(--ink);padding-bottom:12px}
-.hrow{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
-.lede{color:var(--muted);margin-top:8px;max-width:36em}
+.hd{padding-bottom:2px}
+.hrow{display:flex;gap:12px;justify-content:space-between;align-items:center}
+.lede{color:var(--muted);margin-top:2px;max-width:48em;font-size:.95rem;line-height:1.4}
 .tbtn{flex:0 0 auto;background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:6px 12px;font-weight:700;font-size:.85rem;min-width:44px}
 
 .notice,.shared{background:var(--surface);border:2px solid var(--ink);border-radius:8px;padding:12px 14px;margin-top:14px}
 .shared p{font-weight:700}
 .shared .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 
-.top{padding-top:10px;border-bottom:1px solid var(--line)}
-.tools{display:flex;gap:8px}
-.tools input{flex:1 1 auto;min-width:0}
+.top{padding-top:4px}
 input[type=text],input[type=search],select,textarea{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:9px 12px;min-height:44px;width:100%}
 .btn{background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:8px 16px;font-weight:700}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--edge)}
 a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-.tools .btn{flex:0 0 auto}
-#tabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 12px}
+#tabs{display:flex;flex-wrap:nowrap;gap:4px;padding:3px 3px 6px;margin:0 -3px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+@media (min-width:1100px){#tabs{-webkit-mask-image:none;mask-image:none;overflow-x:visible;flex-wrap:wrap;gap:3px}#tabs .tab{padding:3px 7px;letter-spacing:.02em}}
 @media (max-width:480px){.tab{font-size:1rem;padding:4px 10px}}
-.tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;background:transparent;border:2px solid transparent;border-radius:6px;padding:4px 12px;font-family:var(--display);font-weight:800;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.tab{flex:0 0 auto;scroll-snap-align:start;display:inline-flex;align-items:center;gap:5px;background:transparent;border:2px solid transparent;border-radius:6px;padding:3px 9px;font-family:var(--display);font-weight:800;font-size:1rem;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
 .tab[aria-current="true"]{background:var(--ink);color:var(--bg);box-shadow:inset 0 -4px 0 var(--acc)}
 .tab:not([aria-current="true"]){border-color:var(--line);background:var(--surface)}
 .bd{background:var(--star);color:var(--star-ink);border-radius:999px;padding:0 7px;font:700 .8rem/1.5 var(--body);font-variant-numeric:tabular-nums}
 
-.filters{display:flex;flex-direction:column;gap:6px;margin-top:10px}
-.tabsel{display:none;margin-bottom:10px;font-family:var(--display);font-weight:800;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
-@media (max-width:600px){#tabs{display:none}.tabsel{display:block}}
+.filters{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.srow{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.srow input{flex:1 1 220px;min-width:0;width:auto}
+.srow .fchip{flex:0 0 auto}
+.tgl::after{content:"+";margin-left:8px;font:800 1.2rem/1 var(--display);color:var(--muted)}
+.tgl[aria-expanded="true"]{border-color:var(--ink);background:var(--surface2)}
+.tgl[aria-expanded="true"]::after{content:"\2212"}
+.fline{gap:6px 10px}
+.fgrp{display:flex;gap:6px;align-items:center;flex:0 0 auto}
+.fgrp+.fgrp{border-left:2px solid var(--line);padding-left:10px}
+.vhead{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin:2px 0 0}
+.jumpin{margin-left:auto;font-size:.88rem;color:var(--muted)}
+.tabsel{display:none;margin-bottom:6px;font-family:var(--display);font-weight:800;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
 .frow{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center}
-.flabel{font:800 1rem var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);min-width:4.4rem;flex:0 0 auto}
+.flabel{font:800 1rem var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);flex:0 0 auto}
 .fchip{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:600;white-space:nowrap;flex:0 0 auto}
 .fchip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:700}
 .ff{display:flex;flex-direction:column;gap:2px;flex:1 1 9rem;min-width:0;font-weight:700;font-size:.85rem}
@@ -111,54 +122,51 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 .hint{flex-basis:100%;font-size:.8rem;color:var(--muted)}
 #resCount{font-weight:700;white-space:nowrap}
 #resCount:empty{display:none}
-.cust{margin-top:4px;background:var(--surface);border:2px dashed var(--edge);border-radius:8px;padding:0 12px}
-.cust[open]{padding-bottom:10px}
-.cust summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:700;list-style:none}
-.cust summary::-webkit-details-marker{display:none}
-.cust summary::after{content:"+";margin-left:auto;font:800 1.3rem/1 var(--display);color:var(--muted)}
-.cust[open] summary::after{content:"\2212"}
+.cust{background:var(--surface);border:2px dashed var(--edge);border-radius:8px;padding:10px 12px}
 .cust .frow+.frow{margin-top:8px}
 .lettersel{display:flex;gap:6px;align-items:center;font-weight:700;font-size:.85rem}
 .lettersel select{width:auto;min-width:5.5rem}
 @media (max-width:600px){
-  .wrap{padding-top:10px}
-  h1{font-size:clamp(1.8rem,9vw,2.4rem)}
-  .lede{margin-top:6px;font-size:.95rem;line-height:1.35}
-  .hd{padding-bottom:8px}
-  .top{padding-top:6px}
+  .wrap{padding-top:8px}
+  h1{font-size:clamp(1.6rem,8vw,2.1rem)}
+  .lede{margin-top:0;font-size:.88rem;line-height:1.35}
+  .lede2{display:none}
   .tabsel{margin-bottom:6px}
-  .filters{gap:4px;margin-top:6px}
-  .scrollrow{flex-wrap:nowrap;overflow-x:auto;padding:3px;margin:-3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters{gap:4px;margin-top:0}
+  .srow input{flex:1 1 100%}
+  .srow .fchip{flex:1 1 40%}
+  .scrollrow{flex-wrap:nowrap;overflow-x:auto;padding:3px;margin:-3px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent)}
   .scrollrow::-webkit-scrollbar{display:none}
   .scrollrow>*{flex:0 0 auto}
-  .flabel{min-width:0}
   .ff label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .cust .ff label{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}
-  #viewTitle{margin:12px 0 8px;font-size:1.4rem}
-  main .ssg-links{margin:8px 0 0}
-  main .ssg-links .ssg-h{font-size:.95rem;margin-bottom:2px}
-  main .ssg-links ul{flex-wrap:nowrap;overflow-x:auto;gap:4px 14px;padding:2px;scrollbar-width:none}
-  main .ssg-links a{white-space:nowrap}
+  #tabs{display:none}.tabsel{display:block}
+  .jumpin{font-size:.82rem}
 }
 .linkbtn{background:none;border:0;text-decoration:underline;text-underline-offset:3px;font-weight:600;padding:0 4px}
 
-#idea{margin-top:12px}
+#idea{margin-top:8px}
+#idea:empty{margin:0}
 .idea-card{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--surface2);border-left:8px solid var(--acc);border-radius:6px;padding:10px 14px}
 .idea-card strong{font:800 1.7rem/1.1 var(--display);text-transform:uppercase}
 .idea-card .b{font-size:.8rem;font-weight:700;color:var(--muted)}
 .idea-card .hint{flex-basis:100%}
 
-#viewTitle{margin:14px 0 10px;color:var(--ink)}
-main .ssg-links{margin:14px 0 0}
-.allrow{margin:0 0 6px}
-.group{margin-bottom:14px;content-visibility:auto;contain-intrinsic-size:auto 280px}
+#viewTitle{margin:0;font-size:1.4rem;color:var(--ink)}
+main .ssg-links{margin:12px 0 12px}
+.group[data-pop]{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}
+.group[data-pop] .gh{flex:1 1 240px}
+.group[data-pop] .gbody{flex:0 0 100%}
+.allrow{margin:0;font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.group{margin-bottom:10px;content-visibility:auto;contain-intrinsic-size:auto 280px}
 .gh{margin:0}
-.gbtn{display:flex;width:100%;align-items:center;gap:10px;justify-content:space-between;text-align:left;background:var(--surface);border:2px solid var(--edge);border-left:10px solid var(--acc);border-radius:6px;padding:6px 12px;font:inherit}
+.gbtn{display:flex;width:100%;align-items:center;gap:10px;justify-content:space-between;text-align:left;background:var(--surface);border:2px solid var(--edge);border-left:10px solid var(--acc);border-radius:6px;padding:3px 12px;font:inherit}
 .gt{font-family:var(--display);font-weight:800;font-size:1.3rem;text-transform:uppercase;letter-spacing:.01em;color:var(--acc);min-width:0}
+.gc:empty{display:none}
 .gc{margin-left:auto;font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
 .chev{flex:0 0 auto;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2.5}
 .gbtn[aria-expanded="true"] .chev{transform:rotate(180deg)}
-.gbody{padding-top:10px}
+.gbody{padding-top:6px}
 .terms{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-bottom:8px;font-size:.9rem;color:var(--muted)}
 .term{background:none;border:0;border-bottom:2px dotted var(--acc);padding:0 2px;min-height:44px;font-weight:600;color:var(--ink)}
 .term[aria-expanded="true"]{background:var(--surface2)}
@@ -231,12 +239,15 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 #fb label{display:block;font-weight:700;margin-bottom:4px}
 #fb textarea{resize:vertical}
 
-.bar{position:sticky;bottom:0;z-index:20;background:var(--bar);color:var(--bar-ink);padding:8px max(16px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;transform:translateY(100%);visibility:hidden;background:var(--bar);color:var(--bar-ink);padding:8px max(16px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.bar.on{transform:none;visibility:visible}
+@media (prefers-reduced-motion:no-preference){.bar{transition:transform .25s ease,visibility 0s linear .25s}.bar.on{transition:transform .25s ease}}
 .bar div{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .bar span{font-weight:700;font-variant-numeric:tabular-nums}
 .bar button{background:var(--star);color:var(--star-ink);border:0;border-radius:6px;padding:8px 16px;font-weight:700}
 .bar :focus-visible{outline-color:var(--star)}
-.undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom));z-index:30;width:max-content;max-width:min(92vw,520px);display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 6px 6px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:max-content;max-width:min(92vw,520px);display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 6px 6px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+html.hasbar .undo{bottom:calc(76px + env(safe-area-inset-bottom))}
 .undo:empty{display:none}
 .undo .mini{background:var(--star);color:var(--star-ink);border-color:var(--star);flex:0 0 auto}
 .undo :focus-visible{outline-color:var(--star)}
@@ -284,7 +295,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       <h1>Work &amp; Trivia Team Names</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
-    <p class="lede">Find a name for your sports club, rec league, work team, trivia night, or classroom. Star your favorites, then pick a winner or put the shortlist to a group vote.</p>
+    <p class="lede">Name ideas for sports clubs, rec leagues, work teams, trivia nights and classrooms. <span class="lede2">Star favorites, then pick a winner or put it to a vote.</span></p>
   </header>
 
   <main id="main">
@@ -306,26 +317,13 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
     </div>
 
     <div class="filters" id="filters">
-      <div class="frow fields" role="group" aria-label="Search">
-        <div class="ff"><label for="q">Search names</label>
-          <input type="search" id="q" placeholder="Search names" autocomplete="off" spellcheck="false"></div>
-      </div>
-      <div class="frow scrollrow" role="group" aria-labelledby="vibeL">
-        <span class="flabel" id="vibeL">Vibe</span>
-        <span id="vibes" style="display:contents"></span>
-      </div>
-      <div class="frow scrollrow" role="group" aria-labelledby="audL">
-        <span class="flabel" id="audL">Good for</span>
-        <span id="auds" style="display:contents"></span>
-      </div>
-      <div class="frow scrollrow" role="group" aria-label="More options">
-        <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred</button>
+      <div class="srow" role="group" aria-label="Search and actions">
+        <label class="sr" for="q">Search names</label>
+        <input type="search" id="q" placeholder="Search 800+ names" autocomplete="off" spellcheck="false">
+        <button type="button" class="fchip tgl" id="custTgl" aria-expanded="false" aria-controls="cust">Customize</button>
         <button type="button" class="fchip" id="surprise" title="Shows one random name card you can star. It does not filter the list or pick a winner.">Random idea</button>
-        <button type="button" class="linkbtn" id="clearF" hidden>Clear filters</button>
-        <span id="resCount" role="status" aria-live="polite"></span>
       </div>
-      <details class="cust" id="cust">
-        <summary>Customize with your town or company</summary>
+      <div class="cust" id="cust" role="group" aria-label="Customize with your town or company" hidden>
         <div class="frow fields" role="group" aria-label="Town and name style">
           <div class="ff"><label for="prefix">Town, club or company</label>
             <input type="text" id="prefix" placeholder="Austin" maxlength="30" autocomplete="off"></div>
@@ -337,14 +335,31 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
           <label class="lettersel" id="letterWrap" hidden>Letter <select id="letterSel" aria-label="Starting letter"></select></label>
           <span class="micro" id="letterNote"></span>
         </div>
-      </details>
+      </div>
+      <div class="frow fline scrollrow">
+        <div class="fgrp" role="group" aria-labelledby="vibeL">
+          <span class="flabel" id="vibeL">Vibe</span>
+          <span id="vibes" style="display:contents"></span>
+        </div>
+        <div class="fgrp" role="group" aria-labelledby="audL">
+          <span class="flabel" id="audL">Good for</span>
+          <span id="auds" style="display:contents"></span>
+        </div>
+        <div class="fgrp" id="starGrp" role="group" aria-label="Starred names" hidden>
+          <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred</button>
+        </div>
+      </div>
     </div>
 
     <div id="ideaLive" class="sr" role="status" aria-live="polite"></div>
     <div id="idea"></div>
 
-    <!--SSG:links--><nav class="ssg-links" aria-label="Browse by category"><h2 class="ssg-h">Browse by category</h2><ul><li><a href="../">All name ideas</a></li><li><a href="../animals/">Animal team names</a></li><li><a href="../mythology/">Mythology team names</a></li><li><a href="../power-words/">Power word team names</a></li><li><a href="../funny/">Funny team names</a></li><li><a href="../sports/">Sports pun team names</a></li><li><a href="../around-the-world/">Team names from around the world</a></li><li><a href="../pro-teams/">Pro sports team names</a></li><li><a href="../college/">College team names</a></li></ul></nav><style>.ssg-links{margin:18px 0 6px}.ssg-h{font-size:.95rem;margin:0 0 8px;color:var(--muted)}.ssg-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.ssg-links a{color:var(--ink);font-weight:600;font-size:.9rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:2px solid var(--edge);border-radius:999px;background:var(--surface)}.ssg-links a:hover,.ssg-links a:focus-visible{border-color:var(--ink)}</style><!--/SSG:links-->
-    <h2 id="viewTitle">Work &amp; trivia team names</h2>
+    <div class="vhead">
+      <h2 id="viewTitle">Work &amp; trivia team names</h2>
+      <span id="resCount" role="status" aria-live="polite"></span>
+      <button type="button" class="linkbtn" id="clearF" hidden>Clear filters</button>
+      <button type="button" class="linkbtn jumpin" id="jumpIn">Have your own ideas? Jump to My list <span aria-hidden="true">&#8595;</span></button>
+    </div>
     <div id="names"><!--SSG:names--><p class="lede">Office-friendly names, quiz-night puns, tech jokes and food names for work teams and trivia crews. 94 names in this collection.</p><section class="group" data-k="work|office"><h3 class="gh"><button type="button" class="gbtn" aria-expanded="true" aria-controls="gb0"><span class="gt">Office-friendly</span><span class="gc">94 names</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></h3><div class="gbody" id="gb0"><div class="chips"><div class="chip" data-i="590"><span class="n">Out of Office</span><span class="sr"> · </span><span class="c">auto-reply energy</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="591"><span class="n">Reply All</span><span class="sr"> · </span><span class="c">an office email classic</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="592"><span class="n">Meeting Crashers</span><span class="sr"> · </span><span class="c">pun on wedding crashers, for work teams</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="593"><span class="n">Inbox Zero</span><span class="sr"> · </span><span class="c">the goal that few reach</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="594"><span class="n">Circle Back</span><span class="sr"> · </span><span class="c">corporate phrase for later</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="595"><span class="n">Per My Last Email</span><span class="sr"> · </span><span class="c">a classic passive-aggressive line</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="596"><span class="n">Synergy</span><span class="sr"> · </span><span class="c">a staple of corporate speak</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="597"><span class="n">Deadline Dodgers</span><span class="sr"> · </span><span class="c">those who finish at the last minute</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="598"><span class="n">Coffee Break</span><span class="sr"> · </span><span class="c">the most important part of the day</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="599"><span class="n">Task Force</span><span class="sr"> · </span><span class="c">a team formed for a specific job</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="600"><span class="n">Action Items</span><span class="sr"> · </span><span class="c">what every meeting produces</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="601"><span class="n">Copy That</span><span class="sr"> · </span><span class="c">radio and office acknowledgment</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="602"><span class="n">You&#x27;re on Mute</span><span class="sr"> · </span><span class="c">the most said phrase of video calls</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="603"><span class="n">Cube Farm</span><span class="sr"> · </span><span class="c">a room full of cubicles</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="604"><span class="n">Paper Jam</span><span class="sr"> · </span><span class="c">the printer&#x27;s favourite trick</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="605"><span class="n">Low-Hanging Fruit</span><span class="sr"> · </span><span class="c">the easy wins first</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="606"><span class="n">Touch Base</span><span class="sr"> · </span><span class="c">a corporate way to say catch up</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="607"><span class="n">Q4 Crushers</span><span class="sr"> · </span><span class="c">for the end-of-year push</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="608"><span class="n">Happy Hour</span><span class="sr"> · </span><span class="c">work-friendly tradition for after hours</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="609"><span class="n">Break Room Bandits</span><span class="sr"> · </span><span class="c">for whoever takes the last donut</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="610"><span class="n">Spreadsheet Warriors</span><span class="sr"> · </span><span class="c">for the finance and ops crowd</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="611"><span class="n">Bandwidth</span><span class="sr"> · </span><span class="c">in short supply, as usual</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div></div></div></section><section class="group" data-k="work|trivia"><h3 class="gh"><button type="button" class="gbtn" aria-expanded="true" aria-controls="gb1"><span class="gt">Trivia and quiz</span><span class="gc">94 names</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></h3><div class="gbody" id="gb1"><div class="chips"><div class="chip" data-i="612"><span class="n">Quizzly Bears</span><span class="sr"> · </span><span class="c">pun on grizzly bears, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="613"><span class="n">Les Quizerables</span><span class="sr"> · </span><span class="c">pun on Les Miserables, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="614"><span class="n">Trivia Newton John</span><span class="sr"> · </span><span class="c">pun on Olivia Newton-John, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="615"><span class="n">Quiz Khalifa</span><span class="sr"> · </span><span class="c">pun on Wiz Khalifa, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="616"><span class="n">Quizzard of Oz</span><span class="sr"> · </span><span class="c">pun on the Wizard of Oz, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="617"><span class="n">Know-It-Ales</span><span class="sr"> · </span><span class="c">pun on know-it-alls, for a pub quiz</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="618"><span class="n">Smarty Pints</span><span class="sr"> · </span><span class="c">a pub quiz pun on smarty pants</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="619"><span class="n">Smarty Pants</span><span class="sr"> · </span><span class="c">for the know-it-alls</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="620"><span class="n">Brain Trust</span><span class="sr"> · </span><span class="c">a group of experts</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="621"><span class="n">Know It Owls</span><span class="sr"> · </span><span class="c">owl pun for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="622"><span class="n">Quiz Whizzes</span><span class="sr"> · </span><span class="c">those who know the answers</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="623"><span class="n">Brainiacs</span><span class="sr"> · </span><span class="c">a nickname for the very smart</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="624"><span class="n">Fact Checkers</span><span class="sr"> · </span><span class="c">they verify everything</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="625"><span class="n">Well, Actually</span><span class="sr"> · </span><span class="c">the know-it-all&#x27;s opener</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="626"><span class="n">Question Marks</span><span class="sr"> · </span><span class="c">the team of curiosity</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="627"><span class="n">Answer Machines</span><span class="sr"> · </span><span class="c">for those who answer fast</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="628"><span class="n">Pun Intended</span><span class="sr"> · </span><span class="c">for a team that loves puns</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="629"><span class="n">Wits End</span><span class="sr"> · </span><span class="c">pun for a team that never runs out</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="630"><span class="n">Brainstormers</span><span class="sr"> · </span><span class="c">pun on thinking and weather</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="631"><span class="n">Stumped</span><span class="sr"> · </span><span class="c">when no one knows the answer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="632"><span class="n">Quiz Kids</span><span class="sr"> · </span><span class="c">young minds with answers</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="633"><span class="n">Risky Quizness</span><span class="sr"> · </span><span class="c">pun on risky business, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="634"><span class="n">Quizzy McQuizface</span><span class="sr"> · </span><span class="c">a joke name for a quiz team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="635"><span class="n">Agatha Quiztie</span><span class="sr"> · </span><span class="c">pun on Agatha Christie, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div></div></div></section><section class="group" data-k="work|tech"><h3 class="gh"><button type="button" class="gbtn" aria-expanded="true" aria-controls="gb2"><span class="gt">Tech and gamer</span><span class="gc">94 names</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></h3><div class="gbody" id="gb2"><div class="chips"><div class="chip" data-i="636"><span class="n">Pixels</span><span class="sr"> · </span><span class="c">the tiny dots that make up a screen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="637"><span class="n">Glitches</span><span class="sr"> · </span><span class="c">small errors that cause big laughs</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="638"><span class="n">Firewall</span><span class="sr"> · </span><span class="c">a defence for networks</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="639"><span class="n">Bits and Bytes</span><span class="sr"> · </span><span class="c">a byte is eight bits</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="640"><span class="n">Kernel Panic</span><span class="sr"> · </span><span class="c">a computer&#x27;s version of a meltdown</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="641"><span class="n">404 Not Found</span><span class="sr"> · </span><span class="c">the error code for a missing page</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="642"><span class="n">Ctrl Alt Defeat</span><span class="sr"> · </span><span class="c">keyboard pun on Ctrl Alt Delete</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="643"><span class="n">Buffer Overflow</span><span class="sr"> · </span><span class="c">a classic software bug</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="644"><span class="n">Boot Loop</span><span class="sr"> · </span><span class="c">a restart that never ends</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="645"><span class="n">Blue Screen</span><span class="sr"> · </span><span class="c">the Windows error screen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="646"><span class="n">Syntax Errors</span><span class="sr"> · </span><span class="c">a coding mistake in a name</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="647"><span class="n">Null Pointers</span><span class="sr"> · </span><span class="c">a famous programming bug</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="648"><span class="n">Merge Conflict</span><span class="sr"> · </span><span class="c">every developer&#x27;s headache</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="649"><span class="n">Hot Fix</span><span class="sr"> · </span><span class="c">a quick patch for a live problem</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="650"><span class="n">Lag Spike</span><span class="sr"> · </span><span class="c">a sudden delay online</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="651"><span class="n">Respawn</span><span class="sr"> · </span><span class="c">return to the game after defeat</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="652"><span class="n">Power Ups</span><span class="sr"> · </span><span class="c">a boost in many video games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="653"><span class="n">Game Over</span><span class="sr"> · </span><span class="c">the end screen of an arcade game</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="654"><span class="n">Side Quest</span><span class="sr"> · </span><span class="c">a detour from the main mission</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="655"><span class="n">Critical Hit</span><span class="sr"> · </span><span class="c">a damage bonus in many games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="656"><span class="n">Boss Fight</span><span class="sr"> · </span><span class="c">the big challenge at the end</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="657"><span class="n">Easter Eggs</span><span class="sr"> · </span><span class="c">hidden surprises in software and games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="658"><span class="n">Speed Runners</span><span class="sr"> · </span><span class="c">gamers who finish games as fast as possible</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="659"><span class="n">Binary Beasts</span><span class="sr"> · </span><span class="c">computers count in ones and zeros</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="660"><span class="n">Zero Day</span><span class="sr"> · </span><span class="c">a security flaw not yet fixed</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div></div></div></section><section class="group" data-k="work|food"><h3 class="gh"><button type="button" class="gbtn" aria-expanded="true" aria-controls="gb3"><span class="gt">Food and drink</span><span class="gc">94 names</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></h3><div class="gbody" id="gb3"><div class="chips"><div class="chip" data-i="661"><span class="n">Hot Sauce</span><span class="sr"> · </span><span class="c">adds heat to anything</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="662"><span class="n">Espresso Shots</span><span class="sr"> · </span><span class="c">a small, strong coffee</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="663"><span class="n">Spice Rack</span><span class="sr"> · </span><span class="c">a wall of flavours</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="664"><span class="n">Hot Peppers</span><span class="sr"> · </span><span class="c">rated by the Scoville scale</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="665"><span class="n">Jalapenos</span><span class="sr"> · </span><span class="c">a medium-heat chilli</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="666"><span class="n">Habaneros</span><span class="sr"> · </span><span class="c">a very hot chilli</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="667"><span class="n">Bacon Bits</span><span class="sr"> · </span><span class="c">small and crunchy</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="668"><span class="n">Taco Tuesday</span><span class="sr"> · </span><span class="c">a weekly tradition</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="669"><span class="n">Nacho Average Team</span><span class="sr"> · </span><span class="c">pun on not your average</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="670"><span class="n">Sour Grapes</span><span class="sr"> · </span><span class="c">for bad losers</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="671"><span class="n">Salty Dogs</span><span class="sr"> · </span><span class="c">a name for old sailors</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="672"><span class="n">Cold Brew</span><span class="sr"> · </span><span class="c">coffee steeped in cold water</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="673"><span class="n">Double Shots</span><span class="sr"> · </span><span class="c">two shots of espresso</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="674"><span class="n">Pickle Squad</span><span class="sr"> · </span><span class="c">a team that gets in a pickle</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="675"><span class="n">Big Dill</span><span class="sr"> · </span><span class="c">pickle pun on big deal</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="676"><span class="n">Sprinkles</span><span class="sr"> · </span><span class="c">the finishing touch</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="677"><span class="n">Donut Holes</span><span class="sr"> · </span><span class="c">small and sweet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="678"><span class="n">Cinnamon Rolls</span><span class="sr"> · </span><span class="c">warm and sweet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="679"><span class="n">Mac and Cheese</span><span class="sr"> · </span><span class="c">a comfort food duo</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="680"><span class="n">Jelly Beans</span><span class="sr"> · </span><span class="c">small, bright and sweet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="681"><span class="n">Wing Men</span><span class="sr"> · </span><span class="c">pun on chicken wings</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="682"><span class="n">Dumplings</span><span class="sr"> · </span><span class="c">comfort food in many cultures</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="chip" data-i="683"><span class="n">Pot Stickers</span><span class="sr"> · </span><span class="c">pan-fried dumplings</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div></div></div></section><!--/SSG:names--></div>
 
     <section id="mylist" aria-labelledby="mlh">
@@ -402,10 +417,12 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
         <textarea id="fbText" readonly rows="4"></textarea>
       </div>
     </section>
+
+    <!--SSG:links--><nav class="ssg-links" aria-label="Browse by category"><h2 class="ssg-h">Browse by category</h2><ul><li><a href="../">All name ideas</a></li><li><a href="../animals/">Animal team names</a></li><li><a href="../mythology/">Mythology team names</a></li><li><a href="../power-words/">Power word team names</a></li><li><a href="../funny/">Funny team names</a></li><li><a href="../sports/">Sports pun team names</a></li><li><a href="../around-the-world/">Team names from around the world</a></li><li><a href="../pro-teams/">Pro sports team names</a></li><li><a href="../college/">College team names</a></li></ul></nav><style>.ssg-links{margin:18px 0 6px}.ssg-h{font-size:.95rem;margin:0 0 8px;color:var(--muted)}.ssg-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.ssg-links a{color:var(--ink);font-weight:600;font-size:.9rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:2px solid var(--edge);border-radius:999px;background:var(--surface)}.ssg-links a:hover,.ssg-links a:focus-visible{border-color:var(--ink)}</style><!--/SSG:links-->
   </main>
 </div>
 
-<div class="bar"><div><span id="count">0 starred</span><button id="jump" type="button">See my list</button></div></div>
+<div class="bar" id="bar"><div><span id="count">0 starred</span><button id="jump" type="button">See my list</button></div></div>
 <div id="undo" class="undo" role="status" aria-live="polite"></div>
 <div id="pop" class="pop" role="status" hidden></div>
 <section id="poster" aria-hidden="true"></section>
@@ -624,7 +641,7 @@ var DB=C.merge(window.TNP_PACKS||[]);
 var STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
 var CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>';
 var VIBES=[["fierce","Fierce"],["funny","Funny"],["cute","Cute"],["short","Short"]];
-var AUDS=[["kids","Kids-friendly"],["work","Work-safe"],["trivia","Trivia"]];
+var AUDS=[["kids","Kid-friendly"],["work","Work-safe"],["trivia","Trivia night"]];
 var state={tab:"popular",q:"",vibes:{},aud:"any",fam:false,starOnly:false,sameLetter:false,letter:"",favs:[],prefix:"",fmt:"town",winner:""};
 var col={},ideaName="",pending=null,searchTimer=0,prefixTimer=0,lastPopBtn=null,draft=[],bannerSnap=null,undoSnap=null,undoTimer=0,jumpY=null;
 
@@ -667,7 +684,8 @@ function activeLetters(){
   if(state.prefix) return C.lettersOf(state.prefix);
   return state.letter?[state.letter]:[];
 }
-function showPrefix(){$("prefix").value=state.prefix;if(state.prefix) $("cust").open=true;}
+function setCust(o){$("cust").hidden=!o;$("custTgl").setAttribute("aria-expanded",o?"true":"false");}
+function showPrefix(){$("prefix").value=state.prefix;if(state.prefix) setCust(true);}
 
 /* theme */
 var THEMES=["auto","light","dark"];
@@ -726,7 +744,7 @@ function buildModel(){
   secs=secs.filter(function(s){return s.items.length||q;});
   return {secs:secs,total:total};
 }
-function fmtCount(n,m,pop){return (pop?n+" popular picks of 800+ names":n+" name"+(n===1?"":"s"))+" · "+m+" starred";}
+function fmtCount(n,m,pop){return pop?(m>0?m+" starred":""):n+" name"+(n===1?"":"s")+" · "+m+" starred";}
 var moreSeq=0;
 /* Chip = wrapper holding the star toggle (.chip) and, as a sibling, the "+N more" button and its list.
    Hidden " · " separators keep name, origin and note apart for screen readers and textContent. */
@@ -755,7 +773,8 @@ function groupHtml(sec,idx){
   var pop=!state.q&&sec.id==="popular";
   return '<section class="group" data-k="'+esc(key)+'"'+(pop?' data-pop="1"':'')+'><h3 class="gh"><button type="button" class="gbtn" aria-expanded="'+(!closed)+'" aria-controls="'+bid+'">'+
     '<span class="gt">'+esc(sec.h)+'</span><span class="gc">'+fmtCount(sec.items.length,m,pop)+'</span>'+CHEV+'</button></h3>'+
-    '<div class="gbody" id="'+bid+'"'+(closed?' hidden':'')+'>'+(pop?'<p class="allrow"><button type="button" class="linkbtn" data-all="1">Show all 800+ names</button></p>':'')+th+'<div class="chips">'+sec.items.map(chipHtml).join("")+'</div></div></section>';
+    (pop?'<p class="allrow"><span>'+sec.items.length+' popular picks &middot;</span><button type="button" class="linkbtn" data-all="1">Browse all 800+ <span aria-hidden="true">&rarr;</span></button></p>':'')+
+    '<div class="gbody" id="'+bid+'"'+(closed?' hidden':'')+'>'+th+'<div class="chips">'+sec.items.map(chipHtml).join("")+'</div></div></section>';
 }
 function render(){
   closePop();
@@ -836,7 +855,16 @@ function syncChips(){
 }
 function sync(){
   draft=[];
-  save();syncChips();updateTabs();renderList();syncIdea();
+  save();var ch=updateStarChip();syncChips();updateTabs();renderList();syncIdea();
+  if(ch) render();
+}
+/* The Starred filter only exists once something is starred. */
+function updateStarChip(){
+  var none=state.favs.length===0,ch=false;
+  if(none&&state.starOnly){state.starOnly=false;ch=true;}
+  $("starOnly").setAttribute("aria-pressed",state.starOnly?"true":"false");
+  $("starGrp").hidden=none;
+  return ch;
 }
 /* Anonymous usage counts (GoatCounter).
    Only fixed event names are sent: which category, which button. Never the names
@@ -936,6 +964,8 @@ function renderList(forceKey){
   var n=state.favs.length,ae=document.activeElement,key=forceKey||null,has=n>0;
   if(!key&&ae&&ae.getAttribute&&$("picks").contains(ae)) key=ae.getAttribute("data-fk");
   $("count").textContent=n+" starred";
+  $("bar").className=has?"bar on":"bar";
+  document.documentElement.className=has?"hasbar":"";
   $("emptyState").hidden=has;
   $("mlhint").hidden=!has;
   $("mlhint").textContent=has?"Choose the one your team picks with Winner, or let the app pick or draw teams. Send the list to a group vote, or save, share or print it when you are done.":"";
@@ -1308,7 +1338,10 @@ $("prefix").addEventListener("input",function(){
 });
 $("ownAdd").addEventListener("click",addOwn);
 $("own").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();addOwn();}});
-$("jump").addEventListener("click",function(){jumpY=window.pageYOffset;$("mylist").scrollIntoView({block:"start"});$("mlh").focus({preventScroll:true});});
+function jumpList(){jumpY=window.pageYOffset;$("mylist").scrollIntoView({block:"start"});$("mlh").focus({preventScroll:true});}
+$("jump").addEventListener("click",jumpList);
+$("jumpIn").addEventListener("click",jumpList);
+$("custTgl").addEventListener("click",function(){setCust($("cust").hidden);});
 $("back").addEventListener("click",function(){
   var y=jumpY,vt=$("viewTitle");jumpY=null;track("back-to-names");
   if(y!==null){try{window.scrollTo({top:y});}catch(e){window.scrollTo(0,y);}}
@@ -1317,7 +1350,7 @@ $("back").addEventListener("click",function(){
 });
 
 /* init */
-buildTabs();buildLetters();buildVibes();buildAuds();load();buildFmt();
+buildTabs();buildLetters();buildVibes();buildAuds();load();buildFmt();updateStarChip();
 $("viewTitle").setAttribute("tabindex","-1");
 showPrefix();
 var loadErr=window.TNP_LOADERR||0;
