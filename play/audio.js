@@ -20,7 +20,6 @@ export function unlockAudio() {
   if (muted) return;
   const ac = ensureContext();
   if (!ac) return;
-  // Play silent 1-sample buffer to unlock Web Audio on iOS Safari
   const buf = ac.createBuffer(1, 1, 22050);
   const src = ac.createBufferSource();
   src.buffer = buf;
@@ -52,7 +51,41 @@ function playTone({ freq, endFreq = freq, type = 'triangle', duration = 0.065, g
   osc.stop(start + duration + 0.01);
 }
 
-export function playMoveSound(gameId, seat, dropRows = 1) {
+function playCaptureSnap(delay = 0) {
+  const ac = ensureContext();
+  if (!ac) return;
+
+  const start = ac.currentTime + delay;
+  const sampleCount = Math.max(1, Math.floor(ac.sampleRate * 0.035));
+  const buffer = ac.createBuffer(1, sampleCount, ac.sampleRate);
+  const data = buffer.getChannelData(0);
+
+  for (let i = 0; i < sampleCount; i++) {
+    const env = Math.pow(1 - i / sampleCount, 2.5);
+    data[i] = (Math.random() * 2 - 1) * env;
+  }
+
+  const noise = ac.createBufferSource();
+  noise.buffer = buffer;
+
+  const filter = ac.createBiquadFilter();
+  filter.type = 'bandpass';
+  filter.frequency.setValueAtTime(1850, start);
+  filter.Q.setValueAtTime(2.4, start);
+
+  const amp = ac.createGain();
+  amp.gain.setValueAtTime(0.0001, start);
+  amp.gain.exponentialRampToValueAtTime(0.16, start + 0.004);
+  amp.gain.exponentialRampToValueAtTime(0.0001, start + 0.035);
+
+  noise.connect(filter);
+  filter.connect(amp);
+  amp.connect(ac.destination);
+  noise.start(start);
+  noise.stop(start + 0.04);
+}
+
+export function playMoveSound(gameId, seat, dropRows = 1, isCapture = false) {
   if (muted) return;
   if (gameId === 'connect4') {
     const settleDelay = Math.min(0.28, (90 + dropRows * 28) / 1000);
@@ -67,11 +100,14 @@ export function playMoveSound(gameId, seat, dropRows = 1) {
   } else if (gameId === 'chess') {
     playTone({
       freq: seat === 0 ? 290 : 250,
-      endFreq: 165,
+      endFreq: isCapture ? 135 : 165,
       type: 'triangle',
-      duration: 0.07,
-      gain: 0.13
+      duration: isCapture ? 0.08 : 0.07,
+      gain: isCapture ? 0.15 : 0.13
     });
+    if (isCapture) {
+      playCaptureSnap(0.012);
+    }
   } else {
     playTone({
       freq: seat === 0 ? 420 : 520,
@@ -83,9 +119,15 @@ export function playMoveSound(gameId, seat, dropRows = 1) {
   }
 }
 
+export function playCheckSound() {
+  if (muted) return;
+  playTone({ freq: 587.33, type: 'triangle', duration: 0.085, gain: 0.11, delay: 0.05 });
+  playTone({ freq: 440, type: 'triangle', duration: 0.12, gain: 0.11, delay: 0.145 });
+}
+
 export function playWinSound() {
   if (muted) return;
-  const notes = [523.25, 659.25, 783.99]; // C5 - E5 - G5
+  const notes = [523.25, 659.25, 783.99];
   notes.forEach((freq, idx) => {
     playTone({
       freq,

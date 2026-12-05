@@ -487,14 +487,14 @@ button:disabled {
   grid-template-columns: repeat(8, 1fr);
   grid-template-rows: repeat(8, 1fr);
   border: 2px solid var(--border-strong);
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.16);
 }
 
 .chess-sq {
   border: none;
-  padding: 10%;
+  padding: 11%;
   margin: 0;
   position: relative;
   display: flex;
@@ -508,6 +508,34 @@ button:disabled {
 
 .chess-sq.dark {
   background: var(--chess-dark);
+}
+
+.chess-coord {
+  position: absolute;
+  font-size: clamp(0.5rem, 1.5vw, 0.62rem);
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.chess-rank {
+  top: 2px;
+  left: 3px;
+}
+
+.chess-file {
+  bottom: 2px;
+  right: 3px;
+}
+
+.chess-sq.light .chess-coord {
+  color: #4a3f33;
+}
+
+.chess-sq.dark .chess-coord {
+  color: #fffaf0;
 }
 
 .chess-sq.last-move::before {
@@ -531,6 +559,11 @@ button:disabled {
   background: var(--chess-check);
 }
 
+/* Pulse only while the game is still on (not on the final checkmate position) */
+.chess-sq.check-king:not(.win-cell) {
+  animation: check-pulse 900ms ease-in-out infinite;
+}
+
 .chess-sq.win-cell {
   box-shadow: inset 0 0 0 3px var(--win-ring);
 }
@@ -540,13 +573,13 @@ button:disabled {
   width: 30%;
   height: 30%;
   border-radius: 50%;
-  background: rgba(28, 27, 25, 0.34);
+  background: rgba(28, 27, 25, 0.36);
   pointer-events: none;
   z-index: 2;
 }
 
 .chess-sq.legal-capture {
-  box-shadow: inset 0 0 0 3px rgba(217, 56, 41, 0.75);
+  box-shadow: inset 0 0 0 3px rgba(217, 56, 41, 0.82);
 }
 
 .chess-piece {
@@ -554,23 +587,56 @@ button:disabled {
   height: 100%;
   position: relative;
   z-index: 1;
-  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.25));
+  filter: drop-shadow(0 1.5px 1.5px rgba(0, 0, 0, 0.28));
 }
 
 .chess-piece.piece-w {
-  fill: var(--chess-white-fill);
-  stroke: var(--chess-white-stroke);
-  stroke-width: 2.2;
+  fill: #fffdf8;
+  stroke: #231f1c;
+  stroke-width: 2.3;
+  stroke-linejoin: round;
 }
 
 .chess-piece.piece-b {
-  fill: var(--chess-black-fill);
-  stroke: var(--chess-black-stroke);
+  fill: #262930;
+  stroke: #d5dce6;
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+}
+
+.chess-piece .chess-detail {
+  fill: none;
   stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+
+.chess-piece.piece-w .chess-detail {
+  stroke: #231f1c;
+}
+
+.chess-piece.piece-b .chess-detail {
+  stroke: #d5dce6;
+}
+
+.chess-piece .chess-eye {
+  stroke: none;
+}
+
+.chess-piece.piece-w .chess-eye {
+  fill: #231f1c;
+}
+
+.chess-piece.piece-b .chess-eye {
+  fill: #f5b800;
 }
 
 .chess-sq.just-placed .chess-piece {
-  animation: win-pop 200ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: piece-hop 180ms cubic-bezier(0.22, 1.15, 0.36, 1) both;
+}
+
+.chess-sq.capture-hit {
+  animation: capture-nudge 200ms ease-out both;
 }
 
 .chess-promo-bar {
@@ -597,6 +663,36 @@ button:disabled {
   padding: 8px 4px;
   font-size: 1.6rem;
   line-height: 1;
+}
+
+@keyframes piece-hop {
+  0% {
+    transform: translateY(-5px) scale(0.94);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes capture-nudge {
+  0% {
+    transform: scale(1.08);
+  }
+  50% {
+    transform: scale(0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes check-pulse {
+  0%, 100% {
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.4);
+  }
+  50% {
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.95);
+  }
 }
 
 /* Desktop/Trackpad-only Hover Previews (prevents sticky hover on iOS touch) */
@@ -652,7 +748,9 @@ button:disabled {
   .c4-cell.just-dropped .c4-disc,
   .ttt-cell.win-cell,
   .c4-cell.win-cell .c4-disc,
-  .chess-sq.just-placed .chess-piece {
+  .chess-sq.just-placed .chess-piece,
+  .chess-sq.capture-hit,
+  .chess-sq.check-king:not(.win-cell) {
     animation: none !important;
     stroke-dashoffset: 0 !important;
   }
