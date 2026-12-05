@@ -3,15 +3,18 @@
 // Hands short-lived Cloudflare TURN credentials to the /play/ page, with three guards:
 //   1. Turnstile: only a real browser on tsachev.us gets credentials.
 //   2. Monthly cap: stops issuing once this month's TURN egress passes CAP_GB (fails closed).
-//   3. Credentials expire after one hour.
+//   3. Daily limit: at most DAILY_MAX credentials per UTC day (counted in KV; approximate).
+//   4. Credentials expire after one hour.
 // Secrets (Worker > Settings > Variables and Secrets):
 //   TURN_KEY_ID, TURN_KEY_API_TOKEN   from Realtime > TURN Server
 //   TURNSTILE_SECRET                  from Turnstile > play-turn widget
 //   CF_ANALYTICS_TOKEN                API token with Account Analytics: Read
+// Binding: LIMITS = KV namespace play-turn-limits (Worker > Settings > Bindings)
 // Kill switch: delete the TURN key in the dashboard.
 const ACCOUNT_ID = 'c10bdc6181cf50e6dd8299c878a9a778';
 const CAP_GB = 500;
 const TTL_SECONDS = 3600;
+const DAILY_MAX = 100;
 const ALLOWED = /^https:\/\/tsachev\.us$/;
 const HOSTS = ['tsachev.us'];
 let usageCache = { at: 0, bytes: null };
@@ -48,7 +51,7 @@ export default {
     const reply = (body, status) => Response.json(body, { status, headers: cors });
     if (request.method === 'OPTIONS') return new Response(null, { headers: cors });
     if (request.method !== 'POST' || !ALLOWED.test(origin)) return reply({ error: 'forbidden' }, 403);
-    if (!env.TURN_KEY_ID || !env.TURN_KEY_API_TOKEN || !env.TURNSTILE_SECRET || !env.CF_ANALYTICS_TOKEN) return reply({ error: 'not configured' }, 503);
+    if (!env.TURN_KEY_ID || !env.TURN_KEY_API_TOKEN || !env.TURNSTILE_SECRET || !env.CF_ANALYTICS_TOKEN || !env.LIMITS) return reply({ error: 'not configured' }, 503);
     let token = '';
     try { token = (await request.json()).token || ''; } catch {}
     const check = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
@@ -60,6 +63,9 @@ export default {
     let used;
     try { used = await monthEgressBytes(env); } catch { return reply({ error: 'usage unavailable' }, 503); }
     if (used >= CAP_GB * 1e9) return reply({ error: 'monthly cap reached' }, 503);
+    const dayKey = 'issued:' + new Date().toISOString().slice(0, 10);
+    const issued = parseInt((await env.LIMITS.get(dayKey)) || '0', 10);
+    if (issued >= DAILY_MAX) return reply({ error: 'daily limit reached' }, 503);
     const res = await fetch(`https://rtc.live.cloudflare.com/v1/turn/keys/${env.TURN_KEY_ID}/credentials/generate-ice-servers`, {
       method: 'POST',
       headers: { Authorization: `Bearer ${env.TURN_KEY_API_TOKEN}`, 'Content-Type': 'application/json' },
@@ -67,6 +73,7 @@ export default {
     });
     if (!res.ok) return reply({ error: 'turn upstream ' + res.status }, 502);
     const data = await res.json();
+    await env.LIMITS.put(dayKey, String(issued + 1), { expirationTtl: 172800 });
     return reply({ iceServers: data.iceServers }, 200);
   }
 };
