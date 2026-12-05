@@ -1,6 +1,7 @@
 import { joinRoom, setRelayConnectivity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
 import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
+import { ChessEngine } from './engines/chess.js';
 import {
   unlockAudio,
   playMoveSound,
@@ -74,7 +75,8 @@ async function fetchTurnServers() {
 
 const GAMES = {
   tictactoe: TicTacToe,
-  connect4: Connect4
+  connect4: Connect4,
+  chess: ChessEngine
 };
 
 const ADJECTIVES = [
@@ -588,6 +590,8 @@ function renderUI() {
 
   // Status text
   const oppDisplay = (opponentId && sanitizeName(onlineMap[opponentId]?.name || '')) || 'Opponent';
+  const isChess = current.gameId === 'chess';
+  const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
   statusEl.classList.remove('muted');
   if (isBlocked) {
     statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
@@ -605,13 +609,13 @@ function renderUI() {
   } else if (current.board.winner === 'draw') {
     statusEl.textContent = "It's a draw!";
   } else if (current.board.winner === mySeat) {
-    statusEl.textContent = 'You win! 🎉';
+    statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : 'You win! 🎉';
   } else if (current.board.winner !== null) {
-    statusEl.textContent = `${oppDisplay} wins!`;
+    statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${oppDisplay} wins!`;
   } else if (current.board.turn === mySeat) {
-    statusEl.textContent = `Your turn (${engine.seatLabels[mySeat]})`;
+    statusEl.textContent = `${checkPrefix}Your turn (${engine.seatLabels[mySeat]})`;
   } else {
-    statusEl.textContent = `${oppDisplay}'s turn…`;
+    statusEl.textContent = `${checkPrefix}${oppDisplay}'s turn…`;
     statusEl.classList.add('muted');
   }
 
@@ -651,11 +655,15 @@ function renderUI() {
   resultRow.hidden = !gameOver;
   rematchBtn.classList.toggle('hidden-for-result', gameOver);
   if (gameOver) {
-    const nextStarter = 1 - current.startingSeat;
-    const starterName = nextStarter === mySeat
-      ? 'You go'
-      : `${sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '') || 'Opponent'} goes`;
-    resultHint.textContent = `${starterName} first next`;
+    if (isChess) {
+      resultHint.textContent = mySeat === 1 ? 'You play White next' : 'You play Black next';
+    } else {
+      const nextStarter = 1 - current.startingSeat;
+      const starterName = nextStarter === mySeat
+        ? 'You go'
+        : `${sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '') || 'Opponent'} goes`;
+      resultHint.textContent = `${starterName} first next`;
+    }
     resultRematchBtn.disabled = mySeat === -1 || !opponentOnline;
     resultRematchBtn.title = opponentOnline ? '' : 'Waiting for the other player to come back';
   }
@@ -766,9 +774,22 @@ function startRematch() {
   if (current.moveCount > 0 && current.board.winner === null) {
     if (!confirm('End this game and start a new one?')) return;
   }
-  const nextStarter = 1 - current.startingSeat;
   const engine = GAMES[current.gameId];
 
+  if (current.gameId === 'chess') {
+    // White always moves first, so swap the players (and their scores) to alternate colours.
+    match.set({
+      ...current,
+      seats: [current.seats[1], current.seats[0]],
+      scores: [current.scores[1], current.scores[0]],
+      startingSeat: 0,
+      moveCount: 0,
+      board: engine.initialState(0)
+    });
+    return;
+  }
+
+  const nextStarter = 1 - current.startingSeat;
   match.set({
     ...current,
     startingSeat: nextStarter,

@@ -64,6 +64,14 @@ export function playMoveSound(gameId, seat, dropRows = 1) {
       gain: 0.14,
       delay: settleDelay
     });
+  } else if (gameId === 'chess') {
+    playTone({
+      freq: seat === 0 ? 290 : 250,
+      endFreq: 165,
+      type: 'triangle',
+      duration: 0.07,
+      gain: 0.13
+    });
   } else {
     playTone({
       freq: seat === 0 ? 420 : 520,
