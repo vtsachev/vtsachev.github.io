@@ -214,6 +214,15 @@ button:disabled {
 
 .seat-card.active-turn {
   background: var(--surface-muted);
+  box-shadow: inset 0 0 0 2px var(--text-muted);
+}
+
+#seat-0.active-turn {
+  box-shadow: inset 0 0 0 2px var(--p0-color);
+}
+
+#seat-1.active-turn {
+  box-shadow: inset 0 0 0 2px var(--p1-color);
 }
 
 .seat-marker {
@@ -277,6 +286,15 @@ button:disabled {
   max-height: 56dvh;
   margin: auto;
   display: grid;
+}
+
+/* Dim the board slightly while it isn't your turn */
+#board {
+  transition: opacity 0.15s ease;
+}
+
+#board.waiting {
+  opacity: 0.82;
 }
 
 /* Tic-Tac-Toe Board */
@@ -350,6 +368,27 @@ button:disabled {
 
 .c4-cell.seat-1 {
   background: var(--p1-disc);
+}
+
+.c4-cell.last-move.seat-0,
+.c4-cell.last-move.seat-1 {
+  animation: c4-drop 0.18s ease-in;
+}
+
+@keyframes c4-drop {
+  from {
+    transform: translateY(-180%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c4-cell.last-move.seat-0,
+  .c4-cell.last-move.seat-1 {
+    animation: none;
+  }
 }
 
 .c4-cell.last-move::after {

@@ -1,4 +1,4 @@
-import { joinRoom } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
+import { joinRoom, setRelayConnectivity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
 import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
 
@@ -166,9 +166,34 @@ const room = joinRoom(roomConfig, roomCode);
 const presence = room.makeUserState('presence', { online: false, joinedAt: 0 });
 presence.set({ online: true, joinedAt: Date.now() });
 
-const match = room.makeState('match', createInitialMatch(), {
+// Keep a local copy of the match per room so a reload restores the board and seats
+// even before (or without) the other player's copy arriving.
+const SAVE_KEY = `play:match:${roomCode}`;
+function loadSavedMatch() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+    return isValidMatch(saved) ? saved : null;
+  } catch {
+    return null;
+  }
+}
+
+const match = room.makeState('match', loadSavedMatch() || createInitialMatch(), {
   validate: isValidMatch
 });
+
+// Don't write the shared match until we have either received a real copy of it
+// (getMeta() is non-null) or waited long enough to know nobody else holds one.
+// Writing earlier would replace the other player's board and seats with our blank state.
+const SYNC_GRACE_MS = 3000;
+const startedAt = Date.now();
+function stateSettled() {
+  return match.getMeta() !== null || Date.now() - startedAt >= SYNC_GRACE_MS;
+}
+setTimeout(() => {
+  tryClaimSeat();
+  renderUI();
+}, SYNC_GRACE_MS + 100);
 
 let myId = null;
 let roomFullBlocked = false;
@@ -193,6 +218,7 @@ function tryClaimSeat() {
   if (!myId || roomFullBlocked) return;
   const current = match.get();
   if (current.seats.includes(myId)) return;
+  if (!stateSettled()) return;
 
   const onlineIds = Object.keys(presence.getAll());
   // If another peer is already in the room and holds Seat 0, take Seat 1.
@@ -320,12 +346,14 @@ function renderUI() {
 
   const canAct =
     !roomFullBlocked &&
+    stateSettled() &&
     (mySeat === 0 || mySeat === 1) &&
     bothSeated &&
     current.board.winner === null &&
     current.board.turn === mySeat;
 
   engine.render(boardEl, current.board, mySeat, canAct, handleMove);
+  boardEl.classList.toggle('waiting', !canAct && current.board.winner === null);
 
   rematchBtn.disabled = roomFullBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
 }
@@ -336,7 +364,12 @@ presence.onChange(() => {
   renderUI();
 });
 
-match.onChange(() => {
+match.onChange(value => {
+  try {
+    localStorage.setItem(SAVE_KEY, JSON.stringify(value));
+  } catch {
+    // Storage full or blocked: the game still works, only reload recovery is lost.
+  }
   tryClaimSeat();
   renderUI();
 });
@@ -399,6 +432,10 @@ selectorEl.addEventListener('click', e => {
   const current = match.get();
   if (!GAMES[targetGame] || current.gameId === targetGame) return;
   if (getMySeat(current.seats) === -1 && current.seats[0] && current.seats[1]) return;
+  if (!stateSettled()) return;
+  if (current.moveCount > 0 && current.board.winner === null) {
+    if (!confirm(`End the current game and switch to ${GAMES[targetGame].name}?`)) return;
+  }
 
   match.set({
     ...current,
@@ -413,6 +450,7 @@ rematchBtn.addEventListener('click', () => {
   if (roomFullBlocked) return;
   const current = match.get();
   if (getMySeat(current.seats) === -1) return;
+  if (!stateSettled()) return;
   const nextStarter = 1 - current.startingSeat;
   const engine = GAMES[current.gameId];
 
@@ -427,7 +465,10 @@ rematchBtn.addEventListener('click', () => {
 // iOS Safari background freeze/thaw recovery
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
-    room.setRelayConnectivity?.('auto');
+    // Force relay sockets to reconnect (iOS may have marked them offline while asleep),
+    // then hand control back to Trystero's automatic online/offline handling.
+    setRelayConnectivity('online');
+    setRelayConnectivity('auto');
     presence.set({ online: true, joinedAt: Date.now() });
     tryClaimSeat();
     renderUI();
