@@ -1,8 +1,17 @@
 import { joinRoom, setRelayConnectivity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
 import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
+import {
+  unlockAudio,
+  playMoveSound,
+  playWinSound,
+  playDrawSound,
+  isMuted,
+  toggleMute
+} from './audio.js';
 
 const APP_ID = 'tsachev.us/play-v1';
+const NAME_STORAGE_KEY = 'play:name';
 // Short-lived Cloudflare TURN credentials, served by the play-turn Worker (source: ./turn-worker.js).
 // TURN relays moves when two devices can't reach each other directly (same router, cellular NAT).
 // The Worker only answers browsers that pass a Cloudflare Turnstile check (no clicks needed).
@@ -117,10 +126,88 @@ function isValidMatch(next) {
   return true;
 }
 
+function sanitizeName(raw) {
+  if (typeof raw !== 'string') return '';
+  return raw.trim().replace(/\s+/g, ' ').slice(0, 14);
+}
+
+function celebrateWin(targetEl) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const rect = targetEl.getBoundingClientRect();
+  if (rect.width === 0 || rect.height === 0) return;
+
+  const canvas = document.createElement('canvas');
+  canvas.className = 'confetti-canvas';
+  const pad = 32;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = rect.width + pad * 2;
+  const h = rect.height + pad * 2;
+
+  canvas.style.left = `${rect.left - pad}px`;
+  canvas.style.top = `${rect.top - pad}px`;
+  canvas.style.width = `${w}px`;
+  canvas.style.height = `${h}px`;
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+  document.body.appendChild(canvas);
+
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+
+  const colors = ['#d93829', '#f5b800', '#1f5eff', '#179b52'];
+  const particles = Array.from({ length: 28 }, (_, i) => {
+    const angle = (Math.PI * 2 * i) / 28 + (Math.random() - 0.5) * 0.4;
+    const speed = 2.6 + Math.random() * 3.4;
+    return {
+      x: w / 2,
+      y: h / 2,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed - 2.2,
+      size: 5 + Math.random() * 4,
+      rot: Math.random() * Math.PI,
+      vRot: (Math.random() - 0.5) * 0.25,
+      color: colors[i % colors.length]
+    };
+  });
+
+  const start = performance.now();
+  const duration = 1150;
+
+  function frame(now) {
+    const elapsed = now - start;
+    if (elapsed >= duration) {
+      canvas.remove();
+      return;
+    }
+    const alpha = Math.max(0, 1 - elapsed / duration);
+    ctx.clearRect(0, 0, w, h);
+    ctx.globalAlpha = alpha;
+
+    for (const p of particles) {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.14;
+      p.vx *= 0.985;
+      p.rot += p.vRot;
+
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.66);
+      ctx.restore();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  requestAnimationFrame(frame);
+}
+
 // DOM Elements
 const roomBadgeEl = document.getElementById('room-badge');
 const connDotEl = document.getElementById('conn-dot');
 const newRoomBtn = document.getElementById('new-room-btn');
+const muteBtn = document.getElementById('mute-btn');
 const inviteBtn = document.getElementById('invite-btn');
 const selectorEl = document.getElementById('game-selector');
 const statusEl = document.getElementById('status-banner');
@@ -142,7 +229,18 @@ const seatEls = [
   }
 ];
 
+function syncMuteButton() {
+  const muted = isMuted();
+  muteBtn.textContent = muted ? '🔇' : '🔊';
+  muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+  muteBtn.title = muted ? 'Unmute sound' : 'Mute sound';
+}
+syncMuteButton();
+
+document.addEventListener('pointerdown', unlockAudio, { once: true, passive: true });
+
 const roomCode = resolveRoomCode();
+let myName = sanitizeName(localStorage.getItem(NAME_STORAGE_KEY) || '');
 roomBadgeEl.textContent = roomCode;
 
 window.addEventListener('hashchange', () => {
@@ -163,8 +261,12 @@ if (turnServers.length > 0) {
 
 const room = joinRoom(roomConfig, roomCode);
 
-const presence = room.makeUserState('presence', { online: false, joinedAt: 0 });
-presence.set({ online: true, joinedAt: Date.now() });
+const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '' });
+const myJoinedAt = Date.now();
+function publishPresence() {
+  presence.set({ online: true, joinedAt: myJoinedAt, name: myName });
+}
+publishPresence();
 
 // Keep a local copy of the match per room so a reload restores the board and seats
 // even before (or without) the other player's copy arriving.
@@ -208,6 +310,8 @@ function notePeers() {
 let myId = null;
 let roomFullBlocked = false;
 let connectFailed = false;
+let lastObservedGameId = null;
+let lastObservedMoveCount = 0;
 
 room.onError(err => {
   if (err?.code === 'room-full' && Object.keys(room.getPeers()).length === 0) {
@@ -287,6 +391,35 @@ function handleMove(moveInput) {
   });
 }
 
+function promptRename() {
+  const entered = prompt('Your name (shown to the other player):', myName);
+  if (entered === null) return;
+  myName = sanitizeName(entered);
+  if (myName) {
+    localStorage.setItem(NAME_STORAGE_KEY, myName);
+  } else {
+    localStorage.removeItem(NAME_STORAGE_KEY);
+  }
+  publishPresence();
+  renderUI();
+}
+
+for (let s = 0; s < 2; s++) {
+  const cardEl = seatEls[s].card;
+  cardEl.addEventListener('click', () => {
+    const current = match.get();
+    if (getMySeat(current.seats) === s) {
+      promptRename();
+    }
+  });
+  cardEl.addEventListener('keydown', e => {
+    if ((e.key === 'Enter' || e.key === ' ') && getMySeat(match.get().seats) === s) {
+      e.preventDefault();
+      promptRename();
+    }
+  });
+}
+
 function renderUI() {
   const current = match.get();
   const engine = GAMES[current.gameId];
@@ -297,8 +430,40 @@ function renderUI() {
   const opponentId = opponentSeat !== -1 ? current.seats[opponentSeat] : null;
   const opponentOnline = Boolean(opponentId && onlineMap[opponentId]);
 
-  // Connection dot
+  // Detect a live move (one move further in the same game) vs. initial load, sync or reset,
+  // so sounds and animations only play for moves made while watching.
+  const gameChanged = lastObservedGameId !== null && current.gameId !== lastObservedGameId;
+  const moveAdvanced =
+    lastObservedGameId !== null && !gameChanged && current.moveCount === lastObservedMoveCount + 1;
+  if (myId) {
+    lastObservedGameId = current.gameId;
+    lastObservedMoveCount = current.moveCount;
+  }
+
+  if (moveAdvanced) {
+    const moverSeat = current.board.winner !== null
+      ? (current.board.winner === 'draw' ? current.board.turn : current.board.winner)
+      : 1 - current.board.turn;
+    const dropRows = current.gameId === 'connect4' && Number.isInteger(current.board.lastMove)
+      ? Math.floor(current.board.lastMove / 7) + 1
+      : 1;
+
+    playMoveSound(current.gameId, moverSeat, dropRows);
+
+    if (current.board.winner === 0 || current.board.winner === 1) {
+      playWinSound();
+      if (current.board.winner === mySeat) {
+        celebrateWin(boardEl);
+      }
+    } else if (current.board.winner === 'draw') {
+      playDrawSound();
+    }
+  }
+
+  // Connection dot & room-full button highlight
+  const isBlocked = roomFullBlocked || (bothSeated && mySeat === -1);
   connDotEl.classList.toggle('online', bothSeated && opponentOnline);
+  newRoomBtn.classList.toggle('attention', isBlocked);
 
   // Game selector buttons
   for (const btn of selectorEl.querySelectorAll('[data-game]')) {
@@ -308,9 +473,12 @@ function renderUI() {
   // Score cards
   for (let s = 0; s < 2; s++) {
     const ui = seatEls[s];
+    const holderId = current.seats[s];
+    const holderName = holderId ? sanitizeName(onlineMap[holderId]?.name || '') : '';
+    const isMe = mySeat === s;
+
     ui.marker.textContent = engine.seatBadges[s];
     ui.score.textContent = String(current.scores[s]);
-    const isMe = mySeat === s;
     ui.card.classList.toggle('is-me', isMe);
     ui.card.classList.toggle(
       'active-turn',
@@ -318,17 +486,22 @@ function renderUI() {
     );
 
     if (isMe) {
-      ui.label.textContent = `You (${engine.seatLabels[s]})`;
-    } else if (current.seats[s]) {
-      ui.label.textContent = `Opponent`;
+      ui.label.textContent = `${myName || 'You'} (${engine.seatLabels[s]})`;
+      ui.card.setAttribute('role', 'button');
+      ui.card.setAttribute('tabindex', '0');
+      ui.card.title = 'Tap to set your name';
     } else {
-      ui.label.textContent = `Waiting…`;
+      ui.card.removeAttribute('role');
+      ui.card.removeAttribute('tabindex');
+      ui.card.removeAttribute('title');
+      ui.label.textContent = holderId ? holderName || 'Opponent' : 'Waiting…';
     }
   }
 
   // Status text
+  const oppDisplay = (opponentId && sanitizeName(onlineMap[opponentId]?.name || '')) || 'Opponent';
   statusEl.classList.remove('muted');
-  if (roomFullBlocked || (bothSeated && mySeat === -1)) {
+  if (isBlocked) {
     statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
   } else if (!myId) {
     statusEl.textContent = 'Setting up room…';
@@ -339,33 +512,38 @@ function renderUI() {
     statusEl.textContent = 'Tap Invite and send this link to start playing.';
     statusEl.classList.add('muted');
   } else if (!opponentOnline) {
-    statusEl.textContent = 'Opponent stepped away — waiting for them to reopen the link…';
+    statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
     statusEl.classList.add('muted');
   } else if (current.board.winner === 'draw') {
     statusEl.textContent = "It's a draw! Tap Rematch to play again.";
   } else if (current.board.winner === mySeat) {
     statusEl.textContent = 'You win!';
   } else if (current.board.winner !== null) {
-    statusEl.textContent = 'Opponent wins!';
+    statusEl.textContent = `${oppDisplay} wins!`;
   } else if (current.board.turn === mySeat) {
     statusEl.textContent = `Your turn (${engine.seatLabels[mySeat]})`;
   } else {
-    statusEl.textContent = "Opponent's turn…";
+    statusEl.textContent = `${oppDisplay}'s turn…`;
     statusEl.classList.add('muted');
   }
 
   const canAct =
-    !roomFullBlocked &&
+    !isBlocked &&
     stateSettled() &&
     (mySeat === 0 || mySeat === 1) &&
     bothSeated &&
     current.board.winner === null &&
     current.board.turn === mySeat;
 
-  engine.render(boardEl, current.board, mySeat, canAct, handleMove);
-  boardEl.classList.toggle('waiting', !canAct && current.board.winner === null);
+  boardEl.dataset.mySeat = String(mySeat);
+  boardEl.classList.toggle(
+    'waiting-turn',
+    bothSeated && current.board.winner === null && current.board.turn !== mySeat
+  );
 
-  rematchBtn.disabled = roomFullBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
+  engine.render(boardEl, current.board, mySeat, canAct, handleMove, { animateLast: moveAdvanced });
+
+  rematchBtn.disabled = isBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
 }
 
 // Subscribe to live updates
@@ -386,6 +564,7 @@ match.onChange(value => {
 
 room.onUserJoin(() => {
   connectFailed = false;
+  publishPresence();
   notePeers();
   tryClaimSeat();
   renderUI();
@@ -397,6 +576,11 @@ room.onUserLeave(() => {
 });
 
 // Controls
+muteBtn.addEventListener('click', () => {
+  toggleMute();
+  syncMuteButton();
+});
+
 inviteBtn.addEventListener('click', async () => {
   const shareUrl = location.href;
   const shareData = {
@@ -481,7 +665,7 @@ document.addEventListener('visibilitychange', () => {
     // then hand control back to Trystero's automatic online/offline handling.
     setRelayConnectivity('online');
     setRelayConnectivity('auto');
-    presence.set({ online: true, joinedAt: Date.now() });
+    publishPresence();
     tryClaimSeat();
     renderUI();
   }

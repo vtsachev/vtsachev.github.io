@@ -16,7 +16,10 @@
         <span class="room-code" id="room-badge">…</span>
         <button type="button" class="ghost-btn" id="new-room-btn" title="Start a fresh room">New room</button>
       </div>
-      <button type="button" class="primary-btn" id="invite-btn">Invite</button>
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="mute-btn" aria-label="Toggle sound" title="Toggle sound">🔊</button>
+        <button type="button" class="primary-btn" id="invite-btn">Invite</button>
+      </div>
     </header>
 
     <nav class="game-selector" id="game-selector" aria-label="Choose game">
@@ -30,7 +33,7 @@
         <span class="seat-label" id="seat-0-label">Player 1</span>
         <strong class="seat-score" id="seat-0-score">0</strong>
       </div>
-      <div class="score-divider">·</div>
+      <div class="score-divider" aria-hidden="true">·</div>
       <div class="seat-card" id="seat-1">
         <strong class="seat-score" id="seat-1-score">0</strong>
         <span class="seat-label" id="seat-1-label">Player 2</span>
@@ -69,7 +72,7 @@
     <h2>Questions</h2>
     <h3>How do you play?</h3>
     <p>
-      Tap <strong>Invite</strong> and send the link by iMessage, WhatsApp, or email. As soon as the other person opens that link in their browser, both screens connect and you can play—and switch games or rematch anytime in the same room.
+      Tap <strong>Invite</strong> and send the link by iMessage, WhatsApp, or email. As soon as the other person opens that link in their browser, both screens connect and you can play—and tap your own player card anytime to set your name.
     </p>
 
     <h3>What if someone refreshes the page?</h3>
