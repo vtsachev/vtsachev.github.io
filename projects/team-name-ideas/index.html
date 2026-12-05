@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Team Name Ideas</title>
-<meta name="description" content="Get inspiration for team names from pro and college teams around the world, plus animals, myths and puns. Star the ones you like to keep track of your favorites.">
+<title>Team Name Ideas — 800+ names for sports, work, trivia &amp; classes</title>
+<meta name="description" content="Browse 800+ team name ideas for sports teams, work groups, trivia nights, classrooms and leagues. Filter by vibe, add your town or club, star favorites, pick a winner, and send your shortlist to a group vote.">
 <link rel="canonical" href="https://tsachev.us/projects/team-name-ideas/">
-<meta property="og:title" content="Team Name Ideas">
-<meta property="og:description" content="Get inspiration for team names from pro and college teams around the world. Star the ones you like to keep track of your favorites.">
+<meta property="og:title" content="Team Name Ideas — 800+ names for sports, work, trivia &amp; classes">
+<meta property="og:description" content="Browse 800+ team name ideas for sports, work, trivia nights and classrooms. Add your town or club, star favorites, and pick a winner.">
 <meta property="og:url" content="https://tsachev.us/projects/team-name-ideas/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a roster board. Condensed jersey lettering, one accent colour per tab, names as numbered-tag chips, starred names collect in a shortlist. */
+/* Layout idea: a roster board. Condensed jersey lettering, one accent color per tab, names as numbered-tag chips, starred names collect in a shortlist. */
 :root{
   --bg:#eef1f5; --surface:#ffffff; --surface2:#e1e7ee; --ink:#0f1620; --muted:#4a5565;
   --edge:#76828f; --line:#cdd5df; --star:#ffd23f; --star-ink:#1a1400; --focus:#0b5fff;
@@ -104,8 +104,11 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 .flabel{font:800 1rem var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);min-width:4.4rem;flex:0 0 auto}
 .fchip{background:var(--surface);border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:600}
 .fchip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:700}
-.frow select{width:auto;min-width:9rem}
-.frow input[type=search]{width:auto;flex:1 1 7rem;min-width:6rem;max-width:14rem}
+.ff{display:flex;flex-direction:column;gap:2px;flex:1 1 9rem;min-width:0;font-weight:700;font-size:.85rem}
+.ff input,.ff select{width:100%;font-weight:400;font-size:1rem}
+.fields{align-items:flex-end}
+.fchip:disabled{opacity:.55;cursor:not-allowed}
+.hint{flex-basis:100%;font-size:.8rem;color:var(--muted)}
 .fstat{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .fstat:not(:has(#resCount:not(:empty))):not(:has(#clearF:not([hidden]))){display:none}
 #resCount{font-weight:700}
@@ -114,6 +117,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 #idea{margin-top:12px}
 .idea-card{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--surface2);border-left:8px solid var(--acc);border-radius:6px;padding:10px 14px}
 .idea-card strong{font:800 1.7rem/1.1 var(--display);text-transform:uppercase}
+.idea-card .b{font-size:.8rem;font-weight:700;color:var(--muted)}
 
 #viewTitle{margin:22px 0 10px;color:var(--ink)}
 .group{margin-bottom:14px;content-visibility:auto;contain-intrinsic-size:auto 280px}
@@ -131,11 +135,13 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 .chip{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;background:var(--surface);border:2px solid var(--edge);border-left:6px solid var(--acc);border-radius:6px;padding:7px 10px 7px 10px;min-height:58px;min-width:0}
 .chip .n{font-family:var(--display);font-weight:800;font-size:1.2rem;line-height:1.1;padding-right:20px;overflow-wrap:break-word;hyphens:auto;max-width:100%;text-transform:uppercase}
 .chip .c{font-size:.8rem;color:var(--muted);line-height:1.25;overflow-wrap:break-word;hyphens:auto;max-width:100%}
+.chip .b{font-size:.75rem;font-weight:700;color:var(--muted);line-height:1.25;overflow-wrap:break-word;max-width:100%}
+.chip .o{display:block;font-size:.7rem;color:var(--muted);line-height:1.25;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chip .m{font-size:.75rem;font-weight:700;color:var(--acc)}
 .chip .in{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--edge);border-radius:3px;padding:0 4px;margin-top:2px}
 .chip svg{position:absolute;top:8px;right:8px;width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:2.2}
 .chip[aria-pressed="true"]{background:var(--star);border-color:var(--star-ink);color:var(--star-ink)}
-.chip[aria-pressed="true"] .c,.chip[aria-pressed="true"] .m,.chip[aria-pressed="true"] .in{color:var(--star-ink)}
+.chip[aria-pressed="true"] .c,.chip[aria-pressed="true"] .m,.chip[aria-pressed="true"] .in,.chip[aria-pressed="true"] .b,.chip[aria-pressed="true"] .o{color:var(--star-ink)}
 .chip[aria-pressed="true"] .in{border-color:var(--star-ink)}
 .chip[aria-pressed="true"] svg{fill:var(--star-ink);stroke:var(--star-ink)}
 .empty{color:var(--muted);padding:8px 0 20px}
@@ -143,9 +149,13 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 #mylist{background:var(--surface);border:2px solid var(--ink);border-radius:8px;padding:18px 16px;margin:24px 0}
 #mylist h2{border-bottom:4px solid var(--star);padding-bottom:6px;display:inline-block}
 #mylist .lede{margin-bottom:0}
+.mlhead{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.emptystate{margin-top:12px;padding:10px 12px;border:2px dashed var(--edge);border-radius:6px;color:var(--muted)}
 .row2{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
 .row2 label{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.9rem}
-.addrow{display:flex;gap:8px}
+.addrow{display:flex;gap:8px;align-items:flex-start}
+.addrow textarea{resize:vertical;font-weight:400}
+.row2 .micro{font-weight:400}
 .addrow input{flex:1;min-width:0}
 .msg{color:var(--muted);font-size:.9rem;min-height:1.3em;margin-top:6px}
 .winner{position:relative;background:var(--star);color:var(--star-ink);border:3px solid var(--star-ink);border-radius:8px;padding:16px;margin-top:14px;text-align:center;overflow:hidden}
@@ -161,7 +171,23 @@ ol.picks li.won{background:var(--surface2);border-color:var(--ink)}
 ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text-transform:uppercase;overflow-wrap:break-word;hyphens:auto}
 .mini{background:transparent;border:2px solid var(--edge);border-radius:6px;padding:4px 12px;font-weight:700;font-size:.88rem;min-width:44px}
 .mini[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.listfoot{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.draft{display:flex;gap:8px 10px;align-items:center;flex-wrap:wrap;margin-top:14px;border:2px solid var(--edge);border-radius:6px;padding:8px 10px}
+.draft .dl{font-weight:700}
+.step{display:inline-flex;gap:4px;align-items:center}
+.step input{width:4rem;text-align:center;padding:9px 4px}
+.draft .msg{flex-basis:100%;margin:0}
+.draftout{margin-top:12px;border:3px solid var(--ink);border-radius:8px;padding:12px 14px;background:var(--surface2)}
+.draftout h3{margin-bottom:8px}
+.draftout ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
+.draftout li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.draftout .tl{font-weight:700;color:var(--muted);min-width:5rem}
+.draftout .nm{font:800 1.35rem/1.1 var(--display);text-transform:uppercase;overflow-wrap:break-word;min-width:0}
+.listfoot{display:flex;flex-direction:column;gap:14px;margin-top:14px}
+.fgroup{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.fgroup.sec{border-top:1px solid var(--line);padding-top:12px}
+.fgroup .fh{font-size:1.1rem;color:var(--muted)}
+.facts{display:flex;gap:8px;flex-wrap:wrap}
+.micro{font-size:.85rem;color:var(--muted)}
 #fb{margin-top:12px}
 #fb label{display:block;font-weight:700;margin-bottom:4px}
 #fb textarea{resize:vertical}
@@ -171,6 +197,10 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 .bar span{font-weight:700;font-variant-numeric:tabular-nums}
 .bar button{background:var(--star);color:var(--star-ink);border:0;border-radius:6px;padding:8px 16px;font-weight:700}
 .bar :focus-visible{outline-color:var(--star)}
+.undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(68px + env(safe-area-inset-bottom));z-index:30;width:max-content;max-width:min(92vw,520px);display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 6px 6px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.undo:empty{display:none}
+.undo .mini{background:var(--star);color:var(--star-ink);border-color:var(--star);flex:0 0 auto}
+.undo :focus-visible{outline-color:var(--star)}
 .winner :focus-visible{outline-color:var(--star-ink)}
 ::placeholder{color:var(--muted);opacity:1}
 
@@ -190,25 +220,29 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 .confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 @media print{
   body{background:#fff;color:#000}
-  .wrap,.bar,.pop,noscript{display:none!important}
+  .wrap,.bar,.pop,.undo,noscript{display:none!important}
   #poster{display:block;text-align:center;padding:24pt;color:#000;font-family:var(--body)}
   #poster .pk{font-size:16pt;letter-spacing:.2em;text-transform:uppercase;margin-top:36pt}
   #poster .pw{font:800 64pt/1 var(--display);text-transform:uppercase;margin:12pt 0 36pt;border-top:6pt solid #000;border-bottom:6pt solid #000;padding:18pt 0}
   #poster h2{font-size:22pt;margin-bottom:10pt}
-  #poster ol{display:inline-block;text-align:left;font-size:18pt;line-height:1.6;padding-left:2em;margin:0}
+  #poster ol,#poster ul{display:inline-block;text-align:left;font-size:18pt;line-height:1.6;padding-left:2em;margin:0}
+  #poster ul{list-style:none;padding-left:0}
   #poster .pf{margin-top:36pt;font-size:10pt;color:#444}
 }
 </style>
+<!--SSG:head-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Team Name Ideas","url":"https://tsachev.us/projects/team-name-ideas/","description":"Browse 800+ team name ideas for sports teams, work groups, trivia nights, classrooms and leagues. Filter by vibe, add your town or club, star favorites, pick a winner, and send your shortlist to a group vote.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<!--/SSG:head-->
 </head>
-<body data-tab="popular">
-<noscript><p class="nojs"><strong>Team Name Ideas needs JavaScript.</strong> Turn it on for this site to browse names, star favourites and pick a winner.</p></noscript>
+<body data-tab="popular" data-start="popular" data-root="./">
+<noscript><p class="nojs"><strong>Team Name Ideas needs JavaScript.</strong> Turn it on for this site to browse names, star favorites and pick a winner.</p></noscript>
 <div class="wrap">
   <header class="hd">
     <div class="hrow">
       <h1>Team Name Ideas</h1>
       <button class="tbtn" id="theme" type="button">Theme: Auto</button>
     </div>
-    <p class="lede">Get inspiration for team names from pro and college teams around the world, plus animals, myths and puns. Star the ones you like to keep track of your favorites.</p>
+    <p class="lede">Find a name for your work team, trivia night, classroom or league, or your sports club. Browse pro and college nicknames from around the world, plus animals, myths and puns. Star the ones you like to build a shortlist, then pick a winner or put it to a group vote.</p>
   </header>
 
   <main id="main">
@@ -218,6 +252,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
       <div class="acts">
         <button class="btn" id="shAdd" type="button">Add to my list</button>
         <button class="btn ghost" id="shRep" type="button">Replace my list</button>
+        <button class="btn ghost" id="shUndo" type="button" hidden>Undo</button>
         <button class="btn ghost" id="shNo" type="button">Dismiss</button>
       </div>
     </section>
@@ -229,12 +264,27 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
     </div>
 
     <div class="filters" id="filters">
-      <div class="frow" role="group" aria-label="Narrow the list">
+      <div class="frow fields" role="group" aria-label="Search and name style">
+        <div class="ff"><label for="q">Search names</label>
+          <input type="search" id="q" placeholder="Search" autocomplete="off" spellcheck="false"></div>
+        <div class="ff"><label for="prefix">Town, club or company (optional)</label>
+          <input type="text" id="prefix" placeholder="Austin" maxlength="30" autocomplete="off"></div>
+        <div class="ff"><label for="fmt">Name style</label>
+          <select id="fmt"></select></div>
+      </div>
+      <div class="frow" role="group" aria-labelledby="vibeL">
+        <span class="flabel" id="vibeL">Vibe</span>
         <span id="vibes" style="display:contents"></span>
+      </div>
+      <div class="frow" role="group" aria-labelledby="audL">
+        <span class="flabel" id="audL">Good for</span>
+        <span id="auds" style="display:contents"></span>
+      </div>
+      <div class="frow" role="group" aria-label="More options">
+        <button type="button" class="fchip" id="sameLetter" aria-pressed="false" disabled title="Type a town, club or company first">Same first letter</button>
         <button type="button" class="fchip" id="starOnly" aria-pressed="false">Starred</button>
-        <label class="sr" for="q">Search names</label>
-        <input type="search" id="q" placeholder="Search" autocomplete="off" spellcheck="false">
-        <button type="button" class="fchip" id="surprise">Surprise me</button>
+        <button type="button" class="fchip" id="surprise" aria-describedby="rndHint" title="Shows one random name card you can star. It does not filter the list or pick a winner.">Random idea</button>
+        <span class="sr" id="rndHint">Shows one random name card you can star. It does not filter the list or pick a winner.</span>
       </div>
       <div class="fstat">
         <span id="resCount" role="status" aria-live="polite"></span>
@@ -246,34 +296,58 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
     <div id="idea"></div>
 
     <h2 id="viewTitle"></h2>
-    <div id="names"></div>
+    <div id="names"><!--SSG:names--><section class="group" data-k="popular|popular"><h3 class="gh"><button type="button" class="gbtn" aria-expanded="true" aria-controls="gb0"><span class="gt">Popular picks</span><span class="gc">40 names · 0 starred</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></h3><div class="gbody" id="gb0"><div class="chips"><button type="button" class="chip" data-i="241" aria-pressed="false" title="Also: Fire and sky: appear in legends from China to Europe"><span class="n">Dragons</span><span class="c">Porto</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="226" aria-pressed="false" title="Also: Flags, crests and coats of arms: seals of San Francisco and Atlanta; Fire and sky: rises from its own ashes"><span class="n">Phoenix</span><span class="c">Elon</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="85" aria-pressed="false" title="Also: Weather: the sound of air expanding as lightning heats it"><span class="n">Thunder</span><span class="c">Oklahoma City</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="142" aria-pressed="false" title="Also: Weather: hotter than the surface of the Sun"><span class="n">Lightning</span><span class="c">Tampa Bay</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="16" aria-pressed="false" title="Also: Weather: a violent disturbance of the atmosphere"><span class="n">Storm</span><span class="c">Seattle</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="117" aria-pressed="false" title="Also: Club nicknames around the world: Hull City; Big cats: the largest living cat species"><span class="n">Tigers</span><span class="c">Detroit</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="147" aria-pressed="false" title="Also: China: Shanghai basketball; Hawaii: Hawaii Pacific; Ocean: skeletons made of cartilage, not bone"><span class="n">Sharks</span><span class="c">San Jose</span><span class="m">+3 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="228" aria-pressed="false" title="Also: Northern Europe: Midtjylland soccer, Denmark; Forest, field and mountain: live and hunt in packs"><span class="n">Wolves</span><span class="c">Wolverhampton</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="227" aria-pressed="false" title="Also: Forest, field and mountain: the red fox ranges across much of the Northern Hemisphere"><span class="n">Foxes</span><span class="c">Leicester City</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="56" aria-pressed="false" title="Also: Club nicknames around the world: Crystal Palace; Birds: among the sharpest eyesight in the animal world"><span class="n">Eagles</span><span class="c">Philadelphia</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="60" aria-pressed="false" title="Also: NHL (ice hockey): Florida; Big cats: black panthers are leopards or jaguars with dark coats"><span class="n">Panthers</span><span class="c">Carolina</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="57" aria-pressed="false" title="Also: Flags, crests and coats of arms: crest of knights and kings; Birds: built for speed and sharp turns"><span class="n">Falcons</span><span class="c">Atlanta</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="420" aria-pressed="false"><span class="n">Cobras</span><span class="c">flare a hood when threatened</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="412" aria-pressed="false"><span class="n">Honey Badgers</span><span class="c">famously fearless</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="410" aria-pressed="false"><span class="n">Dire Wolves</span><span class="c">extinct Ice Age wolf of the Americas</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="100" aria-pressed="false" title="Also: Power words: an independent thinker who ignores the herd"><span class="n">Mavericks</span><span class="c">Dallas</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="390" aria-pressed="false" title="Also: Power words: those who break from the rules"><span class="n">Renegades</span><span class="c">Melbourne cricket</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="496" aria-pressed="false"><span class="n">Unstoppable</span><span class="c">a team that cannot be held back</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="73" aria-pressed="false" title="Also: Northern Europe: Stavanger soccer, Norway; Warriors and history: Norse seafarers, roughly 800 to 1100 CE"><span class="n">Vikings</span><span class="c">Minnesota</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="206" aria-pressed="false" title="Also: Warriors and history: warriors of ancient Sparta"><span class="n">Spartans</span><span class="c">Michigan State</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="515" aria-pressed="false"><span class="n">Samurai</span><span class="c">the warrior class of feudal Japan</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="123" aria-pressed="false" title="Also: India: Patna kabaddi; Warriors and history: the Golden Age of piracy ran roughly 1650 to 1730"><span class="n">Pirates</span><span class="c">Pittsburgh</span><span class="m">+2 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="366" aria-pressed="false" title="Also: Gems and colours: formed deep in the Earth under extreme pressure"><span class="n">Diamonds</span><span class="c">netball</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="18" aria-pressed="false" title="Also: Fire and sky: Norse warrior women who chose the fallen"><span class="n">Valkyries</span><span class="c">Golden State</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="141" aria-pressed="false"><span class="n">Kraken</span><span class="c">Seattle</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="244" aria-pressed="false" title="Also: Big cats: they do most of the pride&#x27;s hunting"><span class="n">Lionesses</span><span class="c">England women</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="245" aria-pressed="false" title="Also: Australia: women&#x27;s soccer"><span class="n">Matildas</span><span class="c">Australia women</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="0" aria-pressed="false"><span class="n">Thorns</span><span class="c">Portland</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="549" aria-pressed="false"><span class="n">Goal Diggers</span><span class="c">soccer pun on gold diggers</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="550" aria-pressed="false"><span class="n">Net Gains</span><span class="c">pun on net gain, for any net sport</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="612" aria-pressed="false"><span class="n">Quizzly Bears</span><span class="c">pun on grizzly bears, for a trivia team</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="590" aria-pressed="false"><span class="n">Out of Office</span><span class="c">auto-reply energy</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="591" aria-pressed="false"><span class="n">Reply All</span><span class="c">an office email classic</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="661" aria-pressed="false"><span class="n">Hot Sauce</span><span class="c">adds heat to anything</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="637" aria-pressed="false"><span class="n">Glitches</span><span class="c">small errors that cause big laughs</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="480" aria-pressed="false"><span class="n">Comets</span><span class="c">tails always point away from the Sun</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="266" aria-pressed="false" title="Also: Fire and sky: half eagle, half lion"><span class="n">Griffins</span><span class="c">guardian on many family crests</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="261" aria-pressed="false" title="Also: Land and legend: the national animal of Scotland"><span class="n">Unicorns</span><span class="c">national animal of Scotland</span><span class="m">+1 more</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="408" aria-pressed="false"><span class="n">Seahorses</span><span class="c">the fathers carry the young</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button><button type="button" class="chip" data-i="405" aria-pressed="false"><span class="n">Otters</span><span class="c">sea otters hold hands while they sleep</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button></div></div></section><!--/SSG:names--></div>
+    <!--SSG:links--><nav class="ssg-links" aria-label="Browse by category"><h2 class="ssg-h">Browse by category</h2><ul><li><a href="animals/">Animal team names</a></li><li><a href="mythology/">Mythology team names</a></li><li><a href="power-words/">Power Words team names</a></li><li><a href="funny/">Funny team names</a></li><li><a href="work-trivia/">Work and Trivia team names</a></li><li><a href="sports/">Sports team names</a></li><li><a href="around-the-world/">Around the World team names</a></li><li><a href="pro-teams/">Pro Team team names</a></li><li><a href="college/">College team names</a></li></ul></nav><style>.ssg-links{margin:28px 0 8px}.ssg-h{font-size:1.1rem;margin:0 0 8px}.ssg-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px}.ssg-links a{color:var(--ink);font-weight:600;min-height:44px;display:inline-flex;align-items:center}</style><!--/SSG:links-->
 
     <section id="mylist" aria-labelledby="mlh">
-      <h2 id="mlh" tabindex="-1">My list</h2>
+      <div class="mlhead">
+        <h2 id="mlh" tabindex="-1">My list</h2>
+        <button class="btn ghost" id="back" type="button">Back to names</button>
+      </div>
       <p class="lede" id="mlhint"></p>
+      <p class="emptystate" id="emptyState">Star a few names above — or add your own below — to compare, share, or pick a winner.</p>
       <div class="row2">
-        <label for="prefix">Town, club or company (optional)
-          <input type="text" id="prefix" placeholder="Riverside" maxlength="30" autocomplete="off">
-        </label>
         <label for="own">Add your own idea
-          <span class="addrow"><input type="text" id="own" placeholder="Your own idea" maxlength="30" autocomplete="off"><button class="btn" id="ownAdd" type="button">Add</button></span>
+          <span class="addrow"><textarea id="own" rows="2" maxlength="4000" placeholder="Your own idea" autocomplete="off" aria-describedby="ownHint"></textarea><button class="btn" id="ownAdd" type="button">Add</button></span>
+          <span class="micro" id="ownHint">To add several at once, paste one per line or separated by commas.</span>
         </label>
       </div>
       <p class="msg" id="ownMsg" role="status" aria-live="polite"></p>
+      <div class="draft" id="draft" role="group" aria-labelledby="dl" hidden>
+        <label class="dl" id="dl" for="dn">Pick teams:</label>
+        <span class="step">
+          <button class="mini" id="dnMinus" type="button" aria-label="Fewer teams">−</button>
+          <input type="number" id="dn" min="1" max="8" value="1" inputmode="numeric" aria-describedby="drawMsg">
+          <button class="mini" id="dnPlus" type="button" aria-label="More teams">+</button>
+        </span>
+        <button class="btn" id="draw" type="button" aria-describedby="drawMsg">Draw</button>
+        <p class="msg" id="drawMsg" role="status" aria-live="polite"></p>
+      </div>
+      <div class="draftout" id="draftOut" tabindex="-1" hidden></div>
       <div class="winner" id="winner" role="status" tabindex="-1" hidden>
         <p class="wl">Team name</p>
         <p class="wn" id="winnerName"></p>
         <div class="wa">
           <button class="btn" id="again" type="button">Pick again</button>
-          <button class="btn ghost" id="printW" type="button">Print</button>
+          <button class="btn ghost" id="printW" type="button">Print winner sign</button>
         </div>
       </div>
       <ol class="picks" id="picks"></ol>
       <div class="listfoot" id="listfoot">
-        <button class="btn" id="share" type="button">Share my list</button>
-        <button class="btn ghost" id="copy" type="button">Copy as text</button>
-        <a class="btn ghost" id="decide" href="https://tsachev.us/projects/team-name-vote/">Decide as a group</a>
-        <button class="btn ghost" id="print" type="button">Print</button>
+        <div class="fgroup">
+          <a class="btn" id="decide" href="https://tsachev.us/projects/team-name-vote/" aria-describedby="decideNote">Send to group vote</a>
+          <p class="micro" id="decideNote">Opens the voting tool with these names — everyone votes from their own phone.</p>
+        </div>
+        <div class="fgroup sec" role="group" aria-labelledby="ssh">
+          <h3 class="fh" id="ssh">Save or share</h3>
+          <div class="facts">
+            <button class="btn ghost" id="share" type="button" aria-describedby="shareNote">Copy link to this list</button>
+            <button class="btn ghost" id="copy" type="button">Copy as text</button>
+            <button class="btn ghost" id="print" type="button">Print shortlist</button>
+            <button class="btn ghost" id="clearList" type="button">Clear list</button>
+          </div>
+          <p class="micro" id="shareNote">The link is a snapshot of this list as it is now, not live editing.</p>
+        </div>
       </div>
       <p class="msg" id="listMsg" role="status" aria-live="polite"></p>
       <div id="fb" hidden>
@@ -285,6 +359,7 @@ ol.picks .nm{flex:1 1 140px;min-width:0;font:800 1.35rem/1.1 var(--display);text
 </div>
 
 <div class="bar"><div><span id="count">0 starred</span><button id="jump" type="button">See my list</button></div></div>
+<div id="undo" class="undo" role="status" aria-live="polite"></div>
 <div id="pop" class="pop" role="status" hidden></div>
 <section id="poster" aria-hidden="true"></section>
 
@@ -415,8 +490,21 @@ function search(names,q){
   out.sort(function(a,b){return a.score-b.score||a.e.i-b.e.i;});
   return out;
 }
+var FORMATS=[["town","Town + Name"],["fc","Name + FC"],["united","Name United"],["the","The + Name"],["team","Team + Name"],["none","Name only"]];
+function validFmt(t){for(var i=0;i<FORMATS.length;i++) if(FORMATS[i][0]===t) return t;return "";}
+function formatName(n,prefix,fmt){
+  n=String(n);
+  var p=prefix?String(prefix):"",core=(p?p+" ":"")+n,fw=fold(n).split(" ");
+  if(fmt==="fc") return fw[fw.length-1]==="fc"?core:core+" FC";
+  if(fmt==="united") return fw[fw.length-1]==="united"?core:core+" United";
+  if(fmt==="the") return fw[0]==="the"?core:"The "+core;
+  if(fmt==="team") return fw[0]==="team"?core:"Team "+core;
+  if(fmt==="none") return n;
+  return core;
+}
 function passes(e,f,favFn){
   if(f.fam&&e.x) return false;
+  if(f.letter&&fold(e.n).charAt(0)!==f.letter) return false;
   if(f.aud&&f.aud!=="any"){
     if(e.a.indexOf(f.aud)<0) return false;
     if(f.aud==="kids"&&e.x) return false;
@@ -432,17 +520,17 @@ function passes(e,f,favFn){
 }
 function b64e(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
 function b64d(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4) s+="=";return decodeURIComponent(escape(atob(s)));}
-function encodeState(st){return b64e(JSON.stringify({p:st.prefix||"",f:st.favs||[],w:st.winner||""}));}
+function encodeState(st){return b64e(JSON.stringify({p:st.prefix||"",f:st.favs||[],w:st.winner||"",t:validFmt(st.fmt)||"town"}));}
 function decodeState(s){
   try{
     var o=JSON.parse(b64d(String(s)));
     if(!o||typeof o!=="object") return null;
     var favs=cleanList(o.f), prefix=cleanName(o.p)||"", w=cleanName(o.w)||"";
     var wi=-1; favs.forEach(function(f,i){if(f.toLowerCase()===w.toLowerCase()) wi=i;});
-    return {prefix:prefix,favs:favs,winner:wi>-1?favs[wi]:""};
+    return {prefix:prefix,favs:favs,winner:wi>-1?favs[wi]:"",fmt:validFmt(o.t)};
   }catch(e){return null;}
 }
-root.TNPCore={TABS:TABS,fold:fold,rootOf:rootOf,merge:merge,search:search,passes:passes,isShort:isShort,cleanName:cleanName,cleanList:cleanList,encodeState:encodeState,decodeState:decodeState,tokensOf:tokensOf};
+root.TNPCore={FORMATS:FORMATS,validFmt:validFmt,formatName:formatName,TABS:TABS,fold:fold,rootOf:rootOf,merge:merge,search:search,passes:passes,isShort:isShort,cleanName:cleanName,cleanList:cleanList,encodeState:encodeState,decodeState:decodeState,tokensOf:tokensOf};
 })(window);
 </script>
 <script>
@@ -463,12 +551,16 @@ var DB=C.merge(window.TNP_PACKS||[]);
 var STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
 var CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>';
 var VIBES=[["fierce","Fierce"],["funny","Funny"],["cute","Cute"],["short","Short"]];
-var state={tab:"popular",q:"",vibes:{},aud:"any",fam:false,starOnly:false,favs:[],prefix:"",winner:""};
-var col={},ideaName="",pending=null,searchTimer=0,lastPopBtn=null;
+var AUDS=[["kids","Kids-friendly"],["work","Work-safe"],["trivia","Trivia"]];
+var state={tab:"popular",q:"",vibes:{},aud:"any",fam:false,starOnly:false,sameLetter:false,favs:[],prefix:"",fmt:"town",winner:""};
+var col={},ideaName="",pending=null,searchTimer=0,prefixTimer=0,lastPopBtn=null,draft=[],bannerSnap=null,undoSnap=null,undoTimer=0,jumpY=null;
 
 /* available tabs */
 var TABS=C.TABS.filter(function(t){return t[0]==="popular"?DB.popular.length>0:DB.tabGroups[t[0]].length>0;}).concat([["all","All"]]);
 state.tab=TABS[0][0];
+/* Pre-rendered category pages set data-start on <body>; data-root points back to the app root. */
+var START=document.body.getAttribute("data-start")||"",ROOT=document.body.getAttribute("data-root")||"./";
+TABS.forEach(function(t){if(t[0]===START) state.tab=START;});
 function tabTitle(id){for(var i=0;i<TABS.length;i++) if(TABS[i][0]===id) return TABS[i][1];return "";}
 
 /* glossary */
@@ -476,11 +568,12 @@ var GL=Object.keys(DB.gloss).map(function(k){return {k:k,re:new RegExp("(^|[^A-Z
 function findTerms(text){var out=[];GL.forEach(function(g){if(g.re.test(text)) out.push(g.k);});return out;}
 
 /* storage */
-function save(){lsSet(KEY,JSON.stringify({favs:state.favs,prefix:state.prefix,winner:state.winner}));}
+function save(){lsSet(KEY,JSON.stringify({favs:state.favs,prefix:state.prefix,fmt:state.fmt,winner:state.winner}));}
 function applyStored(s){
   if(!s||typeof s!=="object") return;
   state.favs=C.cleanList(s.favs);
   state.prefix=C.cleanName(s.prefix)||"";
+  state.fmt=C.validFmt(s.fmt)||"town";
   var w=C.cleanName(s.winner)||"",i=favIdx(w);
   state.winner=i>-1?state.favs[i]:"";
 }
@@ -493,7 +586,8 @@ function load(){
 }
 function favIdx(n){var k=String(n).toLowerCase();for(var i=0;i<state.favs.length;i++) if(state.favs[i].toLowerCase()===k) return i;return -1;}
 function isFav(n){return favIdx(n)>-1;}
-function full(n){return (state.prefix?state.prefix+" ":"")+n;}
+function full(n){return C.formatName(n,state.prefix,state.fmt);}
+function prefixLetter(){return C.fold(state.prefix).charAt(0);}
 
 /* theme */
 var THEMES=["auto","light","dark"];
@@ -510,25 +604,25 @@ applyTheme(theme);
 /* filters */
 function filterObj(){
   var v=[];VIBES.forEach(function(x){if(x[0]!=="short"&&state.vibes[x[0]]) v.push(x[0]);});
-  return {vibes:v,short:!!state.vibes.short,aud:state.aud,fam:state.fam,starOnly:state.starOnly};
+  return {vibes:v,short:!!state.vibes.short,aud:state.aud,fam:state.fam,starOnly:state.starOnly,letter:state.sameLetter?prefixLetter():""};
 }
-function filtersActive(){var f=filterObj();return f.vibes.length>0||f.short||f.aud!=="any"||f.fam||f.starOnly;}
+function filtersActive(){var f=filterObj();return f.vibes.length>0||f.short||f.aud!=="any"||f.fam||f.starOnly||!!f.letter;}
 function passFn(){var f=filterObj();return function(e){return C.passes(e,f,isFav);};}
 
 /* model */
 function useFor(e,gid){for(var i=0;i<e.u.length;i++) if(e.u[i][0]===gid) return i;return 0;}
-function mkItem(e,useIdx,dedupe,inNote){
+function mkItem(e,useIdx,dedupe,inNote,showOrigin){
   var u=e.u[useIdx],more=[];
   if(dedupe) e.u.forEach(function(x,i){if(i!==useIdx) more.push(DB.groups[x[0]].h+(x[1]?": "+x[1]:""));});
-  return {e:e,note:u[1],more:more,inNote:!!inNote};
+  return {e:e,note:u[1],more:more,inNote:!!inNote,origin:showOrigin?DB.groups[u[0]].h:""};
 }
 function buildModel(){
   var pass=passFn(),secs=[],seen={},q=state.q,dedupe=true;
   if(q){
-    var items=C.search(DB.names,q).filter(function(r){return pass(r.e);}).map(function(r){return mkItem(r.e,r.use,true,r.inNote);});
+    var items=C.search(DB.names,q).filter(function(r){return pass(r.e);}).map(function(r){return mkItem(r.e,r.use,true,r.inNote,true);});
     secs.push({id:"results",h:"Matches",items:items});
   }else if(state.tab==="popular"){
-    secs.push({id:"popular",h:"Popular picks",items:DB.popular.filter(pass).map(function(e){return mkItem(e,0,true);})});
+    secs.push({id:"popular",h:"Popular picks",items:DB.popular.filter(pass).map(function(e){return mkItem(e,0,true,false,true);})});
   }else{
     var ids=state.tab==="all"?DB.gorder:DB.tabGroups[state.tab];
     if(state.tab==="all"){
@@ -554,9 +648,10 @@ function buildModel(){
 }
 function fmtCount(n,m){return n+" name"+(n===1?"":"s")+" · "+m+" starred";}
 function chipHtml(it){
-  var e=it.e,title=it.more.length?' title="'+esc("Also: "+it.more.join("; "))+'"':"";
+  var e=it.e,title=it.more.length?' title="'+esc("Also: "+it.more.join("; "))+'"':"",f=full(e.n);
   return '<button type="button" class="chip" data-i="'+e.i+'" aria-pressed="'+isFav(e.n)+'"'+title+'>'+
-    '<span class="n">'+esc(e.n)+'</span>'+(it.note?'<span class="c">'+esc(it.note)+'</span>':'')+
+    '<span class="n">'+esc(f)+'</span>'+(f!==e.n?'<span class="b"><span class="sr">Original name: </span>'+esc(e.n)+'</span>':'')+
+    (it.origin?'<span class="o" title="'+esc(it.origin)+'"><span class="sr">From: </span>'+esc(it.origin)+'</span>':'')+(it.note?'<span class="c">'+esc(it.note)+'</span>':'')+
     (it.more.length?'<span class="m">+'+it.more.length+' more</span>':'')+
     (it.inNote?'<span class="in">in note</span>':'')+STAR+'</button>';
 }
@@ -586,6 +681,7 @@ function render(){
   var act=q||filtersActive();
   $("resCount").textContent=act?model.total+(model.total===1?" name":" names")+" shown":"";
   $("clearF").hidden=!filtersActive();
+  updateLetterBtn();
   updateTabs();
 }
 function updateTabs(){
@@ -612,6 +708,20 @@ function buildTabs(){
   $("tabs").innerHTML=TABS.map(function(t){return '<button type="button" class="tab" data-t="'+t[0]+'">'+esc(t[1])+'</button>';}).join("");
   $("tabSel").innerHTML=TABS.map(function(t){return '<option value="'+t[0]+'">'+esc(t[1])+'</option>';}).join("");
 }
+function buildFmt(){
+  $("fmt").innerHTML=C.FORMATS.map(function(f){return '<option value="'+f[0]+'">'+esc(f[1])+'</option>';}).join("");
+  $("fmt").value=state.fmt;
+}
+function buildAuds(){
+  $("auds").innerHTML=AUDS.map(function(a){return '<button type="button" class="fchip" data-a="'+a[0]+'" aria-pressed="'+(state.aud===a[0])+'">'+a[1]+'</button>';}).join("");
+}
+function updateLetterBtn(){
+  var b=$("sameLetter"),l=prefixLetter();
+  if(!l) state.sameLetter=false;
+  b.disabled=!l;
+  b.setAttribute("aria-pressed",state.sameLetter?"true":"false");
+  b.title=l?"Only names that start with the same letter as your town, club or company":"Type a town, club or company first";
+}
 function buildVibes(){
   $("vibes").innerHTML=VIBES.map(function(v){return '<button type="button" class="fchip" data-v="'+v[0]+'" aria-pressed="false"'+(v[0]==="short"?' title="One word, 8 letters or fewer"':'')+'>'+v[1]+'</button>';}).join("");
 }
@@ -630,6 +740,7 @@ function syncChips(){
   }
 }
 function sync(){
+  draft=[];
   save();syncChips();updateTabs();renderList();syncIdea();
 }
 /* Anonymous usage counts (GoatCounter).
@@ -665,46 +776,123 @@ function focusKey(key){
   for(var i=0;i<els.length;i++) if(els[i].getAttribute("data-fk")===key){els[i].focus();return true;}
   return false;
 }
+/* undo */
+function snap(){return {favs:state.favs.slice(),prefix:state.prefix,fmt:state.fmt,winner:state.winner};}
+function applySnap(sn){
+  state.favs=sn.favs.slice();state.prefix=sn.prefix;state.fmt=sn.fmt;state.winner=sn.winner;
+  $("prefix").value=state.prefix;$("fmt").value=state.fmt;
+  sync();render();showIdea();
+}
+function hideUndo(){clearTimeout(undoTimer);undoSnap=null;$("undo").innerHTML="";}
+function showUndo(msg,sn){
+  clearTimeout(undoTimer);undoSnap=sn;
+  var u=$("undo");u.innerHTML='<span class="ut"></span><button type="button" class="mini" id="undoBtn">Undo</button>';
+  u.firstChild.textContent=msg;
+  undoTimer=setTimeout(hideUndo,8000);
+}
+$("undo").addEventListener("click",function(e){
+  if(!e.target.closest||!e.target.closest("#undoBtn")||!undoSnap) return;
+  var sn=undoSnap;hideUndo();track("undo");
+  applySnap(sn);say("listMsg","Restored your previous list.");
+  $("mlh").focus({preventScroll:true});
+});
+$("undo").addEventListener("focusin",function(){clearTimeout(undoTimer);});
+$("undo").addEventListener("focusout",function(){if(undoSnap){clearTimeout(undoTimer);undoTimer=setTimeout(hideUndo,8000);}});
+
+function getN(){var v=parseInt($("dn").value,10);if(!(v>=1)) v=1;if(v>8) v=8;return v;}
+function setN(v){v=Math.max(1,Math.min(8,v));$("dn").value=v;updateDraftUI();}
+function updateDraftUI(){
+  var n=state.favs.length,N=getN(),b=$("draw"),m=$("drawMsg");
+  b.disabled=n<N;
+  if(n<N) m.textContent="Add at least "+N+(N===1?" name":" names")+" to draw "+N+(N===1?" team":" teams")+" (you have "+n+").";
+  else m.textContent=N===1?"Draw 1 picks one random winner from your list.":"Draws "+N+" different names at random, one for each team.";
+}
+function renderDraft(){
+  draft=draft.filter(isFav);
+  var o=$("draftOut");
+  if(draft.length<2||!state.favs.length){o.hidden=true;o.innerHTML="";return;}
+  o.innerHTML='<h3>Draw result</h3><ul>'+draft.map(function(f,i){return '<li><span class="tl">Team '+(i+1)+'</span><span class="nm">'+esc(full(f))+'</span></li>';}).join("")+'</ul>'+
+    '<button type="button" class="btn ghost" id="printD">Print winner sign</button>';
+  o.hidden=false;
+  if(FRAMED){var pd=$("printD");if(pd) pd.hidden=true;}
+}
+function draw(){
+  var n=state.favs.length,N=getN();
+  if(n<N){updateDraftUI();return;}
+  track("draw");
+  if(N===1){
+    draft=[];
+    setWinner(state.favs[Math.floor(Math.random()*n)]);
+    return;
+  }
+  var a=state.favs.slice();
+  for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}
+  draft=a.slice(0,N);
+  renderList();
+  var o=$("draftOut");
+  o.scrollIntoView({block:"nearest"});
+  try{o.focus({preventScroll:true});}catch(e){o.focus();}
+}
 function renderList(forceKey){
-  var n=state.favs.length,ae=document.activeElement,key=forceKey||null;
+  var n=state.favs.length,ae=document.activeElement,key=forceKey||null,has=n>0;
   if(!key&&ae&&ae.getAttribute&&$("picks").contains(ae)) key=ae.getAttribute("data-fk");
   $("count").textContent=n+" starred";
-  $("mlhint").textContent=n?"Choose the one your team picks with Winner. Print or share the list when you are done.":"Nothing starred yet. Tap names above to add them here.";
+  $("emptyState").hidden=has;
+  $("mlhint").hidden=!has;
+  $("mlhint").textContent=has?"Choose the one your team picks with Winner, or draw teams. Send the list to a group vote, or save, share or print it when you are done.":"";
   if(state.winner&&!isFav(state.winner)) state.winner="";
-  var w=state.winner,wasHidden=$("winner").hidden;
+  var w=has?state.winner:"",wasHidden=$("winner").hidden;
   $("winner").hidden=!w;
   $("winnerName").textContent=w?full(w):"";
+  $("draft").hidden=!has;
+  $("picks").hidden=!has;
   $("picks").innerHTML=state.favs.map(function(f){
     var won=w&&f===w,nm=full(f);
     return '<li class="'+(won?"won":"")+'"><span class="nm">'+esc(nm)+'</span>'+
       '<button type="button" class="mini" data-fk="win:'+esc(f)+'" data-win="'+esc(f)+'" aria-pressed="'+(!!won)+'" aria-label="Winner: '+esc(nm)+'">'+(won?"Winner ✓":"Winner")+'</button>'+
       '<button type="button" class="mini" data-fk="rm:'+esc(f)+'" data-rm="'+esc(f)+'" aria-label="Remove '+esc(nm)+'">Remove</button></li>';
   }).join("");
-  $("listfoot").hidden=!n;
+  $("listfoot").hidden=!has;
+  if(!has) $("fb").hidden=true;
   try{
     var names=state.favs.map(full).slice(0,60);
     var enc=btoa(unescape(encodeURIComponent(JSON.stringify(names)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
     $("decide").href=baseUrl().replace(/team-name-ideas\/?(index\.html)?$/,"team-name-vote/")+"#o="+enc;
   }catch(e){}
+  updateDraftUI();
+  renderDraft();
   if(key) focusKey(key);
   renderPoster();
   return wasHidden&&!!w;
 }
-function renderPoster(){
-  var h="";
-  if(state.winner) h+='<p class="pk">Team name</p><p class="pw">'+esc(full(state.winner))+'</p>';
-  if(state.favs.length) h+='<h2>Shortlist</h2><ol>'+state.favs.map(function(f){return '<li>'+esc(full(f))+'</li>';}).join("")+'</ol>';
+/* mode: "winner" = winner sign only (winner and/or team draw), "list" = shortlist only, default = everything */
+function renderPoster(mode){
+  var h="",showW=mode!=="list",showL=mode!=="winner";
+  if(showW&&state.winner) h+='<p class="pk">Team name</p><p class="pw">'+esc(full(state.winner))+'</p>';
+  if(showW&&draft.length>1) h+='<h2>Team draw</h2><ul>'+draft.map(function(f,i){return '<li>Team '+(i+1)+': '+esc(full(f))+'</li>';}).join("")+'</ul>';
+  if(showL&&state.favs.length) h+='<h2>Shortlist</h2><ol>'+state.favs.map(function(f){return '<li>'+esc(full(f))+'</li>';}).join("")+'</ol>';
   h+='<p class="pf">Made with Team Name Ideas, tsachev.us/projects/team-name-ideas</p>';
   $("poster").innerHTML=h;
 }
 function addOwn(){
-  var v=C.cleanName($("own").value);
-  if(!v){say("ownMsg","Type a name first.");return;}
-  var ex=DB.byKey[v.toLowerCase()];if(ex) v=ex.n;
-  if(isFav(v)){say("ownMsg",v+" is already on your list.");return;}
-  if(state.favs.length>=200){say("ownMsg","Your list is full at 200 names.");return;}
-  state.favs.push(v);$("own").value="";track("own-idea");trackStars();
-  say("ownMsg","Added "+v+" to your list.");sync();
+  var raw=$("own").value,parts=raw.split(/[\r\n,;]+/),any=0,added=0,dup=0,skipped=0,last="";
+  parts.forEach(function(p){
+    var v=C.cleanName(p);if(!v) return;
+    any++;
+    var ex=DB.byKey[v.toLowerCase()];if(ex) v=ex.n;
+    if(isFav(v)){dup++;return;}
+    if(state.favs.length>=200){skipped++;return;}
+    state.favs.push(v);added++;last=v;trackStars();
+  });
+  if(!any){say("ownMsg","Type a name first.");return;}
+  if(added||dup) $("own").value="";
+  if(added) track("own-idea");
+  var msg;
+  if(any===1&&added===1) msg="Added "+last+" to your list.";
+  else msg="Added "+added+(added===1?" name":" names")+(dup?" ("+dup+" already on your list)":"")+".";
+  if(skipped) msg+=" Your list is full at 200 names, so "+skipped+(skipped===1?" was":" were")+" left out.";
+  say("ownMsg",msg);
+  if(added) sync();
 }
 function burst(host){
   if(!motionOK()) return;
@@ -739,6 +927,8 @@ function setWinner(n){
 function listText(){
   var t="";
   if(state.winner) t+="Team name: "+full(state.winner)+"\n\n";
+  var dr=draft.filter(isFav);
+  if(dr.length>1) t+="Team draw:\n"+dr.map(function(f,i){return "Team "+(i+1)+": "+full(f);}).join("\n")+"\n\n";
   t+="Shortlist:\n"+state.favs.map(function(f,i){return (i+1)+". "+full(f)+(f===state.winner?" (winner)":"");}).join("\n");
   return t;
 }
@@ -757,41 +947,57 @@ function copyOut(text,okMsg,label){
 }
 function baseUrl(){
   var h=location.hostname||"";
-  if(/tsachev\.us$/.test(h)||h==="localhost"||h==="127.0.0.1") return location.origin+location.pathname;
+  if(/tsachev\.us$/.test(h)||h==="localhost"||h==="127.0.0.1"){
+    /* Category pages live one level down; resolve ROOT so links always point at the app root. */
+    try{return new URL(ROOT,location.href).href.split("#")[0].split("?")[0].replace(/index\.html$/,"");}catch(e){return location.origin+location.pathname;}
+  }
   return CANON;
 }
 function shareLink(){
   var url=baseUrl()+"#l="+C.encodeState(state);
   track("share-link");
-  $("fb").hidden=true;
-  if(navigator.share){
-    navigator.share({title:"My team name shortlist",text:"My team name shortlist",url:url}).then(function(){say("listMsg","Shared.");},function(err){
-      if(err&&err.name==="AbortError") return;
-      copyOut(url,"Link copied.","Copy this link");
-    });
-    return;
-  }
-  copyOut(url,"Link copied.","Copy this link");
+  copyOut(url,"Link copied. It is a snapshot of your list, not live editing.","Copy this link");
 }
 /* Printing is blocked inside embedded frames, so the buttons are hidden there. */
 var FRAMED=false;try{FRAMED=window.self!==window.top;}catch(e){FRAMED=true;}
 if(FRAMED){["printW","print"].forEach(function(id){var b=document.getElementById(id);if(b) b.hidden=true;});}
-function doPrint(){track("print");try{window.print();}catch(e){say("listMsg","Printing is not available here.");}}
+function doPrint(mode){
+  track(mode==="winner"?"print-winner":"print-list");
+  renderPoster(mode);
+  try{window.print();}catch(e){say("listMsg","Printing is not available here.");}
+}
+window.addEventListener("afterprint",function(){renderPoster();});
 
 /* shared list banner */
+function showBanner(mode,text){
+  $("sharedText").textContent=text;
+  $("shAdd").hidden=$("shRep").hidden=mode!=="ask";
+  $("shUndo").hidden=mode!=="loaded";
+  $("shared").hidden=false;
+}
 function readHash(){
   var h=location.hash||"";
   if(!/^#l=/.test(h)) return;
   var m=/^#l=([A-Za-z0-9_-]+)$/.exec(h),d=m?C.decodeState(m[1]):null;
   try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
-  if(d&&d.favs.length){
-    pending=d;track("shared/opened");
-    $("sharedText").textContent="Someone shared a list of "+d.favs.length+(d.favs.length===1?" name":" names");
-    $("shared").hidden=false;
+  if(!d||!d.favs.length) return;
+  var k=d.favs.length,nm=k+(k===1?" name":" names");
+  track("shared/opened");
+  if(!state.favs.length){
+    bannerSnap=snap();pending=null;
+    state.favs=d.favs.slice();state.prefix=d.prefix;state.winner=d.winner;
+    if(d.fmt) state.fmt=d.fmt;
+    $("prefix").value=state.prefix;$("fmt").value=state.fmt;
+    track("shared/loaded");
+    sync();render();showIdea();
+    showBanner("loaded","Loaded a shared shortlist ("+nm+") — saved in this browser.");
+  }else{
+    pending=d;
+    showBanner("ask","Someone shared a list of "+nm);
   }
 }
 function endShared(msg,focusEl){
-  pending=null;$("shared").hidden=true;
+  pending=null;bannerSnap=null;$("shared").hidden=true;
   if(msg) say("listMsg",msg);
   if(focusEl) focusEl.focus();
 }
@@ -801,25 +1007,41 @@ $("shAdd").addEventListener("click",function(){
   state.favs=C.cleanList(state.favs.concat(d.favs));
   if(!state.prefix&&d.prefix) state.prefix=d.prefix;
   if(!state.winner&&d.winner) state.winner=d.winner;
+  $("prefix").value=state.prefix;
   var added=state.favs.length-before;track("shared/add");
-  sync();if(state.starOnly) render();
+  sync();render();
   endShared("Added "+added+(added===1?" new name":" new names")+" to your list.",$("mlh"));
 });
 $("shRep").addEventListener("click",function(){
   var d=pending;if(!d) return;
-  state.favs=d.favs.slice();state.prefix=d.prefix;state.winner=d.winner;track("shared/replace");
-  $("prefix").value=state.prefix;
-  sync();if(state.starOnly) render();
-  endShared("Your list now has the "+d.favs.length+" shared names.",$("mlh"));
+  var before=snap();
+  state.favs=d.favs.slice();state.prefix=d.prefix;state.winner=d.winner;if(d.fmt) state.fmt=d.fmt;track("shared/replace");
+  $("prefix").value=state.prefix;$("fmt").value=state.fmt;
+  sync();render();
+  endShared("",$("mlh"));
+  showUndo("Replaced your list with the "+d.favs.length+" shared names.",before);
+});
+$("shUndo").addEventListener("click",function(){
+  var sn=bannerSnap;if(!sn) return;
+  track("shared/undo");
+  endShared("",null);
+  applySnap(sn);say("listMsg","Went back to your previous list.");
+  $("q").focus();
 });
 $("shNo").addEventListener("click",function(){endShared("",$("q"));});
 window.addEventListener("hashchange",readHash);
 
-/* surprise */
+/* random idea */
+function paintIdea(){
+  var n=$("ideaName");if(!n||!ideaName) return;
+  var f=full(ideaName),b=$("ideaBase");
+  n.textContent=f+"?";
+  if(b){b.hidden=f===ideaName;b.textContent="Original: "+ideaName;}
+}
 function showIdea(){
   if(!ideaName){$("idea").innerHTML="";return;}
-  $("idea").innerHTML='<div class="idea-card"><span>How about</span> <strong id="ideaName"></strong><button class="mini" id="ideaStar" type="button" aria-pressed="false">Star it</button></div>';
-  $("ideaName").textContent=full(ideaName)+"?";
+  $("idea").innerHTML='<div class="idea-card"><span>How about</span> <strong id="ideaName"></strong><span class="b" id="ideaBase" hidden></span><button class="mini" id="ideaStar" type="button" aria-pressed="false">Star it</button><span class="hint">One random name. Star it to keep it. This does not change your filters or pick a winner.</span></div>';
+  paintIdea();
   syncIdea();
 }
 function syncIdea(){
@@ -907,9 +1129,28 @@ $("vibes").addEventListener("click",function(e){
 ["starOnly"].forEach(function(id){
   $(id).addEventListener("click",function(){state[id]=!state[id];if(state[id]) track("filter/starred");this.setAttribute("aria-pressed",state[id]?"true":"false");render();});
 });
+$("auds").addEventListener("click",function(e){
+  var b=e.target.closest("[data-a]");if(!b) return;
+  var k=b.getAttribute("data-a");
+  state.aud=state.aud===k?"any":k;
+  if(state.aud!=="any") track("filter/audience-"+k);
+  var as=$("auds").querySelectorAll("[data-a]");
+  for(var i=0;i<as.length;i++) as[i].setAttribute("aria-pressed",as[i].getAttribute("data-a")===state.aud?"true":"false");
+  render();
+});
+$("sameLetter").addEventListener("click",function(){
+  if(this.disabled) return;
+  state.sameLetter=!state.sameLetter;if(state.sameLetter) track("filter/same-letter");
+  render();
+});
+$("fmt").addEventListener("change",function(){
+  state.fmt=C.validFmt(this.value)||"town";track("format");save();
+  render();renderList();paintIdea();syncIdea();
+});
 $("clearF").addEventListener("click",function(){
-  state.vibes={};state.aud="any";state.fam=false;state.starOnly=false;
+  state.vibes={};state.aud="any";state.fam=false;state.starOnly=false;state.sameLetter=false;
   $("starOnly").setAttribute("aria-pressed","false");
+  var as=$("auds").querySelectorAll("[data-a]");for(var k=0;k<as.length;k++) as[k].setAttribute("aria-pressed","false");
   var vs=$("vibes").querySelectorAll("[data-v]");for(var i=0;i<vs.length;i++) vs[i].setAttribute("aria-pressed","false");
   render();
   if(vs.length) vs[0].focus(); else $("q").focus();
@@ -919,8 +1160,9 @@ $("idea").addEventListener("click",function(e){if(e.target.id==="ideaStar"&&idea
 $("picks").addEventListener("click",function(e){
   var b=e.target.closest("button");if(!b) return;
   if(b.hasAttribute("data-rm")){
-    var n=b.getAttribute("data-rm"),i=favIdx(n),nb=state.favs[i+1]||state.favs[i-1];
+    var n=b.getAttribute("data-rm"),i=favIdx(n),nb=state.favs[i+1]||state.favs[i-1],before=snap();
     toggleName(n);
+    showUndo("Removed "+full(n)+" from your list.",before);
     if(!(nb&&focusKey("rm:"+nb))){ $("own").focus(); }
     return;
   }
@@ -934,22 +1176,43 @@ $("again").addEventListener("click",function(){
   var w=state.winner;state.winner="";save();renderList();
   if(!focusKey("win:"+w)) $("own").focus();
 });
-$("printW").addEventListener("click",doPrint);
-$("print").addEventListener("click",doPrint);
+$("printW").addEventListener("click",function(){doPrint("winner");});
+$("print").addEventListener("click",function(){doPrint("list");});
+$("draftOut").addEventListener("click",function(e){if(e.target.id==="printD") doPrint("winner");});
+$("draw").addEventListener("click",draw);
+$("dnMinus").addEventListener("click",function(){setN(getN()-1);});
+$("dnPlus").addEventListener("click",function(){setN(getN()+1);});
+$("dn").addEventListener("input",updateDraftUI);
+$("dn").addEventListener("change",function(){setN(getN());});
+$("clearList").addEventListener("click",function(){
+  if(!state.favs.length) return;
+  var before=snap(),k=state.favs.length;
+  state.favs=[];state.winner="";track("clear-list");
+  sync();render();
+  showUndo("Cleared your list ("+k+(k===1?" name":" names")+").",before);
+  $("own").focus();
+});
 $("share").addEventListener("click",shareLink);
 $("decide").addEventListener("click",function(){track("decide-as-group");});
 $("copy").addEventListener("click",function(){track("copy-text");copyOut(listText(),"List copied.","Select and copy your list");});
 $("prefix").addEventListener("input",function(){
-  state.prefix=C.cleanName(this.value)||"";save();renderList();
-  var s=$("ideaName");if(s&&ideaName) s.textContent=full(ideaName)+"?";
-  syncIdea();
+  state.prefix=C.cleanName(this.value)||"";save();renderList();paintIdea();syncIdea();updateLetterBtn();
+  clearTimeout(prefixTimer);
+  prefixTimer=setTimeout(render,120);
 });
 $("ownAdd").addEventListener("click",addOwn);
-$("own").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();addOwn();}});
-$("jump").addEventListener("click",function(){$("mylist").scrollIntoView({block:"start"});$("mlh").focus({preventScroll:true});});
+$("own").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();addOwn();}});
+$("jump").addEventListener("click",function(){jumpY=window.pageYOffset;$("mylist").scrollIntoView({block:"start"});$("mlh").focus({preventScroll:true});});
+$("back").addEventListener("click",function(){
+  var y=jumpY,vt=$("viewTitle");jumpY=null;track("back-to-names");
+  if(y!==null){try{window.scrollTo({top:y});}catch(e){window.scrollTo(0,y);}}
+  else vt.scrollIntoView({block:"start"});
+  try{vt.focus({preventScroll:true});}catch(e){vt.focus();}
+});
 
 /* init */
-buildTabs();buildVibes();load();
+buildTabs();buildVibes();buildAuds();load();buildFmt();
+$("viewTitle").setAttribute("tabindex","-1");
 $("prefix").value=state.prefix;
 var loadErr=window.TNP_LOADERR||0;
 if(loadErr||!DB.names.length){
@@ -960,6 +1223,5 @@ render();renderList();centerTab();readHash();
 if(state.favs.length) track("returned-with-picks");
 })();
 </script>
-<script data-goatcounter="https://tsachev.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="window.TNPFlushTrack && window.TNPFlushTrack()"></script>
 </body>
 </html>
