@@ -3,7 +3,63 @@ import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
 
 const APP_ID = 'tsachev.us/play-v1';
-const ICE_SERVERS = []; // Optional: add TURN credentials here if a strict mobile carrier blocks P2P
+// Short-lived Cloudflare TURN credentials, served by the play-turn Worker (source: ./turn-worker.js).
+// TURN relays moves when two devices can't reach each other directly (same router, cellular NAT).
+// The Worker only answers browsers that pass a Cloudflare Turnstile check (no clicks needed).
+const TURN_URL = 'https://play-turn.ventsy.workers.dev/';
+const TURNSTILE_SITEKEY = '0x4AAAAAAGhjjgwG8hDk3ztP';
+
+function getTurnstileToken(timeoutMs = 6000) {
+  return new Promise(resolve => {
+    const done = token => resolve(token || '');
+    setTimeout(() => done(''), timeoutMs);
+    const render = () => {
+      try {
+        const el = document.createElement('div');
+        el.className = 'ts-widget';
+        document.body.appendChild(el);
+        window.turnstile.render(el, {
+          sitekey: TURNSTILE_SITEKEY,
+          appearance: 'interaction-only',
+          callback: done,
+          'error-callback': () => done(''),
+          'timeout-callback': () => done('')
+        });
+      } catch {
+        done('');
+      }
+    };
+    const script = document.createElement('script');
+    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    script.async = true;
+    script.onload = render;
+    script.onerror = () => done('');
+    document.head.appendChild(script);
+  });
+}
+
+async function fetchTurnServers() {
+  try {
+    const token = await getTurnstileToken();
+    if (!token) return [];
+    const res = await fetch(TURN_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token }),
+      signal: AbortSignal.timeout(5000)
+    });
+    if (!res.ok) return [];
+    const { iceServers } = await res.json();
+    const list = Array.isArray(iceServers) ? iceServers : [iceServers];
+    // Browsers block port 53, so drop those URLs to avoid slow failed attempts.
+    return list
+      .filter(s => s && s.urls)
+      .map(s => ({ ...s, urls: [].concat(s.urls).filter(u => !/:53(\?|$)/.test(u)) }))
+      .filter(s => s.urls.length > 0);
+  } catch {
+    return [];
+  }
+}
 
 const GAMES = {
   tictactoe: TicTacToe,
@@ -100,8 +156,9 @@ const roomConfig = {
   appId: APP_ID,
   maxUsers: 2
 };
-if (ICE_SERVERS.length > 0) {
-  roomConfig.rtcConfig = { iceServers: ICE_SERVERS };
+const turnServers = await fetchTurnServers();
+if (turnServers.length > 0) {
+  roomConfig.turnConfig = turnServers; // added on top of Trystero's default STUN servers
 }
 
 const room = joinRoom(roomConfig, roomCode);
@@ -115,10 +172,14 @@ const match = room.makeState('match', createInitialMatch(), {
 
 let myId = null;
 let roomFullBlocked = false;
+let connectFailed = false;
 
 room.onError(err => {
   if (err?.code === 'room-full' && Object.keys(room.getPeers()).length === 0) {
     roomFullBlocked = true;
+    renderUI();
+  } else if (err?.code === 'peer-connect-failed' && Object.keys(room.getPeers()).length === 0) {
+    connectFailed = true;
     renderUI();
   }
 });
@@ -236,6 +297,8 @@ function renderUI() {
   } else if (!myId) {
     statusEl.textContent = 'Setting up room…';
     statusEl.classList.add('muted');
+  } else if (connectFailed && (!bothSeated || !opponentOnline)) {
+    statusEl.textContent = "Couldn't reach the other device. Reload this page on both devices to try again.";
   } else if (!bothSeated) {
     statusEl.textContent = 'Tap Invite and send this link to start playing.';
     statusEl.classList.add('muted');
@@ -279,6 +342,7 @@ match.onChange(() => {
 });
 
 room.onUserJoin(() => {
+  connectFailed = false;
   tryClaimSeat();
   renderUI();
 });
