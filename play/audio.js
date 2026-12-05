@@ -125,6 +125,12 @@ export function playCheckSound() {
   playTone({ freq: 440, type: 'triangle', duration: 0.12, gain: 0.11, delay: 0.145 });
 }
 
+// Soft rising "rewind" blip when a move is taken back.
+export function playUndoSound() {
+  if (muted) return;
+  playTone({ freq: 260, endFreq: 420, type: 'sine', duration: 0.09, gain: 0.09 });
+}
+
 export function playWinSound() {
   if (muted) return;
   const notes = [523.25, 659.25, 783.99];

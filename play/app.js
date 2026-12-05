@@ -8,6 +8,7 @@ import {
   playWinSound,
   playDrawSound,
   playCheckSound,
+  playUndoSound,
   isMuted,
   toggleMute
 } from './audio.js';
@@ -128,6 +129,9 @@ function isValidMatch(next) {
   if (next.startingSeat !== 0 && next.startingSeat !== 1) return false;
   if (!Number.isInteger(next.moveCount) || next.moveCount < 0) return false;
   if (!next.board || typeof next.board !== 'object') return false;
+  // Optional (older pages don't send them): the last move's undo snapshot and the take-back notice.
+  if (next.undo != null && (typeof next.undo !== 'object' || !next.undo.board)) return false;
+  if (next.takeback != null && typeof next.takeback !== 'object') return false;
   return true;
 }
 
@@ -219,6 +223,7 @@ const statusEl = document.getElementById('status-banner');
 const boardEl = document.getElementById('board');
 const rematchBtn = document.getElementById('rematch-btn');
 const resultRow = document.getElementById('result-row');
+const takebackBtn = document.getElementById('takeback-btn');
 const resultRematchBtn = document.getElementById('result-rematch');
 const resultHint = document.getElementById('result-hint');
 const nameRow = document.getElementById('name-row');
@@ -405,11 +410,44 @@ function handleMove(moveInput) {
     nextScores[nextBoard.winner] += 1;
   }
 
+  // Keep only the position before this move, so the mover can take it back until the other
+  // player replies. (One snapshot keeps the shared state far below Trystero's 16 KB limit.)
+  const gameOver = nextBoard.winner !== null;
   match.set({
     ...current,
     moveCount: current.moveCount + 1,
     scores: nextScores,
-    board: nextBoard
+    board: nextBoard,
+    undo: gameOver ? null : { board: current.board, moverSeat: mySeat, moveCount: current.moveCount },
+    takeback: null
+  });
+}
+
+function canTakeBackIn(m, seat) {
+  return Boolean(
+    m.undo &&
+    (seat === 0 || seat === 1) &&
+    m.undo.moverSeat === seat &&
+    m.moveCount === m.undo.moveCount + 1 &&
+    m.board.winner === null &&
+    m.seats[0] && m.seats[1]
+  );
+}
+
+function takeBack() {
+  if (!myId || roomFullBlocked || !stateSettled()) return;
+  const mySeat = getMySeat(match.get().seats);
+  if (!canTakeBackIn(match.get(), mySeat)) return;
+  // Re-check against the latest state so a move the other player just made isn't overwritten.
+  match.set(prev => {
+    if (!canTakeBackIn(prev, mySeat)) return prev;
+    return {
+      ...prev,
+      board: prev.undo.board,
+      moveCount: prev.undo.moveCount,
+      undo: null,
+      takeback: { seat: mySeat, at: Date.now(), moveCount: prev.undo.moveCount }
+    };
   });
 }
 
@@ -529,6 +567,11 @@ function renderUI() {
     lastObservedMoveCount = current.moveCount;
   }
 
+  const tb = current.takeback;
+  const tookBack = lastObservedGameId !== null && !gameChanged && tb && tb.moveCount === current.moveCount &&
+    current.moveCount === lastObservedMoveCount - 1;
+  if (tookBack) playUndoSound();
+
   if (moveAdvanced) {
     const moverSeat = current.board.winner !== null
       ? (current.board.winner === 'draw' ? current.board.turn : current.board.winner)
@@ -616,6 +659,13 @@ function renderUI() {
     statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : 'You win! 🎉';
   } else if (current.board.winner !== null) {
     statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${oppDisplay} wins!`;
+  } else if (tb && Date.now() - tb.at < 6000 && tb.moveCount === current.moveCount && current.board.turn === tb.seat) {
+    statusEl.textContent = tb.seat === mySeat
+      ? 'You took back your move — your turn again'
+      : `${oppDisplay} took back a move — their turn again`;
+    if (tb.seat !== mySeat) statusEl.classList.add('muted');
+    clearTimeout(renderUI._tbTimer);
+    renderUI._tbTimer = setTimeout(renderUI, 6000 - (Date.now() - tb.at) + 50);
   } else if (current.board.turn === mySeat) {
     statusEl.textContent = `${checkPrefix}Your turn (${engine.seatLabels[mySeat]})`;
   } else {
@@ -658,6 +708,8 @@ function renderUI() {
   const gameOver = bothSeated && !isBlocked && current.board.winner !== null;
   resultRow.hidden = !gameOver;
   rematchBtn.classList.toggle('hidden-for-result', gameOver);
+  takebackBtn.classList.toggle('hidden-for-result', gameOver);
+  takebackBtn.disabled = isBlocked || !opponentOnline || !canTakeBackIn(current, mySeat);
   if (gameOver) {
     if (isChess) {
       resultHint.textContent = mySeat === 1 ? 'You play White next' : 'You play Black next';
@@ -766,7 +818,9 @@ selectorEl.addEventListener('click', e => {
     gameId: targetGame,
     startingSeat: 0,
     moveCount: 0,
-    board: GAMES[targetGame].initialState(0)
+    board: GAMES[targetGame].initialState(0),
+    undo: null,
+    takeback: null
   });
 });
 
@@ -788,7 +842,9 @@ function startRematch() {
       scores: [current.scores[1], current.scores[0]],
       startingSeat: 0,
       moveCount: 0,
-      board: engine.initialState(0)
+      board: engine.initialState(0),
+      undo: null,
+      takeback: null
     });
     return;
   }
@@ -798,11 +854,14 @@ function startRematch() {
     ...current,
     startingSeat: nextStarter,
     moveCount: 0,
-    board: engine.initialState(nextStarter)
+    board: engine.initialState(nextStarter),
+    undo: null,
+    takeback: null
   });
 }
 
 rematchBtn.addEventListener('click', startRematch);
+takebackBtn.addEventListener('click', takeBack);
 resultRematchBtn.addEventListener('click', startRematch);
 
 // iOS Safari background freeze/thaw recovery

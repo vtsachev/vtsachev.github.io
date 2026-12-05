@@ -70,7 +70,10 @@
         <span aria-hidden="true">·</span>
         <a href="/games/">Guessing games</a>
       </div>
-      <button type="button" class="secondary-btn" id="rematch-btn">Rematch</button>
+      <div class="footer-actions">
+        <button type="button" class="secondary-btn" id="takeback-btn" disabled title="Undo your last move before the other player moves">↶ Take back</button>
+        <button type="button" class="secondary-btn" id="rematch-btn">Rematch</button>
+      </div>
     </footer>
   </section>
 
@@ -87,6 +90,9 @@
       <li><strong>Connect Four:</strong> 7×6 drop grid. Tap any column to drop a disc and connect four in a row in any direction.</li>
       <li><strong>Chess:</strong> Full rules with castling, en passant, pawn promotion and checkmate. Tap a piece to see its legal moves, then tap where to go. Players swap colors on each rematch.</li>
     </ul>
+    <p>
+      Tapped the wrong square? <strong>Take back</strong> undoes your last move, as long as the other player hasn't moved yet.
+    </p>
 
     <h2>Questions</h2>
     <h3>How do you play?</h3>
