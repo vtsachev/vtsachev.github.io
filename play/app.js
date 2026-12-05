@@ -9,9 +9,11 @@ import {
   isMuted,
   toggleMute
 } from './audio.js';
+import { randomStarterName } from './names.js';
 
 const APP_ID = 'tsachev.us/play-v1';
 const NAME_STORAGE_KEY = 'play:name';
+const NAME_CHOSEN_KEY = 'play:nameChosen'; // '1' once the player typed or saved a name themselves
 // Short-lived Cloudflare TURN credentials, served by the play-turn Worker (source: ./turn-worker.js).
 // TURN relays moves when two devices can't reach each other directly (same router, cellular NAT).
 // The Worker only answers browsers that pass a Cloudflare Turnstile check (no clicks needed).
@@ -250,7 +252,14 @@ syncMuteButton();
 document.addEventListener('pointerdown', unlockAudio, { once: true, passive: true });
 
 const roomCode = resolveRoomCode();
+// Everyone starts with a name from the starter list (e.g. "Falcon"); it is theirs until they change it.
 let myName = sanitizeName(localStorage.getItem(NAME_STORAGE_KEY) || '');
+let nameChosen = localStorage.getItem(NAME_CHOSEN_KEY) === '1' && Boolean(myName);
+if (!myName) {
+  myName = randomStarterName();
+  localStorage.setItem(NAME_STORAGE_KEY, myName);
+  localStorage.removeItem(NAME_CHOSEN_KEY);
+}
 roomBadgeEl.textContent = roomCode;
 
 window.addEventListener('hashchange', () => {
@@ -271,10 +280,10 @@ if (turnServers.length > 0) {
 
 const room = joinRoom(roomConfig, roomCode);
 
-const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '' });
+const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true });
 const myJoinedAt = Date.now();
 function publishPresence() {
-  presence.set({ online: true, joinedAt: myJoinedAt, name: myName });
+  presence.set({ online: true, joinedAt: myJoinedAt, name: myName, auto: !nameChosen });
 }
 publishPresence();
 
@@ -406,17 +415,54 @@ function handleMove(moveInput) {
 let nameFormOpen = false; // opened on purpose by tapping your card
 let nameSkipped = false; // submitted empty while waiting: don't show again this visit
 
+function opponentName() {
+  for (const [uid, info] of Object.entries(presence.getAll())) {
+    if (uid !== myId && info?.name) return sanitizeName(info.name);
+  }
+  return '';
+}
+
+function storeName(name, chosen) {
+  myName = name;
+  nameChosen = chosen;
+  localStorage.setItem(NAME_STORAGE_KEY, myName);
+  if (chosen) localStorage.setItem(NAME_CHOSEN_KEY, '1');
+  else localStorage.removeItem(NAME_CHOSEN_KEY);
+  publishPresence();
+}
+
 function saveName(raw) {
-  myName = sanitizeName(raw);
-  if (myName) {
-    localStorage.setItem(NAME_STORAGE_KEY, myName);
+  const typed = sanitizeName(raw);
+  if (typed) {
+    storeName(typed, true);
   } else {
-    localStorage.removeItem(NAME_STORAGE_KEY);
+    // Cleared the field: go back to a starter name and stop offering the field this visit.
+    storeName(randomStarterName([opponentName()]), false);
     nameSkipped = true;
   }
   nameFormOpen = false;
-  publishPresence();
   renderUI();
+}
+
+function rollName() {
+  const next = randomStarterName([myName, nameInput.value, opponentName()]);
+  nameInput.value = next;
+  storeName(next, false);
+  renderUI();
+  nameInput.focus();
+}
+
+// Two players with the same starter name: the one with an unchosen name picks another
+// (if both are unchosen, the one with the larger id does), so only one side changes.
+function resolveNameClash() {
+  if (!myId || nameChosen) return;
+  for (const [uid, info] of Object.entries(presence.getAll())) {
+    if (uid === myId || !info?.name) continue;
+    if (sanitizeName(info.name).toLowerCase() !== myName.toLowerCase()) continue;
+    if (info.auto && uid > myId) continue;
+    storeName(randomStarterName([myName, info.name]), false);
+    return;
+  }
 }
 
 function promptRename() {
@@ -428,6 +474,7 @@ function promptRename() {
 }
 
 nameChip.addEventListener('click', promptRename);
+document.getElementById('name-roll').addEventListener('click', rollName);
 
 nameRow.addEventListener('submit', e => {
   e.preventDefault();
@@ -589,7 +636,7 @@ function renderUI() {
   // Optional name field: while waiting / before the first move, or when opened from your card.
   const current0 = current.moveCount === 0 && current.board.winner === null;
   const showNameRow = Boolean(myId) && !isBlocked && (mySeat !== -1 || !bothSeated) &&
-    (nameFormOpen || (!myName && !nameSkipped && current0));
+    (nameFormOpen || (!nameChosen && !nameSkipped && current0));
   nameRow.hidden = !showNameRow;
   if (showNameRow && document.activeElement !== nameInput && !nameFormOpen) {
     nameInput.value = myName;
@@ -616,6 +663,7 @@ function renderUI() {
 
 // Subscribe to live updates
 presence.onChange(() => {
+  resolveNameClash();
   tryClaimSeat();
   renderUI();
 });
