@@ -216,6 +216,9 @@ const rematchBtn = document.getElementById('rematch-btn');
 const resultRow = document.getElementById('result-row');
 const resultRematchBtn = document.getElementById('result-rematch');
 const resultHint = document.getElementById('result-hint');
+const nameRow = document.getElementById('name-row');
+const nameInput = document.getElementById('name-input');
+const nameChip = document.getElementById('name-chip');
 
 // Fold the About text away once the game is running (same as /games/). It stays one tap away.
 const aboutEl = document.querySelector('details.about');
@@ -398,18 +401,47 @@ function handleMove(moveInput) {
   });
 }
 
-function promptRename() {
-  const entered = prompt('Your name (shown to the other player):', myName);
-  if (entered === null) return;
-  myName = sanitizeName(entered);
+// Names: an optional field shows while you wait for the other player (until the first move),
+// and again whenever you tap your own card. Skipping it never blocks play.
+let nameFormOpen = false; // opened on purpose by tapping your card
+let nameSkipped = false; // submitted empty while waiting: don't show again this visit
+
+function saveName(raw) {
+  myName = sanitizeName(raw);
   if (myName) {
     localStorage.setItem(NAME_STORAGE_KEY, myName);
   } else {
     localStorage.removeItem(NAME_STORAGE_KEY);
+    nameSkipped = true;
   }
+  nameFormOpen = false;
   publishPresence();
   renderUI();
 }
+
+function promptRename() {
+  nameFormOpen = true;
+  nameInput.value = myName;
+  renderUI();
+  nameInput.focus();
+  nameInput.select();
+}
+
+nameChip.addEventListener('click', promptRename);
+
+nameRow.addEventListener('submit', e => {
+  e.preventDefault();
+  saveName(nameInput.value);
+  nameInput.blur();
+});
+nameInput.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    nameFormOpen = false;
+    nameInput.value = myName;
+    nameInput.blur();
+    renderUI();
+  }
+});
 
 for (let s = 0; s < 2; s++) {
   const cardEl = seatEls[s].card;
@@ -496,11 +528,13 @@ function renderUI() {
       ui.label.textContent = `${myName || 'You'} (${engine.seatLabels[s]})`;
       ui.card.setAttribute('role', 'button');
       ui.card.setAttribute('tabindex', '0');
-      ui.card.title = 'Tap to set your name';
+      ui.card.title = 'Tap to change your name';
+      ui.card.setAttribute('aria-label', `${myName || 'You'}, tap to change your name`);
     } else {
       ui.card.removeAttribute('role');
       ui.card.removeAttribute('tabindex');
       ui.card.removeAttribute('title');
+      ui.card.removeAttribute('aria-label');
       ui.label.textContent = holderId ? holderName || 'Opponent' : 'Waiting…';
     }
   }
@@ -551,6 +585,19 @@ function renderUI() {
   engine.render(boardEl, current.board, mySeat, canAct, handleMove, { animateLast: moveAdvanced });
 
   rematchBtn.disabled = isBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
+
+  // Optional name field: while waiting / before the first move, or when opened from your card.
+  const current0 = current.moveCount === 0 && current.board.winner === null;
+  const showNameRow = Boolean(myId) && !isBlocked && (mySeat !== -1 || !bothSeated) &&
+    (nameFormOpen || (!myName && !nameSkipped && current0));
+  nameRow.hidden = !showNameRow;
+  if (showNameRow && document.activeElement !== nameInput && !nameFormOpen) {
+    nameInput.value = myName;
+  }
+
+  // While waiting for the other player your card isn't assigned yet, so confirm the saved name here.
+  nameChip.hidden = showNameRow || !myId || isBlocked || bothSeated || !myName;
+  if (!nameChip.hidden) nameChip.textContent = `Playing as ${myName} ✎`;
 
   // Game over: show a big Rematch button right under the result, and say who goes first next.
   const gameOver = bothSeated && !isBlocked && current.board.winner !== null;

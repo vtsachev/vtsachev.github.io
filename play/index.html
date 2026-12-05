@@ -31,12 +31,14 @@
       <div class="seat-card" id="seat-0">
         <span class="seat-marker" id="seat-0-marker">X</span>
         <span class="seat-label" id="seat-0-label">Player 1</span>
+        <span class="seat-edit" aria-hidden="true">✎</span>
         <strong class="seat-score" id="seat-0-score">0</strong>
       </div>
       <div class="score-divider" aria-hidden="true">·</div>
       <div class="seat-card" id="seat-1">
         <strong class="seat-score" id="seat-1-score">0</strong>
         <span class="seat-label" id="seat-1-label">Player 2</span>
+        <span class="seat-edit" aria-hidden="true">✎</span>
         <span class="seat-marker" id="seat-1-marker">O</span>
       </div>
     </div>
@@ -44,6 +46,14 @@
     <p class="status-banner" id="status-banner" role="status" aria-live="polite">
       Setting up room…
     </p>
+
+    <form class="name-row" id="name-row" hidden>
+      <label for="name-input">Your name</label>
+      <input id="name-input" type="text" maxlength="14" placeholder="optional" autocomplete="nickname" enterkeyhint="done" spellcheck="false">
+      <button type="submit" class="secondary-btn name-save">Save</button>
+    </form>
+
+    <button type="button" class="name-chip" id="name-chip" hidden></button>
 
     <div class="result-row" id="result-row" hidden>
       <button type="button" class="primary-btn result-btn" id="result-rematch">Rematch</button>
