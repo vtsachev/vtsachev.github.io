@@ -987,3 +987,14 @@ button:disabled {
   height: 33px;
   font-size: 1rem;
 }
+
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+#takeback-btn.hidden-for-result {
+  visibility: hidden;
+}
