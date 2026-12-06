@@ -10,7 +10,8 @@ import {
   playCheckSound,
   playUndoSound,
   isMuted,
-  toggleMute
+  toggleMute,
+  playConnectSound
 } from './audio.js';
 import { randomStarterName } from './names.js';
 
@@ -245,6 +246,10 @@ const resultHint = document.getElementById('result-hint');
 const nameRow = document.getElementById('name-row');
 const nameInput = document.getElementById('name-input');
 const nameChip = document.getElementById('name-chip');
+const inviteCard = document.getElementById('invite-card');
+const inviteShareBtn = document.getElementById('invite-share');
+const inviteLinkEl = document.getElementById('invite-link');
+const retryBtn = document.getElementById('retry-btn');
 
 // Fold the About text away once the game is running (same as /games/). It stays one tap away.
 const aboutEl = document.querySelector('details.about');
@@ -292,6 +297,157 @@ window.addEventListener('hashchange', () => {
   }
 });
 
+// ---- Before the room is joined: everything here works right away ----
+// Joining waits for the bot check and relay credentials (several seconds on a slow
+// network), so the page must not depend on the room to respond to taps.
+let roomReady = false;
+const LOBBY_GAME_KEY = 'play:lobbyGame';
+let lobbyGame = GAMES[localStorage.getItem(LOBBY_GAME_KEY)] ? localStorage.getItem(LOBBY_GAME_KEY) : 'tictactoe';
+let lobbyPending = false; // picked a game while alone: apply it when the friend arrives
+let flash = null; // short message after a tap that can't happen yet
+
+function flashStatus(text) {
+  flash = { text, until: Date.now() + 3000 };
+  roomReady ? renderUI() : renderLobby();
+  setTimeout(() => (roomReady ? renderUI() : renderLobby()), 3050);
+}
+function activeFlash() {
+  return flash && Date.now() < flash.until ? flash.text : '';
+}
+
+function lobbyMatch() {
+  return createInitialMatch(lobbyGame);
+}
+
+inviteLinkEl.value = location.href;
+inviteLinkEl.addEventListener('focus', () => inviteLinkEl.select());
+
+async function shareInvite(sourceBtn) {
+  track('invite');
+  const shareUrl = location.href;
+  const shareData = { title: 'Play a game with me', text: 'Tap to join my game room:', url: shareUrl };
+  try {
+    if (navigator.share && (!navigator.canShare || navigator.canShare({ url: shareUrl }))) {
+      await navigator.share(shareData);
+      return;
+    }
+  } catch (err) {
+    if (err?.name === 'AbortError') return;
+  }
+  try {
+    await navigator.clipboard.writeText(shareUrl);
+    if (sourceBtn) {
+      const prev = sourceBtn.textContent;
+      sourceBtn.textContent = 'Link copied!';
+      setTimeout(() => { sourceBtn.textContent = prev; }, 2000);
+    }
+  } catch {
+    prompt('Copy this link and send it to the other player:', shareUrl);
+  }
+}
+
+// Shown while you're alone: what the board will look like, plus the invite card.
+function renderLobby() {
+  const current = lobbyMatch();
+  const engine = GAMES[current.gameId];
+  for (const btn of selectorEl.querySelectorAll('[data-game]')) {
+    btn.classList.toggle('active', btn.dataset.game === engine.id);
+  }
+  for (let s = 0; s < 2; s++) {
+    const ui = seatEls[s];
+    ui.marker.textContent = engine.seatBadges[s];
+    ui.score.textContent = '0';
+    ui.card.classList.remove('active-turn');
+  }
+  seatEls[0].label.textContent = `${myName} (${engine.seatLabels[0]})`;
+  setInviteSeat(seatEls[1]);
+  inviteCard.hidden = false;
+  boardEl.classList.add('preview');
+  retryBtn.hidden = true;
+  statusEl.textContent = activeFlash() || 'Getting your room ready…';
+  statusEl.classList.add('muted');
+  engine.render(boardEl, current.board, -1, false, () => {}, { animateLast: false });
+}
+
+// The empty seat doubles as an invite button.
+function setInviteSeat(ui) {
+  ui.label.textContent = 'Invite a friend';
+  ui.card.classList.add('invite-seat');
+  ui.card.setAttribute('role', 'button');
+  ui.card.setAttribute('tabindex', '0');
+  ui.card.title = 'Send the invite link';
+  ui.card.setAttribute('aria-label', 'Invite a friend: send the link');
+}
+
+muteBtn.addEventListener('click', () => {
+  toggleMute();
+  syncMuteButton();
+});
+inviteBtn.addEventListener('click', () => shareInvite(inviteBtn));
+inviteShareBtn.addEventListener('click', () => shareInvite(inviteShareBtn));
+retryBtn.addEventListener('click', () => {
+  track('connect/retry');
+  location.reload();
+});
+newRoomBtn.addEventListener('click', async () => {
+  const nextCode = generateRoomCode();
+  try {
+    if (roomReady) await room.leave();
+  } catch {
+    // Proceed to new room URL even if leave fails
+  }
+  location.href = `${location.pathname}#${nextCode}`;
+  location.reload();
+});
+
+selectorEl.addEventListener('click', e => {
+  const btn = e.target.closest('[data-game]');
+  if (!btn) return;
+  const targetGame = btn.dataset.game;
+  if (!GAMES[targetGame]) return;
+  // Alone in a fresh room (or still starting up): just pick the game. It is shared
+  // with the other player once they join, unless they bring a game already in progress.
+  if (!roomReady || inLobby()) {
+    if (lobbyGame !== targetGame) {
+      lobbyGame = targetGame;
+      lobbyPending = true;
+      localStorage.setItem(LOBBY_GAME_KEY, targetGame);
+      track(`pick/${targetGame}`);
+    }
+    roomReady ? renderUI() : renderLobby();
+    return;
+  }
+  if (roomFullBlocked) return;
+  const current = match.get();
+  if (current.gameId === targetGame) return;
+  if (getMySeat(current.seats) === -1 && current.seats[0] && current.seats[1]) {
+    flashStatus('Only the two players in this room can switch games.');
+    return;
+  }
+  if (!stateSettled()) {
+    flashStatus(Object.keys(room.getPeers()).length > 0
+      ? 'Connecting… one moment.'
+      : 'You can switch games once the other player is back.');
+    return;
+  }
+  if (current.moveCount > 0 && current.board.winner === null) {
+    if (!confirm(`End the current game and switch to ${GAMES[targetGame].name}?`)) return;
+  }
+
+  track(`switch/${targetGame}`);
+  match.set({
+    ...current,
+    gameId: targetGame,
+    startingSeat: 0,
+    moveCount: 0,
+    board: GAMES[targetGame].initialState(0),
+    undo: null,
+    takeback: null
+  });
+});
+
+renderLobby();
+
 // Join P2P Room
 const roomConfig = {
   appId: APP_ID,
@@ -335,6 +491,33 @@ const match = room.makeState('match', loadSavedMatch() || createInitialMatch(), 
 const SYNC_GRACE_MS = 4000;
 let peerSince = 0;
 let trackedConnect = false;
+let connectedFlashUntil = 0;
+// A fresh room nobody has played in yet: the game tabs just pick what to play.
+function inLobby() {
+  const m = match.get();
+  return match.getMeta() === null && !m.seats[0] && !m.seats[1];
+}
+// The player who opened the room first decides the game picked while waiting.
+function joinedFirst() {
+  const mine = [myJoinedAt, myId || ''];
+  for (const [uid, info] of Object.entries(presence.getAll())) {
+    if (uid === myId || !info?.online) continue;
+    const theirs = [info.joinedAt || 0, uid];
+    if (theirs[0] < mine[0] || (theirs[0] === mine[0] && theirs[1] < mine[1])) return false;
+  }
+  return true;
+}
+function applyLobbyGame() {
+  if (!lobbyPending || !stateSettled() || !myId) return;
+  const m = match.get();
+  if (!m.seats[0] || !m.seats[1]) return;
+  lobbyPending = false;
+  if (!m.seats.includes(myId) || !joinedFirst()) return;
+  match.set(prev => {
+    if (prev.moveCount !== 0 || prev.board.winner !== null || prev.gameId === lobbyGame) return prev;
+    return { ...prev, gameId: lobbyGame, startingSeat: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null };
+  });
+}
 function stateSettled() {
   if (match.getMeta() !== null) return true;
   return peerSince > 0 && Date.now() - peerSince >= SYNC_GRACE_MS;
@@ -343,7 +526,21 @@ function notePeers() {
   const hasPeer = Object.keys(room.getPeers()).length > 0;
   if (hasPeer && !peerSince) {
     peerSince = Date.now();
-    if (!trackedConnect) { trackedConnect = true; track('connected'); }
+    if (!trackedConnect) {
+      trackedConnect = true;
+      track('connected');
+      playConnectSound();
+      connectedFlashUntil = Date.now() + SYNC_GRACE_MS + 3000;
+    }
+    // If the board still isn't ready well after the friend connected, offer a retry.
+    setTimeout(() => {
+      const m = match.get();
+      if (Object.keys(room.getPeers()).length > 0 && !(m.seats[0] && m.seats[1])) {
+        track('connect/slow');
+        slowConnect = true;
+        renderUI();
+      }
+    }, 15000);
     setTimeout(() => {
       tryClaimSeat();
       renderUI();
@@ -356,6 +553,7 @@ function notePeers() {
 let myId = null;
 let roomFullBlocked = false;
 let connectFailed = false;
+let slowConnect = false;
 let lastObservedGameId = null;
 let lastObservedMoveCount = 0;
 
@@ -365,6 +563,7 @@ room.onError(err => {
     renderUI();
   } else if (err?.code === 'peer-connect-failed' && Object.keys(room.getPeers()).length === 0) {
     connectFailed = true;
+    track('connect/failed');
     renderUI();
   }
 });
@@ -377,7 +576,10 @@ function getMySeat(seats) {
 function tryClaimSeat() {
   if (!myId || roomFullBlocked) return;
   const current = match.get();
-  if (current.seats.includes(myId)) return;
+  if (current.seats.includes(myId)) {
+    applyLobbyGame();
+    return;
+  }
   if (!stateSettled()) return;
 
   const onlineIds = Object.keys(presence.getAll());
@@ -556,22 +758,22 @@ nameInput.addEventListener('keydown', e => {
 
 for (let s = 0; s < 2; s++) {
   const cardEl = seatEls[s].card;
-  cardEl.addEventListener('click', () => {
-    const current = match.get();
-    if (getMySeat(current.seats) === s) {
-      promptRename();
-    }
-  });
+  const act = () => {
+    if (cardEl.classList.contains('invite-seat')) return shareInvite(null);
+    if (roomReady && getMySeat(match.get().seats) === s) promptRename();
+  };
+  cardEl.addEventListener('click', act);
   cardEl.addEventListener('keydown', e => {
-    if ((e.key === 'Enter' || e.key === ' ') && getMySeat(match.get().seats) === s) {
+    if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      promptRename();
+      act();
     }
   });
 }
 
 function renderUI() {
-  const current = match.get();
+  const lobby = inLobby();
+  const current = lobby ? lobbyMatch() : match.get();
   const engine = GAMES[current.gameId];
   const onlineMap = presence.getAll();
   const mySeat = getMySeat(current.seats);
@@ -585,7 +787,7 @@ function renderUI() {
   const gameChanged = lastObservedGameId !== null && current.gameId !== lastObservedGameId;
   const moveAdvanced =
     lastObservedGameId !== null && !gameChanged && current.moveCount === lastObservedMoveCount + 1;
-  if (myId) {
+  if (myId && !lobby) {
     lastObservedGameId = current.gameId;
     lastObservedMoveCount = current.moveCount;
   }
@@ -643,6 +845,15 @@ function renderUI() {
       bothSeated && current.board.winner === null && current.board.turn === s
     );
 
+    ui.card.classList.remove('invite-seat');
+    if (lobby && s === 0) {
+      ui.label.textContent = `${myName} (${engine.seatLabels[0]})`;
+      continue;
+    }
+    if (lobby || (!holderId && !isMe && !bothSeated && !isBlocked)) {
+      setInviteSeat(ui);
+      continue;
+    }
     if (isMe) {
       ui.label.textContent = `${myName || 'You'} (${engine.seatLabels[s]})`;
       ui.card.setAttribute('role', 'button');
@@ -663,16 +874,33 @@ function renderUI() {
   const isChess = current.gameId === 'chess';
   const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
   statusEl.classList.remove('muted');
+  const hasPeer = Object.keys(room.getPeers()).length > 0;
+  const stuck = (connectFailed || slowConnect) && (!bothSeated || !opponentOnline);
+  // While alone, the invite card explains what to do; the board underneath is a preview.
+  const alone = !isBlocked && !bothSeated && !hasPeer && !stuck;
+  inviteCard.hidden = !alone;
+  boardEl.classList.toggle('preview', alone);
+  retryBtn.hidden = !stuck;
   if (isBlocked) {
     statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
+  } else if (activeFlash()) {
+    statusEl.textContent = activeFlash();
   } else if (!myId) {
-    statusEl.textContent = 'Setting up room…';
+    statusEl.textContent = 'Getting your room ready…';
     statusEl.classList.add('muted');
-  } else if (connectFailed && (!bothSeated || !opponentOnline)) {
-    statusEl.textContent = "Couldn't reach the other device. Reload this page on both devices to try again.";
+  } else if (stuck) {
+    statusEl.textContent = connectFailed
+      ? "Couldn't connect to the other device."
+      : 'Still connecting to the other device…';
+  } else if (!bothSeated && hasPeer) {
+    statusEl.textContent = 'Your friend is here! Setting up the board…';
   } else if (!bothSeated) {
-    statusEl.textContent = 'Tap Invite and send this link to start playing.';
+    statusEl.textContent = 'Waiting for a friend to open your link…';
     statusEl.classList.add('muted');
+  } else if (opponentOnline && Date.now() < connectedFlashUntil && current.moveCount === 0 && current.board.winner === null) {
+    statusEl.textContent = `Connected with ${oppDisplay}! ` + (current.board.turn === mySeat ? 'Your move.' : `${oppDisplay} moves first.`);
+    clearTimeout(renderUI._cfTimer);
+    renderUI._cfTimer = setTimeout(renderUI, connectedFlashUntil - Date.now() + 50);
   } else if (!opponentOnline) {
     statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
     statusEl.classList.add('muted');
@@ -767,6 +995,7 @@ match.onChange(value => {
 
 room.onUserJoin(() => {
   connectFailed = false;
+  slowConnect = false;
   publishPresence();
   notePeers();
   tryClaimSeat();
@@ -778,76 +1007,8 @@ room.onUserLeave(() => {
   renderUI();
 });
 
-// Controls
-muteBtn.addEventListener('click', () => {
-  toggleMute();
-  syncMuteButton();
-});
 
-inviteBtn.addEventListener('click', async () => {
-  track('invite');
-  const shareUrl = location.href;
-  const shareData = {
-    title: 'Play a game with me',
-    text: 'Tap to join my game room:',
-    url: shareUrl
-  };
 
-  try {
-    if (navigator.share && (!navigator.canShare || navigator.canShare({ url: shareUrl }))) {
-      await navigator.share(shareData);
-      return;
-    }
-  } catch (err) {
-    if (err?.name === 'AbortError') return;
-  }
-
-  try {
-    await navigator.clipboard.writeText(shareUrl);
-    const prev = inviteBtn.textContent;
-    inviteBtn.textContent = 'Copied!';
-    setTimeout(() => {
-      inviteBtn.textContent = prev;
-    }, 2000);
-  } catch {
-    prompt('Copy this link and send it to the other player:', shareUrl);
-  }
-});
-
-newRoomBtn.addEventListener('click', async () => {
-  const nextCode = generateRoomCode();
-  try {
-    await room.leave();
-  } catch {
-    // Proceed to new room URL even if leave fails
-  }
-  location.href = `${location.pathname}#${nextCode}`;
-  location.reload();
-});
-
-selectorEl.addEventListener('click', e => {
-  const btn = e.target.closest('[data-game]');
-  if (!btn || roomFullBlocked) return;
-  const targetGame = btn.dataset.game;
-  const current = match.get();
-  if (!GAMES[targetGame] || current.gameId === targetGame) return;
-  if (getMySeat(current.seats) === -1 && current.seats[0] && current.seats[1]) return;
-  if (!stateSettled()) return;
-  if (current.moveCount > 0 && current.board.winner === null) {
-    if (!confirm(`End the current game and switch to ${GAMES[targetGame].name}?`)) return;
-  }
-
-  track(`switch/${targetGame}`);
-  match.set({
-    ...current,
-    gameId: targetGame,
-    startingSeat: 0,
-    moveCount: 0,
-    board: GAMES[targetGame].initialState(0),
-    undo: null,
-    takeback: null
-  });
-});
 
 function startRematch() {
   if (roomFullBlocked) return;
@@ -904,6 +1065,7 @@ document.addEventListener('visibilitychange', () => {
 });
 
 // Initialize identity & claim seat
+roomReady = true;
 const self = await room.getSelf();
 myId = self.userId;
 tryClaimSeat();

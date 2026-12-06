@@ -57,6 +57,16 @@
 
     <button type="button" class="name-chip" id="name-chip" hidden></button>
 
+    <button type="button" class="secondary-btn retry-btn" id="retry-btn" hidden>↻ Try again</button>
+
+    <section class="invite-card" id="invite-card" aria-labelledby="invite-title">
+      <h2 id="invite-title">Play with a friend</h2>
+      <p>This is a two-player game. Send this link to someone so they can join from their own phone, tablet or computer.</p>
+      <button type="button" class="primary-btn invite-share" id="invite-share">Share invite link</button>
+      <input class="invite-link" id="invite-link" type="text" readonly aria-label="Invite link">
+      <p class="invite-hint">Pick a game above: it'll be ready when they join.</p>
+    </section>
+
     <div class="result-row" id="result-row" hidden>
       <button type="button" class="primary-btn result-btn" id="result-rematch">Rematch</button>
       <span class="result-hint" id="result-hint"></span>
