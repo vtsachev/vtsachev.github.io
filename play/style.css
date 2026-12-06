@@ -1199,3 +1199,41 @@ button:disabled {
 @media (min-width: 600px) and (min-height: 600px) {
   .lost-caption { font-size: 0.78rem; }
 }
+
+/* Chess clocks: thinking time per player, styled like a tournament clock. No time limit. */
+.seat-extra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.seat-extra-right { justify-content: flex-end; }
+.seat-extra .lost-tray { flex: 1; padding: 0; }
+.chess-clock {
+  flex-shrink: 0;
+  min-width: 64px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: ui-monospace, 'SF Mono', 'Roboto Mono', Menlo, Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  text-align: center;
+  line-height: 1.2;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+/* The running clock is lit, like the active side of a tournament clock. */
+.chess-clock.running {
+  background: #23262b;
+  border-color: #23262b;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+@media (min-width: 600px) and (min-height: 600px) {
+  .chess-clock { font-size: 1.3rem; min-width: 84px; padding: 5px 12px; }
+}
+.lost-none { white-space: nowrap; }

@@ -11,7 +11,8 @@ import {
   playUndoSound,
   isMuted,
   toggleMute,
-  playConnectSound
+  playConnectSound,
+  playTurnReminder
 } from './audio.js';
 import { randomStarterName } from './names.js';
 
@@ -149,6 +150,10 @@ function isValidMatch(next) {
   // Optional (older pages don't send them): the last move's undo snapshot and the take-back notice.
   if (next.undo != null && (typeof next.undo !== 'object' || !next.undo.board)) return false;
   if (next.takeback != null && typeof next.takeback !== 'object') return false;
+  if (next.clock != null) {
+    const sp = next.clock.spent;
+    if (!Array.isArray(sp) || sp.length !== 2 || !sp.every(n => Number.isFinite(n) && n >= 0)) return false;
+  }
   return true;
 }
 
@@ -270,6 +275,60 @@ const seatEls = [
   }
 ];
 
+// Chess clocks: count each player's thinking time (no time limit). The running turn is timed
+// locally from when this device saw it start; finished turns come from the shared state.
+const clockEls = [document.getElementById('clock-0'), document.getElementById('clock-1')];
+let turnSince = { key: '', at: 0 };
+let clockView = null; // { spent, active, show }
+let reminder = { key: '', count: 0, last: 0, awaySince: 0, myTurn: false };
+
+function turnKey(m) {
+  return `${m.gameId}|${m.moveCount}|${m.board.turn}|${m.seats[0]}|${m.seats[1]}`;
+}
+
+function formatClock(ms) {
+  const total = Math.floor(ms / 1000);
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const sec = String(total % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${sec}` : `${m}:${sec}`;
+}
+
+function paintClocks() {
+  if (!clockView?.show) return;
+  for (let s = 0; s < 2; s++) {
+    const running = clockView.active === s;
+    const ms = clockView.spent[s] + (running ? Date.now() - turnSince.at : 0);
+    const text = formatClock(ms);
+    if (clockEls[s].textContent !== text) clockEls[s].textContent = text;
+    clockEls[s].classList.toggle('running', running);
+  }
+}
+
+// A gentle chime when it's your turn but you're in another app or tab: once after 15 s away,
+// once more 90 s later, then quiet. Never while you're looking at the board.
+function checkReminder() {
+  const away = document.hidden || !document.hasFocus();
+  const now = Date.now();
+  if (!away) reminder.awaySince = 0;
+  else if (!reminder.awaySince) reminder.awaySince = now;
+  if (!reminder.myTurn || !away || reminder.key !== turnSince.key) return;
+  const awayFor = now - Math.max(reminder.awaySince, turnSince.at);
+  if (reminder.count === 0 && awayFor >= 15000) {
+    reminder.count = 1;
+    reminder.last = now;
+    playTurnReminder();
+  } else if (reminder.count === 1 && now - reminder.last >= 90000) {
+    reminder.count = 2;
+    playTurnReminder();
+  }
+}
+
+setInterval(() => {
+  paintClocks();
+  checkReminder();
+}, 500);
+
 // Chess: the pieces each player has lost, under their name, with the material lead.
 const lostBarEl = document.getElementById('lost-bar');
 const lostEls = [document.getElementById('lost-0'), document.getElementById('lost-1')];
@@ -316,7 +375,7 @@ function renderLost(board) {
       caption.remove();
       const none = document.createElement('span');
       none.className = 'lost-none';
-      none.textContent = 'No pieces lost';
+      none.textContent = 'None lost';
       el.appendChild(none);
     }
     if (lead > 0) {
@@ -508,7 +567,8 @@ selectorEl.addEventListener('click', e => {
     moveCount: 0,
     board: GAMES[targetGame].initialState(0),
     undo: null,
-    takeback: null
+    takeback: null,
+    clock: null
   });
 });
 
@@ -581,7 +641,7 @@ function applyLobbyGame() {
   if (!m.seats.includes(myId) || !joinedFirst()) return;
   match.set(prev => {
     if (prev.moveCount !== 0 || prev.board.winner !== null || prev.gameId === lobbyGame) return prev;
-    return { ...prev, gameId: lobbyGame, startingSeat: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null };
+    return { ...prev, gameId: lobbyGame, startingSeat: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, clock: null };
   });
 }
 function stateSettled() {
@@ -700,8 +760,12 @@ function handleMove(moveInput) {
   // Keep only the position before this move, so the mover can take it back until the other
   // player replies. (One snapshot keeps the shared state far below Trystero's 16 KB limit.)
   const gameOver = nextBoard.winner !== null;
+  // Chess clock: the mover adds the time they spent on this move, measured on their own device.
+  const spent = [...(current.clock?.spent || [0, 0])];
+  if (turnSince.key === turnKey(current)) spent[mySeat] += Math.max(0, Date.now() - turnSince.at);
   match.set({
     ...current,
+    clock: { spent },
     moveCount: current.moveCount + 1,
     scores: nextScores,
     board: nextBoard,
@@ -1044,6 +1108,20 @@ function renderUI() {
   }
   document.title = myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
 
+  // Thinking time: (re)start the running clock whenever a new turn begins.
+  const turnRunning = bothSeated && !lobby && current.board.winner === null;
+  const key = turnRunning ? turnKey(current) : '';
+  if (key !== turnSince.key) turnSince = { key, at: Date.now() };
+  if (reminder.key !== key) reminder = { ...reminder, key, count: 0, last: 0 };
+  reminder.myTurn = myTurnNow;
+  const showClock = !lobby && current.gameId === 'chess';
+  clockView = {
+    show: showClock,
+    spent: current.clock?.spent || [0, 0],
+    active: turnRunning ? current.board.turn : -1
+  };
+  paintClocks();
+
   const canAct =
     !isBlocked &&
     stateSettled() &&
@@ -1151,7 +1229,8 @@ function startRematch() {
       moveCount: 0,
       board: engine.initialState(0),
       undo: null,
-      takeback: null
+      takeback: null,
+      clock: null
     });
     return;
   }
@@ -1163,7 +1242,8 @@ function startRematch() {
     moveCount: 0,
     board: engine.initialState(nextStarter),
     undo: null,
-    takeback: null
+    takeback: null,
+    clock: null
   });
 }
 
