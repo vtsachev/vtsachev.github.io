@@ -112,8 +112,19 @@ class Cropper {
   }
 }
 
-const people = [...document.querySelectorAll('.person')].map(section => {
+// ---- Players: the main player (first) plays every opponent; opponents play only the main player ----
+const LINKS = ['p8', 'p23', 'p7']; // served link pages, by slot
+const MAX_PEOPLE = 6;
+const peopleEl = document.getElementById('people');
+const tpl = document.getElementById('person-tpl');
+const people = [];
+
+function addPerson() {
+  if (people.length >= MAX_PEOPLE) return;
+  const section = tpl.content.firstElementChild.cloneNode(true);
+  peopleEl.appendChild(section);
   const p = {
+    section,
     name: section.querySelector('.p-name'),
     photoInput: section.querySelector('.p-photo'),
     phrase: section.querySelector('.p-phrase'),
@@ -123,14 +134,37 @@ const people = [...document.querySelectorAll('.person')].map(section => {
   p.photoInput.addEventListener('change', () => {
     const file = p.photoInput.files?.[0];
     if (!file) return;
-    const url = URL.createObjectURL(file);
     const img = new Image();
     img.onload = () => { p.cropper.load(img); p.hasNewPhoto = true; };
     img.onerror = () => setStatus("That photo couldn't be opened. Try a JPEG or PNG.", 'error');
-    img.src = url;
+    img.src = URL.createObjectURL(file);
   });
-  return p;
-});
+  section.querySelector('.p-remove').addEventListener('click', () => {
+    const i = people.indexOf(p);
+    if (i > 0) { people.splice(i, 1); section.remove(); relabel(); }
+  });
+  people.push(p);
+  relabel();
+}
+
+function relabel() {
+  people.forEach((p, i) => {
+    p.section.dataset.person = String(i);
+    p.section.querySelector('.p-title').textContent = i === 0 ? 'Main player' : `Opponent ${i}`;
+    p.section.querySelector('.setup-link').textContent = LINKS[i] ? `link: tsachev.us/${LINKS[i]}` : 'link: needs a new page';
+    p.name.placeholder = i === 0 ? 'e.g. Sophie' : 'e.g. Grandpa';
+    p.phrase.placeholder = i === 0 ? 'e.g. purple pancake dragon' : 'e.g. sunny violin turtle';
+    p.section.querySelector('.p-hint').textContent = i === 0
+      ? '2–3 easy words. Capitals, dashes and punctuation don\'t matter. Don\'t reuse it anywhere else.'
+      : 'Must be different from everyone else\'s phrase.';
+    p.section.querySelector('.p-remove').hidden = i === 0;
+  });
+  document.getElementById('add-person').hidden = people.length >= MAX_PEOPLE;
+}
+
+addPerson();
+addPerson();
+document.getElementById('add-person').addEventListener('click', addPerson);
 
 const statusEl = document.getElementById('setup-status');
 function setStatus(text, kind = '') {
@@ -155,74 +189,126 @@ async function readOldFile() {
   } catch {
     throw new Error("That file isn't a game file.");
   }
-  if (!Array.isArray(json.slots) || json.slots.length !== 2) throw new Error("That file isn't a game file.");
+  if (!Array.isArray(json.slots) || json.slots.length < 2) throw new Error("That file isn't a game file.");
   return json;
 }
+// Show a card for everyone already in the file.
+document.getElementById('old-file').addEventListener('change', async () => {
+  try {
+    const old = await readOldFile();
+    while (people.length < Math.min(old.slots.length, MAX_PEOPLE)) addPerson();
+  } catch (err) {
+    setStatus(err.message, 'error');
+  }
+});
 
 function checkPhrases(phrases) {
-  for (let i = 0; i < 2; i++) {
-    const n = normalizePhrase(phrases[i]);
+  phrases.forEach((ph, i) => {
+    const n = normalizePhrase(ph);
     if (n.split(' ').length < 2 || n.replace(/ /g, '').length < 8) {
-      throw new Error(`The ${i === 0 ? 'first' : 'second'} player's phrase is too short: use 2–3 words.`);
+      throw new Error(`${i === 0 ? "The main player's" : `Opponent ${i}'s`} phrase is too short: use 2–3 words.`);
+    }
+  });
+  const seen = new Set(phrases.map(normalizePhrase));
+  if (seen.size !== phrases.length) throw new Error('Every phrase must be different, so each opens only its own link.');
+}
+
+// What an opened slot tells us, whichever file version it came from.
+function absorb(found, content) {
+  if (Array.isArray(content.people)) {
+    for (const p of content.people) found.people[p.id] = { ...(found.people[p.id] || {}), ...p };
+    for (const [id, key] of Object.entries(content.keys || {})) found.keys[id] = key;
+    for (const g of content.games || []) {
+      if (!found.games.some(x => x.room === g.room)) found.games.push(g);
+    }
+    if (content.presence) found.presence = content.presence;
+  } else {
+    [0, 1].forEach(i => {
+      found.people[i] = { id: i, name: content.names[i], userId: content.userIds[i], photo: content.photos?.[i] || null };
+      if (content.keys?.[i]) found.keys[i] = content.keys[i];
+    });
+    if (!found.games.some(x => x.room === content.room)) {
+      found.games.push({ room: content.room, password: content.password, players: [0, 1] });
     }
   }
-  if (normalizePhrase(phrases[0]) === normalizePhrase(phrases[1])) {
-    throw new Error('The two phrases must be different, so each opens only its own link.');
-  }
 }
+
+const newRoomId = prefix => `${prefix}-${randomB64(15).replace(/[^a-zA-Z0-9]/g, '').toLowerCase().slice(0, 20)}`;
 
 async function makeFile() {
   const phrases = people.map(p => p.phrase.value);
   checkPhrases(phrases);
   const iterations = KDF_ITERATIONS;
+  const found = { people: {}, keys: {}, games: [], presence: null };
+  const salts = people.map(() => null);
 
-  // Starting point: fresh room and identities, or the ones inside the current file.
-  let base = null;
-  const salts = [null, null];
   if (mode() === 'update') {
     const old = await readOldFile();
     setStatus('Opening the current file…');
-    for (let i = 0; i < 2; i++) {
+    let openedAny = false;
+    for (let i = 0; i < Math.min(old.slots.length, people.length); i++) {
       try {
         const key = await deriveKey(phrases[i], old.slots[i].salt, old.iterations || KDF_ITERATIONS);
-        const opened = await decryptJson(key, old.slots[i]);
-        base = base || opened;
+        absorb(found, await decryptJson(key, old.slots[i]));
+        openedAny = true;
         if ((old.iterations || KDF_ITERATIONS) === iterations) salts[i] = old.slots[i].salt;
       } catch { /* changed phrase for this person */ }
     }
-    if (!base) throw new Error("Neither phrase opens the current file. To keep the game, at least one phrase must be the current one.");
-  } else {
-    setStatus('Making new player keys…');
-    const ids = [await createUserIdentity(), await createUserIdentity()];
-    base = {
-      room: `pair-${randomB64(15).replace(/[^a-zA-Z0-9]/g, '').toLowerCase().slice(0, 20)}`,
-      password: randomB64(24),
-      userIds: ids.map(id => id.userId),
-      keys: [await exportUserIdentity(ids[0]), await exportUserIdentity(ids[1])],
-      names: ['', ''],
-      photos: [null, null]
-    };
+    if (!openedAny) throw new Error("None of the phrases opens the current file. To keep the games, at least the main player's current phrase is needed.");
+    if (people.length < old.slots.length) throw new Error('The current file has more players than the cards above.');
   }
 
-  // Check the keys really belong to the players before locking them in.
-  for (let i = 0; i < 2; i++) {
-    const id = await importUserIdentity(base.keys[i]);
-    if (id.userId !== base.userIds[i]) throw new Error('The current file looks damaged.');
+  // Everyone: keep their identity if known, else a new one (a new person).
+  for (let i = 0; i < people.length; i++) {
+    const known = found.people[i];
+    if (known && !found.keys[i]) {
+      throw new Error(`${known.name || `Player ${i + 1}`}'s current phrase (or the main player's) is needed to keep their game.`);
+    }
+    if (!known) {
+      setStatus('Making new player keys…');
+      const id = await createUserIdentity();
+      found.people[i] = { id: i, name: '', userId: id.userId, photo: null };
+      found.keys[i] = await exportUserIdentity(id);
+    }
+    const ident = await importUserIdentity(found.keys[i]);
+    if (ident.userId !== found.people[i].userId) throw new Error('The current file looks damaged.');
   }
 
-  const names = people.map((p, i) => p.name.value.trim().replace(/\s+/g, ' ').slice(0, 14) || base.names?.[i] || '');
-  if (!names[0] || !names[1]) throw new Error('Type a name for both players.');
-  const photos = people.map((p, i) => (p.hasNewPhoto ? p.cropper.export() : base.photos?.[i] || null));
+  const roster = people.map((p, i) => ({
+    id: i,
+    name: p.name.value.trim().replace(/\s+/g, ' ').slice(0, 14) || found.people[i].name || '',
+    userId: found.people[i].userId,
+    photo: p.hasNewPhoto ? p.cropper.export() : found.people[i].photo || null
+  }));
+  const unnamed = roster.findIndex(p => !p.name);
+  if (unnamed >= 0) throw new Error(`Type a name for ${unnamed === 0 ? 'the main player' : `opponent ${unnamed}`}.`);
 
-  const content = { room: base.room, password: base.password, names, userIds: base.userIds, keys: base.keys, photos };
+  // Games: the main player with each opponent. Existing games keep their room (and so their board and score).
+  const games = [];
+  for (let i = 1; i < roster.length; i++) {
+    const existing = found.games.find(g => g.players.includes(0) && g.players.includes(i));
+    games.push(existing || { room: newRoomId('pair'), password: randomB64(24), players: [0, i] });
+  }
+  const presence = found.presence || { room: newRoomId('fam'), password: randomB64(24) };
+
   const slots = [];
-  for (let i = 0; i < 2; i++) {
-    setStatus(`Locking with the ${i === 0 ? 'first' : 'second'} phrase…`);
+  for (let i = 0; i < roster.length; i++) {
+    setStatus(`Locking for ${roster[i].name}…`);
+    // The main player's slot holds everyone (so an update needs only that phrase); others hold just their game.
+    const mine = games.filter(g => g.players.includes(i));
+    const ids = i === 0 ? roster.map(p => p.id) : [0, i];
+    const content = {
+      self: i,
+      people: roster.filter(p => ids.includes(p.id)),
+      keys: Object.fromEntries((i === 0 ? roster.map(p => p.id) : [i]).map(id => [id, found.keys[id]])),
+      games: mine,
+      presence
+    };
     const salt = salts[i] || randomB64(16);
     const key = await deriveKey(phrases[i], salt, iterations);
-    slots.push({ salt, ...(await encryptJson(key, { ...content, me: i })) });
+    slots.push({ salt, ...(await encryptJson(key, content)) });
   }
-  const out = { format: 'pair-1', iterations, slots };
+  const out = { format: 'family-1', iterations, slots };
   return { json: JSON.stringify(out), kept: salts.map(Boolean) };
 }
 
@@ -239,7 +325,7 @@ document.getElementById('make-btn').addEventListener('click', async e => {
     a.click();
     a.remove();
     const keptNote = mode() === 'update'
-      ? ` ${kept.filter(Boolean).length} of 2 phrases unchanged, so those devices stay unlocked.`
+      ? ` ${kept.filter(Boolean).length} of ${kept.length} phrases unchanged, so those devices stay unlocked.`
       : '';
     setStatus(`Done: ${FILE_NAME} downloaded (${Math.round(json.length / 1024)} KB).${keptNote} Send this file on; it opens only with the phrases.`, 'ok');
     window.__pairSetupLast = json; // for local testing only

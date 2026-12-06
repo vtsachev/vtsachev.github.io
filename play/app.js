@@ -457,6 +457,57 @@ if (!myName) {
 }
 roomBadgeEl.textContent = PAIR ? `${PAIR.names[0]} & ${PAIR.names[1]}` : roomCode;
 
+// Someone with several opponents (a grandchild with two grandparents) switches games here:
+// one tab per opponent, with their photo, a green dot when they're online and a badge when
+// it's your move in that game. Each game keeps its own board, score and clocks.
+const oppTabs = new Map(); // opponent id -> tab element
+if (PAIR && PAIR.games.length > 1) {
+  const sw = document.createElement('nav');
+  sw.className = 'opp-switch';
+  sw.setAttribute('aria-label', 'Who to play with');
+  for (const g of PAIR.games) {
+    const tab = document.createElement('button');
+    tab.type = 'button';
+    tab.className = 'opp-tab';
+    tab.classList.toggle('active', g.vs === PAIR.vs);
+    tab.setAttribute('aria-pressed', g.vs === PAIR.vs ? 'true' : 'false');
+    tab.innerHTML = '<span class="opp-face"><img alt=""><span class="opp-dot" aria-hidden="true"></span></span>' +
+      '<span class="opp-name"></span><span class="opp-badge" hidden>your move</span>';
+    if (g.photo) tab.querySelector('img').src = g.photo;
+    else tab.querySelector('img').remove();
+    tab.querySelector('.opp-name').textContent = g.name;
+    tab.addEventListener('click', () => {
+      if (g.vs === PAIR.vs) return;
+      track('pair/switch');
+      const url = new URL(location.href);
+      url.searchParams.set('vs', String(g.vs));
+      try { if (roomReady) room.leave(); } catch { /* ignore */ }
+      location.href = url.toString();
+    });
+    oppTabs.set(g.vs, tab);
+    sw.appendChild(tab);
+  }
+  roomBadgeEl.replaceWith(sw);
+  document.body.classList.add('pair-multi');
+}
+
+// "Your move" on the other games' tabs, from the copies saved on this device.
+function paintOppBadges() {
+  if (!oppTabs.size) return;
+  for (const g of PAIR.games) {
+    const tab = oppTabs.get(g.vs);
+    let mine = false;
+    if (g.vs !== PAIR.vs) {
+      try {
+        const m = JSON.parse(localStorage.getItem(`play:match:${g.room}`) || 'null');
+        mine = Boolean(m && m.board && m.board.winner === null && m.seats?.[m.board.turn] === PAIR.identity.userId && m.moveCount > 0);
+      } catch { /* ignore */ }
+    }
+    tab.querySelector('.opp-badge').hidden = !mine;
+  }
+}
+paintOppBadges();
+
 window.addEventListener('hashchange', () => {
   if (PAIR) return;
   if (location.hash.slice(1).toLowerCase() !== roomCode) {
@@ -680,6 +731,54 @@ if (turnServers.length > 0) {
 track(turnServers.length > 0 ? 'relay/ready' : 'relay/unavailable');
 
 const room = joinRoom(roomConfig, roomCode);
+
+// ---- Family presence: who's online and who they're playing with ----
+// A small shared room for the whole family, separate from the game rooms, so each page can
+// show "Jordan is here" on the switcher or "Sophie is playing with Tsani right now".
+let family = null;
+if (PAIR?.presence) {
+  try {
+    const famRoom = joinRoom({ ...roomConfig, password: PAIR.presence.password, maxUsers: 12 }, PAIR.presence.room);
+    const famState = famRoom.makeUserState('here', { online: false, name: '', withName: '', withId: -1, at: 0 });
+    const publishFamily = () => famState.set({
+      online: true, name: PAIR.self.name, withName: PAIR.names[PAIR.other], withId: PAIR.vs, selfId: PAIR.selfId, at: Date.now()
+    });
+    publishFamily();
+    famState.onChange(() => { paintOppDots(); if (roomReady) renderUI(); });
+    famRoom.onUserJoin(() => publishFamily());
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') publishFamily(); });
+    family = { state: famState, room: famRoom };
+  } catch {
+    family = null;
+  }
+}
+function familyMember(userId) {
+  if (!family) return null;
+  const info = family.state.getAll()[userId];
+  return info?.online ? info : null;
+}
+function paintOppDots() {
+  if (!oppTabs.size) return;
+  for (const g of PAIR.games) {
+    const here = familyMember(g.userId);
+    const tab = oppTabs.get(g.vs);
+    tab.classList.toggle('online', Boolean(here));
+    // Waiting for me in our game, or just online somewhere in the family.
+    tab.classList.toggle('waiting', Boolean(here && here.withId === PAIR.selfId && g.vs !== PAIR.vs));
+    tab.title = here ? `${g.name} is here` : g.name;
+  }
+}
+// While the person I'm playing is away from our game, say where they are if the family knows.
+function familyNote(oppName) {
+  if (!PAIR) return '';
+  const opp = familyMember(PAIR.userIds[PAIR.other]);
+  if (opp && opp.withId !== PAIR.selfId && opp.withName) return `${oppName} is playing with ${opp.withName} right now.`;
+  if (oppTabs.size) {
+    const waiting = PAIR.games.find(g => g.vs !== PAIR.vs && familyMember(g.userId)?.withId === PAIR.selfId);
+    if (waiting) return `${waiting.name} is here — tap ${waiting.name} above to play.`;
+  }
+  return '';
+}
 
 const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true, v: 0, at: 0 });
 const myJoinedAt = Date.now();
@@ -1226,7 +1325,10 @@ function renderUI() {
     renderUI._cfTimer = setTimeout(renderUI, connectedFlashUntil - Date.now() + 50);
   } else if (!opponentOnline && PAIR) {
     const last = agoText(current.at);
-    statusEl.textContent = `Waiting for ${oppDisplay}…${last ? ` Last played ${last}.` : ''}`;
+    const note = familyNote(oppDisplay);
+    statusEl.textContent = note
+      ? `Waiting for ${oppDisplay}… ${note}`
+      : `Waiting for ${oppDisplay}…${last ? ` Last played ${last}.` : ''}`;
     statusEl.classList.add('muted');
   } else if (!opponentOnline) {
     statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
@@ -1354,6 +1456,7 @@ presence.onChange(() => {
 
 match.onChange(value => {
   if (superseded) return;
+  paintOppBadges();
   try {
     localStorage.setItem(SAVE_KEY, JSON.stringify(value));
   } catch {
@@ -1470,7 +1573,7 @@ if (PAIR) {
     forgetBtn.addEventListener('click', () => {
       if (!confirm('Lock this device? Your secret phrase will be needed to open the game here again. The game itself stays safe on the other device.')) return;
       track('pair/forget');
-      forgetDevice(PAIR.id, PAIR.me);
+      forgetDevice(PAIR.id, PAIR.slot);
       try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ }
       try { room.leave(); } catch { /* ignore */ }
       location.reload();

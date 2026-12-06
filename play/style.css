@@ -1387,3 +1387,43 @@ body.pair-mode .pair-tools { flex-basis: 100%; }
 }
 .pair-tools { flex-wrap: wrap; row-gap: 2px; }
 .pair-tools .link-btn { white-space: nowrap; }
+
+/* Opponent switcher (someone with several opponents): photo tabs in the top bar */
+.opp-switch { display: flex; gap: 4px; min-width: 0; }
+.opp-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 3px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  background: transparent;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  position: relative;
+}
+.opp-tab.active { background: var(--surface); border-color: var(--border-strong); color: var(--text); }
+.opp-face { position: relative; width: 26px; height: 26px; flex-shrink: 0; }
+.opp-face img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; background: var(--surface-muted); }
+.opp-dot {
+  position: absolute; right: -2px; bottom: -2px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--border-strong); border: 2px solid var(--surface);
+}
+.opp-tab.online .opp-dot { background: var(--online); }
+.opp-tab.waiting { animation: opp-wave 1.6s ease-in-out infinite; }
+@keyframes opp-wave { 0%, 100% { box-shadow: 0 0 0 0 rgba(23, 155, 82, 0.0); } 50% { box-shadow: 0 0 0 4px rgba(23, 155, 82, 0.25); } }
+.opp-badge {
+  font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em;
+  color: var(--accent-contrast); background: var(--accent); border-radius: 999px; padding: 1px 6px;
+}
+.opp-badge[hidden] { display: none; }
+body.pair-multi .room-pill { padding: 3px; gap: 4px; }
+@media (prefers-reduced-motion: reduce) { .opp-tab.waiting { animation: none; } }
+@media (min-width: 600px) and (min-height: 600px) {
+  .opp-face { width: 32px; height: 32px; }
+  .opp-tab { font-size: 0.98rem; }
+}

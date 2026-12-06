@@ -17,3 +17,4 @@
 .setup-status { margin: 0; font-weight: 600; }
 .setup-status.error { color: #c0392b; }
 .setup-status.ok { color: var(--online); }
+.cropper[hidden] { display: none; }
