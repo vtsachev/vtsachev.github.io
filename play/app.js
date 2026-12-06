@@ -366,7 +366,8 @@ function renderLobby() {
   retryBtn.hidden = true;
   statusEl.textContent = activeFlash() || 'Getting your room ready…';
   statusEl.classList.add('muted');
-  engine.render(boardEl, current.board, -1, false, () => {}, { animateLast: false });
+  // Engines may keep this handler on long-lived buttons, so pass one that works once the room is ready.
+  engine.render(boardEl, current.board, -1, false, moveInput => { if (roomReady) handleMove(moveInput); }, { animateLast: false });
 }
 
 // The empty seat doubles as an invite button.
@@ -771,6 +772,46 @@ for (let s = 0; s < 2; s++) {
   });
 }
 
+const BASE_TITLE = document.title;
+
+// The turn banner: a coloured pill with your piece when it's your move, a calm grey
+// "thinking" pill with their piece when it isn't.
+function setTurnBanner(kind, seat, badge, text) {
+  statusEl.textContent = '';
+  statusEl.classList.add(kind);
+  statusEl.dataset.seat = String(seat);
+  const badgeEl = document.createElement('span');
+  badgeEl.className = 'turn-badge';
+  badgeEl.textContent = badge;
+  badgeEl.setAttribute('aria-hidden', 'true');
+  const textEl = document.createElement('span');
+  textEl.textContent = text;
+  statusEl.append(badgeEl, textEl);
+  if (kind === 'turn-theirs') {
+    const dots = document.createElement('span');
+    dots.className = 'thinking-dots';
+    dots.setAttribute('aria-hidden', 'true');
+    dots.innerHTML = '<i></i><i></i><i></i>';
+    statusEl.append(dots);
+  }
+}
+
+// Tapping the board while it's the other player's move: say so instead of doing nothing.
+boardEl.addEventListener('click', e => {
+  // While waiting, the squares ignore taps (CSS), so an out-of-turn tap lands on the board itself.
+  if (e.target !== boardEl || !boardEl.classList.contains('waiting-turn') || !roomReady) return;
+  const m = match.get();
+  const mySeat = getMySeat(m.seats);
+  if ((mySeat !== 0 && mySeat !== 1) || m.board.winner !== null) return;
+  e.preventDefault();
+  boardEl.classList.remove('nudge');
+  void boardEl.offsetWidth;
+  boardEl.classList.add('nudge');
+  const opp = sanitizeName(presence.getAll()[m.seats[1 - mySeat]]?.name || '') || 'the other player';
+  flashStatus(`Hang on, it's ${opp}'s move`);
+});
+document.addEventListener('visibilitychange', () => { if (roomReady) renderUI(); });
+
 function renderUI() {
   const lobby = inLobby();
   const current = lobby ? lobbyMatch() : match.get();
@@ -873,7 +914,8 @@ function renderUI() {
   const oppDisplay = (opponentId && sanitizeName(onlineMap[opponentId]?.name || '')) || 'Opponent';
   const isChess = current.gameId === 'chess';
   const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
-  statusEl.classList.remove('muted');
+  statusEl.classList.remove('muted', 'turn-mine', 'turn-theirs');
+  statusEl.removeAttribute('data-seat');
   const hasPeer = Object.keys(room.getPeers()).length > 0;
   const stuck = (connectFailed || slowConnect) && (!bothSeated || !opponentOnline);
   // While alone, the invite card explains what to do; the board underneath is a preview.
@@ -918,11 +960,22 @@ function renderUI() {
     clearTimeout(renderUI._tbTimer);
     renderUI._tbTimer = setTimeout(renderUI, 6000 - (Date.now() - tb.at) + 50);
   } else if (current.board.turn === mySeat) {
-    statusEl.textContent = `${checkPrefix}Your turn (${engine.seatLabels[mySeat]})`;
+    setTurnBanner('turn-mine', mySeat, engine.seatBadges[mySeat], `${checkPrefix}Your turn`);
   } else {
-    statusEl.textContent = `${checkPrefix}${oppDisplay}'s turn…`;
-    statusEl.classList.add('muted');
+    setTurnBanner('turn-theirs', current.board.turn, engine.seatBadges[current.board.turn],
+      `${checkPrefix}${oppDisplay} is thinking`);
   }
+
+  // Turn arrival: a short buzz on phones that support it, and the tab title when in the background.
+  const playing = bothSeated && opponentOnline && current.board.winner === null && (mySeat === 0 || mySeat === 1);
+  const myTurnNow = playing && current.board.turn === mySeat;
+  if (myTurnNow && moveAdvanced) {
+    try { navigator.vibrate?.(40); } catch { /* not supported */ }
+    statusEl.classList.remove('turn-arrive');
+    void statusEl.offsetWidth; // restart the animation
+    statusEl.classList.add('turn-arrive');
+  }
+  document.title = myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
 
   const canAct =
     !isBlocked &&
