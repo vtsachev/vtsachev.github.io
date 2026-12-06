@@ -1033,3 +1033,68 @@ button:disabled {
 #board.preview { opacity: 0.45; pointer-events: none; filter: saturate(0.7); }
 .seat-card.invite-seat { cursor: pointer; border-style: dashed; border-color: var(--accent); color: var(--accent); }
 .seat-card.invite-seat .seat-edit { display: none; }
+
+/* ---- Whose turn: banner pill, seat cards, board ---- */
+.status-banner.turn-mine,
+.status-banner.turn-theirs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  align-self: center;
+  margin: 0 auto;
+  padding: 7px 16px 7px 8px;
+  border-radius: 999px;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.status-banner.turn-mine { color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16); }
+.status-banner.turn-mine[data-seat="0"] { background: var(--p0-color); }
+.status-banner.turn-mine[data-seat="1"] { background: var(--p1-color); }
+.status-banner.turn-theirs {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.turn-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.6em;
+  height: 1.6em;
+  padding: 0 4px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.25);
+}
+.turn-theirs .turn-badge { background: var(--surface); }
+.turn-theirs[data-seat="0"] .turn-badge { color: var(--p0-color); }
+.turn-theirs[data-seat="1"] .turn-badge { color: var(--p1-color); }
+.thinking-dots { display: inline-flex; gap: 3px; margin-left: -2px; }
+.thinking-dots i {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: currentColor;
+  animation: think-dot 1.2s infinite ease-in-out;
+}
+.thinking-dots i:nth-child(2) { animation-delay: 0.15s; }
+.thinking-dots i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes think-dot { 0%, 60%, 100% { opacity: 0.25; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+.status-banner.turn-arrive { animation: turn-pop 0.45s ease-out; }
+@keyframes turn-pop { 0% { transform: scale(0.9); } 60% { transform: scale(1.07); } 100% { transform: scale(1); } }
+
+/* Seat cards: the player to move stands out, the other steps back. */
+.seat-card { transition: border-color 0.18s ease, background-color 0.18s ease, opacity 0.18s ease, transform 0.18s ease; }
+.score-bar:has(.active-turn) .seat-card:not(.active-turn) { opacity: 0.55; }
+.seat-card.active-turn { transform: scale(1.05); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
+
+/* Board: calmer while waiting, and a small shake if tapped out of turn. */
+#board.waiting-turn { opacity: 0.7; filter: saturate(0.75); cursor: not-allowed; transition: opacity 0.2s ease, filter 0.2s ease; }
+#board.waiting-turn > * { pointer-events: none; }
+#board.nudge { animation: board-nudge 0.35s ease; }
+@keyframes board-nudge { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .thinking-dots i, .status-banner.turn-arrive, #board.nudge { animation: none; }
+  .seat-card.active-turn { transform: none; }
+}
