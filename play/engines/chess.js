@@ -27,7 +27,7 @@ function indexToSquare(idx) {
   return `${FILES[col]}${RANKS[row]}`;
 }
 
-function createPieceSvg(color, type) {
+export function createPieceSvg(color, type) {
   const svg = document.createElementNS(SVG_NS, 'svg');
   svg.setAttribute('viewBox', '0 0 48 48');
   svg.setAttribute('class', `chess-piece piece-${color} piece-type-${type}`);
@@ -98,6 +98,40 @@ function createPieceSvg(color, type) {
   }
 
   return svg;
+}
+
+// Pieces each side has lost, worked out from the position alone (only the FEN is shared).
+// A promoted pawn shows up as an extra piece, so it is not counted as a lost pawn.
+const START_COUNT = { q: 1, r: 2, b: 2, n: 2, p: 8 };
+const PIECE_VALUE = { q: 9, r: 5, b: 3, n: 3, p: 1 };
+export const LOST_ORDER = ['q', 'r', 'b', 'n', 'p'];
+
+export function lostPieces(fen) {
+  const placement = String(fen || '').split(' ')[0];
+  const count = { w: { q: 0, r: 0, b: 0, n: 0, p: 0 }, b: { q: 0, r: 0, b: 0, n: 0, p: 0 } };
+  for (const ch of placement) {
+    const t = ch.toLowerCase();
+    if (!(t in START_COUNT)) continue;
+    count[ch === t ? 'b' : 'w'][t]++;
+  }
+  const lost = {};
+  const material = {};
+  for (const color of ['w', 'b']) {
+    const c = count[color];
+    let promoted = 0;
+    lost[color] = {};
+    material[color] = 0;
+    for (const t of LOST_ORDER) {
+      material[color] += c[t] * PIECE_VALUE[t];
+      if (t !== 'p') {
+        promoted += Math.max(0, c[t] - START_COUNT[t]);
+        lost[color][t] = Math.max(0, START_COUNT[t] - c[t]);
+      }
+    }
+    lost[color].p = Math.max(0, START_COUNT.p - c.p - promoted);
+  }
+  // Positive: White is ahead on material.
+  return { lost, diff: material.w - material.b };
 }
 
 function findKingSquare(game, color) {
