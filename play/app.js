@@ -1,7 +1,7 @@
 import { joinRoom, setRelayConnectivity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
 import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
-import { ChessEngine } from './engines/chess.js';
+import { ChessEngine, createPieceSvg, lostPieces, LOST_ORDER } from './engines/chess.js';
 import {
   unlockAudio,
   playMoveSound,
@@ -270,6 +270,69 @@ const seatEls = [
   }
 ];
 
+// Chess: the pieces each player has lost, under their name, with the material lead.
+const lostBarEl = document.getElementById('lost-bar');
+const lostEls = [document.getElementById('lost-0'), document.getElementById('lost-1')];
+const PIECE_NAMES = { q: ['queen', 'queens'], r: ['rook', 'rooks'], b: ['bishop', 'bishops'], n: ['knight', 'knights'], p: ['pawn', 'pawns'] };
+let lostShown = [null, null];
+
+function renderLost(board) {
+  lostBarEl.hidden = !board;
+  if (!board) {
+    lostShown = [null, null];
+    return;
+  }
+  const { lost, diff } = lostPieces(board.fen);
+  for (let s = 0; s < 2; s++) {
+    const color = s === 0 ? 'w' : 'b';
+    const counts = lost[color];
+    const lead = s === 0 ? diff : -diff;
+    const sig = LOST_ORDER.map(t => counts[t]).join(',') + '|' + lead;
+    if (lostShown[s]?.sig === sig) continue;
+    const before = lostShown[s]?.counts;
+    const el = lostEls[s];
+    el.innerHTML = '';
+    const parts = [];
+    const caption = document.createElement('span');
+    caption.className = 'lost-caption';
+    caption.textContent = 'Lost';
+    caption.setAttribute('aria-hidden', 'true');
+    el.appendChild(caption);
+    for (const t of LOST_ORDER) {
+      const n = counts[t];
+      if (!n) continue;
+      parts.push(`${n} ${PIECE_NAMES[t][n === 1 ? 0 : 1]}`);
+      const group = document.createElement('span');
+      group.className = 'lost-group';
+      for (let i = 0; i < n; i++) {
+        const piece = createPieceSvg(color, t);
+        // A piece that was just taken pops in, so the change is noticed.
+        if (before && i >= (before[t] || 0)) piece.classList.add('lost-new');
+        group.appendChild(piece);
+      }
+      el.appendChild(group);
+    }
+    if (!parts.length) {
+      caption.remove();
+      const none = document.createElement('span');
+      none.className = 'lost-none';
+      none.textContent = 'No pieces lost';
+      el.appendChild(none);
+    }
+    if (lead > 0) {
+      const adv = document.createElement('span');
+      adv.className = 'lost-lead';
+      adv.textContent = `+${lead}`;
+      adv.title = `Ahead by ${lead} in material`;
+      el.appendChild(adv);
+    }
+    const who = s === 0 ? 'White' : 'Black';
+    el.setAttribute('aria-label', `${who} has lost ${parts.length ? parts.join(', ') : 'no pieces'}${lead > 0 ? `, ahead by ${lead}` : ''}`);
+    lostShown[s] = { sig, counts: { ...counts } };
+  }
+}
+
+
 function syncMuteButton() {
   const muted = isMuted();
   muteBtn.textContent = muted ? '🔇' : '🔊';
@@ -303,7 +366,9 @@ window.addEventListener('hashchange', () => {
 let roomReady = false;
 const LOBBY_GAME_KEY = 'play:lobbyGame';
 let lobbyGame = GAMES[localStorage.getItem(LOBBY_GAME_KEY)] ? localStorage.getItem(LOBBY_GAME_KEY) : 'tictactoe';
-let lobbyPending = false; // picked a game while alone: apply it when the friend arrives
+// The game shown while alone (picked now, or remembered from last time) is the one that starts when
+// the friend arrives. The default (Tic-Tac-Toe) needs no switch.
+let lobbyPending = lobbyGame !== 'tictactoe';
 let flash = null; // short message after a tap that can't happen yet
 
 function flashStatus(text) {
@@ -909,6 +974,8 @@ function renderUI() {
       ui.label.textContent = holderId ? holderName || 'Opponent' : 'Waiting…';
     }
   }
+
+  renderLost(lobby || current.gameId !== 'chess' ? null : current.board);
 
   // Status text
   const oppDisplay = (opponentId && sanitizeName(onlineMap[opponentId]?.name || '')) || 'Opponent';

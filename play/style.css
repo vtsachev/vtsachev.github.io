@@ -1140,3 +1140,62 @@ button:disabled {
   .footer-actions > * { flex: 1; }
   .footer-links { justify-content: center; }
 }
+
+/* Chess: pieces each player has lost, under their name in the score bar */
+.lost-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: -2px;
+}
+.lost-bar[hidden] { display: none; }
+.lost-tray {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  min-height: 26px;
+  padding: 0 6px;
+  min-width: 0;
+}
+#lost-1 { justify-content: flex-end; }
+.lost-group { display: inline-flex; }
+.lost-group .chess-piece {
+  width: 22px;
+  height: 22px;
+  filter: none;
+}
+/* Same pieces overlap like a small stack, so a long list stays short. */
+.lost-group .chess-piece + .chess-piece { margin-left: -11px; }
+.lost-none { color: var(--text-muted); font-size: 0.78rem; }
+.lost-lead {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.chess-piece.lost-new { animation: lost-pop 0.45s ease-out; }
+@keyframes lost-pop {
+  0% { transform: scale(1.8); opacity: 0; }
+  60% { transform: scale(0.9); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chess-piece.lost-new { animation: none; }
+}
+@media (min-width: 600px) and (min-height: 600px) {
+  .lost-group .chess-piece { width: 28px; height: 28px; }
+  .lost-group .chess-piece + .chess-piece { margin-left: -14px; }
+  .lost-tray { min-height: 32px; }
+  .lost-none, .lost-lead { font-size: 0.9rem; }
+}
+.lost-caption {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+@media (min-width: 600px) and (min-height: 600px) {
+  .lost-caption { font-size: 0.78rem; }
+}
