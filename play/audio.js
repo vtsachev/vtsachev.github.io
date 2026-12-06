@@ -169,3 +169,15 @@ export function toggleMute() {
   }
   return muted;
 }
+// "Your turn" reminder for a player who is in another app or tab: a soft, rising three-note
+// bell (G4, C5, E5) with a long gentle fade, quieter than the move sounds. Inviting, not alarming.
+export function playTurnReminder() {
+  if (muted) return;
+  const notes = [392, 523.25, 659.25];
+  notes.forEach((freq, i) => {
+    const delay = i * 0.18;
+    playTone({ freq, type: 'sine', duration: 1.1, gain: 0.07, delay });
+    // A faint overtone gives it a bell-like shimmer.
+    playTone({ freq: freq * 2, type: 'sine', duration: 0.6, gain: 0.015, delay });
+  });
+}

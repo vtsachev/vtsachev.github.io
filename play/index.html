@@ -45,8 +45,14 @@
     </div>
 
     <div class="lost-bar" id="lost-bar" hidden>
-      <div class="lost-tray" id="lost-0"></div>
-      <div class="lost-tray" id="lost-1"></div>
+      <div class="seat-extra">
+        <span class="chess-clock" id="clock-0" role="timer" aria-label="White's thinking time">0:00</span>
+        <div class="lost-tray" id="lost-0"></div>
+      </div>
+      <div class="seat-extra seat-extra-right">
+        <div class="lost-tray" id="lost-1"></div>
+        <span class="chess-clock" id="clock-1" role="timer" aria-label="Black's thinking time">0:00</span>
+      </div>
     </div>
 
     <p class="status-banner" id="status-banner" role="status" aria-live="polite">
