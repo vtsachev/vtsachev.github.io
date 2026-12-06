@@ -412,7 +412,7 @@ syncMuteButton();
 
 document.addEventListener('pointerdown', unlockAudio, { once: true, passive: true });
 
-// Private pair mode (/p1, /p2 and the family links): two fixed people, their own room.
+// Private pair mode (the family links /p8 and /p23): two fixed people, their own room.
 const PAIR = await loadPair();
 document.documentElement.classList.remove('pair-pending');
 if (PAIR?.error) {
