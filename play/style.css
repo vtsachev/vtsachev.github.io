@@ -1385,3 +1385,5 @@ body.pair-mode .pair-tools { flex-basis: 100%; }
   .seat-avatar { width: 48px; height: 48px; }
   .seat-avatar .seat-marker { width: 22px; height: 22px; font-size: 0.8rem; }
 }
+.pair-tools { flex-wrap: wrap; row-gap: 2px; }
+.pair-tools .link-btn { white-space: nowrap; }
