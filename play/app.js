@@ -15,6 +15,7 @@ import {
   playTurnReminder
 } from './audio.js';
 import { randomStarterName } from './names.js';
+import { loadPair, agoText, encodeBackup, decodeBackup } from './pair.js';
 
 // ---- Anonymous usage counts (GoatCounter), same as the rest of the site ----
 // Only fixed names are sent (which game, how it ended). Never room codes, names or moves.
@@ -150,6 +151,10 @@ function isValidMatch(next) {
   // Optional (older pages don't send them): the last move's undo snapshot and the take-back notice.
   if (next.undo != null && (typeof next.undo !== 'object' || !next.undo.board)) return false;
   if (next.takeback != null && typeof next.takeback !== 'object') return false;
+  if (next.v != null && !(Number.isInteger(next.v) && next.v >= 0)) return false;
+  if (next.at != null && !Number.isFinite(next.at)) return false;
+  // A private pair's seats only ever hold its two people.
+  if (PAIR && !next.seats.every(s => PAIR.userIds.includes(s))) return false;
   if (next.clock != null) {
     const sp = next.clock.spent;
     if (!Array.isArray(sp) || sp.length !== 2 || !sp.every(n => Number.isFinite(n) && n >= 0)) return false;
@@ -255,6 +260,7 @@ const inviteCard = document.getElementById('invite-card');
 const inviteShareBtn = document.getElementById('invite-share');
 const inviteLinkEl = document.getElementById('invite-link');
 const retryBtn = document.getElementById('retry-btn');
+const pairResetBtn = document.getElementById('pair-reset');
 
 // Fold the About text away once the game is running (same as /games/). It stays one tap away.
 const aboutEl = document.querySelector('details.about');
@@ -278,8 +284,11 @@ const seatEls = [
 // Chess clocks: count each player's thinking time (no time limit). The running turn is timed
 // locally from when this device saw it start; finished turns come from the shared state.
 const clockEls = [document.getElementById('clock-0'), document.getElementById('clock-1')];
-let turnSince = { key: '', at: 0 };
-let clockView = null; // { spent, active, show }
+let turnSince = { key: '', at: 0, acc: 0, running: false }; // acc: time already counted before a pause
+let clockView = null; // { spent, turnSeat, running, show }
+function turnElapsed() {
+  return turnSince.acc + (turnSince.running ? Date.now() - turnSince.at : 0);
+}
 let reminder = { key: '', count: 0, last: 0, awaySince: 0, myTurn: false };
 
 function turnKey(m) {
@@ -297,11 +306,12 @@ function formatClock(ms) {
 function paintClocks() {
   if (!clockView?.show) return;
   for (let s = 0; s < 2; s++) {
-    const running = clockView.active === s;
-    const ms = clockView.spent[s] + (running ? Date.now() - turnSince.at : 0);
+    const onTurn = clockView.turnSeat === s;
+    const ms = clockView.spent[s] + (onTurn ? turnElapsed() : 0);
     const text = formatClock(ms);
     if (clockEls[s].textContent !== text) clockEls[s].textContent = text;
-    clockEls[s].classList.toggle('running', running);
+    clockEls[s].classList.toggle('running', onTurn && clockView.running);
+    clockEls[s].classList.toggle('paused', onTurn && !clockView.running);
   }
 }
 
@@ -402,18 +412,30 @@ syncMuteButton();
 
 document.addEventListener('pointerdown', unlockAudio, { once: true, passive: true });
 
-const roomCode = resolveRoomCode();
+// Private pair mode (/p1, /p2 and the family links): two fixed people, their own room.
+const PAIR = await loadPair();
+if (PAIR?.error) {
+  statusEl.textContent = PAIR.error;
+  throw new Error(PAIR.error);
+}
+if (PAIR) {
+  document.body.classList.add('pair-mode');
+  track('pair/open');
+}
+const roomCode = PAIR ? PAIR.room : resolveRoomCode();
+const SAVE_KEY = `play:match:${roomCode}`;
 // Everyone starts with a name from the starter list (e.g. "Falcon"); it is theirs until they change it.
-let myName = sanitizeName(localStorage.getItem(NAME_STORAGE_KEY) || '');
-let nameChosen = localStorage.getItem(NAME_CHOSEN_KEY) === '1' && Boolean(myName);
+let myName = PAIR ? PAIR.names[PAIR.me] : sanitizeName(localStorage.getItem(NAME_STORAGE_KEY) || '');
+let nameChosen = PAIR ? true : localStorage.getItem(NAME_CHOSEN_KEY) === '1' && Boolean(myName);
 if (!myName) {
   myName = randomStarterName();
   localStorage.setItem(NAME_STORAGE_KEY, myName);
   localStorage.removeItem(NAME_CHOSEN_KEY);
 }
-roomBadgeEl.textContent = roomCode;
+roomBadgeEl.textContent = PAIR ? `${PAIR.names[0]} & ${PAIR.names[1]}` : roomCode;
 
 window.addEventListener('hashchange', () => {
+  if (PAIR) return;
   if (location.hash.slice(1).toLowerCase() !== roomCode) {
     location.reload();
   }
@@ -427,7 +449,7 @@ const LOBBY_GAME_KEY = 'play:lobbyGame';
 let lobbyGame = GAMES[localStorage.getItem(LOBBY_GAME_KEY)] ? localStorage.getItem(LOBBY_GAME_KEY) : 'tictactoe';
 // The game shown while alone (picked now, or remembered from last time) is the one that starts when
 // the friend arrives. The default (Tic-Tac-Toe) needs no switch.
-let lobbyPending = lobbyGame !== 'tictactoe';
+let lobbyPending = !PAIR && lobbyGame !== 'tictactoe';
 let flash = null; // short message after a tap that can't happen yet
 
 function flashStatus(text) {
@@ -472,6 +494,7 @@ async function shareInvite(sourceBtn) {
 
 // Shown while you're alone: what the board will look like, plus the invite card.
 function renderLobby() {
+  if (PAIR) return renderPairLobby();
   const current = lobbyMatch();
   const engine = GAMES[current.gameId];
   for (const btn of selectorEl.querySelectorAll('[data-game]')) {
@@ -492,6 +515,45 @@ function renderLobby() {
   statusEl.classList.add('muted');
   // Engines may keep this handler on long-lived buttons, so pass one that works once the room is ready.
   engine.render(boardEl, current.board, -1, false, moveInput => { if (roomReady) handleMove(moveInput); }, { animateLast: false });
+}
+
+// Pair mode before the room is joined: the saved game (or a fresh chess board) with both names.
+function pairStartMatch() {
+  return loadSavedMatch() || createInitialMatch('chess', [...PAIR.userIds]);
+}
+function renderPairLobby() {
+  const current = pairStartMatch();
+  const engine = GAMES[current.gameId];
+  for (const btn of selectorEl.querySelectorAll('[data-game]')) {
+    btn.classList.toggle('active', btn.dataset.game === engine.id);
+  }
+  for (let s = 0; s < 2; s++) {
+    const ui = seatEls[s];
+    ui.marker.textContent = engine.seatBadges[s];
+    ui.score.textContent = String(current.scores[s]);
+    ui.label.textContent = pairName(current.seats[s]);
+    ui.card.classList.remove('active-turn', 'invite-seat');
+    ui.card.classList.toggle('is-me', current.seats[s] === PAIR.userIds[PAIR.me]);
+  }
+  inviteCard.hidden = true;
+  boardEl.classList.remove('preview');
+  retryBtn.hidden = true;
+  statusEl.textContent = activeFlash() || 'Connecting…';
+  statusEl.classList.add('muted');
+  const mySeat = current.seats.indexOf(PAIR.userIds[PAIR.me]);
+  engine.render(boardEl, current.board, mySeat, false, moveInput => { if (roomReady) handleMove(moveInput); }, { animateLast: false });
+}
+function pairName(uid) {
+  const i = PAIR.userIds.indexOf(uid);
+  return i >= 0 ? PAIR.names[i] : '';
+}
+function loadSavedMatch() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+    return isValidMatch(saved) ? saved : null;
+  } catch {
+    return null;
+  }
 }
 
 // The empty seat doubles as an invite button.
@@ -532,6 +594,10 @@ selectorEl.addEventListener('click', e => {
   if (!GAMES[targetGame]) return;
   // Alone in a fresh room (or still starting up): just pick the game. It is shared
   // with the other player once they join, unless they bring a game already in progress.
+  if (PAIR && (!roomReady || !otherOnline())) {
+    flashStatus(`You can switch games when ${PAIR.names[PAIR.other]} is here.`);
+    return;
+  }
   if (!roomReady || inLobby()) {
     if (lobbyGame !== targetGame) {
       lobbyGame = targetGame;
@@ -579,6 +645,10 @@ const roomConfig = {
   appId: APP_ID,
   maxUsers: 2
 };
+if (PAIR) {
+  roomConfig.password = PAIR.password;
+  roomConfig.identity = async () => PAIR.identity;
+}
 const turnServers = await fetchTurnServers();
 if (turnServers.length > 0) {
   roomConfig.turnConfig = turnServers; // added on top of Trystero's default STUN servers
@@ -587,28 +657,51 @@ track(turnServers.length > 0 ? 'relay/ready' : 'relay/unavailable');
 
 const room = joinRoom(roomConfig, roomCode);
 
-const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true });
+const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true, v: 0, at: 0 });
 const myJoinedAt = Date.now();
+let matchRef = null;
 function publishPresence() {
-  presence.set({ online: true, joinedAt: myJoinedAt, name: myName, auto: !nameChosen });
+  const m = matchRef?.get();
+  presence.set({ online: true, joinedAt: myJoinedAt, name: myName, auto: !nameChosen, v: m?.v || 0, at: m?.at || 0 });
 }
 publishPresence();
 
 // Keep a local copy of the match per room so a reload restores the board and seats
 // even before (or without) the other player's copy arriving.
-const SAVE_KEY = `play:match:${roomCode}`;
-function loadSavedMatch() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
-    return isValidMatch(saved) ? saved : null;
-  } catch {
-    return null;
-  }
-}
-
-const match = room.makeState('match', loadSavedMatch() || createInitialMatch(), {
+const match = room.makeState('match', PAIR ? pairStartMatch() : loadSavedMatch() || createInitialMatch(), {
   validate: isValidMatch
 });
+matchRef = match;
+
+// Every change carries a version (v) and time (at). Shared state only lives as long as someone
+// has the page open, so after both players reload each device holds just its own saved copy:
+// on connect, the device with the newer copy republishes it and the other adopts it.
+const rawMatchSet = match.set.bind(match);
+match.set = next => rawMatchSet(prev => {
+  const value = typeof next === 'function' ? next(prev) : next;
+  if (value === prev) return prev;
+  return { ...value, v: (prev.v || 0) + 1, at: Date.now() };
+});
+let reconciledFor = '';
+function reconcile() {
+  // Only needed while no signed copy has been seen this session (both devices reloaded).
+  // Once anyone writes, Trystero's own sync keeps both sides on the latest copy.
+  if (!myId || roomFullBlocked || match.getMeta() !== null) return;
+  const m = match.get();
+  const myV = m.v || 0;
+  const myAt = m.at || 0;
+  for (const [uid, info] of Object.entries(presence.getAll())) {
+    if (uid === myId || !info?.online) continue;
+    const theirV = info.v || 0;
+    const theirAt = info.at || 0;
+    const newer = myV > theirV || (myV === theirV && myAt > theirAt);
+    const tag = `${uid}:${theirV}:${theirAt}`;
+    if (newer && reconciledFor !== tag) {
+      reconciledFor = tag;
+      match.set(prev => ({ ...prev }));
+    }
+  }
+}
 
 // Don't write the shared match until it has synced: either a real copy exists
 // (getMeta() is non-null) or the other player has been connected for a few seconds
@@ -620,6 +713,7 @@ let trackedConnect = false;
 let connectedFlashUntil = 0;
 // A fresh room nobody has played in yet: the game tabs just pick what to play.
 function inLobby() {
+  if (PAIR) return false;
   const m = match.get();
   return match.getMeta() === null && !m.seats[0] && !m.seats[1];
 }
@@ -762,7 +856,7 @@ function handleMove(moveInput) {
   const gameOver = nextBoard.winner !== null;
   // Chess clock: the mover adds the time they spent on this move, measured on their own device.
   const spent = [...(current.clock?.spent || [0, 0])];
-  if (turnSince.key === turnKey(current)) spent[mySeat] += Math.max(0, Date.now() - turnSince.at);
+  if (turnSince.key === turnKey(current)) spent[mySeat] += Math.max(0, turnElapsed());
   match.set({
     ...current,
     clock: { spent },
@@ -851,7 +945,7 @@ function rollName() {
 // Two players with the same starter name: the one with an unchosen name picks another
 // (if both are unchosen, the one with the larger id does), so only one side changes.
 function resolveNameClash() {
-  if (!myId || nameChosen) return;
+  if (PAIR || !myId || nameChosen) return;
   for (const [uid, info] of Object.entries(presence.getAll())) {
     if (uid === myId || !info?.name) continue;
     if (sanitizeName(info.name).toLowerCase() !== myName.toLowerCase()) continue;
@@ -890,7 +984,7 @@ for (let s = 0; s < 2; s++) {
   const cardEl = seatEls[s].card;
   const act = () => {
     if (cardEl.classList.contains('invite-seat')) return shareInvite(null);
-    if (roomReady && getMySeat(match.get().seats) === s) promptRename();
+    if (!PAIR && roomReady && getMySeat(match.get().seats) === s) promptRename();
   };
   cardEl.addEventListener('click', act);
   cardEl.addEventListener('keydown', e => {
@@ -940,6 +1034,29 @@ boardEl.addEventListener('click', e => {
   flashStatus(`Hang on, it's ${opp}'s move`);
 });
 document.addEventListener('visibilitychange', () => { if (roomReady) renderUI(); });
+
+function otherOnline() {
+  if (!PAIR) return true;
+  return Boolean(presence?.getAll()[PAIR.userIds[PAIR.other]]?.online);
+}
+
+// The same person opening the game on a second device or tab: the newest one takes over,
+// the older one stops and says so (and can take it back).
+let superseded = false;
+function checkTakeover() {
+  if (!PAIR || superseded || !myId) return;
+  const mine = presence.getAll()[myId];
+  if (!mine || !(mine.joinedAt > myJoinedAt)) return;
+  superseded = true;
+  try { room.leave(); } catch { /* already gone */ }
+  const cover = document.createElement('div');
+  cover.className = 'pair-cover';
+  cover.innerHTML = '<div class="pair-cover-card"><h2>Opened elsewhere</h2>' +
+    '<p>This game is open on another device or tab now.</p>' +
+    '<button type="button" class="primary-btn">Play here instead</button></div>';
+  cover.querySelector('button').addEventListener('click', () => location.reload());
+  document.body.appendChild(cover);
+}
 
 function renderUI() {
   const lobby = inLobby();
@@ -1004,7 +1121,7 @@ function renderUI() {
   for (let s = 0; s < 2; s++) {
     const ui = seatEls[s];
     const holderId = current.seats[s];
-    const holderName = holderId ? sanitizeName(onlineMap[holderId]?.name || '') : '';
+    const holderName = holderId ? (PAIR ? pairName(holderId) : sanitizeName(onlineMap[holderId]?.name || '')) : '';
     const isMe = mySeat === s;
 
     ui.marker.textContent = engine.seatBadges[s];
@@ -1016,6 +1133,14 @@ function renderUI() {
     );
 
     ui.card.classList.remove('invite-seat');
+    if (PAIR) {
+      ui.label.textContent = holderName; // the badge already shows the colour
+      ui.card.removeAttribute('role');
+      ui.card.removeAttribute('tabindex');
+      ui.card.removeAttribute('title');
+      ui.card.removeAttribute('aria-label');
+      continue;
+    }
     if (lobby && s === 0) {
       ui.label.textContent = `${myName} (${engine.seatLabels[0]})`;
       continue;
@@ -1042,7 +1167,7 @@ function renderUI() {
   renderLost(lobby || current.gameId !== 'chess' ? null : current.board);
 
   // Status text
-  const oppDisplay = (opponentId && sanitizeName(onlineMap[opponentId]?.name || '')) || 'Opponent';
+  const oppDisplay = (opponentId && (PAIR ? pairName(opponentId) : sanitizeName(onlineMap[opponentId]?.name || ''))) || 'Opponent';
   const isChess = current.gameId === 'chess';
   const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
   statusEl.classList.remove('muted', 'turn-mine', 'turn-theirs');
@@ -1051,8 +1176,8 @@ function renderUI() {
   const stuck = (connectFailed || slowConnect) && (!bothSeated || !opponentOnline);
   // While alone, the invite card explains what to do; the board underneath is a preview.
   const alone = !isBlocked && !bothSeated && !hasPeer && !stuck;
-  inviteCard.hidden = !alone;
-  boardEl.classList.toggle('preview', alone);
+  inviteCard.hidden = PAIR ? true : !alone;
+  boardEl.classList.toggle('preview', !PAIR && alone);
   retryBtn.hidden = !stuck;
   if (isBlocked) {
     statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
@@ -1074,6 +1199,10 @@ function renderUI() {
     statusEl.textContent = `Connected with ${oppDisplay}! ` + (current.board.turn === mySeat ? 'Your move.' : `${oppDisplay} moves first.`);
     clearTimeout(renderUI._cfTimer);
     renderUI._cfTimer = setTimeout(renderUI, connectedFlashUntil - Date.now() + 50);
+  } else if (!opponentOnline && PAIR) {
+    const last = agoText(current.at);
+    statusEl.textContent = `Waiting for ${oppDisplay}…${last ? ` Last played ${last}.` : ''}`;
+    statusEl.classList.add('muted');
   } else if (!opponentOnline) {
     statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
     statusEl.classList.add('muted');
@@ -1109,16 +1238,25 @@ function renderUI() {
   document.title = myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
 
   // Thinking time: (re)start the running clock whenever a new turn begins.
-  const turnRunning = bothSeated && !lobby && current.board.winner === null;
-  const key = turnRunning ? turnKey(current) : '';
-  if (key !== turnSince.key) turnSince = { key, at: Date.now() };
+  // The clock pauses while the other player is away and resumes when they're back.
+  const turnLive = bothSeated && !lobby && current.board.winner === null;
+  const key = turnLive ? turnKey(current) : '';
+  const clockRunning = turnLive && opponentOnline;
+  if (key !== turnSince.key) {
+    turnSince = { key, at: Date.now(), acc: 0, running: clockRunning };
+  } else if (clockRunning !== turnSince.running) {
+    if (clockRunning) turnSince.at = Date.now();
+    else turnSince.acc += Date.now() - turnSince.at;
+    turnSince.running = clockRunning;
+  }
   if (reminder.key !== key) reminder = { ...reminder, key, count: 0, last: 0 };
   reminder.myTurn = myTurnNow;
   const showClock = !lobby && current.gameId === 'chess';
   clockView = {
     show: showClock,
     spent: current.clock?.spent || [0, 0],
-    active: turnRunning ? current.board.turn : -1
+    turnSeat: turnLive ? current.board.turn : -1,
+    running: clockRunning
   };
   paintClocks();
 
@@ -1127,6 +1265,7 @@ function renderUI() {
     stateSettled() &&
     (mySeat === 0 || mySeat === 1) &&
     bothSeated &&
+    (!PAIR || opponentOnline) &&
     current.board.winner === null &&
     current.board.turn === mySeat;
 
@@ -1138,7 +1277,12 @@ function renderUI() {
 
   engine.render(boardEl, current.board, mySeat, canAct, handleMove, { animateLast: moveAdvanced });
 
-  rematchBtn.disabled = isBlocked || mySeat === -1 || (current.moveCount === 0 && current.board.winner === null);
+  rematchBtn.disabled = isBlocked || mySeat === -1 || (PAIR && !opponentOnline) ||
+    (current.moveCount === 0 && current.board.winner === null);
+  if (PAIR) {
+    pairResetBtn.disabled = !opponentOnline || !stateSettled();
+    pairResetBtn.title = opponentOnline ? '' : `Needs ${oppDisplay} here too`;
+  }
 
   // Optional name field: while waiting / before the first move, or when opened from your card.
   const current0 = current.moveCount === 0 && current.board.winner === null;
@@ -1166,7 +1310,7 @@ function renderUI() {
       const nextStarter = 1 - current.startingSeat;
       const starterName = nextStarter === mySeat
         ? 'You go'
-        : `${sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '') || 'Opponent'} goes`;
+        : `${(PAIR ? pairName(current.seats[nextStarter]) : sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '')) || 'Opponent'} goes`;
       resultHint.textContent = `${starterName} first next`;
     }
     resultRematchBtn.disabled = mySeat === -1 || !opponentOnline;
@@ -1176,17 +1320,21 @@ function renderUI() {
 
 // Subscribe to live updates
 presence.onChange(() => {
+  checkTakeover();
+  reconcile();
   resolveNameClash();
   tryClaimSeat();
   renderUI();
 });
 
 match.onChange(value => {
+  if (superseded) return;
   try {
     localStorage.setItem(SAVE_KEY, JSON.stringify(value));
   } catch {
     // Storage full or blocked: the game still works, only reload recovery is lost.
   }
+  if ((presence.getAll()[myId]?.v || 0) !== (value.v || 0)) publishPresence();
   tryClaimSeat();
   renderUI();
 });
@@ -1195,6 +1343,7 @@ room.onUserJoin(() => {
   connectFailed = false;
   slowConnect = false;
   publishPresence();
+  reconcile();
   notePeers();
   tryClaimSeat();
   renderUI();
@@ -1248,6 +1397,57 @@ function startRematch() {
 }
 
 rematchBtn.addEventListener('click', startRematch);
+
+// ---- Pair mode tools: reset the score, back up / restore the game ----
+if (PAIR) {
+  document.getElementById('pair-tools').hidden = false;
+  rematchBtn.textContent = 'New game';
+  document.querySelector('details.about')?.remove();
+
+  pairResetBtn.addEventListener('click', () => {
+    const current = match.get();
+    if (!otherOnline() || !stateSettled()) return;
+    const [a, b] = [pairName(current.seats[0]), pairName(current.seats[1])];
+    if (!confirm(`Start over? This clears the score (${a} ${current.scores[0]} – ${b} ${current.scores[1]}) and starts a new game for both of you.`)) return;
+    track('pair/reset');
+    match.set(prev => ({ ...createInitialMatch(prev.gameId, [...PAIR.userIds]), clock: null, undo: null, takeback: null }));
+  });
+
+  document.getElementById('pair-backup').addEventListener('click', async () => {
+    const code = encodeBackup(match.get());
+    try {
+      await navigator.clipboard.writeText(code);
+      alert('Backup code copied. Keep it somewhere safe (a note or a message to yourself). Use Restore to bring the game and score back.');
+    } catch {
+      prompt('Copy this backup code and keep it somewhere safe:', code);
+    }
+  });
+
+  document.getElementById('pair-restore').addEventListener('click', () => {
+    const code = prompt('Paste a backup code to bring that game and score back:');
+    if (!code) return;
+    const saved = decodeBackup(code);
+    if (!saved || !isValidMatch(saved)) {
+      alert("That code didn't work. Check that it was copied in full.");
+      return;
+    }
+    const [a, b] = [pairName(saved.seats[0]), pairName(saved.seats[1])];
+    if (!confirm(`Restore the game from this code (score ${a} ${saved.scores[0]} – ${b} ${saved.scores[1]})? It replaces the current game for both of you.`)) return;
+    track('pair/restore');
+    // Restored on purpose, so it becomes the newest version and wins on the next connect.
+    match.set(() => ({ ...saved }));
+  });
+
+  const tip = document.getElementById('pair-tip');
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (!standalone && matchMedia('(pointer: coarse)').matches && !localStorage.getItem('play:pairTipHidden')) {
+    tip.hidden = false;
+    document.getElementById('pair-tip-close').addEventListener('click', () => {
+      tip.hidden = true;
+      localStorage.setItem('play:pairTipHidden', '1');
+    });
+  }
+}
 takebackBtn.addEventListener('click', takeBack);
 resultRematchBtn.addEventListener('click', startRematch);
 
@@ -1268,5 +1468,7 @@ document.addEventListener('visibilitychange', () => {
 roomReady = true;
 const self = await room.getSelf();
 myId = self.userId;
+publishPresence();
+reconcile();
 tryClaimSeat();
 renderUI();

@@ -1237,3 +1237,77 @@ button:disabled {
   .chess-clock { font-size: 1.3rem; min-width: 84px; padding: 5px 12px; }
 }
 .lost-none { white-space: nowrap; }
+
+/* ---- Private pair mode (/p1, /p2 and family links) ---- */
+body.pair-mode #new-room-btn,
+body.pair-mode #invite-btn,
+body.pair-mode #invite-card,
+body.pair-mode #name-row,
+body.pair-mode #name-chip,
+body.pair-mode .seat-edit { display: none !important; }
+body.pair-mode .seat-card.is-me .seat-label { text-decoration: none; }
+body.pair-mode .seat-card.is-me { cursor: default; }
+.pair-tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.pair-tools[hidden] { display: none; }
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 4px 2px;
+  color: var(--text-muted);
+  font: inherit;
+  text-decoration: underline dotted var(--border-strong);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.link-btn:hover:not(:disabled) { color: var(--text); }
+.link-btn:disabled { opacity: 0.45; cursor: default; }
+.pair-tip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+.pair-tip[hidden] { display: none; }
+.pair-tip-close { flex-shrink: 0; width: 28px; height: 28px; }
+.chess-clock.paused { color: var(--text); border-color: var(--border-strong); }
+.pair-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(248, 247, 244, 0.94);
+}
+.pair-cover-card {
+  max-width: 340px;
+  padding: 22px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+}
+.pair-cover-card h2 { margin: 0 0 8px; font-size: 1.2rem; }
+.pair-cover-card p { margin: 0 0 16px; color: var(--text-muted); }
+body.pair-mode .footer-links { display: none; }
+body.pair-mode .seat-label { max-width: 150px; }
+body.pair-mode .arena-footer { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
+body.pair-mode .pair-tools { flex-basis: 100%; }
+@media (min-width: 820px) and (min-aspect-ratio: 5/4) and (min-height: 480px) {
+  body.pair-mode .arena-footer { flex-wrap: nowrap; }
+  body.pair-mode .pair-tools { flex-basis: auto; }
+}
