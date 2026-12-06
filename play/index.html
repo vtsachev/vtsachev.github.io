@@ -7,6 +7,10 @@
   <meta name="description" content="Play Tic-Tac-Toe, Connect Four, and Chess live across two phones, iPads, or computers with a single shared link. Free, peer-to-peer, no sign-up.">
   <link rel="canonical" href="https://tsachev.us/play/">
   <link rel="stylesheet" href="./style.css">
+  <script>
+    // Private pair links: keep the game hidden until it is unlocked (no flash of the public page).
+    if (/[?&]pair=/.test(location.search)) document.documentElement.classList.add('pair-pending');
+  </script>
 </head>
 <body>
   <section class="arena" aria-label="Game Table">
@@ -101,6 +105,8 @@
         <button type="button" class="link-btn" id="pair-backup">Backup code</button>
         <span aria-hidden="true">·</span>
         <button type="button" class="link-btn" id="pair-restore">Restore</button>
+        <span aria-hidden="true" class="pair-forget-sep" hidden>·</span>
+        <button type="button" class="link-btn" id="pair-forget" hidden>Forget this device</button>
       </div>
     </footer>
     <p class="pair-tip" id="pair-tip" hidden>

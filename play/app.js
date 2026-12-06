@@ -15,7 +15,7 @@ import {
   playTurnReminder
 } from './audio.js';
 import { randomStarterName } from './names.js';
-import { loadPair, agoText, encodeBackup, decodeBackup } from './pair.js';
+import { loadPair, agoText, encodeBackup, decodeBackup, forgetDevice } from './pair.js';
 
 // ---- Anonymous usage counts (GoatCounter), same as the rest of the site ----
 // Only fixed names are sent (which game, how it ended). Never room codes, names or moves.
@@ -414,6 +414,7 @@ document.addEventListener('pointerdown', unlockAudio, { once: true, passive: tru
 
 // Private pair mode (/p1, /p2 and the family links): two fixed people, their own room.
 const PAIR = await loadPair();
+document.documentElement.classList.remove('pair-pending');
 if (PAIR?.error) {
   statusEl.textContent = PAIR.error;
   throw new Error(PAIR.error);
@@ -421,6 +422,28 @@ if (PAIR?.error) {
 if (PAIR) {
   document.body.classList.add('pair-mode');
   track('pair/open');
+  // Profile photos: a round photo on each player card, with the colour badge on its corner.
+  if (PAIR.photos.some(Boolean)) {
+    document.body.classList.add('pair-photos');
+    for (const ui of seatEls) {
+      const wrap = document.createElement('span');
+      wrap.className = 'seat-avatar';
+      const img = document.createElement('img');
+      img.alt = '';
+      wrap.appendChild(img);
+      ui.marker.replaceWith(wrap);
+      wrap.appendChild(ui.marker);
+      ui.photo = img;
+    }
+  }
+}
+function setSeatPhoto(ui, uid) {
+  if (!ui.photo) return;
+  const src = PAIR.photos[PAIR.userIds.indexOf(uid)] || '';
+  if (ui.photo.getAttribute('src') !== src) {
+    if (src) ui.photo.src = src;
+    else ui.photo.removeAttribute('src');
+  }
 }
 const roomCode = PAIR ? PAIR.room : resolveRoomCode();
 const SAVE_KEY = `play:match:${roomCode}`;
@@ -532,6 +555,7 @@ function renderPairLobby() {
     ui.marker.textContent = engine.seatBadges[s];
     ui.score.textContent = String(current.scores[s]);
     ui.label.textContent = pairName(current.seats[s]);
+    setSeatPhoto(ui, current.seats[s]);
     ui.card.classList.remove('active-turn', 'invite-seat');
     ui.card.classList.toggle('is-me', current.seats[s] === PAIR.userIds[PAIR.me]);
   }
@@ -1135,6 +1159,7 @@ function renderUI() {
     ui.card.classList.remove('invite-seat');
     if (PAIR) {
       ui.label.textContent = holderName; // the badge already shows the colour
+      setSeatPhoto(ui, holderId);
       ui.card.removeAttribute('role');
       ui.card.removeAttribute('tabindex');
       ui.card.removeAttribute('title');
@@ -1437,6 +1462,20 @@ if (PAIR) {
     // Restored on purpose, so it becomes the newest version and wins on the next connect.
     match.set(() => ({ ...saved }));
   });
+
+  if (PAIR.locked) {
+    document.querySelector('.pair-forget-sep').hidden = false;
+    const forgetBtn = document.getElementById('pair-forget');
+    forgetBtn.hidden = false;
+    forgetBtn.addEventListener('click', () => {
+      if (!confirm('Lock this device? Your secret phrase will be needed to open the game here again. The game itself stays safe on the other device.')) return;
+      track('pair/forget');
+      forgetDevice(PAIR.id, PAIR.me);
+      try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ }
+      try { room.leave(); } catch { /* ignore */ }
+      location.reload();
+    });
+  }
 
   const tip = document.getElementById('pair-tip');
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
