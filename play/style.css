@@ -1311,3 +1311,77 @@ body.pair-mode .pair-tools { flex-basis: 100%; }
   body.pair-mode .arena-footer { flex-wrap: nowrap; }
   body.pair-mode .pair-tools { flex-basis: auto; }
 }
+
+/* Private pair links: hidden until unlocked; the phrase screen */
+.pair-pending .arena,
+.pair-pending details.about { visibility: hidden; }
+.pair-lock {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: var(--bg);
+}
+.pair-lock-card {
+  width: min(100%, 380px);
+  padding: 28px 24px 22px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pair-lock-icon { font-size: 2.6rem; line-height: 1; }
+.pair-lock-card h1 { margin: 0; font-size: 1.6rem; }
+.pair-lock-card p { margin: 0; color: var(--text-muted); }
+.pair-lock-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.pair-lock-card input[type=password],
+.pair-lock-card input[type=text] {
+  font: inherit;
+  font-size: 1.2rem;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border-strong);
+  text-align: center;
+}
+.pair-lock-card input:focus { outline: none; border-color: var(--accent); }
+.pair-lock-show { font-size: 0.9rem; color: var(--text-muted); display: flex; gap: 6px; justify-content: center; align-items: center; }
+.pair-lock-card .primary-btn { font-size: 1.1rem; padding: 12px; }
+.pair-lock-error { color: #c0392b !important; font-weight: 600; }
+.pair-lock-note { font-size: 0.85rem; }
+
+/* Profile photos on the player cards */
+.seat-avatar {
+  position: relative;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+}
+.seat-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface-muted);
+  display: block;
+}
+#seat-0 .seat-avatar img { box-shadow: 0 0 0 2px var(--p0-color); }
+#seat-1 .seat-avatar img { box-shadow: 0 0 0 2px var(--p1-color); }
+.seat-avatar .seat-marker {
+  position: absolute;
+  right: -5px;
+  bottom: -4px;
+  width: 18px;
+  height: 18px;
+  font-size: 0.68rem;
+  border: 1.5px solid var(--surface);
+}
+@media (min-width: 600px) and (min-height: 600px) {
+  .seat-avatar { width: 48px; height: 48px; }
+  .seat-avatar .seat-marker { width: 22px; height: 22px; font-size: 0.8rem; }
+}

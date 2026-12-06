@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Private game setup</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./pair-setup.css">
+</head>
+<body class="setup-page">
+  <main class="setup">
+    <h1>Private game setup</h1>
+    <p class="setup-lead">
+      Everything here happens <strong>inside this browser</strong>. Nothing is uploaded, and your
+      phrases never leave this page. At the end you download one locked file to send on.
+    </p>
+
+    <section class="setup-box">
+      <h2>1. New or update?</h2>
+      <label class="setup-radio"><input type="radio" name="mode" value="new" checked> Start fresh</label>
+      <label class="setup-radio"><input type="radio" name="mode" value="update"> Update the current file (keeps the game, score and unlocked devices)</label>
+      <div id="update-box" hidden>
+        <label class="setup-field">Current file (<code>fam.json</code>)
+          <input type="file" id="old-file" accept=".json,application/json">
+        </label>
+        <p class="setup-hint">Type both phrases below. Each phrase that stays the same keeps that person's devices unlocked. A changed phrase asks for the new one once.</p>
+      </div>
+    </section>
+
+    <section class="setup-box person" data-person="0">
+      <h2>2. First player <span class="setup-link">link: tsachev.us/p8</span></h2>
+      <label class="setup-field">Name
+        <input type="text" class="p-name" maxlength="14" placeholder="e.g. Sophie" autocomplete="off">
+      </label>
+      <div class="setup-field">Photo
+        <input type="file" class="p-photo" accept="image/*">
+        <div class="cropper" hidden>
+          <canvas width="280" height="280" class="crop-canvas" aria-label="Drag to move the photo"></canvas>
+          <label class="crop-zoom">Zoom <input type="range" class="crop-range" min="1" max="4" step="0.01" value="1"></label>
+          <p class="setup-hint">Drag the photo to centre the face inside the circle.</p>
+        </div>
+      </div>
+      <label class="setup-field">Secret phrase
+        <input type="text" class="p-phrase" placeholder="e.g. purple pancake dragon" autocomplete="off" autocapitalize="none" spellcheck="false">
+      </label>
+      <p class="setup-hint">2–3 easy words. Capitals and punctuation don't matter. Don't reuse it anywhere else.</p>
+    </section>
+
+    <section class="setup-box person" data-person="1">
+      <h2>3. Second player <span class="setup-link">link: tsachev.us/p23</span></h2>
+      <label class="setup-field">Name
+        <input type="text" class="p-name" maxlength="14" placeholder="e.g. Jordan" autocomplete="off">
+      </label>
+      <div class="setup-field">Photo
+        <input type="file" class="p-photo" accept="image/*">
+        <div class="cropper" hidden>
+          <canvas width="280" height="280" class="crop-canvas" aria-label="Drag to move the photo"></canvas>
+          <label class="crop-zoom">Zoom <input type="range" class="crop-range" min="1" max="4" step="0.01" value="1"></label>
+          <p class="setup-hint">Drag the photo to centre the face inside the circle.</p>
+        </div>
+      </div>
+      <label class="setup-field">Secret phrase
+        <input type="text" class="p-phrase" placeholder="e.g. sunny violin turtle" autocomplete="off" autocapitalize="none" spellcheck="false">
+      </label>
+      <p class="setup-hint">Must be different from the first player's phrase.</p>
+    </section>
+
+    <section class="setup-box">
+      <h2>4. Make the locked file</h2>
+      <button type="button" class="primary-btn" id="make-btn">Make and download fam.json</button>
+      <p class="setup-status" id="setup-status" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./pair-setup.js"></script>
+</body>
+</html>
