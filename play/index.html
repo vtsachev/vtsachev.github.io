@@ -95,7 +95,18 @@
         <button type="button" class="secondary-btn" id="takeback-btn" disabled title="Undo your last move before the other player moves">↶ Take back</button>
         <button type="button" class="secondary-btn" id="rematch-btn">Rematch</button>
       </div>
+      <div class="pair-tools" id="pair-tools" hidden>
+        <button type="button" class="link-btn" id="pair-reset">Reset score</button>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="link-btn" id="pair-backup">Backup code</button>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="link-btn" id="pair-restore">Restore</button>
+      </div>
     </footer>
+    <p class="pair-tip" id="pair-tip" hidden>
+      <span>Tip: add this page to your Home Screen (Share → Add to Home Screen) so it opens like an app and keeps your game saved.</span>
+      <button type="button" class="icon-btn pair-tip-close" id="pair-tip-close" aria-label="Hide tip">×</button>
+    </p>
   </section>
 
   <!-- Open in the HTML for search engines and no-JS visitors; app.js folds it once the game starts. -->
