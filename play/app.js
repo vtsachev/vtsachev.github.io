@@ -14,6 +14,22 @@ import {
 } from './audio.js';
 import { randomStarterName } from './names.js';
 
+// ---- Anonymous usage counts (GoatCounter), same as the rest of the site ----
+// Only fixed names are sent (which game, how it ended). Never room codes, names or moves.
+const trackQueue = [];
+function track(path) {
+  const v = { path: 'play/' + path, title: 'play/' + path, event: true };
+  try {
+    const g = window.goatcounter;
+    if (g && typeof g.count === 'function') g.count(v);
+    else if (trackQueue.length < 40) trackQueue.push(v);
+  } catch { /* counting must never break the game */ }
+}
+window.PlayFlushTrack = () => {
+  const q = trackQueue.splice(0);
+  q.forEach(v => { try { window.goatcounter.count(v); } catch { /* ignore */ } });
+};
+
 const APP_ID = 'tsachev.us/play-v1';
 const NAME_STORAGE_KEY = 'play:name';
 const NAME_CHOSEN_KEY = 'play:nameChosen'; // '1' once the player typed or saved a name themselves
@@ -285,6 +301,7 @@ const turnServers = await fetchTurnServers();
 if (turnServers.length > 0) {
   roomConfig.turnConfig = turnServers; // added on top of Trystero's default STUN servers
 }
+track(turnServers.length > 0 ? 'relay/ready' : 'relay/unavailable');
 
 const room = joinRoom(roomConfig, roomCode);
 
@@ -317,6 +334,7 @@ const match = room.makeState('match', loadSavedMatch() || createInitialMatch(), 
 // writing early replaces the other player's board, scores and seats with our blank state.
 const SYNC_GRACE_MS = 4000;
 let peerSince = 0;
+let trackedConnect = false;
 function stateSettled() {
   if (match.getMeta() !== null) return true;
   return peerSince > 0 && Date.now() - peerSince >= SYNC_GRACE_MS;
@@ -325,6 +343,7 @@ function notePeers() {
   const hasPeer = Object.keys(room.getPeers()).length > 0;
   if (hasPeer && !peerSince) {
     peerSince = Date.now();
+    if (!trackedConnect) { trackedConnect = true; track('connected'); }
     setTimeout(() => {
       tryClaimSeat();
       renderUI();
@@ -421,6 +440,9 @@ function handleMove(moveInput) {
     undo: gameOver ? null : { board: current.board, moverSeat: mySeat, moveCount: current.moveCount },
     takeback: null
   });
+  // Counted by the player who made the move, so each game is counted once.
+  if (current.moveCount === 0) track(`start/${current.gameId}`);
+  if (gameOver) track(`finished/${current.gameId}/${nextBoard.winner === 'draw' ? 'draw' : 'win'}`);
 }
 
 function canTakeBackIn(m, seat) {
@@ -438,6 +460,7 @@ function takeBack() {
   if (!myId || roomFullBlocked || !stateSettled()) return;
   const mySeat = getMySeat(match.get().seats);
   if (!canTakeBackIn(match.get(), mySeat)) return;
+  track(`takeback/${match.get().gameId}`);
   // Re-check against the latest state so a move the other player just made isn't overwritten.
   match.set(prev => {
     if (!canTakeBackIn(prev, mySeat)) return prev;
@@ -762,6 +785,7 @@ muteBtn.addEventListener('click', () => {
 });
 
 inviteBtn.addEventListener('click', async () => {
+  track('invite');
   const shareUrl = location.href;
   const shareData = {
     title: 'Play a game with me',
@@ -813,6 +837,7 @@ selectorEl.addEventListener('click', e => {
     if (!confirm(`End the current game and switch to ${GAMES[targetGame].name}?`)) return;
   }
 
+  track(`switch/${targetGame}`);
   match.set({
     ...current,
     gameId: targetGame,
@@ -833,6 +858,7 @@ function startRematch() {
     if (!confirm('End this game and start a new one?')) return;
   }
   const engine = GAMES[current.gameId];
+  track(`rematch/${current.gameId}`);
 
   if (current.gameId === 'chess') {
     // White always moves first, so swap the players (and their scores) to alternate colours.
