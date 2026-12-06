@@ -1238,7 +1238,7 @@ button:disabled {
 }
 .lost-none { white-space: nowrap; }
 
-/* ---- Private pair mode (/p1, /p2 and family links) ---- */
+/* ---- Private pair mode (family links /p8 and /p23) ---- */
 body.pair-mode #new-room-btn,
 body.pair-mode #invite-btn,
 body.pair-mode #invite-card,

@@ -21,7 +21,7 @@ export async function loadPair() {
     return { error: 'This game link is not set up yet.' };
   }
 
-  // Locked file: each person's slot opens with their own secret phrase. Plain file: test pair.
+  // Locked file: each person's slot opens with their own secret phrase. Plain (unlocked) file: for local testing only.
   let cfg;
   if (Array.isArray(file.slots)) {
     const slot = file.slots[me];
