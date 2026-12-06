@@ -1098,3 +1098,45 @@ button:disabled {
   .thinking-dots i, .status-banner.turn-arrive, #board.nudge { animation: none; }
   .seat-card.active-turn { transform: none; }
 }
+
+/* ---- Bigger screens (tablets, laptops): let the board grow to fit the screen ---- */
+/* Space taken by the controls stacked above and below the board (top bar, tabs, scores, status, footer). */
+@media (min-width: 600px) and (min-height: 600px) {
+  .arena { max-width: 860px; }
+  #board { max-height: none; }
+  #board.board-chess { width: min(calc(100vw - 40px), calc(100dvh - 300px), 820px); }
+  #board.board-ttt { width: min(calc(100vw - 40px), calc(100dvh - 300px), 560px); gap: 14px; }
+  #board.board-c4 { width: min(calc(100vw - 40px), calc((100dvh - 300px) * 7 / 6), 860px); }
+  .seat-card { font-size: 1rem; }
+  .status-banner { font-size: 1.05rem; }
+  .chess-rank, .chess-file { font-size: 0.85rem; }
+}
+
+/* Landscape tablets and laptops: board on the left at full height, controls in a column on the right. */
+@media (min-width: 820px) and (min-aspect-ratio: 5/4) and (min-height: 480px) {
+  .arena {
+    max-width: 1500px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+    grid-auto-rows: min-content;
+    align-content: center;
+    column-gap: 32px;
+    row-gap: 12px;
+  }
+  .arena > * { grid-column: 2; }
+  .arena > #board {
+    grid-column: 1;
+    grid-row: 1 / span 20;
+    align-self: center;
+    justify-self: center;
+    margin: 0;
+  }
+  #board.board-chess { width: min(calc(100dvh - 48px), calc(100vw - 460px)); }
+  #board.board-ttt { width: min(calc(100dvh - 48px), calc(100vw - 460px), 620px); }
+  #board.board-c4 { width: min(calc((100dvh - 48px) * 7 / 6), calc(100vw - 460px)); }
+  .game-selector { width: 100%; }
+  .arena-footer { margin-top: 8px; flex-direction: column-reverse; align-items: stretch; }
+  .footer-actions { display: flex; gap: 10px; }
+  .footer-actions > * { flex: 1; }
+  .footer-links { justify-content: center; }
+}
