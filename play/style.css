@@ -998,3 +998,38 @@ button:disabled {
 #takeback-btn.hidden-for-result {
   visibility: hidden;
 }
+
+/* ---- Waiting for a friend ---- */
+.invite-card {
+  margin: 4px auto 2px;
+  width: min(100%, 440px);
+  padding: 16px 18px;
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(31, 94, 255, 0.12);
+}
+.invite-card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.invite-card p { margin: 0 0 12px; color: var(--text-muted); font-size: 0.95rem; line-height: 1.4; }
+.invite-card .invite-share { width: 100%; padding: 12px 16px; font-size: 1.05rem; }
+.invite-link {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-muted);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.invite-card .invite-hint { margin: 0; font-size: 0.85rem; }
+.invite-card[hidden], .retry-btn[hidden] { display: none !important; }
+.retry-btn { align-self: center; margin: 2px auto; }
+#board.preview { opacity: 0.45; pointer-events: none; filter: saturate(0.7); }
+.seat-card.invite-seat { cursor: pointer; border-style: dashed; border-color: var(--accent); color: var(--accent); }
+.seat-card.invite-seat .seat-edit { display: none; }

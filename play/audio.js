@@ -151,6 +151,12 @@ export function playDrawSound() {
   playTone({ freq: 330, type: 'sine', duration: 0.14, gain: 0.09, delay: 0.1 });
 }
 
+export function playConnectSound() {
+  if (muted) return;
+  playTone({ freq: 523, type: 'sine', duration: 0.09, gain: 0.08, delay: 0 });
+  playTone({ freq: 784, type: 'sine', duration: 0.14, gain: 0.08, delay: 0.09 });
+}
+
 export function isMuted() {
   return muted;
 }
