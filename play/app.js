@@ -44,16 +44,33 @@ const TURNSTILE_SITEKEY = '0x4AAAAAAGhjjgwG8hDk3ztP';
 
 function getTurnstileToken(timeoutMs = 6000) {
   return new Promise(resolve => {
-    const done = token => resolve(token || '');
-    setTimeout(() => done(''), timeoutMs);
+    let settled = false;
+    let widgetId = null;
+    let el = null;
+    // Settles once, and removes the widget so a challenge that timed out doesn't stay on screen.
+    const done = token => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (widgetId !== null) {
+        try { window.turnstile.remove(widgetId); } catch { /* already gone */ }
+      }
+      el?.remove();
+      resolve(token || '');
+    };
+    const timer = setTimeout(() => done(''), timeoutMs);
     const render = () => {
+      if (settled) return;
       try {
-        const el = document.createElement('div');
+        el = document.createElement('div');
         el.className = 'ts-widget';
         document.body.appendChild(el);
-        window.turnstile.render(el, {
+        widgetId = window.turnstile.render(el, {
           sitekey: TURNSTILE_SITEKEY,
           appearance: 'interaction-only',
+          // One attempt: a failure falls back to direct connections, and a retry after the widget
+          // is removed would throw.
+          retry: 'never',
           callback: done,
           'error-callback': () => done(''),
           'timeout-callback': () => done('')
@@ -71,7 +88,16 @@ function getTurnstileToken(timeoutMs = 6000) {
   });
 }
 
+// The Worker hands out at most a few dozen credentials a day, each valid for an hour. Reuse one in
+// this tab for 45 minutes, so reloads, "New room" and switching opponents don't each spend one.
+const TURN_CACHE_KEY = 'play:turn';
+const TURN_CACHE_MS = 45 * 60 * 1000;
+
 async function fetchTurnServers() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(TURN_CACHE_KEY) || 'null');
+    if (cached && Date.now() < cached.until && Array.isArray(cached.servers) && cached.servers.length) return cached.servers;
+  } catch { /* fetch a new one */ }
   try {
     const token = await getTurnstileToken();
     if (!token) return [];
@@ -85,10 +111,14 @@ async function fetchTurnServers() {
     const { iceServers } = await res.json();
     const list = Array.isArray(iceServers) ? iceServers : [iceServers];
     // Browsers block port 53, so drop those URLs to avoid slow failed attempts.
-    return list
+    const servers = list
       .filter(s => s && s.urls)
       .map(s => ({ ...s, urls: [].concat(s.urls).filter(u => !/:53(\?|$)/.test(u)) }))
       .filter(s => s.urls.length > 0);
+    if (servers.length) {
+      try { sessionStorage.setItem(TURN_CACHE_KEY, JSON.stringify({ servers, until: Date.now() + TURN_CACHE_MS })); } catch { /* not stored */ }
+    }
+    return servers;
   } catch {
     return [];
   }
@@ -147,19 +177,27 @@ function isValidMatch(next) {
   if (!next.scores.every(n => Number.isInteger(n) && n >= 0)) return false;
   if (next.startingSeat !== 0 && next.startingSeat !== 1) return false;
   if (!Number.isInteger(next.moveCount) || next.moveCount < 0) return false;
-  if (!next.board || typeof next.board !== 'object') return false;
+  const engine = GAMES[next.gameId];
+  if (!engine.isValidBoard(next.board)) return false;
   // Optional (older pages don't send them): the last move's undo snapshot and the take-back notice.
-  if (next.undo != null && (typeof next.undo !== 'object' || !next.undo.board)) return false;
+  if (next.undo != null) {
+    const u = next.undo;
+    if (typeof u !== 'object' || !engine.isValidBoard(u.board)) return false;
+    if ((u.moverSeat !== 0 && u.moverSeat !== 1) || !Number.isInteger(u.moveCount) || u.moveCount < 0) return false;
+    if (u.clock != null && !isValidClock(u.clock)) return false;
+  }
   if (next.takeback != null && typeof next.takeback !== 'object') return false;
   if (next.v != null && !(Number.isInteger(next.v) && next.v >= 0)) return false;
   if (next.at != null && !Number.isFinite(next.at)) return false;
   // A private pair's seats only ever hold its two people.
   if (PAIR && !next.seats.every(s => PAIR.userIds.includes(s))) return false;
-  if (next.clock != null) {
-    const sp = next.clock.spent;
-    if (!Array.isArray(sp) || sp.length !== 2 || !sp.every(n => Number.isFinite(n) && n >= 0)) return false;
-  }
+  if (next.clock != null && !isValidClock(next.clock)) return false;
   return true;
+}
+
+function isValidClock(c) {
+  const sp = c && c.spent;
+  return Array.isArray(sp) && sp.length === 2 && sp.every(n => Number.isFinite(n) && n >= 0);
 }
 
 function sanitizeName(raw) {
@@ -986,7 +1024,7 @@ function handleMove(moveInput) {
     moveCount: current.moveCount + 1,
     scores: nextScores,
     board: nextBoard,
-    undo: gameOver ? null : { board: current.board, moverSeat: mySeat, moveCount: current.moveCount },
+    undo: gameOver ? null : { board: current.board, clock: current.clock || null, moverSeat: mySeat, moveCount: current.moveCount },
     takeback: null
   });
   // Counted by the player who made the move, so each game is counted once.
@@ -1016,6 +1054,8 @@ function takeBack() {
     return {
       ...prev,
       board: prev.undo.board,
+      // The clocks go back too, so the taken-back move costs no time.
+      clock: prev.undo.clock ?? prev.clock,
       moveCount: prev.undo.moveCount,
       undo: null,
       takeback: { seat: mySeat, at: Date.now(), moveCount: prev.undo.moveCount }
