@@ -51,7 +51,7 @@ function playTone({ freq, endFreq = freq, type = 'triangle', duration = 0.065, g
   osc.stop(start + duration + 0.01);
 }
 
-function playCaptureSnap(delay = 0) {
+function playCaptureSnap(delay = 0, centerFreq = 1850, peakGain = 0.16) {
   const ac = ensureContext();
   if (!ac) return;
 
@@ -70,12 +70,12 @@ function playCaptureSnap(delay = 0) {
 
   const filter = ac.createBiquadFilter();
   filter.type = 'bandpass';
-  filter.frequency.setValueAtTime(1850, start);
+  filter.frequency.setValueAtTime(centerFreq, start);
   filter.Q.setValueAtTime(2.4, start);
 
   const amp = ac.createGain();
   amp.gain.setValueAtTime(0.0001, start);
-  amp.gain.exponentialRampToValueAtTime(0.16, start + 0.004);
+  amp.gain.exponentialRampToValueAtTime(peakGain, start + 0.004);
   amp.gain.exponentialRampToValueAtTime(0.0001, start + 0.035);
 
   noise.connect(filter);
@@ -83,6 +83,28 @@ function playCaptureSnap(delay = 0) {
   amp.connect(ac.destination);
   noise.start(start);
   noise.stop(start + 0.04);
+}
+
+// Synthesizes a leather shaker cup tumble followed by two bone dice settling onto wool baize.
+export function playDiceRollSound() {
+  if (muted) return;
+  const bounces = [
+    { delay: 0.0, freq: 2150, tone: 340, gain: 0.13 },
+    { delay: 0.055, freq: 2450, tone: 390, gain: 0.14 },
+    { delay: 0.115, freq: 1950, tone: 295, gain: 0.12 },
+    { delay: 0.175, freq: 1700, tone: 255, gain: 0.09 }
+  ];
+  for (const b of bounces) {
+    playCaptureSnap(b.delay, b.freq, b.gain);
+    playTone({
+      freq: b.tone,
+      endFreq: b.tone * 0.65,
+      type: 'triangle',
+      duration: 0.038,
+      gain: b.gain * 0.65,
+      delay: b.delay
+    });
+  }
 }
 
 export function playMoveSound(gameId, seat, dropRows = 1, isCapture = false) {
@@ -108,6 +130,16 @@ export function playMoveSound(gameId, seat, dropRows = 1, isCapture = false) {
     if (isCapture) {
       playCaptureSnap(0.012);
     }
+  } else if (gameId === 'backgammon') {
+    // Turned boxwood/ebony checker clack against mahogany & baize, sharper snap when hitting a blot
+    playTone({
+      freq: seat === 0 ? 350 : 305,
+      endFreq: isCapture ? 145 : 185,
+      type: 'triangle',
+      duration: isCapture ? 0.075 : 0.06,
+      gain: isCapture ? 0.15 : 0.13
+    });
+    playCaptureSnap(0.006, isCapture ? 2050 : 1450, isCapture ? 0.16 : 0.075);
   } else {
     playTone({
       freq: seat === 0 ? 420 : 520,
@@ -169,6 +201,7 @@ export function toggleMute() {
   }
   return muted;
 }
+
 // "Your turn" reminder for a player who is in another app or tab: a soft, rising three-note
 // bell (G4, C5, E5) with a long gentle fade, quieter than the move sounds. Inviting, not alarming.
 export function playTurnReminder() {

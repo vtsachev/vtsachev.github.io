@@ -2,9 +2,11 @@ import { joinRoom, setRelayConnectivity } from 'https://cdn.jsdelivr.net/npm/try
 import { TicTacToe } from './engines/tictactoe.js';
 import { Connect4 } from './engines/connect4.js';
 import { ChessEngine, createPieceSvg, lostPieces, LOST_ORDER } from './engines/chess.js';
+import { BackgammonEngine, backgammonPips } from './engines/backgammon.js';
 import {
   unlockAudio,
   playMoveSound,
+  playDiceRollSound,
   playWinSound,
   playDrawSound,
   playCheckSound,
@@ -128,7 +130,8 @@ async function fetchTurnServers() {
 const GAMES = {
   tictactoe: TicTacToe,
   connect4: Connect4,
-  chess: ChessEngine
+  chess: ChessEngine,
+  backgammon: BackgammonEngine
 };
 
 const ADJECTIVES = [
@@ -171,6 +174,7 @@ function createInitialMatch(gameId = 'tictactoe', seats = [null, null], scores =
     scores,
     startingSeat,
     moveCount: 0,
+    turnChain: 0,
     board: engine.initialState(startingSeat)
   };
 }
@@ -184,6 +188,7 @@ function isValidMatch(next) {
   if (!next.scores.every(n => Number.isInteger(n) && n >= 0)) return false;
   if (next.startingSeat !== 0 && next.startingSeat !== 1) return false;
   if (!Number.isInteger(next.moveCount) || next.moveCount < 0) return false;
+  if (next.turnChain != null && (!Number.isInteger(next.turnChain) || next.turnChain < 0)) return false;
   const engine = GAMES[next.gameId];
   if (!engine.isValidBoard(next.board)) return false;
   // Optional (older pages don't send them): the last move's undo snapshot and the take-back notice.
@@ -191,6 +196,7 @@ function isValidMatch(next) {
     const u = next.undo;
     if (typeof u !== 'object' || !engine.isValidBoard(u.board)) return false;
     if ((u.moverSeat !== 0 && u.moverSeat !== 1) || !Number.isInteger(u.moveCount) || u.moveCount < 0) return false;
+    if (u.turnChain != null && (!Number.isInteger(u.turnChain) || u.turnChain < 0)) return false;
     if (u.clock != null && !isValidClock(u.clock)) return false;
   }
   if (next.takeback != null) {
@@ -330,8 +336,8 @@ const seatEls = [
   }
 ];
 
-// Chess clocks: count each player's thinking time (no time limit). The running turn is timed
-// locally from when this device saw it start; finished turns come from the shared state.
+// Thinking clocks (Chess & Backgammon): count each player's thinking time (no time limit).
+// The running action is timed locally from when this device saw it start; completed actions come from shared state.
 const clockEls = [document.getElementById('clock-0'), document.getElementById('clock-1')];
 let turnSince = { key: '', at: 0, acc: 0, running: false }; // acc: time already counted before a pause
 let clockView = null; // { spent, turnSeat, running, show }
@@ -358,8 +364,14 @@ function savedTurnTime(key) {
 window.addEventListener('pagehide', saveTurnTime);
 document.addEventListener('visibilitychange', () => { if (document.hidden) saveTurnTime(); });
 
+// Action-level key for per-action clock commitment (handles multi-step Backgammon turns cleanly without double counting).
 function turnKey(m) {
   return `${m.gameId}|${m.moveCount}|${m.board.turn}|${m.seats[0]}|${m.seats[1]}`;
+}
+// Seat-turn key for background chime reminders (doesn't reset between rolling and moving your own dice).
+function reminderKey(m) {
+  const chain = m.turnChain ?? m.moveCount;
+  return `${m.gameId}|${chain}|${m.board.turn}|${m.seats[0]}|${m.seats[1]}`;
 }
 
 function formatClock(ms) {
@@ -389,8 +401,8 @@ function checkReminder() {
   const now = Date.now();
   if (!away) reminder.awaySince = 0;
   else if (!reminder.awaySince) reminder.awaySince = now;
-  if (!reminder.myTurn || !away || reminder.key !== turnSince.key) return;
-  const awayFor = now - Math.max(reminder.awaySince, turnSince.at);
+  if (!reminder.myTurn || !away || !reminder.key) return;
+  const awayFor = now - Math.max(reminder.awaySince, reminder.turnStart || turnSince.at);
   if (reminder.count === 0 && awayFor >= 15000) {
     reminder.count = 1;
     reminder.last = now;
@@ -406,24 +418,63 @@ setInterval(() => {
   checkReminder();
 }, 500);
 
-// Chess: the pieces each player has lost, under their name, with the material lead.
+// Chess & Backgammon extra bar: captured chess pieces + material lead, or Backgammon pip counts + race lead.
 const lostBarEl = document.getElementById('lost-bar');
 const lostEls = [document.getElementById('lost-0'), document.getElementById('lost-1')];
 const PIECE_NAMES = { q: ['queen', 'queens'], r: ['rook', 'rooks'], b: ['bishop', 'bishops'], n: ['knight', 'knights'], p: ['pawn', 'pawns'] };
 let lostShown = [null, null];
 
-function renderLost(board) {
-  lostBarEl.hidden = !board;
-  if (!board) {
+function renderExtraBar(gameId, board) {
+  const show = Boolean(board && (gameId === 'chess' || gameId === 'backgammon'));
+  lostBarEl.hidden = !show;
+  if (!show) {
     lostShown = [null, null];
     return;
   }
+
+  if (gameId === 'backgammon') {
+    const { pips, diff } = backgammonPips(board);
+    for (let s = 0; s < 2; s++) {
+      const lead = s === 0 ? diff : -diff;
+      const onBar = board.bar[s];
+      const sig = `bg|${pips[s]}|${lead}|${onBar}`;
+      if (lostShown[s]?.sig === sig) continue;
+      const el = lostEls[s];
+      el.innerHTML = '';
+
+      const cap = document.createElement('span');
+      cap.className = 'lost-caption';
+      cap.textContent = 'Pips';
+      cap.setAttribute('aria-hidden', 'true');
+
+      const val = document.createElement('span');
+      val.className = 'lost-none';
+      val.textContent = String(pips[s]);
+
+      el.append(cap, val);
+
+      if (lead > 0) {
+        const adv = document.createElement('span');
+        adv.className = 'lost-lead';
+        adv.textContent = `+${lead}`;
+        adv.title = `Ahead by ${lead} pips in the race`;
+        el.appendChild(adv);
+      }
+
+      const who = s === 0 ? 'Boxwood' : 'Ebony';
+      clockEls[s].setAttribute('aria-label', `${who}'s thinking time`);
+      el.setAttribute('aria-label', `${who} has ${pips[s]} pips remaining${lead > 0 ? `, ahead by ${lead}` : ''}`);
+      lostShown[s] = { sig };
+    }
+    return;
+  }
+
   const { lost, diff } = lostPieces(board.fen);
   for (let s = 0; s < 2; s++) {
     const color = s === 0 ? 'w' : 'b';
     const counts = lost[color];
     const lead = s === 0 ? diff : -diff;
-    const sig = LOST_ORDER.map(t => counts[t]).join(',') + '|' + lead;
+    const sig = 'ch|' + LOST_ORDER.map(t => counts[t]).join(',') + '|' + lead;
     if (lostShown[s]?.sig === sig) continue;
     const before = lostShown[s]?.counts;
     const el = lostEls[s];
@@ -463,6 +514,7 @@ function renderLost(board) {
       el.appendChild(adv);
     }
     const who = s === 0 ? 'White' : 'Black';
+    clockEls[s].setAttribute('aria-label', `${who}'s thinking time`);
     el.setAttribute('aria-label', `${who} has lost ${parts.length ? parts.join(', ') : 'no pieces'}${lead > 0 ? `, ahead by ${lead}` : ''}`);
     lostShown[s] = { sig, counts: { ...counts } };
   }
@@ -775,6 +827,7 @@ selectorEl.addEventListener('click', e => {
     gameId: targetGame,
     startingSeat: 0,
     moveCount: 0,
+    turnChain: 0,
     board: GAMES[targetGame].initialState(0),
     undo: null,
     takeback: null,
@@ -933,7 +986,7 @@ function applyLobbyGame() {
   if (!m.seats.includes(myId) || !joinedFirst()) return;
   match.set(prev => {
     if (prev.moveCount !== 0 || prev.board.winner !== null || prev.gameId === lobbyGame) return prev;
-    return { ...prev, gameId: lobbyGame, startingSeat: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, clock: null };
+    return { ...prev, gameId: lobbyGame, startingSeat: 0, turnChain: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, clock: null };
   });
 }
 function stateSettled() {
@@ -1049,22 +1102,38 @@ function handleMove(moveInput) {
 
   const nextScores = [...current.scores];
   if (nextBoard.winner === 0 || nextBoard.winner === 1) {
-    nextScores[nextBoard.winner] += 1;
+    // Supports Backgammon Gammons (2 pts) and Backgammons (3 pts), defaulting to 1 pt.
+    nextScores[nextBoard.winner] += (nextBoard.winPoints || 1);
   }
 
-  // Keep only the position before this move, so the mover can take it back until the other
-  // player replies. (One snapshot keeps the shared state far below Trystero's 16 KB limit.)
   const gameOver = nextBoard.winner !== null;
-  // Chess clock: the mover adds the time they spent on this move, measured on their own device.
+  // Fair-play Backgammon dice: a dice roll cannot be undone to fish for better numbers; checker steps can.
+  const isDiceRoll = current.gameId === 'backgammon' && nextBoard.lastAction?.kind === 'roll';
+  const allowUndo = !gameOver && !isDiceRoll;
+
+  // Thinking clock: the mover adds the time they spent on this action, measured on their own device.
   const spent = [...(current.clock?.spent || [0, 0])];
   if (turnSince.key === turnKey(current)) spent[mySeat] += Math.max(0, turnElapsed());
+
+  const prevChain = current.turnChain ?? current.moveCount;
+  const nextChain = nextBoard.turn !== current.board.turn ? prevChain + 1 : prevChain;
+
   match.set({
     ...current,
     clock: { spent },
     moveCount: current.moveCount + 1,
+    turnChain: nextChain,
     scores: nextScores,
     board: nextBoard,
-    undo: gameOver ? null : { board: current.board, clock: current.clock || null, moverSeat: mySeat, moveCount: current.moveCount },
+    undo: allowUndo
+      ? {
+          board: current.board,
+          clock: current.clock || null,
+          moverSeat: mySeat,
+          moveCount: current.moveCount,
+          turnChain: prevChain
+        }
+      : null,
     takeback: null
   });
   // Counted by the player who made the move, so each game is counted once.
@@ -1097,6 +1166,7 @@ function takeBack() {
       // The clocks go back too, so the taken-back move costs no time.
       clock: prev.undo.clock ?? prev.clock,
       moveCount: prev.undo.moveCount,
+      turnChain: prev.undo.turnChain ?? prev.turnChain ?? 0,
       undo: null,
       takeback: { seat: mySeat, at: Date.now(), moveCount: prev.undo.moveCount }
     };
@@ -1262,6 +1332,8 @@ function checkTakeover() {
   document.body.appendChild(cover);
 }
 
+let lastObservedTurnSeat = -1;
+
 function renderUI() {
   const lobby = inLobby();
   const current = lobby ? lobbyMatch() : match.get();
@@ -1278,6 +1350,7 @@ function renderUI() {
   const gameChanged = lastObservedGameId !== null && current.gameId !== lastObservedGameId;
   const moveAdvanced =
     lastObservedGameId !== null && !gameChanged && current.moveCount === lastObservedMoveCount + 1;
+  const turnSeatChanged = !gameChanged && current.board.turn !== lastObservedTurnSeat;
   // Compared with the count seen before this render, so it must be worked out before updating it.
   const tb = current.takeback;
   const tookBack = lastObservedGameId !== null && !gameChanged && tb && tb.moveCount === current.moveCount &&
@@ -1285,20 +1358,30 @@ function renderUI() {
   if (myId && !lobby) {
     lastObservedGameId = current.gameId;
     lastObservedMoveCount = current.moveCount;
+    lastObservedTurnSeat = current.board.turn;
   }
   if (tookBack) playUndoSound();
 
   if (moveAdvanced) {
-    const moverSeat = current.board.winner !== null
-      ? (current.board.winner === 'draw' ? current.board.turn : current.board.winner)
-      : 1 - current.board.turn;
-    const dropRows = current.gameId === 'connect4' && Number.isInteger(current.board.lastMove)
-      ? Math.floor(current.board.lastMove / 7) + 1
-      : 1;
+    if (current.gameId === 'backgammon') {
+      const la = current.board.lastAction;
+      if (la?.kind === 'roll') {
+        playDiceRollSound();
+      } else {
+        playMoveSound('backgammon', la?.seat ?? current.board.turn, 1, Boolean(la?.isCapture));
+      }
+    } else {
+      const moverSeat = current.board.winner !== null
+        ? (current.board.winner === 'draw' ? current.board.turn : current.board.winner)
+        : 1 - current.board.turn;
+      const dropRows = current.gameId === 'connect4' && Number.isInteger(current.board.lastMove)
+        ? Math.floor(current.board.lastMove / 7) + 1
+        : 1;
 
-    playMoveSound(current.gameId, moverSeat, dropRows, Boolean(current.board.lastMove?.isCapture));
-    if (current.gameId === 'chess' && current.board.inCheck && current.board.winner === null) {
-      playCheckSound();
+      playMoveSound(current.gameId, moverSeat, dropRows, Boolean(current.board.lastMove?.isCapture));
+      if (current.gameId === 'chess' && current.board.inCheck && current.board.winner === null) {
+        playCheckSound();
+      }
     }
 
     if (current.board.winner === 0 || current.board.winner === 1) {
@@ -1370,11 +1453,12 @@ function renderUI() {
     }
   }
 
-  renderLost(lobby || current.gameId !== 'chess' ? null : current.board);
+  renderExtraBar(lobby ? '' : current.gameId, lobby ? null : current.board);
 
   // Status text
   const oppDisplay = (opponentId && (PAIR ? pairName(opponentId) : sanitizeName(onlineMap[opponentId]?.name || ''))) || 'Opponent';
   const isChess = current.gameId === 'chess';
+  const isBg = current.gameId === 'backgammon';
   const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
   statusEl.classList.remove('muted', 'turn-mine', 'turn-theirs');
   statusEl.removeAttribute('data-seat');
@@ -1419,9 +1503,19 @@ function renderUI() {
     const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
     statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
   } else if (current.board.winner === mySeat) {
-    statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : 'You win! 🎉';
+    const bgWinPrefix = isBg && current.board.winType === 'backgammon'
+      ? 'Backgammon (+3) — '
+      : isBg && current.board.winType === 'gammon'
+        ? 'Gammon (+2) — '
+        : '';
+    statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : `${bgWinPrefix}You win! 🎉`;
   } else if (current.board.winner !== null) {
-    statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${oppDisplay} wins!`;
+    const bgWinPrefix = isBg && current.board.winType === 'backgammon'
+      ? 'Backgammon (+3) — '
+      : isBg && current.board.winType === 'gammon'
+        ? 'Gammon (+2) — '
+        : '';
+    statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${bgWinPrefix}${oppDisplay} wins!`;
   } else if (tb && Date.now() - tb.at < 6000 && tb.moveCount === current.moveCount && current.board.turn === tb.seat) {
     statusEl.textContent = tb.seat === mySeat
       ? 'You took back your move — your turn again'
@@ -1430,16 +1524,29 @@ function renderUI() {
     clearTimeout(renderUI._tbTimer);
     renderUI._tbTimer = setTimeout(renderUI, 6000 - (Date.now() - tb.at) + 50);
   } else if (current.board.turn === mySeat) {
-    setTurnBanner('turn-mine', mySeat, engine.seatBadges[mySeat], `${checkPrefix}Your turn`);
+    const myTurnText = isBg
+      ? (current.board.phase === 'roll'
+          ? (current.board.passedRoll
+              ? `${oppDisplay} rolled ${current.board.passedRoll.dice.join('–')} (blocked) · Your roll`
+              : 'Your turn — roll dice')
+          : `Your move (${current.board.left.join(' · ')})`)
+      : `${checkPrefix}Your turn`;
+    setTurnBanner('turn-mine', mySeat, engine.seatBadges[mySeat], myTurnText);
   } else {
-    setTurnBanner('turn-theirs', current.board.turn, engine.seatBadges[current.board.turn],
-      `${checkPrefix}${oppDisplay} is thinking`);
+    const theirTurnText = isBg
+      ? (current.board.phase === 'roll'
+          ? (current.board.passedRoll && current.board.passedRoll.seat === mySeat
+              ? `Rolled ${current.board.passedRoll.dice.join('–')} (no moves) · ${oppDisplay} to roll`
+              : `${oppDisplay} to roll`)
+          : `${oppDisplay} moving (${current.board.left.join(' · ')})`)
+      : `${checkPrefix}${oppDisplay} is thinking`;
+    setTurnBanner('turn-theirs', current.board.turn, engine.seatBadges[current.board.turn], theirTurnText);
   }
 
   // Turn arrival: a short buzz on phones that support it, and the tab title when in the background.
   const playing = bothSeated && opponentOnline && current.board.winner === null && (mySeat === 0 || mySeat === 1);
   const myTurnNow = playing && current.board.turn === mySeat;
-  if (myTurnNow && moveAdvanced) {
+  if (myTurnNow && moveAdvanced && turnSeatChanged) {
     try { navigator.vibrate?.(40); } catch { /* not supported */ }
     statusEl.classList.remove('turn-arrive');
     void statusEl.offsetWidth; // restart the animation
@@ -1447,10 +1554,11 @@ function renderUI() {
   }
   document.title = myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
 
-  // Thinking time: (re)start the running clock whenever a new turn begins.
+  // Thinking time: (re)start the running clock whenever a new action begins.
   // The clock pauses while the other player is away and resumes when they're back.
   const turnLive = bothSeated && !lobby && current.board.winner === null;
   const key = turnLive ? turnKey(current) : '';
+  const remKey = turnLive ? reminderKey(current) : '';
   const clockRunning = turnLive && opponentOnline;
   if (key !== turnSince.key) {
     turnSince = { key, at: Date.now(), acc: key ? savedTurnTime(key) : 0, running: clockRunning };
@@ -1459,9 +1567,11 @@ function renderUI() {
     else turnSince.acc += Date.now() - turnSince.at;
     turnSince.running = clockRunning;
   }
-  if (reminder.key !== key) reminder = { ...reminder, key, count: 0, last: 0 };
+  if (reminder.key !== remKey) {
+    reminder = { ...reminder, key: remKey, turnStart: Date.now(), count: 0, last: 0 };
+  }
   reminder.myTurn = myTurnNow;
-  const showClock = !lobby && current.gameId === 'chess';
+  const showClock = !lobby && (current.gameId === 'chess' || current.gameId === 'backgammon');
   clockView = {
     show: showClock,
     spent: current.clock?.spent || [0, 0],
@@ -1516,6 +1626,8 @@ function renderUI() {
   if (gameOver) {
     if (isChess) {
       resultHint.textContent = mySeat === 1 ? 'You play White next' : 'You play Black next';
+    } else if (isBg) {
+      resultHint.textContent = mySeat === 1 ? 'You play Boxwood next' : 'You play Ebony next';
     } else {
       const nextStarter = 1 - current.startingSeat;
       const starterName = nextStarter === mySeat
@@ -1565,9 +1677,6 @@ room.onUserLeave(() => {
   renderUI();
 });
 
-
-
-
 function startRematch() {
   if (roomFullBlocked) return;
   const current = match.get();
@@ -1579,14 +1688,15 @@ function startRematch() {
   const engine = GAMES[current.gameId];
   track(`rematch/${current.gameId}`);
 
-  if (current.gameId === 'chess') {
-    // White always moves first, so swap the players (and their scores) to alternate colours.
+  if (current.gameId === 'chess' || current.gameId === 'backgammon') {
+    // Seat 0 always opens (White in Chess, Boxwood in Backgammon), so swap players & scores to alternate colours.
     match.set({
       ...current,
       seats: [current.seats[1], current.seats[0]],
       scores: [current.scores[1], current.scores[0]],
       startingSeat: 0,
       moveCount: 0,
+      turnChain: 0,
       board: engine.initialState(0),
       undo: null,
       takeback: null,
@@ -1600,6 +1710,7 @@ function startRematch() {
     ...current,
     startingSeat: nextStarter,
     moveCount: 0,
+    turnChain: 0,
     board: engine.initialState(nextStarter),
     undo: null,
     takeback: null,

@@ -30,6 +30,17 @@
   --chess-select-ring: #1d7a4a;
   --chess-last: rgba(232, 179, 46, 0.36);
   --chess-check: #c92a2a;
+  /* Jaques of London Tournament Backgammon Attaché Palette */
+  --bg-case-hi: #4f2816;
+  --bg-case-lo: #261107;
+  --bg-felt-hi: #1d643d;
+  --bg-felt-lo: #13462a;
+  --bg-oxblood: #8c271e;
+  --bg-oxblood-lo: #681a13;
+  --bg-satin: #ead0a4;
+  --bg-satin-lo: #cda76e;
+  --bg-brass-hi: #edd08a;
+  --bg-brass-lo: #9c7432;
   --win-ring: #179b52;
   --online: #179b52;
   --waiting: #d49600;
@@ -67,6 +78,14 @@
     --chess-select-ring: #2fb36f;
     --chess-last: rgba(242, 190, 54, 0.36);
     --chess-check: #e03131;
+    --bg-case-hi: #442213;
+    --bg-case-lo: #1d0c04;
+    --bg-felt-hi: #195835;
+    --bg-felt-lo: #103b23;
+    --bg-oxblood: #82231b;
+    --bg-oxblood-lo: #5e1710;
+    --bg-satin: #dfc395;
+    --bg-satin-lo: #c19b63;
     --win-ring: #32c671;
   }
 }
@@ -222,25 +241,33 @@ button:disabled {
   opacity: 0.45;
 }
 
-/* Segmented game switcher */
+/* Segmented 4-game switcher: 2x2 on narrow phones (< 440px), 1x4 row on wider screens */
 .game-selector {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   background: var(--surface-muted);
   padding: 4px;
   border-radius: 11px;
   gap: 4px;
 }
 
+@media (min-width: 440px) {
+  .game-selector {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 .seg-btn {
   border: none;
   background: transparent;
   color: var(--text-muted);
-  padding: 7px 8px;
+  padding: 7px 6px;
   border-radius: 8px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .seg-btn.active {
@@ -697,6 +724,477 @@ button:disabled {
   }
 }
 
+/* ============================================================================
+   Jaques of London 19th-Century Inlaid Mahogany & Green-Baize Backgammon Case
+   ============================================================================ */
+#board.board-bg {
+  aspect-ratio: 13 / 11;
+  width: min(95vw, 468px, calc(55dvh * 13 / 11));
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  padding: clamp(5px, 1.4vw, 10px);
+  background: linear-gradient(145deg, var(--bg-case-hi), var(--bg-case-lo));
+  border: 1.5px solid #180a04;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 230, 185, 0.22),
+    0 4px 0 #190b04,
+    0 10px 26px rgba(0, 0, 0, 0.34);
+  overflow: hidden;
+}
+
+.bg-case {
+  display: grid;
+  grid-template-columns: 6fr 0.88fr 6fr 1.05fr;
+  gap: clamp(3px, 0.9vw, 6px);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.bg-well {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  background:
+    radial-gradient(ellipse at 50% 50%, var(--bg-felt-hi), var(--bg-felt-lo) 88%);
+  border: 1.25px solid var(--chess-inlay);
+  border-radius: 4px;
+  box-shadow: inset 0 2px 7px rgba(0, 0, 0, 0.46);
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
+}
+
+.bg-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.bg-pt {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 2px 1px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+.bg-pt-top {
+  justify-content: flex-start;
+  padding-top: clamp(11px, 2.2vw, 15px);
+}
+
+.bg-pt-bot {
+  justify-content: flex-end;
+  padding-bottom: clamp(11px, 2.2vw, 15px);
+}
+
+/* Marquetry Spear Triangles drawn via clip-path */
+.bg-pt::before {
+  content: "";
+  position: absolute;
+  inset-inline: 5%;
+  height: 86%;
+  pointer-events: none;
+  z-index: 0;
+  transition: filter 0.15s ease;
+}
+
+.bg-pt-top::before {
+  top: 0;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.bg-pt-bot::before {
+  bottom: 0;
+  clip-path: polygon(50% 0, 0 100%, 100% 100%);
+}
+
+.bg-pt.spear-oxblood::before {
+  background: linear-gradient(180deg, var(--bg-oxblood), var(--bg-oxblood-lo));
+}
+
+.bg-pt.spear-satin::before {
+  background: linear-gradient(180deg, var(--bg-satin), var(--bg-satin-lo));
+}
+
+.bg-pt-num {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: clamp(0.46rem, 1.35vw, 0.62rem);
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(246, 229, 196, 0.78);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.bg-pt-top .bg-pt-num {
+  top: 2px;
+}
+
+.bg-pt-bot .bg-pt-num {
+  bottom: 2px;
+}
+
+/* Highlighting for selected source, legal destination & vulnerable blot */
+.bg-pt.selected::after,
+.bg-bar-slot.selected::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 5px;
+  background: rgba(247, 201, 72, 0.22);
+  box-shadow: inset 0 0 0 2px #f5c242;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.bg-pt.playable-source .bg-chk-wrap:last-child .bg-chk,
+.bg-bar-slot.playable-source .bg-chk-wrap:last-child .bg-chk {
+  filter: drop-shadow(0 0 3px rgba(255, 232, 158, 0.65)) drop-shadow(0 1.5px 2px rgba(0, 0, 0, 0.45));
+}
+
+.bg-pt.legal-dest::after {
+  content: "";
+  position: absolute;
+  width: 36%;
+  aspect-ratio: 1 / 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(245, 205, 86, 0.88);
+  box-shadow: 0 0 0 2px rgba(20, 48, 28, 0.65), 0 0 8px rgba(245, 205, 86, 0.65);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.bg-pt.legal-hit::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 2.5px #ff5a4e;
+  background: rgba(224, 49, 49, 0.2);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.bg-pt.last-to::before {
+  filter: brightness(1.16);
+}
+
+/* Checker stacks on each point */
+.bg-stack {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 88%;
+  pointer-events: none;
+}
+
+.bg-pt-bot .bg-stack {
+  flex-direction: column-reverse;
+}
+
+.bg-chk-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Gentle overlap so 5 checkers fit comfortably inside each half-well */
+.bg-pt-top .bg-chk-wrap + .bg-chk-wrap {
+  margin-top: -22%;
+}
+
+.bg-pt-bot .bg-chk-wrap + .bg-chk-wrap {
+  margin-bottom: -22%;
+}
+
+.bg-chk {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1.5px 2px rgba(0, 0, 0, 0.45));
+}
+
+.bg-chk-wrap.just-placed .bg-chk {
+  animation: piece-hop 190ms cubic-bezier(0.22, 1.15, 0.36, 1) both;
+}
+
+.bg-chk-count {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.56rem, 1.5vw, 0.74rem);
+  font-weight: 800;
+  pointer-events: none;
+}
+
+.bg-chk-count.seat-0 {
+  color: #2f1c0b;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.bg-chk-count.seat-1 {
+  color: #f6ead4;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+/* Middle baize strip inside each well (pip counter left, dice & shaker cup right) */
+.bg-mid {
+  min-height: clamp(32px, 6.4vw, 46px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  z-index: 3;
+}
+
+.bg-info-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(12, 34, 21, 0.56);
+  border: 1px solid rgba(226, 187, 118, 0.32);
+  color: rgba(246, 233, 206, 0.88);
+  font-size: clamp(0.56rem, 1.45vw, 0.72rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.bg-info-pill.bg-info-alert {
+  background: rgba(140, 39, 30, 0.88);
+  border-color: rgba(255, 214, 153, 0.65);
+  color: #fff6e5;
+}
+
+.bg-roll-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px 3px 5px;
+  border-radius: 999px;
+  border: 1.5px solid var(--bg-brass-hi);
+  background: linear-gradient(180deg, #5d2f18, #37190a);
+  color: #fff5e2;
+  font-size: clamp(0.66rem, 1.7vw, 0.82rem);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  animation: roll-pulse 1.5s ease-in-out infinite;
+}
+
+.bg-roll-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+@keyframes roll-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(237, 208, 138, 0.35), 0 2px 8px rgba(0, 0, 0, 0.45); }
+  50% { box-shadow: 0 0 0 4px rgba(237, 208, 138, 0.22), 0 3px 10px rgba(0, 0, 0, 0.5); }
+}
+
+.bg-cup-icon {
+  width: clamp(20px, 4.2vw, 28px);
+  height: clamp(20px, 4.2vw, 28px);
+  flex-shrink: 0;
+}
+
+.bg-cup-idle {
+  opacity: 0.55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-dice-tray {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1vw, 8px);
+}
+
+.bg-dice-tray.just-rolled .bg-die-wrap {
+  animation: dice-tumble 260ms cubic-bezier(0.22, 1.18, 0.36, 1) both;
+}
+
+.bg-dice-tray.just-rolled .bg-die-wrap:nth-child(2) { animation-delay: 35ms; }
+.bg-dice-tray.just-rolled .bg-die-wrap:nth-child(3) { animation-delay: 65ms; }
+.bg-dice-tray.just-rolled .bg-die-wrap:nth-child(4) { animation-delay: 95ms; }
+
+@keyframes dice-tumble {
+  0% {
+    transform: translateY(-8px) rotate(-28deg) scale(0.82);
+    opacity: 0.4;
+  }
+  100% {
+    transform: rotate(var(--die-rot, 0deg)) scale(1);
+    opacity: 1;
+  }
+}
+
+.bg-die-wrap {
+  width: clamp(22px, 4.8vw, 33px);
+  height: clamp(22px, 4.8vw, 33px);
+  display: inline-flex;
+  transform: rotate(var(--die-rot, 0deg));
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
+}
+
+.bg-die-wrap.spent {
+  opacity: 0.34;
+  transform: rotate(var(--die-rot, 0deg)) scale(0.86);
+  filter: none;
+}
+
+.bg-die-wrap.blocked {
+  opacity: 0.72;
+}
+
+.bg-die-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Hinged Mahogany Center Bar */
+.bg-bar {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  align-items: center;
+  padding: 14px 1px;
+  background: linear-gradient(90deg, #2d1408, #582d18 48%, #281106);
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgba(226, 187, 118, 0.25);
+}
+
+.bg-hinge {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 68%;
+  height: 8px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--bg-brass-lo), var(--bg-brass-hi) 50%, var(--bg-brass-lo));
+  border: 1px solid #3c270c;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+}
+
+.bg-hinge-top { top: 6px; }
+.bg-hinge-bot { bottom: 6px; }
+
+.bg-bar-slot {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 2px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-bar-slot .bg-stack {
+  width: 92%;
+}
+
+.bg-bar-slot .bg-chk-wrap + .bg-chk-wrap {
+  margin-top: -28%;
+}
+
+/* Recessed Right-Hand Bear-Off Trough */
+.bg-tray {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  gap: 4px;
+  padding: 4px 3px;
+  background: linear-gradient(180deg, #221006, #32180b 50%, #221006);
+  border: 1.25px solid var(--chess-inlay);
+  border-radius: 4px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+  min-height: 0;
+}
+
+.bg-tray-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--chess-inlay), transparent);
+}
+
+.bg-off-box {
+  position: relative;
+  border: none;
+  background: rgba(16, 48, 29, 0.52);
+  border-radius: 3px;
+  padding: 3px 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.bg-off-box.legal-dest {
+  background: rgba(245, 205, 86, 0.24);
+  box-shadow: inset 0 0 0 2px #f5cd56;
+}
+
+.bg-off-box.win-cell {
+  box-shadow: inset 0 0 0 2.5px var(--win-ring);
+}
+
+.bg-off-count {
+  font-size: clamp(0.48rem, 1.3vw, 0.62rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: rgba(244, 226, 192, 0.85);
+  line-height: 1;
+}
+
+.bg-off-stack {
+  width: 92%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.bg-off-self .bg-off-stack {
+  justify-content: flex-end;
+}
+
+.bg-edge-chk {
+  width: 100%;
+  height: auto;
+  max-height: 7%;
+  flex-shrink: 1;
+}
+
 @keyframes piece-hop {
   0% {
     transform: translateY(-5px) scale(0.94);
@@ -761,6 +1259,14 @@ button:disabled {
     inset: auto;
     box-shadow: 0 0 0 2px rgba(255, 245, 224, 0.6);
   }
+
+  .bg-pt:not(:disabled):hover::before {
+    filter: brightness(1.15);
+  }
+
+  .bg-roll-btn:hover {
+    filter: brightness(1.1);
+  }
 }
 
 @keyframes stroke-draw {
@@ -797,7 +1303,10 @@ button:disabled {
   .c4-cell.win-cell .c4-disc,
   .chess-sq.just-placed .chess-piece,
   .chess-sq.capture-hit,
-  .chess-sq.check-king:not(.win-cell) {
+  .chess-sq.check-king:not(.win-cell),
+  .bg-chk-wrap.just-placed .bg-chk,
+  .bg-dice-tray.just-rolled .bg-die-wrap,
+  .bg-roll-btn {
     animation: none !important;
     stroke-dashoffset: 0 !important;
   }
@@ -1079,7 +1588,8 @@ button:disabled {
 .invite-card[hidden], .retry-btn[hidden] { display: none !important; }
 .retry-btn { align-self: center; margin: 2px auto; }
 #board.preview { opacity: 0.45; pointer-events: none; filter: saturate(0.7); }
-#board.preview.board-chess { opacity: 0.78; filter: saturate(0.92); }
+#board.preview.board-chess,
+#board.preview.board-bg { opacity: 0.78; filter: saturate(0.92); }
 .seat-card.invite-seat { cursor: pointer; border-style: dashed; border-color: var(--accent); color: var(--accent); }
 .seat-card.invite-seat .seat-edit { display: none; }
 
@@ -1094,7 +1604,7 @@ button:disabled {
   margin: 0 auto;
   padding: 7px 16px 7px 8px;
   border-radius: 999px;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   line-height: 1.2;
 }
 .status-banner.turn-mine { color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16); }
@@ -1140,7 +1650,8 @@ button:disabled {
 
 /* Board: calmer while waiting, and a small shake if tapped out of turn. */
 #board.waiting-turn { opacity: 0.7; filter: saturate(0.75); cursor: not-allowed; transition: opacity 0.2s ease, filter 0.2s ease; }
-#board.waiting-turn.board-chess { opacity: 0.88; filter: saturate(0.92); }
+#board.waiting-turn.board-chess,
+#board.waiting-turn.board-bg { opacity: 0.88; filter: saturate(0.92); }
 #board.waiting-turn > * { pointer-events: none; }
 #board.nudge { animation: board-nudge 0.35s ease; }
 @keyframes board-nudge { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
@@ -1156,11 +1667,13 @@ button:disabled {
   .arena { max-width: 860px; }
   #board { max-height: none; }
   #board.board-chess { width: min(calc(100vw - 40px), calc(100dvh - 300px), 820px); }
+  #board.board-bg { width: min(calc(100vw - 40px), calc((100dvh - 300px) * 13 / 11), 860px); }
   #board.board-ttt { width: min(calc(100vw - 40px), calc(100dvh - 300px), 560px); gap: 14px; }
   #board.board-c4 { width: min(calc(100vw - 40px), calc((100dvh - 300px) * 7 / 6), 860px); }
   .seat-card { font-size: 1rem; }
   .status-banner { font-size: 1.05rem; }
   .chess-rank, .chess-file { font-size: 0.85rem; }
+  .seg-btn { font-size: 0.88rem; }
 }
 
 /* Landscape tablets and laptops: board on the left at full height, controls in a column on the right. */
@@ -1168,7 +1681,7 @@ button:disabled {
   .arena {
     max-width: 1500px;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+    grid-template-columns: minmax(0, 1fr) minmax(310px, 370px);
     grid-auto-rows: min-content;
     align-content: center;
     column-gap: 32px;
@@ -1182,17 +1695,19 @@ button:disabled {
     justify-self: center;
     margin: 0;
   }
-  #board.board-chess { width: min(calc(100dvh - 48px), calc(100vw - 460px)); }
-  #board.board-ttt { width: min(calc(100dvh - 48px), calc(100vw - 460px), 620px); }
-  #board.board-c4 { width: min(calc((100dvh - 48px) * 7 / 6), calc(100vw - 460px)); }
-  .game-selector { width: 100%; }
+  /* Keep 2x2 game tabs in the narrow right-hand sidebar so all 4 game titles stay roomy */
+  .arena .game-selector { grid-template-columns: repeat(2, 1fr); width: 100%; }
+  #board.board-chess { width: min(calc(100dvh - 48px), calc(100vw - 470px)); }
+  #board.board-bg { width: min(calc((100dvh - 48px) * 13 / 11), calc(100vw - 470px), 980px); }
+  #board.board-ttt { width: min(calc(100dvh - 48px), calc(100vw - 470px), 620px); }
+  #board.board-c4 { width: min(calc((100dvh - 48px) * 7 / 6), calc(100vw - 470px)); }
   .arena-footer { margin-top: 8px; flex-direction: column-reverse; align-items: stretch; }
   .footer-actions { display: flex; gap: 10px; }
   .footer-actions > * { flex: 1; }
   .footer-links { justify-content: center; }
 }
 
-/* Chess: pieces each player has lost, under their name in the score bar */
+/* Chess & Backgammon extra bar: captured pieces or pip counts, plus tournament thinking clocks */
 .lost-bar {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1218,7 +1733,7 @@ button:disabled {
 }
 /* Same pieces overlap like a small stack, so a long list stays short. */
 .lost-group .chess-piece + .chess-piece { margin-left: -11px; }
-.lost-none { color: var(--text-muted); font-size: 0.78rem; }
+.lost-none { color: var(--text-muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
 .lost-lead {
   font-size: 0.8rem;
   font-weight: 700;
@@ -1251,7 +1766,7 @@ button:disabled {
   .lost-caption { font-size: 0.78rem; }
 }
 
-/* Chess clocks: thinking time per player, styled like a tournament clock. No time limit. */
+/* Thinking clocks: styled like a tournament clock. No time limit. */
 .seat-extra {
   display: flex;
   align-items: center;
@@ -1289,7 +1804,7 @@ button:disabled {
 }
 .lost-none { white-space: nowrap; }
 
-/* ---- Private pair mode (family links /p8 and /p23) ---- */
+/* ---- Private pair mode (family links /p8, /p23 and /p7) ---- */
 body.pair-mode #new-room-btn,
 body.pair-mode #invite-btn,
 body.pair-mode #invite-card,
