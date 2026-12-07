@@ -40,6 +40,16 @@ export const Connect4 = {
   seatLabels: ['Red', 'Yellow'],
   seatBadges: ['●', '●'],
 
+  // Checks a board received from the other device (or a pasted backup) before it is saved or drawn.
+  isValidBoard(b) {
+    if (!b || typeof b !== 'object' || !Array.isArray(b.cells) || b.cells.length !== ROWS * COLS) return false;
+    if (!b.cells.every(c => c === null || c === 0 || c === 1)) return false;
+    if (b.turn !== 0 && b.turn !== 1) return false;
+    if (b.winner !== null && b.winner !== 0 && b.winner !== 1 && b.winner !== 'draw') return false;
+    if (b.winLine != null && !(Array.isArray(b.winLine) && b.winLine.every(i => Number.isInteger(i) && i >= 0 && i < ROWS * COLS))) return false;
+    return true;
+  },
+
   initialState(startingSeat = 0) {
     return {
       cells: Array(ROWS * COLS).fill(null),

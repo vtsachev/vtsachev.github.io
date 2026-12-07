@@ -134,10 +134,11 @@ function addPerson() {
   p.photoInput.addEventListener('change', () => {
     const file = p.photoInput.files?.[0];
     if (!file) return;
+    const url = URL.createObjectURL(file);
     const img = new Image();
-    img.onload = () => { p.cropper.load(img); p.hasNewPhoto = true; };
-    img.onerror = () => setStatus("That photo couldn't be opened. Try a JPEG or PNG.", 'error');
-    img.src = URL.createObjectURL(file);
+    img.onload = () => { URL.revokeObjectURL(url); p.cropper.load(img); p.hasNewPhoto = true; };
+    img.onerror = () => { URL.revokeObjectURL(url); setStatus("That photo couldn't be opened. Try a JPEG or PNG.", 'error'); };
+    img.src = url;
   });
   section.querySelector('.p-remove').addEventListener('click', () => {
     const i = people.indexOf(p);
@@ -319,11 +320,13 @@ document.getElementById('make-btn').addEventListener('click', async e => {
     const { json, kept } = await makeFile();
     const blob = new Blob([json], { type: 'application/json' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
+    const url = URL.createObjectURL(blob);
+    a.href = url;
     a.download = FILE_NAME;
     document.body.appendChild(a);
     a.click();
     a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
     const keptNote = mode() === 'update'
       ? ` ${kept.filter(Boolean).length} of ${kept.length} phrases unchanged, so those devices stay unlocked.`
       : '';

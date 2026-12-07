@@ -1342,6 +1342,9 @@ body.pair-mode .seat-card.is-me { cursor: default; }
   padding: 20px;
   background: rgba(248, 247, 244, 0.94);
 }
+@media (prefers-color-scheme: dark) {
+  .pair-cover { background: rgba(20, 20, 19, 0.92); }
+}
 .pair-cover-card {
   max-width: 340px;
   padding: 22px;
@@ -1397,6 +1400,8 @@ body.pair-mode .pair-tools { flex-basis: 100%; }
   padding: 12px 14px;
   border-radius: 12px;
   border: 2px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
   text-align: center;
 }
 .pair-lock-card input:focus { outline: none; border-color: var(--accent); }

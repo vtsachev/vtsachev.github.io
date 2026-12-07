@@ -222,6 +222,20 @@ export const ChessEngine = {
 
   // White (seat 0) always moves first; app.js swaps the players' seats on a chess rematch
   // so colours alternate.
+  // Checks a board received from the other device (or a pasted backup) before it is saved or drawn:
+  // chess.js throws on a bad FEN, which would otherwise break every render of that room.
+  isValidBoard(b) {
+    if (!b || typeof b !== 'object' || typeof b.fen !== 'string' || b.fen.length > 100) return false;
+    if (b.turn !== 0 && b.turn !== 1) return false;
+    if (b.winner !== null && b.winner !== 0 && b.winner !== 1 && b.winner !== 'draw') return false;
+    try {
+      new Chess(b.fen);
+      return true;
+    } catch {
+      return false;
+    }
+  },
+
   initialState() {
     const game = new Chess();
     return {
@@ -288,7 +302,11 @@ export const ChessEngine = {
       };
     }
 
-    if (!canAct) {
+    // A new position (the other player's move, a take-back, rematch or reset) or seat drops any
+    // selection, so moves worked out for the old position can't be offered on the new one.
+    if (!canAct || ChessEngine._ui.lastFen !== board.fen || ChessEngine._ui.lastSeat !== mySeat) {
+      ChessEngine._ui.lastFen = board.fen;
+      ChessEngine._ui.lastSeat = mySeat;
       ChessEngine._ui.selectedSquare = null;
       ChessEngine._ui.legalMoves = [];
       ChessEngine._ui.pendingPromo = null;

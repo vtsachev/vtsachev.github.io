@@ -4,7 +4,7 @@
 // person is the same player on every device. Someone with several opponents (a grandchild with two
 // grandparents) keeps one link and switches between games with ?vs=<opponent id>.
 import { importUserIdentity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
-import { KDF_ITERATIONS, deriveKey, exportKey, importKey, decryptJson } from './pair-crypto.js';
+import { KDF_ITERATIONS, deriveKey, exportKey, importKey, decryptJson, toB64, fromB64 } from './pair-crypto.js';
 
 const PAIR_ID_RE = /^[a-z0-9-]{1,24}$/;
 const NOT_SET_UP = { error: 'This game link is not set up yet.' };
@@ -30,8 +30,10 @@ export async function loadPair() {
     const slot = file.slots[slotIndex];
     if (!slot?.salt || !slot.iv || !slot.data) return NOT_SET_UP;
     opened = (await openWithSavedKey(id, slotIndex, slot)) || (await askForPhrase(id, slotIndex, slot, file));
-  } else {
+  } else if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
     opened = file;
+  } else {
+    return NOT_SET_UP;
   }
 
   const fam = toFamily(opened, slotIndex);
@@ -79,7 +81,10 @@ export async function loadPair() {
   };
 }
 
-const cleanPhoto = p => (typeof p === 'string' && p.startsWith('data:image/') ? p : null);
+// Photos come from the setup page as JPEG data URLs. Accept only plain raster images of sane size
+// (no SVG, which can carry script).
+const PHOTO_RE = /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+=*$/;
+const cleanPhoto = p => (typeof p === 'string' && p.length <= 300000 && PHOTO_RE.test(p) ? p : null);
 const cleanName = n => String(n || '').slice(0, 14);
 
 // Both file versions become one shape: { selfId, people, key, games, presence }.
@@ -203,8 +208,7 @@ function startOfDay(ms) {
 
 // Backup code: the whole game and score in one copyable line.
 export function encodeBackup(m) {
-  const json = JSON.stringify(m);
-  const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(json)));
+  const b64 = toB64(new TextEncoder().encode(JSON.stringify(m)));
   return 'GAME1.' + b64.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
@@ -213,9 +217,7 @@ export function decodeBackup(code) {
   if (!raw.startsWith('GAME1.')) return null;
   try {
     const b64 = raw.slice(6).replace(/-/g, '+').replace(/_/g, '/');
-    const bin = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4));
-    const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
-    return JSON.parse(new TextDecoder().decode(bytes));
+    return JSON.parse(new TextDecoder().decode(fromB64(b64 + '='.repeat((4 - (b64.length % 4)) % 4))));
   } catch {
     return null;
   }
