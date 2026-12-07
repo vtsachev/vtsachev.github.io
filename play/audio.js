@@ -110,15 +110,17 @@ export function playDiceRollSound() {
 export function playMoveSound(gameId, seat, dropRows = 1, isCapture = false) {
   if (muted) return;
   if (gameId === 'connect4') {
+    // Turned boxwood/satinwood disc sliding down a mahogany chute & clacking onto the stack
     const settleDelay = Math.min(0.28, (90 + dropRows * 28) / 1000);
     playTone({
-      freq: seat === 0 ? 310 : 370,
-      endFreq: 170,
+      freq: seat === 0 ? 330 : 385,
+      endFreq: 165,
       type: 'triangle',
-      duration: 0.055,
+      duration: 0.058,
       gain: 0.14,
       delay: settleDelay
     });
+    playCaptureSnap(settleDelay + 0.004, 1720, 0.11);
   } else if (gameId === 'chess') {
     playTone({
       freq: seat === 0 ? 290 : 250,
@@ -141,13 +143,15 @@ export function playMoveSound(gameId, seat, dropRows = 1, isCapture = false) {
     });
     playCaptureSnap(0.006, isCapture ? 2050 : 1450, isCapture ? 0.16 : 0.075);
   } else {
+    // Tic-Tac-Toe: Turned wood-and-brass Cross/Nought placed onto recessed wool baize
     playTone({
-      freq: seat === 0 ? 420 : 520,
-      endFreq: seat === 0 ? 280 : 350,
-      type: 'sine',
-      duration: 0.06,
-      gain: 0.12
+      freq: seat === 0 ? 320 : 370,
+      endFreq: seat === 0 ? 180 : 210,
+      type: 'triangle',
+      duration: 0.062,
+      gain: 0.13
     });
+    playCaptureSnap(0.005, 1380, 0.07);
   }
 }
 
