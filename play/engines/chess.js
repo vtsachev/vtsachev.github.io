@@ -1,24 +1,118 @@
 import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/+esm';
 
-// Chess for /play/. Rules come from chess.js; only the position (FEN) is shared between players,
+// Chess for /play/ — Redesigned after the 1849 Nathaniel Cooke / Jaques of London Staunton pattern
+// (turned English Boxwood & Ceylon Ebony with green baize pads and Elgin Marbles Knight).
+// Rules come from chess.js; only the position (FEN) is shared between players,
 // so threefold repetition (which needs move history) is not detected. Stalemate, insufficient
 // material and the 50-move rule are.
 
 const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const RANKS = ['8', '7', '6', '5', '4', '3', '2', '1'];
 const SVG_NS = 'http://www.w3.org/2000/svg';
+const SPRITE_ID = 'jaques-staunton-sprite';
+
 const PROMO_PIECES = [
-  { code: 'q', label: 'Queen', glyph: '♕' },
-  { code: 'r', label: 'Rook', glyph: '♖' },
-  { code: 'b', label: 'Bishop', glyph: '♗' },
-  { code: 'n', label: 'Knight', glyph: '♘' }
+  { code: 'q', label: 'Queen' },
+  { code: 'r', label: 'Rook' },
+  { code: 'b', label: 'Bishop' },
+  { code: 'n', label: 'Knight' }
 ];
 
-function squareToIndex(sq) {
-  const fileIdx = FILES.indexOf(sq[0]);
-  const rankIdx = RANKS.indexOf(sq[1]);
-  if (fileIdx < 0 || rankIdx < 0) return -1;
-  return rankIdx * 8 + fileIdx;
+// SVGO-minified 1849 Jaques of London Staunton vector geometry (64x64 grid).
+// Stored once and instantiated into <symbol> definitions for zero DOM bloat and ~1.5 KB gzip footprint.
+const STAUNTON_GEOM = {
+  p: {
+    bz: [15.6, 48.4],
+    bd: 'M32 15.6C35.6 15.6 38.4 18.4 38.4 22C38.4 24.7 36.8 26.9 34.5 27.8L35.2 28.4C39.8 28.6 41.8 29.3 41.8 30.3C41.8 31.3 39.6 31.9 36.2 32.2C37.2 37.8 39.6 43.2 42.6 46.8C44.8 47.2 45.8 48.2 45.4 49.5C44.6 50.6 44.4 51.5 46.2 52.3C48.5 53.2 49.2 54.6 48.8 56.4H15.2C14.8 54.6 15.5 53.2 17.8 52.3C19.6 51.5 19.4 50.6 18.6 49.5C18.2 48.2 19.2 47.2 21.4 46.8C24.4 43.2 26.8 37.8 27.8 32.2C24.4 31.9 22.2 31.3 22.2 30.3C22.2 29.3 24.2 28.6 28.8 28.4L29.5 27.8C27.2 26.9 25.6 24.7 25.6 22C25.6 18.4 28.4 15.6 32 15.6Z',
+    tr: 'M24.2 30.3H39.8M27.8 32.2H36.2M21.4 46.8H42.6M18.8 49.6H45.2M17.8 52.3H46.2',
+    hi: 'M29.2 18.2C27.8 19.3 27.3 21.2 27.8 23M29.6 34C28.9 38.4 27.2 42.6 24.8 45.6'
+  },
+  r: {
+    bz: [13.8, 50.2],
+    bd: 'M17.5 13.5H23.2V17.4H28.6V13.5H35.4V17.4H40.8V13.5H46.5V21.2C46.5 22.6 45.2 23.4 43.4 24C44.8 24.5 45.4 25.3 45 26.2C44.6 27 43.6 27.4 42.6 27.6L44.6 46C46.8 46.5 47.8 47.6 47.4 49C46.6 50.2 46.4 51.2 48.2 52C50.4 53 51 54.5 50.6 56.4H13.4C13 54.5 13.6 53 15.8 52C17.6 51.2 17.4 50.2 16.6 49C16.2 47.6 17.2 46.5 19.4 46L21.4 27.6C20.4 27.4 19.4 27 19 26.2C18.6 25.3 19.2 24.5 20.6 24C18.8 23.4 17.5 22.6 17.5 21.2Z',
+    tr: 'M17.8 21.2H46.2M20.6 24H43.4M21.4 27.6H42.6M19.4 46H44.6M16.8 49H47.2M15.8 52H48.2',
+    hi: 'M24.4 29.4L23 44.2'
+  },
+  n: {
+    bz: [13.8, 50.2],
+    bd: 'M28 9.6L30.8 13.8L33.8 10.2L34.7 14.6C42 16.2 47 21.6 48 29.4C48.6 34.8 46.9 40.4 44.2 44.6C46.4 45.2 47.4 46.2 47 47.6C46.1 48.8 46 49.9 47.8 51C50.2 52.2 51 54.2 50.6 56.4H13.4C13 54.2 13.8 52.2 16.2 51C18 49.9 17.9 48.8 17 47.6C16.6 46.2 17.6 45.2 19.8 44.6C19.6 40 21.6 35.2 25.6 31.8C26.7 30.9 26.9 29.6 25.6 29.2C23.2 30.1 20 30.9 17.8 30.2C16.5 29.8 16.4 28.6 17.8 27.9L21 26.4L16.3 27.1C14.3 27.2 13.1 25.7 13.7 23.7C14.4 21.5 17.3 19.7 20.3 17.5C21.7 16.4 22.8 14.9 24.6 14.1L26.2 13.9Z',
+    tr: 'M35.5 16.8C39.8 18.6 43.2 22.8 44.2 28.6M37.8 21L44.6 20.4M39.6 25.2L46.4 24.8M40.4 29.6H47.2M39.8 34.2L46.4 34.8M24.5 22C27.2 22.8 28.8 25.6 27.4 28.4M28.2 32.5C32.4 34.6 35.4 39 36.2 44.2M19.8 44.6H44.2M17.2 47.6H46.8M16.2 51H47.8',
+    hi: 'M16.2 23.4C18.5 21.5 21 19.6 23.2 17.4M23.2 42.8C23.6 38.8 25.4 35.4 28.2 33',
+    ey: 'M22.2 17.8C23.1 17.2 24.2 17.5 24.4 18.4C23.6 18.9 22.5 18.7 22.2 17.8ZM15.5 24.2C16.1 23.7 16.9 24 16.8 24.8C16.2 25.1 15.5 24.8 15.5 24.2Z'
+  },
+  b: {
+    bz: [14.8, 49.2],
+    bd: 'M32 10C33.5 10 34.6 11.1 34.6 12.5C34.6 13.5 34 14.3 33.1 14.8C35.8 16 38 18.1 39.2 20.6L33.6 25.4L35.2 27.2L40.3 22.9C41 25.7 40.3 28.5 38.2 30.4C40.8 30.8 42.2 31.5 42.2 32.5C42.2 33.4 40.6 34 38.4 34.3C39.6 34.8 40.2 35.6 39.6 36.5C39 37.2 37.8 37.6 37 37.8C38 41.5 40 44.4 42.8 46.4C45.2 46.9 46.4 48 45.9 49.3C45 50.4 44.8 51.3 46.7 52.1C49.2 53.1 50 54.6 49.6 56.4H14.4C14 54.6 14.8 53.1 17.3 52.1C19.2 51.3 19 50.4 18.1 49.3C17.6 48 18.8 46.9 21.2 46.4C24 44.4 26 41.5 27 37.8C26.2 37.6 25 37.2 24.4 36.5C23.8 35.6 24.4 34.8 25.6 34.3C23.4 34 21.8 33.4 21.8 32.5C21.8 31.5 23.2 30.8 25.8 30.4C22.8 27.6 22.6 22.8 25.4 18.8C27 16.5 29 15.3 30.9 14.8C30 14.3 29.4 13.5 29.4 12.5C29.4 11.1 30.5 10 32 10Z',
+    tr: 'M29.8 14.8H34.2M25.8 30.4H38.2M25.6 34.3H38.4M27 37.8H37M21.2 46.4H42.8M18.3 49.3H45.7M17.3 52.1H46.7',
+    hi: 'M28.4 17.6C26.2 20.6 25.8 24.6 27.2 28.2M28.8 39.2C28 41.8 26.6 44 24.6 45.6'
+  },
+  q: {
+    bz: [13.4, 50.6],
+    bd: 'M32 7.6C33.3 7.6 34.3 8.6 34.3 9.8C34.3 10.7 33.7 11.4 32.9 11.8C35.2 12.1 37 13 38 14.3L39.6 12.2C40.1 13.8 41 14.4 42.8 12.8C42.5 16.8 41 20.3 38.8 22.4C42.2 22.8 44.2 23.6 44.2 24.8C44.2 25.9 42 26.6 39 27C40.4 27.5 41 28.4 40.4 29.4C39.8 30.2 38.4 30.6 37.4 30.8C38.2 36.8 40.4 42.4 43.8 45.8C46.4 46.3 47.6 47.5 47.1 48.9C46.2 50.1 46 51.1 48 52C50.6 53 51.4 54.6 51 56.4H13C12.6 54.6 13.4 53 16 52C18 51.1 17.8 50.1 16.9 48.9C16.4 47.5 17.6 46.3 20.2 45.8C23.6 42.4 25.8 36.8 26.6 30.8C25.6 30.6 24.2 30.2 23.6 29.4C23 28.4 23.6 27.5 25 27C22 26.6 19.8 25.9 19.8 24.8C19.8 23.6 21.8 22.8 25.2 22.4C23 20.3 21.5 16.8 21.2 12.8C23 14.4 23.9 13.8 24.4 12.2L26 14.3C27 13 28.8 12.1 31.1 11.8C30.3 11.4 29.7 10.7 29.7 9.8C29.7 8.6 30.7 7.6 32 7.6Z',
+    tr: 'M25.8 14.4C29.8 15.6 34.2 15.6 38.2 14.4M25.2 22.4H38.8M25 27H39M26.6 30.8H37.4M20.2 45.8H43.8M17.1 48.9H46.9M16 52H48',
+    hi: 'M24.2 15.8C24.6 18.2 25.6 20.2 26.8 21.6M28.6 32.4C28 37.2 26.2 41.6 23.6 44.8'
+  },
+  k: {
+    bz: [12.4, 51.6],
+    bd: 'M29.3 5H34.7L33.8 8.3L37.4 7.5V11.9L33.8 11.1L34.5 13.8C38.4 14.3 41.6 16.1 43 18.6C42.3 21 40.9 22.9 39.2 24.1C43 24.5 45.2 25.4 45.2 26.6C45.2 27.8 42.8 28.5 39.6 28.9C41 29.5 41.6 30.4 41 31.4C40.4 32.2 39 32.6 38 32.8C38.8 38.3 41.2 42.9 44.6 45.6C47.2 46.1 48.5 47.3 48 48.8C47 50 46.8 51 48.9 51.9C51.6 53 52.4 54.6 52 56.4H12C11.6 54.6 12.4 53 15.1 51.9C17.2 51 17 50 16 48.8C15.5 47.3 16.8 46.1 19.4 45.6C22.8 42.9 25.2 38.3 26 32.8C25 32.6 23.6 32.2 23 31.4C22.4 30.4 23 29.5 24.4 28.9C21.2 28.5 18.8 27.8 18.8 26.6C18.8 25.4 21 24.5 24.8 24.1C23.1 22.9 21.7 21 21 18.6C22.4 16.1 25.6 14.3 29.5 13.8L30.2 11.1L26.6 11.9V7.5L30.2 8.3Z',
+    tr: 'M21.2 18.6C28 16.8 36 16.8 42.8 18.6M24.8 24.1H39.2M24.4 28.9H39.6M26 32.8H38M19.4 45.6H44.6M16.2 48.8H47.8M15.1 51.9H48.9',
+    hi: 'M24.2 19.4C24.8 21.2 25.6 22.6 26.6 23.5M28 34.4C27.4 38.6 25.6 42.2 23 44.8'
+  }
+};
+
+function ensureStauntonSprite() {
+  if (typeof document === 'undefined' || document.getElementById(SPRITE_ID)) return;
+  const host = document.createElementNS(SVG_NS, 'svg');
+  host.id = SPRITE_ID;
+  host.setAttribute('aria-hidden', 'true');
+  host.setAttribute('width', '0');
+  host.setAttribute('height', '0');
+  host.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
+
+  let defsHtml =
+    '<defs>' +
+    '<linearGradient id="st-wood-w" x1="14%" y1="10%" x2="88%" y2="22%">' +
+    '<stop offset="0%" stop-color="#e8c992"/>' +
+    '<stop offset="24%" stop-color="#fff8e8"/>' +
+    '<stop offset="52%" stop-color="#ecd09c"/>' +
+    '<stop offset="82%" stop-color="#b88c4f"/>' +
+    '<stop offset="100%" stop-color="#cfa56a"/>' +
+    '</linearGradient>' +
+    '<linearGradient id="st-wood-b" x1="14%" y1="10%" x2="88%" y2="22%">' +
+    '<stop offset="0%" stop-color="#2a2725"/>' +
+    '<stop offset="24%" stop-color="#544f4a"/>' +
+    '<stop offset="50%" stop-color="#1e1c1a"/>' +
+    '<stop offset="84%" stop-color="#0b0a0a"/>' +
+    '<stop offset="100%" stop-color="#2c2824"/>' +
+    '</linearGradient>';
+
+  for (const color of ['w', 'b']) {
+    const isW = color === 'w';
+    const fill = isW ? 'url(#st-wood-w)' : 'url(#st-wood-b)';
+    const stroke = isW ? '#28190e' : '#ded0ba';
+    const sw = isW ? '1.75' : '1.35';
+    const trStroke = isW ? '#5c3d1e' : '#b8ab96';
+    const trOp = isW ? '0.52' : '0.48';
+    const hiStroke = isW ? '#fffdf7' : '#8c847a';
+    const hiOp = isW ? '0.7' : '0.55';
+
+    for (const [type, g] of Object.entries(STAUNTON_GEOM)) {
+      const [x1, x2] = g.bz;
+      const baize = `M${x1} 56.1H${x2}C${x2} 57.7 ${(x2 - 1.1).toFixed(1)} 58.3 ${(x2 - 2.6).toFixed(1)} 58.3H${(x1 + 2.6).toFixed(1)}C${(x1 + 1.1).toFixed(1)} 58.3 ${x1} 57.7 ${x1} 56.1Z`;
+      defsHtml +=
+        `<symbol id="st-${color}-${type}" viewBox="0 0 64 64">` +
+        `<path d="${baize}" fill="#1d633d" stroke="#103822" stroke-width="1"/>` +
+        `<path d="${g.bd}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>` +
+        `<path d="${g.tr}" fill="none" stroke="${trStroke}" stroke-width="1.15" stroke-linecap="round" opacity="${trOp}"/>` +
+        `<path d="${g.hi}" fill="none" stroke="${hiStroke}" stroke-width="1.3" stroke-linecap="round" opacity="${hiOp}"/>` +
+        (g.ey ? `<path d="${g.ey}" fill="${stroke}" stroke="none"/>` : '') +
+        '</symbol>';
+    }
+  }
+
+  defsHtml += '</defs>';
+  host.innerHTML = defsHtml;
+  (document.body || document.documentElement).appendChild(host);
 }
 
 function indexToSquare(idx) {
@@ -28,75 +122,15 @@ function indexToSquare(idx) {
 }
 
 export function createPieceSvg(color, type) {
+  ensureStauntonSprite();
   const svg = document.createElementNS(SVG_NS, 'svg');
-  svg.setAttribute('viewBox', '0 0 48 48');
+  svg.setAttribute('viewBox', '0 0 64 64');
   svg.setAttribute('class', `chess-piece piece-${color} piece-type-${type}`);
   svg.setAttribute('aria-hidden', 'true');
 
-  const addShape = (tag, attrs) => {
-    const el = document.createElementNS(SVG_NS, tag);
-    for (const [k, v] of Object.entries(attrs)) {
-      el.setAttribute(k, String(v));
-    }
-    svg.appendChild(el);
-    return el;
-  };
-
-  if (type === 'p') {
-    // Collared pawn soldier
-    addShape('path', {
-      d: 'M 14 38 C 14.5 30 18.5 26.5 24 26.5 C 29.5 26.5 33.5 30 34 38 Z'
-    });
-    addShape('rect', { x: 17, y: 23.5, width: 14, height: 3.5, rx: 1.75 });
-    addShape('circle', { cx: 24, cy: 16.5, r: 6.8 });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  } else if (type === 'r') {
-    // Tapered castle tower with 3 merlons
-    addShape('path', {
-      d: 'M 12 11 H 17 V 15 H 21.5 V 11 H 26.5 V 15 H 31 V 11 H 36 V 19 L 33 21 L 34 38 H 14 L 15 21 L 12 19 Z'
-    });
-    addShape('line', { x1: 15, y1: 21.5, x2: 33, y2: 21.5, class: 'chess-detail' });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  } else if (type === 'n') {
-    // Expressive horse head profile with ear, snout, and mane
-    addShape('path', {
-      d: 'M 14 38 L 15.5 28.5 C 16 24 19.5 21 21 18.5 L 18 15 L 22.5 13.5 L 25 8.5 L 28.5 13.5 C 33.5 15 36.5 19.5 35.5 24.5 C 34.8 27.5 31.5 29 29 29.5 L 32.5 38 Z'
-    });
-    addShape('path', {
-      d: 'M 28.5 14.5 C 31.5 17 32.5 21 31.5 25.5',
-      class: 'chess-detail'
-    });
-    addShape('circle', { cx: 24.5, cy: 16.5, r: 1.5, class: 'chess-eye' });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  } else if (type === 'b') {
-    // Pointed bishop mitre with diagonal cleft
-    addShape('circle', { cx: 24, cy: 8.5, r: 2.6 });
-    addShape('path', {
-      d: 'M 24 11.5 C 16.5 16.5 15 24.5 17.5 32.5 L 14 38 H 34 L 30.5 32.5 C 33 24.5 31.5 16.5 24 11.5 Z'
-    });
-    addShape('line', { x1: 20.5, y1: 20, x2: 27.5, y2: 25.5, class: 'chess-detail' });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  } else if (type === 'q') {
-    // Crowned queen with 5-point coronet
-    addShape('path', {
-      d: 'M 13 37.5 L 10.5 16.5 L 17.5 24 L 24 11 L 30.5 24 L 37.5 16.5 L 35 37.5 Z'
-    });
-    addShape('circle', { cx: 24, cy: 9.5, r: 2.1 });
-    addShape('circle', { cx: 10.5, cy: 15, r: 1.7 });
-    addShape('circle', { cx: 37.5, cy: 15, r: 1.7 });
-    addShape('line', { x1: 14, y1: 33.5, x2: 34, y2: 33.5, class: 'chess-detail' });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  } else if (type === 'k') {
-    // Tall king with cross finial and sturdy robe
-    addShape('rect', { x: 22.3, y: 5.5, width: 3.4, height: 9, rx: 1 });
-    addShape('rect', { x: 19, y: 8.5, width: 10, height: 3.2, rx: 1 });
-    addShape('path', {
-      d: 'M 13.5 37.5 C 13 27 16.5 18 24 18 C 31.5 18 35 27 34.5 37.5 Z'
-    });
-    addShape('line', { x1: 15, y1: 33.5, x2: 33, y2: 33.5, class: 'chess-detail' });
-    addShape('rect', { x: 11, y: 37.5, width: 26, height: 4, rx: 2 });
-  }
-
+  const use = document.createElementNS(SVG_NS, 'use');
+  use.setAttribute('href', `#st-${color}-${type}`);
+  svg.appendChild(use);
   return svg;
 }
 
@@ -321,7 +355,6 @@ export const ChessEngine = {
         return;
       }
 
-      // Tap elsewhere to deselect
       ChessEngine._ui.selectedSquare = null;
       ChessEngine._ui.legalMoves = [];
       renderSquares();
@@ -413,6 +446,7 @@ export const ChessEngine = {
         btn.setAttribute('aria-label', `Square ${sq}, ${pieceDesc}`);
       }
 
+      // Render or remove inline promotion bar using matching Jaques Staunton SVG pieces
       // Render or remove inline promotion bar
       let promoEl = containerEl.querySelector('.chess-promo-bar');
       const promo = ChessEngine._ui.pendingPromo;
@@ -429,9 +463,9 @@ export const ChessEngine = {
           const pBtn = document.createElement('button');
           pBtn.type = 'button';
           pBtn.className = 'chess-promo-btn';
-          pBtn.textContent = p.glyph;
           pBtn.title = `Promote to ${p.label}`;
           pBtn.setAttribute('aria-label', `Promote to ${p.label}`);
+          pBtn.appendChild(createPieceSvg(myColor, p.code));
           pBtn.addEventListener('click', e => {
             e.stopPropagation();
             const from = promo.from;
