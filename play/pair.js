@@ -1,16 +1,19 @@
-// Private pair mode: two fixed people who play each other over weeks, from their own short links.
-// The link says who you are (?pair=<id>&me=<0|1>); the pair file says the room, both names and each
-// person's identity key, so a person is the same player on every device they use.
+// Private pair mode: fixed people who play each other over weeks, from their own short links.
+// The link says who you are (?pair=<file>&me=<slot>); the file (locked with each person's phrase)
+// says who's in the family, which games they play with whom, and each person's identity key, so a
+// person is the same player on every device. Someone with several opponents (a grandchild with two
+// grandparents) keeps one link and switches between games with ?vs=<opponent id>.
 import { importUserIdentity } from 'https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm';
 import { KDF_ITERATIONS, deriveKey, exportKey, importKey, decryptJson } from './pair-crypto.js';
 
 const PAIR_ID_RE = /^[a-z0-9-]{1,24}$/;
+const NOT_SET_UP = { error: 'This game link is not set up yet.' };
 
 export async function loadPair() {
   const params = new URLSearchParams(location.search);
   const id = params.get('pair');
-  const me = Number(params.get('me'));
-  if (!id || !PAIR_ID_RE.test(id) || (me !== 0 && me !== 1)) return null;
+  const slotIndex = Number(params.get('me'));
+  if (!id || !PAIR_ID_RE.test(id) || !Number.isInteger(slotIndex) || slotIndex < 0 || slotIndex > 15) return null;
 
   let file;
   try {
@@ -18,43 +21,96 @@ export async function loadPair() {
     if (!res.ok) throw new Error(String(res.status));
     file = await res.json();
   } catch {
-    return { error: 'This game link is not set up yet.' };
+    return NOT_SET_UP;
   }
 
-  // Locked file: each person's slot opens with their own secret phrase. Plain (unlocked) file: for local testing only.
-  let cfg;
+  // Locked file: each person's slot opens with their own phrase. Plain file: local testing only.
+  let opened;
   if (Array.isArray(file.slots)) {
-    const slot = file.slots[me];
-    if (!slot?.salt || !slot.iv || !slot.data) return { error: 'This game link is not set up yet.' };
-    const opened = (await openWithSavedKey(id, me, slot, file)) || (await askForPhrase(id, me, slot, file));
-    cfg = { ...opened, key: Array.isArray(opened.keys) ? opened.keys[me] : opened.key };
+    const slot = file.slots[slotIndex];
+    if (!slot?.salt || !slot.iv || !slot.data) return NOT_SET_UP;
+    opened = (await openWithSavedKey(id, slotIndex, slot)) || (await askForPhrase(id, slotIndex, slot, file));
   } else {
-    cfg = { ...file, key: Array.isArray(file.keys) ? file.keys[me] : null };
+    opened = file;
   }
 
-  if (
-    !cfg || typeof cfg.room !== 'string' || typeof cfg.password !== 'string' ||
-    !Array.isArray(cfg.names) || cfg.names.length !== 2 ||
-    !Array.isArray(cfg.userIds) || cfg.userIds.length !== 2 ||
-    typeof cfg.key !== 'string'
-  ) {
-    return { error: 'This game link is not set up yet.' };
-  }
+  const fam = toFamily(opened, slotIndex);
+  if (!fam) return NOT_SET_UP;
+  const self = fam.people.find(p => p.id === fam.selfId);
+  const myGames = fam.games.filter(g => g.players.includes(fam.selfId));
+  if (!self || !myGames.length || typeof fam.key !== 'string') return NOT_SET_UP;
 
-  const identity = await importUserIdentity(cfg.key);
-  if (identity.userId !== cfg.userIds[me]) return { error: 'This game link is not set up yet.' };
+  const identity = await importUserIdentity(fam.key);
+  if (identity.userId !== self.userId) return NOT_SET_UP;
+
+  // Which game: the one asked for (?vs=), else the last one played on this device, else the first.
+  const opponentOf = g => g.players[0] === fam.selfId ? g.players[1] : g.players[0];
+  const lastKey = `play:pair:${id}:${slotIndex}:vs`;
+  const wanted = params.has('vs') ? Number(params.get('vs')) : Number(localStorage.getItem(lastKey));
+  const game = myGames.find(g => opponentOf(g) === wanted) || myGames[0];
+  try { localStorage.setItem(lastKey, String(opponentOf(game))); } catch { /* ignore */ }
+
+  const person = pid => fam.people.find(p => p.id === pid);
+  const players = game.players.map(person);
+  if (players.some(p => !p)) return NOT_SET_UP;
+  const me = game.players.indexOf(fam.selfId);
 
   return {
     id,
+    slot: slotIndex,
+    selfId: fam.selfId,
     me,
     other: 1 - me,
-    room: cfg.room,
-    password: cfg.password,
-    names: cfg.names.map(n => String(n).slice(0, 14)),
-    userIds: cfg.userIds,
-    photos: Array.isArray(cfg.photos) ? cfg.photos.map(p => (typeof p === 'string' && p.startsWith('data:image/') ? p : null)) : [null, null],
+    room: game.room,
+    password: game.password,
+    names: players.map(p => p.name),
+    userIds: players.map(p => p.userId),
+    photos: players.map(p => p.photo),
     identity,
-    locked: Array.isArray(file.slots)
+    locked: Array.isArray(file.slots),
+    vs: opponentOf(game),
+    // Every game this person has, for the opponent switcher.
+    games: myGames.map(g => {
+      const opp = person(opponentOf(g));
+      return { vs: opp.id, name: opp.name, photo: opp.photo, userId: opp.userId, room: g.room };
+    }),
+    presence: fam.presence,
+    self: { id: self.id, name: self.name }
+  };
+}
+
+const cleanPhoto = p => (typeof p === 'string' && p.startsWith('data:image/') ? p : null);
+const cleanName = n => String(n || '').slice(0, 14);
+
+// Both file versions become one shape: { selfId, people, key, games, presence }.
+function toFamily(c, slotIndex) {
+  if (!c || typeof c !== 'object') return null;
+  if (Array.isArray(c.people) && Array.isArray(c.games)) {
+    // family-1: several people and games
+    const people = c.people
+      .filter(p => p && Number.isInteger(p.id) && typeof p.userId === 'string')
+      .map(p => ({ id: p.id, name: cleanName(p.name), userId: p.userId, photo: cleanPhoto(p.photo) }));
+    const games = c.games.filter(g =>
+      g && typeof g.room === 'string' && typeof g.password === 'string' &&
+      Array.isArray(g.players) && g.players.length === 2 && g.players.every(Number.isInteger));
+    const selfId = Number.isInteger(c.self) ? c.self : slotIndex;
+    const presence = c.presence && typeof c.presence.room === 'string' && typeof c.presence.password === 'string'
+      ? { room: c.presence.room, password: c.presence.password } : null;
+    return { selfId, people, games, key: c.keys?.[selfId] ?? c.keys?.[String(selfId)], presence };
+  }
+  // pair-1: two people, one game
+  if (typeof c.room !== 'string' || typeof c.password !== 'string' ||
+      !Array.isArray(c.names) || c.names.length !== 2 || !Array.isArray(c.userIds) || c.userIds.length !== 2) {
+    return null;
+  }
+  if (slotIndex > 1) return null;
+  const photos = Array.isArray(c.photos) ? c.photos : [null, null];
+  return {
+    selfId: slotIndex,
+    people: [0, 1].map(i => ({ id: i, name: cleanName(c.names[i]), userId: c.userIds[i], photo: cleanPhoto(photos[i]) })),
+    games: [{ room: c.room, password: c.password, players: [0, 1] }],
+    key: Array.isArray(c.keys) ? c.keys[slotIndex] : c.key,
+    presence: null
   };
 }
 
@@ -63,7 +119,7 @@ export async function loadPair() {
 // file made with the same phrase and salt (e.g. new photos) still opens; a new phrase asks again.
 const unlockKey = (id, me) => `play:pair:${id}:${me}`;
 
-async function openWithSavedKey(id, me, slot, file) {
+async function openWithSavedKey(id, me, slot) {
   try {
     const saved = JSON.parse(localStorage.getItem(unlockKey(id, me)) || 'null');
     if (!saved || saved.salt !== slot.salt) return null;
