@@ -10,6 +10,8 @@ const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const RANKS = ['8', '7', '6', '5', '4', '3', '2', '1'];
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const SPRITE_ID = 'jaques-staunton-sprite';
+const SQUARE_RE = /^[a-h][1-8]$/;
+const DRAW_REASONS = ['stalemate', 'insufficient', 'fifty-move'];
 
 const PROMO_PIECES = [
   { code: 'q', label: 'Queen' },
@@ -193,14 +195,11 @@ function evaluateGame(game, moverSeat) {
     };
   }
 
-  if (
-    game.isDraw() ||
-    game.isStalemate() ||
-    game.isThreefoldRepetition() ||
-    game.isInsufficientMaterial()
-  ) {
+  // Threefold repetition can't be seen from a single position, so it isn't checked.
+  if (game.isDraw()) {
     return {
       winner: 'draw',
+      drawReason: game.isStalemate() ? 'stalemate' : game.isInsufficientMaterial() ? 'insufficient' : 'fifty-move',
       inCheck,
       checkSquare: inCheck ? findKingSquare(game, activeColor) : null
     };
@@ -228,9 +227,17 @@ export const ChessEngine = {
     if (!b || typeof b !== 'object' || typeof b.fen !== 'string' || b.fen.length > 100) return false;
     if (b.turn !== 0 && b.turn !== 1) return false;
     if (b.winner !== null && b.winner !== 0 && b.winner !== 1 && b.winner !== 'draw') return false;
+    // Fields render() reads: a wrong type here would throw on every render, not just once.
+    const isSq = s => typeof s === 'string' && SQUARE_RE.test(s);
+    if (b.winLine != null && !(Array.isArray(b.winLine) && b.winLine.length <= 8 && b.winLine.every(isSq))) return false;
+    if (b.checkSquare != null && !isSq(b.checkSquare)) return false;
+    if (b.inCheck != null && typeof b.inCheck !== 'boolean') return false;
+    if (b.lastMove != null && !(typeof b.lastMove === 'object' && isSq(b.lastMove.from) && isSq(b.lastMove.to))) return false;
+    if (b.drawReason != null && !DRAW_REASONS.includes(b.drawReason)) return false;
     try {
-      new Chess(b.fen);
-      return true;
+      const game = new Chess(b.fen);
+      // While the game runs, whose turn it is must match the position, or no move would ever be accepted.
+      return b.winner !== null || b.turn === (game.turn() === 'w' ? 0 : 1);
     } catch {
       return false;
     }
@@ -285,7 +292,8 @@ export const ChessEngine = {
       lastMove: { from: applied.from, to: applied.to, isCapture: Boolean(applied.captured) },
       inCheck: outcome.inCheck,
       checkSquare: outcome.checkSquare,
-      winLine: winSquares
+      winLine: winSquares,
+      drawReason: outcome.drawReason || null
     };
   },
 
@@ -384,6 +392,8 @@ export const ChessEngine = {
 
     const renderSquares = () => {
       const currentLegal = new Set(ChessEngine._ui.legalMoves.map(m => m.to));
+      // Captures by move flags, so en passant (onto an empty square) also gets the capture ring.
+      const currentCaptures = new Set(ChessEngine._ui.legalMoves.filter(m => /[ce]/.test(m.flags)).map(m => m.to));
 
       if (containerEl.querySelectorAll('.chess-sq').length !== 64 || containerEl.dataset.engine !== 'chess') {
         containerEl.dataset.engine = 'chess';
@@ -433,7 +443,7 @@ export const ChessEngine = {
         btn.classList.toggle('win-cell', winSet.has(sq));
 
         const isLegalTarget = currentLegal.has(sq);
-        const isCaptureTarget = isLegalTarget && Boolean(piece);
+        const isCaptureTarget = currentCaptures.has(sq);
         btn.classList.toggle('legal-move', isLegalTarget && !isCaptureTarget);
         btn.classList.toggle('legal-capture', isCaptureTarget);
 

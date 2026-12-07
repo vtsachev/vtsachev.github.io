@@ -1099,7 +1099,8 @@ button:disabled {
 }
 .status-banner.turn-mine { color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16); }
 .status-banner.turn-mine[data-seat="0"] { background: var(--p0-color); }
-.status-banner.turn-mine[data-seat="1"] { background: var(--p1-color); }
+.status-banner.turn-mine[data-seat="1"] { background: var(--p1-disc); color: #1c1b19; } /* dark text: white on yellow is unreadable */
+.status-banner.turn-mine[data-seat="1"] .turn-badge { background: rgba(0, 0, 0, 0.14); }
 .status-banner.turn-theirs {
   background: var(--surface-muted);
   color: var(--text-muted);
