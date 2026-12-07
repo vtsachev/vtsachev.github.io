@@ -97,7 +97,7 @@ export const Connect4 = {
   },
 
   render(containerEl, board, _mySeat, canAct, onMove, opts = {}) {
-    containerEl.classList.remove('board-ttt', 'board-chess');
+    containerEl.classList.remove('board-ttt', 'board-chess', 'board-bg');
     containerEl.classList.add('board-c4');
 
     if (containerEl.children.length !== ROWS * COLS || containerEl.dataset.engine !== 'connect4') {

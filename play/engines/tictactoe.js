@@ -99,7 +99,7 @@ export const TicTacToe = {
   },
 
   render(containerEl, board, _mySeat, canAct, onMove, opts = {}) {
-    containerEl.classList.remove('board-c4', 'board-chess');
+    containerEl.classList.remove('board-c4', 'board-chess', 'board-bg');
     containerEl.classList.add('board-ttt');
 
     if (containerEl.children.length !== 9 || containerEl.dataset.engine !== 'tictactoe') {

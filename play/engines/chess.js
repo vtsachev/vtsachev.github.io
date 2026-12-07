@@ -298,7 +298,7 @@ export const ChessEngine = {
   },
 
   render(containerEl, board, mySeat, canAct, onMove, opts = {}) {
-    containerEl.classList.remove('board-ttt', 'board-c4');
+    containerEl.classList.remove('board-ttt', 'board-c4', 'board-bg');
     containerEl.dataset.engine = containerEl.dataset.engine || '';
     containerEl.classList.add('board-chess');
 
@@ -475,7 +475,6 @@ export const ChessEngine = {
       }
 
       // Render or remove inline promotion bar using matching Jaques Staunton SVG pieces
-      // Render or remove inline promotion bar
       let promoEl = containerEl.querySelector('.chess-promo-bar');
       const promo = ChessEngine._ui.pendingPromo;
       if (promo && canAct) {
