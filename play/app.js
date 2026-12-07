@@ -89,9 +89,10 @@ function getTurnstileToken(timeoutMs = 6000) {
 }
 
 // The Worker hands out at most a few dozen credentials a day, each valid for an hour. Reuse one in
-// this tab for 45 minutes, so reloads, "New room" and switching opponents don't each spend one.
+// this tab for 20 minutes, so reloads, "New room" and switching opponents don't each spend one,
+// while a game started on a reused one still has 40+ minutes before the relay stops accepting it.
 const TURN_CACHE_KEY = 'play:turn';
-const TURN_CACHE_MS = 45 * 60 * 1000;
+const TURN_CACHE_MS = 20 * 60 * 1000;
 
 async function fetchTurnServers() {
   try {
@@ -139,19 +140,25 @@ const NOUNS = [
   'badger', 'canyon', 'breeze', 'lantern', 'acorn', 'heron', 'summit', 'willow'
 ];
 
+// Room codes are unguessable enough that nobody stumbles into a room before the invited friend:
+// crypto randomness and a 4-digit number (16 x 16 x 9000 = 2.3 million codes). Old 2-digit links still work.
+function randomInt(max) {
+  const buf = new Uint32Array(1);
+  crypto.getRandomValues(buf);
+  return buf[0] % max;
+}
 function generateRoomCode() {
-  const adj = ADJECTIVES[Math.floor(Math.random() * ADJECTIVES.length)];
-  const noun = NOUNS[Math.floor(Math.random() * NOUNS.length)];
-  const num = Math.floor(10 + Math.random() * 90);
-  return `${adj}-${noun}-${num}`;
+  return `${ADJECTIVES[randomInt(ADJECTIVES.length)]}-${NOUNS[randomInt(NOUNS.length)]}-${1000 + randomInt(9000)}`;
 }
 
+let freshRoom = false; // a room this visit just made up (nobody has the link yet)
 function resolveRoomCode() {
   const raw = decodeURIComponent(location.hash.slice(1)).trim().toLowerCase();
   if (/^[a-z0-9-]{3,32}$/.test(raw)) {
     return raw;
   }
   const fresh = generateRoomCode();
+  freshRoom = true;
   history.replaceState(null, '', `#${fresh}`);
   return fresh;
 }
@@ -186,9 +193,13 @@ function isValidMatch(next) {
     if ((u.moverSeat !== 0 && u.moverSeat !== 1) || !Number.isInteger(u.moveCount) || u.moveCount < 0) return false;
     if (u.clock != null && !isValidClock(u.clock)) return false;
   }
-  if (next.takeback != null && typeof next.takeback !== 'object') return false;
-  if (next.v != null && !(Number.isInteger(next.v) && next.v >= 0)) return false;
-  if (next.at != null && !Number.isFinite(next.at)) return false;
+  if (next.takeback != null) {
+    const t = next.takeback;
+    if (typeof t !== 'object' || (t.seat !== 0 && t.seat !== 1) || !Number.isInteger(t.moveCount) || !Number.isFinite(t.at)) return false;
+  }
+  // Bounded, so a huge version can't stop later changes from counting as newer.
+  if (next.v != null && !(Number.isInteger(next.v) && next.v >= 0 && next.v <= 1e9)) return false;
+  if (next.at != null && !(Number.isFinite(next.at) && next.at >= 0 && next.at <= Date.now() + 86400000)) return false;
   // A private pair's seats only ever hold its two people.
   if (PAIR && !next.seats.every(s => PAIR.userIds.includes(s))) return false;
   if (next.clock != null && !isValidClock(next.clock)) return false;
@@ -328,6 +339,24 @@ function turnElapsed() {
   return turnSince.acc + (turnSince.running ? Date.now() - turnSince.at : 0);
 }
 let reminder = { key: '', count: 0, last: 0, awaySince: 0, myTurn: false };
+let superseded = false; // this tab was taken over by the same person on another device or tab
+// The running turn's time is kept when the page hides, so a reload (phones often reload a tab
+// left in the background) carries on from there instead of starting the turn again at 0:00.
+const TURN_TIME_KEY = () => `play:turntime:${roomCode}`;
+function saveTurnTime() {
+  if (!turnSince.key) return;
+  try { localStorage.setItem(TURN_TIME_KEY(), JSON.stringify({ key: turnSince.key, acc: turnElapsed() })); } catch { /* not saved */ }
+}
+function savedTurnTime(key) {
+  try {
+    const s = JSON.parse(localStorage.getItem(TURN_TIME_KEY()) || 'null');
+    return s && s.key === key && Number.isFinite(s.acc) && s.acc >= 0 ? s.acc : 0;
+  } catch {
+    return 0;
+  }
+}
+window.addEventListener('pagehide', saveTurnTime);
+document.addEventListener('visibilitychange', () => { if (document.hidden) saveTurnTime(); });
 
 function turnKey(m) {
   return `${m.gameId}|${m.moveCount}|${m.board.turn}|${m.seats[0]}|${m.seats[1]}`;
@@ -520,6 +549,7 @@ if (PAIR && PAIR.games.length > 1) {
       const url = new URL(location.href);
       url.searchParams.set('vs', String(g.vs));
       try { if (roomReady) room.leave(); } catch { /* ignore */ }
+      try { family?.room.leave(); } catch { /* ignore */ }
       location.href = url.toString();
     });
     oppTabs.set(g.vs, tab);
@@ -687,6 +717,7 @@ inviteBtn.addEventListener('click', () => shareInvite(inviteBtn));
 inviteShareBtn.addEventListener('click', () => shareInvite(inviteShareBtn));
 retryBtn.addEventListener('click', () => {
   track('connect/retry');
+  try { sessionStorage.setItem('play:forceTurn', '1'); } catch { /* no storage */ }
   location.reload();
 });
 newRoomBtn.addEventListener('click', async () => {
@@ -762,11 +793,17 @@ if (PAIR) {
   roomConfig.password = PAIR.password;
   roomConfig.identity = async () => PAIR.identity;
 }
-const turnServers = await fetchTurnServers();
+// A room made up on this visit has nobody to connect to yet, so skip the relay (and its daily
+// allowance): the friend who opens the link fetches one, and one side relaying is almost always
+// enough. Reloads, invite links, family links and "Try again" fetch it straight away.
+let forceTurn = false;
+try { forceTurn = sessionStorage.getItem('play:forceTurn') === '1'; } catch { /* no storage */ }
+const wantTurn = Boolean(PAIR) || !freshRoom || forceTurn;
+const turnServers = wantTurn ? await fetchTurnServers() : [];
 if (turnServers.length > 0) {
   roomConfig.turnConfig = turnServers; // added on top of Trystero's default STUN servers
 }
-track(turnServers.length > 0 ? 'relay/ready' : 'relay/unavailable');
+track(turnServers.length > 0 ? 'relay/ready' : wantTurn ? 'relay/unavailable' : 'relay/deferred');
 
 const room = joinRoom(roomConfig, roomCode);
 
@@ -778,7 +815,7 @@ if (PAIR?.presence) {
   try {
     const famRoom = joinRoom({ ...roomConfig, password: PAIR.presence.password, maxUsers: 12 }, PAIR.presence.room);
     const famState = famRoom.makeUserState('here', { online: false, name: '', withName: '', withId: -1, at: 0 });
-    const publishFamily = () => famState.set({
+    const publishFamily = () => !superseded && famState.set({
       online: true, name: PAIR.self.name, withName: PAIR.names[PAIR.other], withId: PAIR.vs, selfId: PAIR.selfId, at: Date.now()
     });
     publishFamily();
@@ -967,7 +1004,10 @@ function tryClaimSeat() {
   // If another peer is already in the room and holds Seat 0, take Seat 1.
   // If both joined into a fresh state simultaneously, sort userIds deterministically for initial claim.
   if (current.seats[0] === null && current.seats[1] === null) {
-    const sorted = [...new Set([...onlineIds, myId])].sort();
+    // The player who opened the room first gets the first seat (as the lobby showed), user id breaking ties.
+    const pMap = presence.getAll();
+    const joined = uid => (uid === myId ? myJoinedAt : pMap[uid]?.joinedAt) || Number.MAX_SAFE_INTEGER;
+    const sorted = [...new Set([...onlineIds, myId])].sort((a, b) => (joined(a) - joined(b)) || (a < b ? -1 : a > b ? 1 : 0));
     const targetSeat = sorted.indexOf(myId);
     if (targetSeat === 0) {
       match.set(prev => {
@@ -1204,14 +1244,15 @@ function otherOnline() {
 }
 
 // The same person opening the game on a second device or tab: the newest one takes over,
-// the older one stops and says so (and can take it back).
-let superseded = false;
+// the older one stops and says so (and can take it back). (superseded is declared near the top.)
 function checkTakeover() {
   if (!PAIR || superseded || !myId) return;
   const mine = presence.getAll()[myId];
   if (!mine || !(mine.joinedAt > myJoinedAt)) return;
   superseded = true;
+  reminder.myTurn = false; // no turn chimes from the tab that was taken over
   try { room.leave(); } catch { /* already gone */ }
+  try { family?.room.leave(); } catch { /* already gone */ }
   const cover = document.createElement('div');
   cover.className = 'pair-cover';
   cover.innerHTML = '<div class="pair-cover-card"><h2>Opened elsewhere</h2>' +
@@ -1237,14 +1278,14 @@ function renderUI() {
   const gameChanged = lastObservedGameId !== null && current.gameId !== lastObservedGameId;
   const moveAdvanced =
     lastObservedGameId !== null && !gameChanged && current.moveCount === lastObservedMoveCount + 1;
+  // Compared with the count seen before this render, so it must be worked out before updating it.
+  const tb = current.takeback;
+  const tookBack = lastObservedGameId !== null && !gameChanged && tb && tb.moveCount === current.moveCount &&
+    current.moveCount === lastObservedMoveCount - 1;
   if (myId && !lobby) {
     lastObservedGameId = current.gameId;
     lastObservedMoveCount = current.moveCount;
   }
-
-  const tb = current.takeback;
-  const tookBack = lastObservedGameId !== null && !gameChanged && tb && tb.moveCount === current.moveCount &&
-    current.moveCount === lastObservedMoveCount - 1;
   if (tookBack) playUndoSound();
 
   if (moveAdvanced) {
@@ -1271,7 +1312,8 @@ function renderUI() {
   }
 
   // Connection dot & room-full button highlight
-  const isBlocked = roomFullBlocked || (bothSeated && mySeat === -1);
+  // Until this device knows its own id (just after joining), it can't tell whether it holds a seat.
+  const isBlocked = roomFullBlocked || (Boolean(myId) && bothSeated && mySeat === -1);
   connDotEl.classList.toggle('online', bothSeated && opponentOnline);
   newRoomBtn.classList.toggle('attention', isBlocked);
 
@@ -1374,7 +1416,8 @@ function renderUI() {
     statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
     statusEl.classList.add('muted');
   } else if (current.board.winner === 'draw') {
-    statusEl.textContent = "It's a draw!";
+    const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
+    statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
   } else if (current.board.winner === mySeat) {
     statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : 'You win! 🎉';
   } else if (current.board.winner !== null) {
@@ -1410,7 +1453,7 @@ function renderUI() {
   const key = turnLive ? turnKey(current) : '';
   const clockRunning = turnLive && opponentOnline;
   if (key !== turnSince.key) {
-    turnSince = { key, at: Date.now(), acc: 0, running: clockRunning };
+    turnSince = { key, at: Date.now(), acc: key ? savedTurnTime(key) : 0, running: clockRunning };
   } else if (clockRunning !== turnSince.running) {
     if (clockRunning) turnSince.at = Date.now();
     else turnSince.acc += Date.now() - turnSince.at;
@@ -1595,6 +1638,12 @@ if (PAIR) {
     const code = prompt('Paste a backup code to bring that game and score back:');
     if (!code) return;
     const saved = decodeBackup(code);
+    const otherGame = saved && Array.isArray(saved.seats) && !saved.seats.every(s => PAIR.userIds.includes(s))
+      ? PAIR.games.find(g => g.vs !== PAIR.vs && saved.seats.includes(g.userId)) : null;
+    if (otherGame) {
+      alert(`That code is for the game with ${otherGame.name}. Tap ${otherGame.name} at the top first, then Restore.`);
+      return;
+    }
     if (!saved || !isValidMatch(saved)) {
       alert("That code didn't work. Check that it was copied in full.");
       return;
