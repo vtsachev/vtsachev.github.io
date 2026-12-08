@@ -321,7 +321,10 @@ export const ChessEngine = {
     }
 
     const game = new Chess(board.fen);
-    const flipped = mySeat === 1;
+    // Visual orientation (`opts.viewSeat`) is decoupled from acting color (`mySeat`) so Same-Device
+    // Pass & Play doesn't dizzyingly spin 180° on every move unless players tap `⇅ Flip board`.
+    const viewSeat = opts.viewSeat === 0 || opts.viewSeat === 1 ? opts.viewSeat : mySeat;
+    const flipped = viewSeat === 1;
     const myColor = mySeat === 1 ? 'b' : 'w';
 
     // Re-validate selection against current position

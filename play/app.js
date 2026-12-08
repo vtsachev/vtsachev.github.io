@@ -38,6 +38,8 @@ window.PlayFlushTrack = () => {
 const APP_ID = 'tsachev.us/play-v1';
 const NAME_STORAGE_KEY = 'play:name';
 const NAME_CHOSEN_KEY = 'play:nameChosen'; // '1' once the player typed or saved a name themselves
+const LOCAL_NAMES_KEY = 'play:localNames';
+const LOCAL_SEAT_IDS = ['local-0', 'local-1'];
 // Short-lived Cloudflare TURN credentials, served by the play-turn Worker (source: ./turn-worker.js).
 // TURN relays moves when two devices can't reach each other directly (same router, cellular NAT).
 // The Worker only answers browsers that pass a Cloudflare Turnstile check (no clicks needed).
@@ -154,9 +156,13 @@ function generateRoomCode() {
   return `${ADJECTIVES[randomInt(ADJECTIVES.length)]}-${NOUNS[randomInt(NOUNS.length)]}-${1000 + randomInt(9000)}`;
 }
 
-let freshRoom = false; // a room this visit just made up (nobody has the link yet)
+let freshRoom = false;
 function resolveRoomCode() {
   const raw = decodeURIComponent(location.hash.slice(1)).trim().toLowerCase();
+  if (raw === 'local' || raw === 'pass') {
+    if (raw !== 'local') history.replaceState(null, '', '#local');
+    return 'local';
+  }
   if (/^[a-z0-9-]{3,32}$/.test(raw)) {
     return raw;
   }
@@ -208,6 +214,7 @@ function isValidMatch(next) {
   if (next.at != null && !(Number.isFinite(next.at) && next.at >= 0 && next.at <= Date.now() + 86400000)) return false;
   // A private pair's seats only ever hold its two people.
   if (PAIR && !next.seats.every(s => PAIR.userIds.includes(s))) return false;
+  if (LOCAL_MODE && !next.seats.every(s => LOCAL_SEAT_IDS.includes(s))) return false;
   if (next.clock != null && !isValidClock(next.clock)) return false;
   return true;
 }
@@ -298,21 +305,26 @@ function celebrateWin(targetEl) {
 const roomBadgeEl = document.getElementById('room-badge');
 const connDotEl = document.getElementById('conn-dot');
 const newRoomBtn = document.getElementById('new-room-btn');
+const flipBtn = document.getElementById('flip-btn');
 const muteBtn = document.getElementById('mute-btn');
+const localTopBtn = document.getElementById('local-top-btn');
 const inviteBtn = document.getElementById('invite-btn');
 const selectorEl = document.getElementById('game-selector');
 const statusEl = document.getElementById('status-banner');
 const boardEl = document.getElementById('board');
 const rematchBtn = document.getElementById('rematch-btn');
+const localResetBtn = document.getElementById('local-reset-btn');
 const resultRow = document.getElementById('result-row');
 const takebackBtn = document.getElementById('takeback-btn');
 const resultRematchBtn = document.getElementById('result-rematch');
 const resultHint = document.getElementById('result-hint');
 const nameRow = document.getElementById('name-row');
+const nameLabel = document.getElementById('name-label');
 const nameInput = document.getElementById('name-input');
 const nameChip = document.getElementById('name-chip');
 const inviteCard = document.getElementById('invite-card');
 const inviteShareBtn = document.getElementById('invite-share');
+const inviteLocalBtn = document.getElementById('invite-local');
 const inviteLinkEl = document.getElementById('invite-link');
 const retryBtn = document.getElementById('retry-btn');
 const pairResetBtn = document.getElementById('pair-reset');
@@ -339,15 +351,20 @@ const seatEls = [
 // Thinking clocks (Chess & Backgammon): count each player's thinking time (no time limit).
 // The running action is timed locally from when this device saw it start; completed actions come from shared state.
 const clockEls = [document.getElementById('clock-0'), document.getElementById('clock-1')];
-let turnSince = { key: '', at: 0, acc: 0, running: false }; // acc: time already counted before a pause
-let clockView = null; // { spent, turnSeat, running, show }
+let turnSince = { key: '', at: 0, acc: 0, running: false };
+let clockView = null;
 function turnElapsed() {
   return turnSince.acc + (turnSince.running ? Date.now() - turnSince.at : 0);
 }
 let reminder = { key: '', count: 0, last: 0, awaySince: 0, myTurn: false };
-let superseded = false; // this tab was taken over by the same person on another device or tab
-// The running turn's time is kept when the page hides, so a reload (phones often reload a tab
-// left in the background) carries on from there instead of starting the turn again at 0:00.
+let superseded = false;
+// Same-device play (#local). Declared up here because the reminder timer below reads it while
+// the page is still waiting for a family phrase; it is set once the room is known.
+let LOCAL_MODE = false;
+// Manual board perspective flip (used in Same-Device Pass & Play for Chess and Backgammon
+// so the board stays physically anchored like a tabletop set unless players choose to flip it).
+let localBoardFlipped = false;
+
 const TURN_TIME_KEY = () => `play:turntime:${roomCode}`;
 function saveTurnTime() {
   if (!turnSince.key) return;
@@ -397,6 +414,7 @@ function paintClocks() {
 // A gentle chime when it's your turn but you're in another app or tab: once after 15 s away,
 // once more 90 s later, then quiet. Never while you're looking at the board.
 function checkReminder() {
+  if (LOCAL_MODE) return; // Both players are sharing this device; no background turn chimes needed.
   const away = document.hidden || !document.hasFocus();
   const now = Date.now();
   if (!away) reminder.awaySince = 0;
@@ -520,7 +538,6 @@ function renderExtraBar(gameId, board) {
   }
 }
 
-
 function syncMuteButton() {
   const muted = isMuted();
   muteBtn.textContent = muted ? '🔇' : '🔊';
@@ -564,9 +581,21 @@ function setSeatPhoto(ui, uid) {
     else ui.photo.removeAttribute('src');
   }
 }
+
 const roomCode = PAIR ? PAIR.room : resolveRoomCode();
+LOCAL_MODE = !PAIR && roomCode === 'local';
+if (LOCAL_MODE) {
+  document.body.classList.add('local-mode');
+  track('local/open');
+}
+
 const SAVE_KEY = `play:match:${roomCode}`;
-// Everyone starts with a name from the starter list (e.g. "Falcon"); it is theirs until they change it.
+const LOBBY_GAME_KEY = 'play:lobbyGame';
+let lobbyGame = GAMES[localStorage.getItem(LOBBY_GAME_KEY)] ? localStorage.getItem(LOBBY_GAME_KEY) : 'tictactoe';
+let lobbyPending = !PAIR && !LOCAL_MODE && lobbyGame !== 'tictactoe';
+
+// Player names: in P2P mode `myName` is your name; in LOCAL_MODE `localNames` holds [Player 1, Player 2]
+// keyed by `local-0` and `local-1` so when Chess/Backgammon rematches swap seats, names stay with players!
 let myName = PAIR ? PAIR.names[PAIR.me] : sanitizeName(localStorage.getItem(NAME_STORAGE_KEY) || '');
 let nameChosen = PAIR ? true : localStorage.getItem(NAME_CHOSEN_KEY) === '1' && Boolean(myName);
 if (!myName) {
@@ -574,12 +603,42 @@ if (!myName) {
   localStorage.setItem(NAME_STORAGE_KEY, myName);
   localStorage.removeItem(NAME_CHOSEN_KEY);
 }
-roomBadgeEl.textContent = PAIR ? `${PAIR.names[0]} & ${PAIR.names[1]}` : roomCode;
 
-// Someone with several opponents (a grandchild with two grandparents) switches games here:
-// one tab per opponent, with their photo, a green dot when they're online and a badge when
-// it's your move in that game. Each game keeps its own board, score and clocks.
-const oppTabs = new Map(); // opponent id -> tab element
+function loadLocalNames() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(LOCAL_NAMES_KEY) || 'null');
+    if (parsed && typeof parsed === 'object') {
+      const n0 = sanitizeName(parsed['local-0'] || '');
+      const n1 = sanitizeName(parsed['local-1'] || '');
+      if (n0 && n1) return { 'local-0': n0, 'local-1': n1 };
+    }
+  } catch { /* defaults below */ }
+  const first = myName || 'Player 1';
+  const second = randomStarterName([first]);
+  const fresh = { 'local-0': first, 'local-1': second };
+  try { localStorage.setItem(LOCAL_NAMES_KEY, JSON.stringify(fresh)); } catch { /* ignore */ }
+  return fresh;
+}
+const localNames = loadLocalNames();
+function localPlayerName(holderId) {
+  return localNames[holderId] || (holderId === 'local-1' ? 'Player 2' : 'Player 1');
+}
+
+if (PAIR) {
+  roomBadgeEl.textContent = `${PAIR.names[0]} & ${PAIR.names[1]}`;
+} else if (LOCAL_MODE) {
+  roomBadgeEl.textContent = 'Pass & Play · 1 device';
+  newRoomBtn.textContent = '2 devices';
+  newRoomBtn.title = 'Switch to an invite room across two separate devices';
+  localTopBtn.hidden = true;
+  inviteBtn.hidden = true;
+  localResetBtn.hidden = false;
+} else {
+  roomBadgeEl.textContent = roomCode;
+}
+
+// Opponent switcher in Multi-Opponent Family Pair mode
+const oppTabs = new Map();
 if (PAIR && PAIR.games.length > 1) {
   const sw = document.createElement('nav');
   sw.className = 'opp-switch';
@@ -600,7 +659,7 @@ if (PAIR && PAIR.games.length > 1) {
       track('pair/switch');
       const url = new URL(location.href);
       url.searchParams.set('vs', String(g.vs));
-      try { if (roomReady) room.leave(); } catch { /* ignore */ }
+      try { if (roomReady && room) room.leave(); } catch { /* ignore */ }
       try { family?.room.leave(); } catch { /* ignore */ }
       location.href = url.toString();
     });
@@ -630,7 +689,8 @@ paintOppBadges();
 
 window.addEventListener('hashchange', () => {
   if (PAIR) return;
-  if (location.hash.slice(1).toLowerCase() !== roomCode) {
+  const currentHash = decodeURIComponent(location.hash.slice(1)).trim().toLowerCase();
+  if (currentHash !== roomCode) {
     location.reload();
   }
 });
@@ -638,13 +698,31 @@ window.addEventListener('hashchange', () => {
 // ---- Before the room is joined: everything here works right away ----
 // Joining waits for the bot check and relay credentials (several seconds on a slow
 // network), so the page must not depend on the room to respond to taps.
+function enterLocalMode() {
+  if (PAIR || LOCAL_MODE) return;
+  track('local/switch');
+  try { if (roomReady && room) room.leave(); } catch { /* ignore */ }
+  location.href = `${location.pathname}#local`;
+  location.reload();
+}
+
+localTopBtn.addEventListener('click', enterLocalMode);
+inviteLocalBtn.addEventListener('click', enterLocalMode);
+
+flipBtn.addEventListener('click', () => {
+  localBoardFlipped = !localBoardFlipped;
+  flipBtn.classList.toggle('active', localBoardFlipped);
+  flipBtn.setAttribute('aria-pressed', localBoardFlipped ? 'true' : 'false');
+  if (roomReady) renderUI();
+});
+
 let roomReady = false;
-const LOBBY_GAME_KEY = 'play:lobbyGame';
-let lobbyGame = GAMES[localStorage.getItem(LOBBY_GAME_KEY)] ? localStorage.getItem(LOBBY_GAME_KEY) : 'tictactoe';
 // The game shown while alone (picked now, or remembered from last time) is the one that starts when
 // the friend arrives. The default (Tic-Tac-Toe) needs no switch.
-let lobbyPending = !PAIR && lobbyGame !== 'tictactoe';
-let flash = null; // short message after a tap that can't happen yet
+let room = null;
+let presence = null;
+let match = null;
+let flash = null;
 
 function flashStatus(text) {
   flash = { text, until: Date.now() + 3000 };
@@ -687,7 +765,39 @@ async function shareInvite(sourceBtn) {
 }
 
 // Shown while you're alone: what the board will look like, plus the invite card.
+function loadSavedMatch() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+    return isValidMatch(saved) ? saved : null;
+  } catch {
+    return null;
+  }
+}
+
+function pairStartMatch() {
+  return loadSavedMatch() || createInitialMatch('chess', [...PAIR.userIds]);
+}
+
+function localStartMatch() {
+  return loadSavedMatch() || createInitialMatch(lobbyGame, [...LOCAL_SEAT_IDS]);
+}
+
+function pairName(uid) {
+  const i = PAIR.userIds.indexOf(uid);
+  return i >= 0 ? PAIR.names[i] : '';
+}
+
+function setInviteSeat(ui) {
+  ui.label.textContent = 'Invite a friend';
+  ui.card.classList.add('invite-seat');
+  ui.card.setAttribute('role', 'button');
+  ui.card.setAttribute('tabindex', '0');
+  ui.card.title = 'Send the invite link';
+  ui.card.setAttribute('aria-label', 'Invite a friend: send the link');
+}
+
 function renderLobby() {
+  if (LOCAL_MODE) return;
   if (PAIR) return renderPairLobby();
   const current = lobbyMatch();
   const engine = GAMES[current.gameId];
@@ -712,9 +822,6 @@ function renderLobby() {
 }
 
 // Pair mode before the room is joined: the saved game (or a fresh chess board) with both names.
-function pairStartMatch() {
-  return loadSavedMatch() || createInitialMatch('chess', [...PAIR.userIds]);
-}
 function renderPairLobby() {
   const current = pairStartMatch();
   const engine = GAMES[current.gameId];
@@ -738,28 +845,7 @@ function renderPairLobby() {
   const mySeat = current.seats.indexOf(PAIR.userIds[PAIR.me]);
   engine.render(boardEl, current.board, mySeat, false, moveInput => { if (roomReady) handleMove(moveInput); }, { animateLast: false });
 }
-function pairName(uid) {
-  const i = PAIR.userIds.indexOf(uid);
-  return i >= 0 ? PAIR.names[i] : '';
-}
-function loadSavedMatch() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
-    return isValidMatch(saved) ? saved : null;
-  } catch {
-    return null;
-  }
-}
-
 // The empty seat doubles as an invite button.
-function setInviteSeat(ui) {
-  ui.label.textContent = 'Invite a friend';
-  ui.card.classList.add('invite-seat');
-  ui.card.setAttribute('role', 'button');
-  ui.card.setAttribute('tabindex', '0');
-  ui.card.title = 'Send the invite link';
-  ui.card.setAttribute('aria-label', 'Invite a friend: send the link');
-}
 
 muteBtn.addEventListener('click', () => {
   toggleMute();
@@ -775,7 +861,7 @@ retryBtn.addEventListener('click', () => {
 newRoomBtn.addEventListener('click', async () => {
   const nextCode = generateRoomCode();
   try {
-    if (roomReady) await room.leave();
+    if (roomReady && room) await room.leave();
   } catch {
     // Proceed to new room URL even if leave fails
   }
@@ -783,11 +869,47 @@ newRoomBtn.addEventListener('click', async () => {
   location.reload();
 });
 
+localResetBtn.addEventListener('click', () => {
+  if (!LOCAL_MODE || !match) return;
+  const current = match.get();
+  const [a, b] = [localPlayerName(current.seats[0]), localPlayerName(current.seats[1])];
+  if ((current.scores[0] > 0 || current.scores[1] > 0 || current.moveCount > 0) &&
+      !confirm(`Reset score (${a} ${current.scores[0]} – ${b} ${current.scores[1]}) and start a fresh board?`)) {
+    return;
+  }
+  track('local/reset');
+  match.set(createInitialMatch(current.gameId, [...LOCAL_SEAT_IDS]));
+});
+
 selectorEl.addEventListener('click', e => {
   const btn = e.target.closest('[data-game]');
   if (!btn) return;
   const targetGame = btn.dataset.game;
   if (!GAMES[targetGame]) return;
+  if (LOCAL_MODE && roomReady) {
+    const current = match.get();
+    if (current.gameId === targetGame) return;
+    if (current.moveCount > 0 && current.board.winner === null) {
+      if (!confirm(`End the current game and switch to ${GAMES[targetGame].name}?`)) return;
+    }
+    localStorage.setItem(LOBBY_GAME_KEY, targetGame);
+    localBoardFlipped = false;
+    flipBtn.classList.remove('active');
+    track(`local/switch/${targetGame}`);
+    match.set({
+      ...current,
+      gameId: targetGame,
+      startingSeat: 0,
+      moveCount: 0,
+      turnChain: 0,
+      board: GAMES[targetGame].initialState(0),
+      undo: null,
+      takeback: null,
+      clock: null
+    });
+    return;
+  }
+
   // Alone in a fresh room (or still starting up): just pick the game. It is shared
   // with the other player once they join, unless they bring a game already in progress.
   if (PAIR && (!roomReady || !otherOnline())) {
@@ -835,51 +957,137 @@ selectorEl.addEventListener('click', e => {
   });
 });
 
-renderLobby();
-
-// Join P2P Room
-const roomConfig = {
-  appId: APP_ID,
-  maxUsers: 2
-};
-if (PAIR) {
-  roomConfig.password = PAIR.password;
-  roomConfig.identity = async () => PAIR.identity;
-}
-// A room made up on this visit has nobody to connect to yet, so skip the relay (and its daily
-// allowance): the friend who opens the link fetches one, and one side relaying is almost always
-// enough. Reloads, invite links, family links and "Try again" fetch it straight away.
-let forceTurn = false;
-try { forceTurn = sessionStorage.getItem('play:forceTurn') === '1'; } catch { /* no storage */ }
-const wantTurn = Boolean(PAIR) || !freshRoom || forceTurn;
-const turnServers = wantTurn ? await fetchTurnServers() : [];
-if (turnServers.length > 0) {
-  roomConfig.turnConfig = turnServers; // added on top of Trystero's default STUN servers
-}
-track(turnServers.length > 0 ? 'relay/ready' : wantTurn ? 'relay/unavailable' : 'relay/deferred');
-
-const room = joinRoom(roomConfig, roomCode);
-
-// ---- Family presence: who's online and who they're playing with ----
-// A small shared room for the whole family, separate from the game rooms, so each page can
-// show "Jordan is here" on the switcher or "Sophie is playing with Tsani right now".
+// ---- State & P2P Setup (Local Pass & Play uses a pure in-memory + localStorage store; zero WebRTC) ----
 let family = null;
-if (PAIR?.presence) {
-  try {
-    const famRoom = joinRoom({ ...roomConfig, password: PAIR.presence.password, maxUsers: 12 }, PAIR.presence.room);
-    const famState = famRoom.makeUserState('here', { online: false, name: '', withName: '', withId: -1, at: 0 });
-    const publishFamily = () => !superseded && famState.set({
-      online: true, name: PAIR.self.name, withName: PAIR.names[PAIR.other], withId: PAIR.vs, selfId: PAIR.selfId, at: Date.now()
-    });
-    publishFamily();
-    famState.onChange(() => { paintOppDots(); if (roomReady) renderUI(); });
-    famRoom.onUserJoin(() => publishFamily());
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') publishFamily(); });
-    family = { state: famState, room: famRoom };
-  } catch {
-    family = null;
-  }
+const myJoinedAt = Date.now();
+let matchRef = null;
+let myId = null;
+let roomFullBlocked = false;
+let connectFailed = false;
+let slowConnect = false;
+let lastObservedGameId = null;
+let lastObservedMoveCount = 0;
+let lastObservedTurnSeat = -1;
+const SYNC_GRACE_MS = 4000;
+let peerSince = 0;
+let trackedConnect = false;
+let connectedFlashUntil = 0;
+let reconciledFor = '';
+
+function createLocalStore(initialValue) {
+  let state = initialValue;
+  const listeners = new Set();
+  return {
+    get: () => state,
+    getMeta: () => ({ local: true }),
+    onChange: fn => listeners.add(fn),
+    set: next => {
+      const val = typeof next === 'function' ? next(state) : next;
+      if (val === state || !isValidMatch(val)) return state;
+      state = { ...val, v: (state.v || 0) + 1, at: Date.now() };
+      try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch { /* ignore */ }
+      for (const fn of listeners) fn(state);
+      return state;
+    }
+  };
 }
+
+if (LOCAL_MODE) {
+  myId = 'local';
+  presence = {
+    getAll: () => ({
+      'local-0': { online: true, name: localNames['local-0'] },
+      'local-1': { online: true, name: localNames['local-1'] }
+    }),
+    set: () => {},
+    onChange: () => {}
+  };
+  match = createLocalStore(localStartMatch());
+  matchRef = match;
+  match.onChange(() => renderUI());
+} else {
+  renderLobby();
+
+  // Join the P2P room.
+  const roomConfig = {
+    appId: APP_ID,
+    maxUsers: 2
+  };
+  if (PAIR) {
+    roomConfig.password = PAIR.password;
+    roomConfig.identity = async () => PAIR.identity;
+  }
+  // A room made up on this visit has nobody to connect to yet, so skip the relay (and its daily
+  // allowance): the friend who opens the link fetches one, and one side relaying is almost always
+  // enough. Reloads, invite links, family links and "Try again" fetch it straight away.
+  let forceTurn = false;
+  try { forceTurn = sessionStorage.getItem('play:forceTurn') === '1'; } catch { /* no storage */ }
+  const wantTurn = Boolean(PAIR) || !freshRoom || forceTurn;
+  const turnServers = wantTurn ? await fetchTurnServers() : [];
+  if (turnServers.length > 0) {
+    roomConfig.turnConfig = turnServers;
+  }
+  track(turnServers.length > 0 ? 'relay/ready' : wantTurn ? 'relay/unavailable' : 'relay/deferred');
+
+  room = joinRoom(roomConfig, roomCode);
+
+  // ---- Family presence: who's online and who they're playing with ----
+  // A small shared room for the whole family, separate from the game rooms, so each page can
+  // show "Jordan is here" on the switcher or "Sophie is playing with Tsani right now".
+  if (PAIR?.presence) {
+    try {
+      const famRoom = joinRoom({ ...roomConfig, password: PAIR.presence.password, maxUsers: 12 }, PAIR.presence.room);
+      const famState = famRoom.makeUserState('here', { online: false, name: '', withName: '', withId: -1, at: 0 });
+      const publishFamily = () => !superseded && famState.set({
+        online: true, name: PAIR.self.name, withName: PAIR.names[PAIR.other], withId: PAIR.vs, selfId: PAIR.selfId, at: Date.now()
+      });
+      publishFamily();
+      famState.onChange(() => { paintOppDots(); if (roomReady) renderUI(); });
+      famRoom.onUserJoin(() => publishFamily());
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') publishFamily(); });
+      family = { state: famState, room: famRoom };
+    } catch {
+      family = null;
+    }
+  }
+
+  presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true, v: 0, at: 0 });
+  // Keep a local copy of the match per room so a reload restores the board and seats
+  // even before (or without) the other player's copy arriving.
+  match = room.makeState('match', PAIR ? pairStartMatch() : loadSavedMatch() || createInitialMatch(), {
+    validate: isValidMatch
+  });
+  matchRef = match;
+
+  // Every change carries a version (v) and time (at). Shared state only lives as long as someone
+  // has the page open, so after both players reload each device holds just its own saved copy:
+  // on connect, the device with the newer copy republishes it and the other adopts it.
+  const rawMatchSet = match.set.bind(match);
+  match.set = next => rawMatchSet(prev => {
+    const value = typeof next === 'function' ? next(prev) : next;
+    if (value === prev) return prev;
+    return { ...value, v: (prev.v || 0) + 1, at: Date.now() };
+  });
+
+  room.onError(err => {
+    if (err?.code === 'room-full' && Object.keys(room.getPeers()).length === 0) {
+      roomFullBlocked = true;
+      renderUI();
+    } else if (err?.code === 'peer-connect-failed' && Object.keys(room.getPeers()).length === 0) {
+      connectFailed = true;
+      track('connect/failed');
+      renderUI();
+    }
+  });
+}
+
+function publishPresence() {
+  if (LOCAL_MODE || !presence) return;
+  const m = matchRef?.get();
+  presence.set({ online: true, joinedAt: myJoinedAt, name: myName, auto: !nameChosen, v: m?.v || 0, at: m?.at || 0 });
+}
+if (!LOCAL_MODE) publishPresence();
+
 function familyMember(userId) {
   if (!family) return null;
   const info = family.state.getAll()[userId];
@@ -908,36 +1116,10 @@ function familyNote(oppName) {
   return '';
 }
 
-const presence = room.makeUserState('presence', { online: false, joinedAt: 0, name: '', auto: true, v: 0, at: 0 });
-const myJoinedAt = Date.now();
-let matchRef = null;
-function publishPresence() {
-  const m = matchRef?.get();
-  presence.set({ online: true, joinedAt: myJoinedAt, name: myName, auto: !nameChosen, v: m?.v || 0, at: m?.at || 0 });
-}
-publishPresence();
-
-// Keep a local copy of the match per room so a reload restores the board and seats
-// even before (or without) the other player's copy arriving.
-const match = room.makeState('match', PAIR ? pairStartMatch() : loadSavedMatch() || createInitialMatch(), {
-  validate: isValidMatch
-});
-matchRef = match;
-
-// Every change carries a version (v) and time (at). Shared state only lives as long as someone
-// has the page open, so after both players reload each device holds just its own saved copy:
-// on connect, the device with the newer copy republishes it and the other adopts it.
-const rawMatchSet = match.set.bind(match);
-match.set = next => rawMatchSet(prev => {
-  const value = typeof next === 'function' ? next(prev) : next;
-  if (value === prev) return prev;
-  return { ...value, v: (prev.v || 0) + 1, at: Date.now() };
-});
-let reconciledFor = '';
 function reconcile() {
   // Only needed while no signed copy has been seen this session (both devices reloaded).
   // Once anyone writes, Trystero's own sync keeps both sides on the latest copy.
-  if (!myId || roomFullBlocked || match.getMeta() !== null) return;
+  if (LOCAL_MODE || !myId || roomFullBlocked || match.getMeta() !== null) return;
   const m = match.get();
   const myV = m.v || 0;
   const myAt = m.at || 0;
@@ -954,17 +1136,9 @@ function reconcile() {
   }
 }
 
-// Don't write the shared match until it has synced: either a real copy exists
-// (getMeta() is non-null) or the other player has been connected for a few seconds
-// without sending one (so neither of us has a game yet). Never write while alone:
-// writing early replaces the other player's board, scores and seats with our blank state.
-const SYNC_GRACE_MS = 4000;
-let peerSince = 0;
-let trackedConnect = false;
-let connectedFlashUntil = 0;
 // A fresh room nobody has played in yet: the game tabs just pick what to play.
 function inLobby() {
-  if (PAIR) return false;
+  if (PAIR || LOCAL_MODE) return false;
   const m = match.get();
   return match.getMeta() === null && !m.seats[0] && !m.seats[1];
 }
@@ -979,7 +1153,7 @@ function joinedFirst() {
   return true;
 }
 function applyLobbyGame() {
-  if (!lobbyPending || !stateSettled() || !myId) return;
+  if (LOCAL_MODE || !lobbyPending || !stateSettled() || !myId) return;
   const m = match.get();
   if (!m.seats[0] || !m.seats[1]) return;
   lobbyPending = false;
@@ -989,11 +1163,17 @@ function applyLobbyGame() {
     return { ...prev, gameId: lobbyGame, startingSeat: 0, turnChain: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, clock: null };
   });
 }
+// Don't write the shared match until it has synced: either a real copy exists
+// (getMeta() is non-null) or the other player has been connected for a few seconds
+// without sending one (so neither of us has a game yet). Never write while alone:
+// writing early replaces the other player's board, scores and seats with our blank state.
 function stateSettled() {
+  if (LOCAL_MODE) return true;
   if (match.getMeta() !== null) return true;
   return peerSince > 0 && Date.now() - peerSince >= SYNC_GRACE_MS;
 }
 function notePeers() {
+  if (LOCAL_MODE || !room) return;
   const hasPeer = Object.keys(room.getPeers()).length > 0;
   if (hasPeer && !peerSince) {
     peerSince = Date.now();
@@ -1021,31 +1201,14 @@ function notePeers() {
   }
 }
 
-let myId = null;
-let roomFullBlocked = false;
-let connectFailed = false;
-let slowConnect = false;
-let lastObservedGameId = null;
-let lastObservedMoveCount = 0;
-
-room.onError(err => {
-  if (err?.code === 'room-full' && Object.keys(room.getPeers()).length === 0) {
-    roomFullBlocked = true;
-    renderUI();
-  } else if (err?.code === 'peer-connect-failed' && Object.keys(room.getPeers()).length === 0) {
-    connectFailed = true;
-    track('connect/failed');
-    renderUI();
-  }
-});
-
 function getMySeat(seats) {
+  if (LOCAL_MODE) return matchRef?.get()?.board?.turn ?? 0;
   if (!myId) return -1;
   return seats.indexOf(myId);
 }
 
 function tryClaimSeat() {
-  if (!myId || roomFullBlocked) return;
+  if (LOCAL_MODE || !myId || roomFullBlocked) return;
   const current = match.get();
   if (current.seats.includes(myId)) {
     applyLobbyGame();
@@ -1092,12 +1255,12 @@ function tryClaimSeat() {
 function handleMove(moveInput) {
   if (!myId || roomFullBlocked) return;
   const current = match.get();
-  const mySeat = getMySeat(current.seats);
-  if (mySeat !== 0 && mySeat !== 1) return;
+  const actingSeat = LOCAL_MODE ? current.board.turn : getMySeat(current.seats);
+  if (actingSeat !== 0 && actingSeat !== 1) return;
   if (!current.seats[0] || !current.seats[1]) return;
 
   const engine = GAMES[current.gameId];
-  const nextBoard = engine.makeMove(current.board, moveInput, mySeat);
+  const nextBoard = engine.makeMove(current.board, moveInput, actingSeat);
   if (!nextBoard) return;
 
   const nextScores = [...current.scores];
@@ -1113,7 +1276,7 @@ function handleMove(moveInput) {
 
   // Thinking clock: the mover adds the time they spent on this action, measured on their own device.
   const spent = [...(current.clock?.spent || [0, 0])];
-  if (turnSince.key === turnKey(current)) spent[mySeat] += Math.max(0, turnElapsed());
+  if (turnSince.key === turnKey(current)) spent[actingSeat] += Math.max(0, turnElapsed());
 
   const prevChain = current.turnChain ?? current.moveCount;
   const nextChain = nextBoard.turn !== current.board.turn ? prevChain + 1 : prevChain;
@@ -1129,7 +1292,7 @@ function handleMove(moveInput) {
       ? {
           board: current.board,
           clock: current.clock || null,
-          moverSeat: mySeat,
+          moverSeat: actingSeat,
           moveCount: current.moveCount,
           turnChain: prevChain
         }
@@ -1137,29 +1300,30 @@ function handleMove(moveInput) {
     takeback: null
   });
   // Counted by the player who made the move, so each game is counted once.
-  if (current.moveCount === 0) track(`start/${current.gameId}`);
-  if (gameOver) track(`finished/${current.gameId}/${nextBoard.winner === 'draw' ? 'draw' : 'win'}`);
+
+  const prefix = LOCAL_MODE ? 'local/' : '';
+  if (current.moveCount === 0) track(`${prefix}start/${current.gameId}`);
+  if (gameOver) track(`${prefix}finished/${current.gameId}/${nextBoard.winner === 'draw' ? 'draw' : 'win'}`);
 }
 
 function canTakeBackIn(m, seat) {
-  return Boolean(
-    m.undo &&
-    (seat === 0 || seat === 1) &&
-    m.undo.moverSeat === seat &&
-    m.moveCount === m.undo.moveCount + 1 &&
-    m.board.winner === null &&
-    m.seats[0] && m.seats[1]
-  );
+  if (!m.undo || m.moveCount !== m.undo.moveCount + 1 || m.board.winner !== null || !m.seats[0] || !m.seats[1]) {
+    return false;
+  }
+  if (LOCAL_MODE) return m.undo.moverSeat === 0 || m.undo.moverSeat === 1;
+  return (seat === 0 || seat === 1) && m.undo.moverSeat === seat;
 }
 
 function takeBack() {
   if (!myId || roomFullBlocked || !stateSettled()) return;
-  const mySeat = getMySeat(match.get().seats);
-  if (!canTakeBackIn(match.get(), mySeat)) return;
-  track(`takeback/${match.get().gameId}`);
   // Re-check against the latest state so a move the other player just made isn't overwritten.
+  const current = match.get();
+  const seatForCheck = LOCAL_MODE ? current.undo?.moverSeat : getMySeat(current.seats);
+  if (!canTakeBackIn(current, seatForCheck)) return;
+  track(`${LOCAL_MODE ? 'local/' : ''}takeback/${current.gameId}`);
   match.set(prev => {
-    if (!canTakeBackIn(prev, mySeat)) return prev;
+    const sCheck = LOCAL_MODE ? prev.undo?.moverSeat : getMySeat(prev.seats);
+    if (!canTakeBackIn(prev, sCheck)) return prev;
     return {
       ...prev,
       board: prev.undo.board,
@@ -1168,15 +1332,15 @@ function takeBack() {
       moveCount: prev.undo.moveCount,
       turnChain: prev.undo.turnChain ?? prev.turnChain ?? 0,
       undo: null,
-      takeback: { seat: mySeat, at: Date.now(), moveCount: prev.undo.moveCount }
+      takeback: { seat: prev.undo.moverSeat, at: Date.now(), moveCount: prev.undo.moveCount }
     };
   });
 }
 
-// Names: an optional field shows while you wait for the other player (until the first move),
-// and again whenever you tap your own card. Skipping it never blocks play.
-let nameFormOpen = false; // opened on purpose by tapping your card
-let nameSkipped = false; // submitted empty while waiting: don't show again this visit
+// Names: supports editing your own card in P2P, or editing EITHER player card in Same-Device Pass & Play.
+let nameFormOpen = false;
+let nameSkipped = false;
+let editingLocalSeat = 0; // 0 or 1 when renaming in LOCAL_MODE
 
 function opponentName() {
   for (const [uid, info] of Object.entries(presence.getAll())) {
@@ -1196,6 +1360,15 @@ function storeName(name, chosen) {
 
 function saveName(raw) {
   const typed = sanitizeName(raw);
+  if (LOCAL_MODE) {
+    const holderId = match.get().seats[editingLocalSeat] || LOCAL_SEAT_IDS[editingLocalSeat];
+    const otherId = holderId === 'local-0' ? 'local-1' : 'local-0';
+    localNames[holderId] = typed || randomStarterName([localNames[otherId]]);
+    try { localStorage.setItem(LOCAL_NAMES_KEY, JSON.stringify(localNames)); } catch { /* ignore */ }
+    nameFormOpen = false;
+    renderUI();
+    return;
+  }
   if (typed) {
     storeName(typed, true);
   } else {
@@ -1208,6 +1381,17 @@ function saveName(raw) {
 }
 
 function rollName() {
+  if (LOCAL_MODE) {
+    const holderId = match.get().seats[editingLocalSeat] || LOCAL_SEAT_IDS[editingLocalSeat];
+    const otherId = holderId === 'local-0' ? 'local-1' : 'local-0';
+    const next = randomStarterName([localNames[holderId], localNames[otherId], nameInput.value]);
+    nameInput.value = next;
+    localNames[holderId] = next;
+    try { localStorage.setItem(LOCAL_NAMES_KEY, JSON.stringify(localNames)); } catch { /* ignore */ }
+    renderUI();
+    nameInput.focus();
+    return;
+  }
   const next = randomStarterName([myName, nameInput.value, opponentName()]);
   nameInput.value = next;
   storeName(next, false);
@@ -1218,7 +1402,7 @@ function rollName() {
 // Two players with the same starter name: the one with an unchosen name picks another
 // (if both are unchosen, the one with the larger id does), so only one side changes.
 function resolveNameClash() {
-  if (PAIR || !myId || nameChosen) return;
+  if (PAIR || LOCAL_MODE || !myId || nameChosen) return;
   for (const [uid, info] of Object.entries(presence.getAll())) {
     if (uid === myId || !info?.name) continue;
     if (sanitizeName(info.name).toLowerCase() !== myName.toLowerCase()) continue;
@@ -1228,15 +1412,24 @@ function resolveNameClash() {
   }
 }
 
-function promptRename() {
+function promptRename(seatIdx = 0) {
   nameFormOpen = true;
-  nameInput.value = myName;
+  if (LOCAL_MODE) {
+    editingLocalSeat = seatIdx;
+    const holderId = match.get().seats[seatIdx] || LOCAL_SEAT_IDS[seatIdx];
+    const engine = GAMES[match.get().gameId];
+    nameLabel.textContent = `${engine.seatLabels[seatIdx]} name`;
+    nameInput.value = localPlayerName(holderId);
+  } else {
+    nameLabel.textContent = 'Your name';
+    nameInput.value = myName;
+  }
   renderUI();
   nameInput.focus();
   nameInput.select();
 }
 
-nameChip.addEventListener('click', promptRename);
+nameChip.addEventListener('click', () => promptRename(0));
 document.getElementById('name-roll').addEventListener('click', rollName);
 
 nameRow.addEventListener('submit', e => {
@@ -1247,7 +1440,6 @@ nameRow.addEventListener('submit', e => {
 nameInput.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
     nameFormOpen = false;
-    nameInput.value = myName;
     nameInput.blur();
     renderUI();
   }
@@ -1257,7 +1449,8 @@ for (let s = 0; s < 2; s++) {
   const cardEl = seatEls[s].card;
   const act = () => {
     if (cardEl.classList.contains('invite-seat')) return shareInvite(null);
-    if (!PAIR && roomReady && getMySeat(match.get().seats) === s) promptRename();
+    if (LOCAL_MODE && roomReady) return promptRename(s);
+    if (!PAIR && roomReady && getMySeat(match.get().seats) === s) promptRename(s);
   };
   cardEl.addEventListener('click', act);
   cardEl.addEventListener('keydown', e => {
@@ -1295,7 +1488,7 @@ function setTurnBanner(kind, seat, badge, text) {
 // Tapping the board while it's the other player's move: say so instead of doing nothing.
 boardEl.addEventListener('click', e => {
   // While waiting, the squares ignore taps (CSS), so an out-of-turn tap lands on the board itself.
-  if (e.target !== boardEl || !boardEl.classList.contains('waiting-turn') || !roomReady) return;
+  if (LOCAL_MODE || e.target !== boardEl || !boardEl.classList.contains('waiting-turn') || !roomReady) return;
   const m = match.get();
   const mySeat = getMySeat(m.seats);
   if ((mySeat !== 0 && mySeat !== 1) || m.board.winner !== null) return;
@@ -1309,7 +1502,7 @@ boardEl.addEventListener('click', e => {
 document.addEventListener('visibilitychange', () => { if (roomReady) renderUI(); });
 
 function otherOnline() {
-  if (!PAIR) return true;
+  if (LOCAL_MODE || !PAIR) return true;
   return Boolean(presence?.getAll()[PAIR.userIds[PAIR.other]]?.online);
 }
 
@@ -1320,7 +1513,7 @@ function checkTakeover() {
   const mine = presence.getAll()[myId];
   if (!mine || !(mine.joinedAt > myJoinedAt)) return;
   superseded = true;
-  reminder.myTurn = false; // no turn chimes from the tab that was taken over
+  reminder.myTurn = false;
   try { room.leave(); } catch { /* already gone */ }
   try { family?.room.leave(); } catch { /* already gone */ }
   const cover = document.createElement('div');
@@ -1332,21 +1525,29 @@ function checkTakeover() {
   document.body.appendChild(cover);
 }
 
-let lastObservedTurnSeat = -1;
+function seatDisplayName(current, s, onlineMap) {
+  const holderId = current.seats[s];
+  if (!holderId) return '';
+  if (LOCAL_MODE) return localPlayerName(holderId);
+  if (PAIR) return pairName(holderId);
+  return sanitizeName(onlineMap[holderId]?.name || '');
+}
 
 function renderUI() {
   const lobby = inLobby();
   const current = lobby ? lobbyMatch() : match.get();
   const engine = GAMES[current.gameId];
   const onlineMap = presence.getAll();
-  const mySeat = getMySeat(current.seats);
-  const bothSeated = Boolean(current.seats[0] && current.seats[1]);
+  const mySeat = LOCAL_MODE ? current.board.turn : getMySeat(current.seats);
+  const bothSeated = LOCAL_MODE ? true : Boolean(current.seats[0] && current.seats[1]);
   const opponentSeat = mySeat === 0 ? 1 : mySeat === 1 ? 0 : -1;
   const opponentId = opponentSeat !== -1 ? current.seats[opponentSeat] : null;
-  const opponentOnline = Boolean(opponentId && onlineMap[opponentId]);
+  const opponentOnline = LOCAL_MODE ? true : Boolean(opponentId && onlineMap[opponentId]);
 
-  // Detect a live move (one move further in the same game) vs. initial load, sync or reset,
-  // so sounds and animations only play for moves made while watching.
+  // Show manual tabletop board-flip button during Same-Device Chess and Backgammon
+  const canManualFlip = LOCAL_MODE && (current.gameId === 'chess' || current.gameId === 'backgammon');
+  flipBtn.hidden = !canManualFlip;
+
   const gameChanged = lastObservedGameId !== null && current.gameId !== lastObservedGameId;
   const moveAdvanced =
     lastObservedGameId !== null && !gameChanged && current.moveCount === lastObservedMoveCount + 1;
@@ -1386,7 +1587,8 @@ function renderUI() {
 
     if (current.board.winner === 0 || current.board.winner === 1) {
       playWinSound();
-      if (current.board.winner === mySeat) {
+      // In Same-Device mode, celebrate every win on the shared screen!
+      if (LOCAL_MODE || current.board.winner === mySeat) {
         celebrateWin(boardEl);
       }
     } else if (current.board.winner === 'draw') {
@@ -1396,8 +1598,8 @@ function renderUI() {
 
   // Connection dot & room-full button highlight
   // Until this device knows its own id (just after joining), it can't tell whether it holds a seat.
-  const isBlocked = roomFullBlocked || (Boolean(myId) && bothSeated && mySeat === -1);
-  connDotEl.classList.toggle('online', bothSeated && opponentOnline);
+  const isBlocked = !LOCAL_MODE && (roomFullBlocked || (Boolean(myId) && bothSeated && mySeat === -1));
+  connDotEl.classList.toggle('online', LOCAL_MODE || (bothSeated && opponentOnline));
   newRoomBtn.classList.toggle('attention', isBlocked);
 
   // Game selector buttons
@@ -1409,8 +1611,8 @@ function renderUI() {
   for (let s = 0; s < 2; s++) {
     const ui = seatEls[s];
     const holderId = current.seats[s];
-    const holderName = holderId ? (PAIR ? pairName(holderId) : sanitizeName(onlineMap[holderId]?.name || '')) : '';
-    const isMe = mySeat === s;
+    const holderName = seatDisplayName(current, s, onlineMap);
+    const isMe = LOCAL_MODE ? true : mySeat === s;
 
     ui.marker.textContent = engine.seatBadges[s];
     ui.score.textContent = String(current.scores[s]);
@@ -1421,8 +1623,16 @@ function renderUI() {
     );
 
     ui.card.classList.remove('invite-seat');
+    if (LOCAL_MODE) {
+      ui.label.textContent = `${holderName} (${engine.seatLabels[s]})`;
+      ui.card.setAttribute('role', 'button');
+      ui.card.setAttribute('tabindex', '0');
+      ui.card.title = `Tap to rename ${holderName}`;
+      ui.card.setAttribute('aria-label', `${holderName} (${engine.seatLabels[s]}), tap to rename`);
+      continue;
+    }
     if (PAIR) {
-      ui.label.textContent = holderName; // the badge already shows the colour
+      ui.label.textContent = holderName;
       setSeatPhoto(ui, holderId);
       ui.card.removeAttribute('role');
       ui.card.removeAttribute('tabindex');
@@ -1455,104 +1665,148 @@ function renderUI() {
 
   renderExtraBar(lobby ? '' : current.gameId, lobby ? null : current.board);
 
-  // Status text
-  const oppDisplay = (opponentId && (PAIR ? pairName(opponentId) : sanitizeName(onlineMap[opponentId]?.name || ''))) || 'Opponent';
+  // Status banner
   const isChess = current.gameId === 'chess';
   const isBg = current.gameId === 'backgammon';
   const checkPrefix = isChess && current.board.inCheck && current.board.winner === null ? 'Check! ' : '';
   statusEl.classList.remove('muted', 'turn-mine', 'turn-theirs');
   statusEl.removeAttribute('data-seat');
-  const hasPeer = Object.keys(room.getPeers()).length > 0;
-  const stuck = (connectFailed || slowConnect) && (!bothSeated || !opponentOnline);
   // While alone, the invite card explains what to do; the board underneath is a preview.
-  const alone = !isBlocked && !bothSeated && !hasPeer && !stuck;
-  inviteCard.hidden = PAIR ? true : !alone;
-  boardEl.classList.toggle('preview', !PAIR && alone);
-  retryBtn.hidden = !stuck;
-  if (isBlocked) {
-    statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
-  } else if (activeFlash()) {
-    statusEl.textContent = activeFlash();
-  } else if (!myId) {
-    statusEl.textContent = 'Getting your room ready…';
-    statusEl.classList.add('muted');
-  } else if (stuck) {
-    statusEl.textContent = connectFailed
-      ? "Couldn't connect to the other device."
-      : 'Still connecting to the other device…';
-  } else if (!bothSeated && hasPeer) {
-    statusEl.textContent = 'Your friend is here! Setting up the board…';
-  } else if (!bothSeated) {
-    statusEl.textContent = 'Waiting for a friend to open your link…';
-    statusEl.classList.add('muted');
-  } else if (opponentOnline && Date.now() < connectedFlashUntil && current.moveCount === 0 && current.board.winner === null) {
-    statusEl.textContent = `Connected with ${oppDisplay}! ` + (current.board.turn === mySeat ? 'Your move.' : `${oppDisplay} moves first.`);
-    clearTimeout(renderUI._cfTimer);
-    renderUI._cfTimer = setTimeout(renderUI, connectedFlashUntil - Date.now() + 50);
-  } else if (!opponentOnline && PAIR) {
-    const last = agoText(current.at);
-    const note = familyNote(oppDisplay);
-    statusEl.textContent = note
-      ? `Waiting for ${oppDisplay}… ${note}`
-      : `Waiting for ${oppDisplay}…${last ? ` Last played ${last}.` : ''}`;
-    statusEl.classList.add('muted');
-  } else if (!opponentOnline) {
-    statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
-    statusEl.classList.add('muted');
-  } else if (current.board.winner === 'draw') {
-    const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
-    statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
-  } else if (current.board.winner === mySeat) {
-    const bgWinPrefix = isBg && current.board.winType === 'backgammon'
-      ? 'Backgammon (+3) — '
-      : isBg && current.board.winType === 'gammon'
-        ? 'Gammon (+2) — '
-        : '';
-    statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : `${bgWinPrefix}You win! 🎉`;
-  } else if (current.board.winner !== null) {
-    const bgWinPrefix = isBg && current.board.winType === 'backgammon'
-      ? 'Backgammon (+3) — '
-      : isBg && current.board.winType === 'gammon'
-        ? 'Gammon (+2) — '
-        : '';
-    statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${bgWinPrefix}${oppDisplay} wins!`;
-  } else if (tb && Date.now() - tb.at < 6000 && tb.moveCount === current.moveCount && current.board.turn === tb.seat) {
-    statusEl.textContent = tb.seat === mySeat
-      ? 'You took back your move — your turn again'
-      : `${oppDisplay} took back a move — their turn again`;
-    if (tb.seat !== mySeat) statusEl.classList.add('muted');
-    clearTimeout(renderUI._tbTimer);
-    renderUI._tbTimer = setTimeout(renderUI, 6000 - (Date.now() - tb.at) + 50);
-  } else if (current.board.turn === mySeat) {
-    const myTurnText = isBg
-      ? (current.board.phase === 'roll'
-          ? (current.board.passedRoll
-              ? `${oppDisplay} rolled ${current.board.passedRoll.dice.join('–')} (blocked) · Your roll`
-              : 'Your turn — roll dice')
-          : `Your move (${current.board.left.join(' · ')})`)
-      : `${checkPrefix}Your turn`;
-    setTurnBanner('turn-mine', mySeat, engine.seatBadges[mySeat], myTurnText);
+
+  if (LOCAL_MODE) {
+    inviteCard.hidden = true;
+    boardEl.classList.remove('preview');
+    retryBtn.hidden = true;
+
+    const turnSeat = current.board.turn;
+    const activeName = seatDisplayName(current, turnSeat, onlineMap);
+    const otherName = seatDisplayName(current, 1 - turnSeat, onlineMap);
+
+    if (activeFlash()) {
+      statusEl.textContent = activeFlash();
+    } else if (current.board.winner === 'draw') {
+      const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
+      statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
+    } else if (current.board.winner === 0 || current.board.winner === 1) {
+      const winName = seatDisplayName(current, current.board.winner, onlineMap);
+      const bgWinPrefix = isBg && current.board.winType === 'backgammon'
+        ? 'Backgammon (+3) — '
+        : isBg && current.board.winType === 'gammon'
+          ? 'Gammon (+2) — '
+          : '';
+      statusEl.textContent = isChess ? `Checkmate — ${winName} wins! 🎉` : `${bgWinPrefix}${winName} wins! 🎉`;
+    } else if (tb && Date.now() - tb.at < 5000 && tb.moveCount === current.moveCount) {
+      const tbName = seatDisplayName(current, tb.seat, onlineMap);
+      statusEl.textContent = `${tbName} took back a move — ${activeName}'s turn`;
+      clearTimeout(renderUI._tbTimer);
+      renderUI._tbTimer = setTimeout(renderUI, 5000 - (Date.now() - tb.at) + 50);
+    } else {
+      const localTurnText = isBg
+        ? (current.board.phase === 'roll'
+            ? (current.board.passedRoll
+                ? `${otherName} rolled ${current.board.passedRoll.dice.join('–')} (blocked) · ${activeName} to roll`
+                : `${activeName}'s turn — roll dice`)
+            : `${activeName} moving (${current.board.left.join(' · ')})`)
+        : `${checkPrefix}${activeName}'s turn (${engine.seatLabels[turnSeat]})`;
+      setTurnBanner('turn-mine', turnSeat, engine.seatBadges[turnSeat], localTurnText);
+    }
   } else {
-    const theirTurnText = isBg
-      ? (current.board.phase === 'roll'
-          ? (current.board.passedRoll && current.board.passedRoll.seat === mySeat
-              ? `Rolled ${current.board.passedRoll.dice.join('–')} (no moves) · ${oppDisplay} to roll`
-              : `${oppDisplay} to roll`)
-          : `${oppDisplay} moving (${current.board.left.join(' · ')})`)
-      : `${checkPrefix}${oppDisplay} is thinking`;
-    setTurnBanner('turn-theirs', current.board.turn, engine.seatBadges[current.board.turn], theirTurnText);
+    const oppDisplay = (opponentId && (PAIR ? pairName(opponentId) : sanitizeName(onlineMap[opponentId]?.name || ''))) || 'Opponent';
+    const hasPeer = room ? Object.keys(room.getPeers()).length > 0 : false;
+    const stuck = (connectFailed || slowConnect) && (!bothSeated || !opponentOnline);
+    const alone = !isBlocked && !bothSeated && !hasPeer && !stuck;
+    inviteCard.hidden = PAIR ? true : !alone;
+    boardEl.classList.toggle('preview', !PAIR && alone);
+    retryBtn.hidden = !stuck;
+    localTopBtn.hidden = Boolean(PAIR) || bothSeated;
+
+    if (isBlocked) {
+      statusEl.textContent = 'This room already has 2 players — tap New room to start a match.';
+    } else if (activeFlash()) {
+      statusEl.textContent = activeFlash();
+    } else if (!myId) {
+      statusEl.textContent = 'Getting your room ready…';
+      statusEl.classList.add('muted');
+    } else if (stuck) {
+      statusEl.textContent = connectFailed
+        ? "Couldn't connect to the other device."
+        : 'Still connecting to the other device…';
+    } else if (!bothSeated && hasPeer) {
+      statusEl.textContent = 'Your friend is here! Setting up the board…';
+    } else if (!bothSeated) {
+      statusEl.textContent = 'Waiting for a friend to open your link…';
+      statusEl.classList.add('muted');
+    } else if (opponentOnline && Date.now() < connectedFlashUntil && current.moveCount === 0 && current.board.winner === null) {
+      statusEl.textContent = `Connected with ${oppDisplay}! ` + (current.board.turn === mySeat ? 'Your move.' : `${oppDisplay} moves first.`);
+      clearTimeout(renderUI._cfTimer);
+      renderUI._cfTimer = setTimeout(renderUI, connectedFlashUntil - Date.now() + 50);
+    } else if (!opponentOnline && PAIR) {
+      const last = agoText(current.at);
+      const note = familyNote(oppDisplay);
+      statusEl.textContent = note
+        ? `Waiting for ${oppDisplay}… ${note}`
+        : `Waiting for ${oppDisplay}…${last ? ` Last played ${last}.` : ''}`;
+      statusEl.classList.add('muted');
+    } else if (!opponentOnline) {
+      statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
+      statusEl.classList.add('muted');
+    } else if (current.board.winner === 'draw') {
+      const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
+      statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
+    } else if (current.board.winner === mySeat) {
+      const bgWinPrefix = isBg && current.board.winType === 'backgammon'
+        ? 'Backgammon (+3) — '
+        : isBg && current.board.winType === 'gammon'
+          ? 'Gammon (+2) — '
+          : '';
+      statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : `${bgWinPrefix}You win! 🎉`;
+    } else if (current.board.winner !== null) {
+      const bgWinPrefix = isBg && current.board.winType === 'backgammon'
+        ? 'Backgammon (+3) — '
+        : isBg && current.board.winType === 'gammon'
+          ? 'Gammon (+2) — '
+          : '';
+      statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${bgWinPrefix}${oppDisplay} wins!`;
+    } else if (tb && Date.now() - tb.at < 6000 && tb.moveCount === current.moveCount && current.board.turn === tb.seat) {
+      statusEl.textContent = tb.seat === mySeat
+        ? 'You took back your move — your turn again'
+        : `${oppDisplay} took back a move — their turn again`;
+      if (tb.seat !== mySeat) statusEl.classList.add('muted');
+      clearTimeout(renderUI._tbTimer);
+      renderUI._tbTimer = setTimeout(renderUI, 6000 - (Date.now() - tb.at) + 50);
+    } else if (current.board.turn === mySeat) {
+      const myTurnText = isBg
+        ? (current.board.phase === 'roll'
+            ? (current.board.passedRoll
+                ? `${oppDisplay} rolled ${current.board.passedRoll.dice.join('–')} (blocked) · Your roll`
+                : 'Your turn — roll dice')
+            : `Your move (${current.board.left.join(' · ')})`)
+        : `${checkPrefix}Your turn`;
+      setTurnBanner('turn-mine', mySeat, engine.seatBadges[mySeat], myTurnText);
+    } else {
+      const theirTurnText = isBg
+        ? (current.board.phase === 'roll'
+            ? (current.board.passedRoll && current.board.passedRoll.seat === mySeat
+                ? `Rolled ${current.board.passedRoll.dice.join('–')} (no moves) · ${oppDisplay} to roll`
+                : `${oppDisplay} to roll`)
+            : `${oppDisplay} moving (${current.board.left.join(' · ')})`)
+        : `${checkPrefix}${oppDisplay} is thinking`;
+      setTurnBanner('turn-theirs', current.board.turn, engine.seatBadges[current.board.turn], theirTurnText);
+    }
   }
 
   // Turn arrival: a short buzz on phones that support it, and the tab title when in the background.
   const playing = bothSeated && opponentOnline && current.board.winner === null && (mySeat === 0 || mySeat === 1);
   const myTurnNow = playing && current.board.turn === mySeat;
   if (myTurnNow && moveAdvanced && turnSeatChanged) {
-    try { navigator.vibrate?.(40); } catch { /* not supported */ }
+    if (!LOCAL_MODE) {
+      try { navigator.vibrate?.(40); } catch { /* not supported */ }
+    }
     statusEl.classList.remove('turn-arrive');
-    void statusEl.offsetWidth; // restart the animation
+    void statusEl.offsetWidth;
     statusEl.classList.add('turn-arrive');
   }
-  document.title = myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
+  document.title = !LOCAL_MODE && myTurnNow && document.hidden ? `● Your turn · ${BASE_TITLE}` : BASE_TITLE;
 
   // Thinking time: (re)start the running clock whenever a new action begins.
   // The clock pauses while the other player is away and resumes when they're back.
@@ -1570,7 +1824,7 @@ function renderUI() {
   if (reminder.key !== remKey) {
     reminder = { ...reminder, key: remKey, turnStart: Date.now(), count: 0, last: 0 };
   }
-  reminder.myTurn = myTurnNow;
+  reminder.myTurn = !LOCAL_MODE && myTurnNow;
   const showClock = !lobby && (current.gameId === 'chess' || current.gameId === 'backgammon');
   clockView = {
     show: showClock,
@@ -1580,41 +1834,51 @@ function renderUI() {
   };
   paintClocks();
 
-  const canAct =
-    !isBlocked &&
-    stateSettled() &&
-    (mySeat === 0 || mySeat === 1) &&
-    bothSeated &&
-    (!PAIR || opponentOnline) &&
-    current.board.winner === null &&
-    current.board.turn === mySeat;
+  const canAct = LOCAL_MODE
+    ? current.board.winner === null
+    : (!isBlocked &&
+       stateSettled() &&
+       (mySeat === 0 || mySeat === 1) &&
+       bothSeated &&
+       (!PAIR || opponentOnline) &&
+       current.board.winner === null &&
+       current.board.turn === mySeat);
 
   boardEl.dataset.mySeat = String(mySeat);
   boardEl.classList.toggle(
     'waiting-turn',
-    bothSeated && current.board.winner === null && current.board.turn !== mySeat
+    !LOCAL_MODE && bothSeated && current.board.winner === null && current.board.turn !== mySeat
   );
 
-  engine.render(boardEl, current.board, mySeat, canAct, handleMove, { animateLast: moveAdvanced });
+  // Pass explicit `viewSeat` in Same-Device mode so Chess and Backgammon stay physically anchored
+  // like a real tabletop board (unless the players tap ⇅ Flip board), while `mySeat` controls active pieces!
+  const renderOpts = { animateLast: moveAdvanced };
+  if (LOCAL_MODE) {
+    renderOpts.viewSeat = localBoardFlipped ? 1 : 0;
+  }
+  engine.render(boardEl, current.board, mySeat, canAct, handleMove, renderOpts);
 
   rematchBtn.disabled = isBlocked || mySeat === -1 || (PAIR && !opponentOnline) ||
     (current.moveCount === 0 && current.board.winner === null);
   if (PAIR) {
+    const oppDisplay = pairName(current.seats[opponentSeat]) || 'Opponent';
     pairResetBtn.disabled = !opponentOnline || !stateSettled();
     pairResetBtn.title = opponentOnline ? '' : `Needs ${oppDisplay} here too`;
   }
 
   // Optional name field: while waiting / before the first move, or when opened from your card.
   const current0 = current.moveCount === 0 && current.board.winner === null;
-  const showNameRow = Boolean(myId) && !isBlocked && (mySeat !== -1 || !bothSeated) &&
-    (nameFormOpen || (!nameChosen && !nameSkipped && current0));
+  const showNameRow = LOCAL_MODE
+    ? nameFormOpen
+    : (Boolean(myId) && !isBlocked && (mySeat !== -1 || !bothSeated) &&
+       (nameFormOpen || (!nameChosen && !nameSkipped && current0)));
   nameRow.hidden = !showNameRow;
-  if (showNameRow && document.activeElement !== nameInput && !nameFormOpen) {
+  if (!LOCAL_MODE && showNameRow && document.activeElement !== nameInput && !nameFormOpen) {
     nameInput.value = myName;
   }
 
   // While waiting for the other player your card isn't assigned yet, so confirm the saved name here.
-  nameChip.hidden = showNameRow || !myId || isBlocked || bothSeated || !myName;
+  nameChip.hidden = LOCAL_MODE || showNameRow || !myId || isBlocked || bothSeated || !myName;
   if (!nameChip.hidden) nameChip.textContent = `Playing as ${myName} ✎`;
 
   // Game over: show a big Rematch button right under the result, and say who goes first next.
@@ -1624,69 +1888,83 @@ function renderUI() {
   takebackBtn.classList.toggle('hidden-for-result', gameOver);
   takebackBtn.disabled = isBlocked || !opponentOnline || !canTakeBackIn(current, mySeat);
   if (gameOver) {
-    if (isChess) {
-      resultHint.textContent = mySeat === 1 ? 'You play White next' : 'You play Black next';
-    } else if (isBg) {
-      resultHint.textContent = mySeat === 1 ? 'You play Boxwood next' : 'You play Ebony next';
+    if (LOCAL_MODE) {
+      if (isChess || isBg) {
+        const nextFirst = seatDisplayName(current, 1, onlineMap);
+        resultHint.textContent = `${nextFirst} plays ${engine.seatLabels[0]} next`;
+      } else {
+        const nextStarter = 1 - current.startingSeat;
+        resultHint.textContent = `${seatDisplayName(current, nextStarter, onlineMap)} goes first next`;
+      }
+      resultRematchBtn.disabled = false;
+      resultRematchBtn.title = '';
     } else {
-      const nextStarter = 1 - current.startingSeat;
-      const starterName = nextStarter === mySeat
-        ? 'You go'
-        : `${(PAIR ? pairName(current.seats[nextStarter]) : sanitizeName(onlineMap[current.seats[nextStarter]]?.name || '')) || 'Opponent'} goes`;
-      resultHint.textContent = `${starterName} first next`;
+      if (isChess) {
+        resultHint.textContent = mySeat === 1 ? 'You play White next' : 'You play Black next';
+      } else if (isBg) {
+        resultHint.textContent = mySeat === 1 ? 'You play Boxwood next' : 'You play Ebony next';
+      } else {
+        const nextStarter = 1 - current.startingSeat;
+        const starterName = nextStarter === mySeat
+          ? 'You go'
+          : `${seatDisplayName(current, nextStarter, onlineMap) || 'Opponent'} goes`;
+        resultHint.textContent = `${starterName} first next`;
+      }
+      resultRematchBtn.disabled = mySeat === -1 || !opponentOnline;
+      resultRematchBtn.title = opponentOnline ? '' : 'Waiting for the other player to come back';
     }
-    resultRematchBtn.disabled = mySeat === -1 || !opponentOnline;
-    resultRematchBtn.title = opponentOnline ? '' : 'Waiting for the other player to come back';
   }
 }
 
 // Subscribe to live updates
-presence.onChange(() => {
-  checkTakeover();
-  reconcile();
-  resolveNameClash();
-  tryClaimSeat();
-  renderUI();
-});
+if (!LOCAL_MODE) {
+  presence.onChange(() => {
+    checkTakeover();
+    reconcile();
+    resolveNameClash();
+    tryClaimSeat();
+    renderUI();
+  });
 
-match.onChange(value => {
-  if (superseded) return;
-  paintOppBadges();
-  try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify(value));
-  } catch {
-    // Storage full or blocked: the game still works, only reload recovery is lost.
-  }
-  if ((presence.getAll()[myId]?.v || 0) !== (value.v || 0)) publishPresence();
-  tryClaimSeat();
-  renderUI();
-});
+  match.onChange(value => {
+    if (superseded) return;
+    paintOppBadges();
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify(value));
+    } catch {
+      // Storage full or blocked: the game still works, only reload recovery is lost.
+    }
+    if ((presence.getAll()[myId]?.v || 0) !== (value.v || 0)) publishPresence();
+    tryClaimSeat();
+    renderUI();
+  });
 
-room.onUserJoin(() => {
-  connectFailed = false;
-  slowConnect = false;
-  publishPresence();
-  reconcile();
-  notePeers();
-  tryClaimSeat();
-  renderUI();
-});
+  room.onUserJoin(() => {
+    connectFailed = false;
+    slowConnect = false;
+    publishPresence();
+    reconcile();
+    notePeers();
+    tryClaimSeat();
+    renderUI();
+  });
 
-room.onUserLeave(() => {
-  notePeers();
-  renderUI();
-});
+  room.onUserLeave(() => {
+    notePeers();
+    renderUI();
+  });
+}
 
 function startRematch() {
   if (roomFullBlocked) return;
   const current = match.get();
-  if (getMySeat(current.seats) === -1) return;
+  if (!LOCAL_MODE && getMySeat(current.seats) === -1) return;
   if (!stateSettled()) return;
   if (current.moveCount > 0 && current.board.winner === null) {
     if (!confirm('End this game and start a new one?')) return;
   }
   const engine = GAMES[current.gameId];
-  track(`rematch/${current.gameId}`);
+  track(`${LOCAL_MODE ? 'local/' : ''}rematch/${current.gameId}`);
 
   if (current.gameId === 'chess' || current.gameId === 'backgammon') {
     // Seat 0 always opens (White in Chess, Boxwood in Backgammon), so swap players & scores to alternate colours.
@@ -1719,10 +1997,13 @@ function startRematch() {
 }
 
 rematchBtn.addEventListener('click', startRematch);
+takebackBtn.addEventListener('click', takeBack);
+resultRematchBtn.addEventListener('click', startRematch);
 
 // ---- Pair mode tools: reset the score, back up / restore the game ----
 if (PAIR) {
   document.getElementById('pair-tools').hidden = false;
+  localTopBtn.hidden = true;
   rematchBtn.textContent = 'New game';
   document.querySelector('details.about')?.remove();
 
@@ -1790,12 +2071,10 @@ if (PAIR) {
     });
   }
 }
-takebackBtn.addEventListener('click', takeBack);
-resultRematchBtn.addEventListener('click', startRematch);
 
 // iOS Safari background freeze/thaw recovery
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') {
+  if (!LOCAL_MODE && document.visibilityState === 'visible') {
     // Force relay sockets to reconnect (iOS may have marked them offline while asleep),
     // then hand control back to Trystero's automatic online/offline handling.
     setRelayConnectivity('online');
@@ -1808,9 +2087,11 @@ document.addEventListener('visibilitychange', () => {
 
 // Initialize identity & claim seat
 roomReady = true;
-const self = await room.getSelf();
-myId = self.userId;
-publishPresence();
-reconcile();
-tryClaimSeat();
+if (!LOCAL_MODE) {
+  const self = await room.getSelf();
+  myId = self.userId;
+  publishPresence();
+  reconcile();
+  tryClaimSeat();
+}
 renderUI();

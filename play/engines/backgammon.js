@@ -203,9 +203,7 @@ function rollDie() {
 }
 
 function rollPair() {
-  const d1 = rollDie();
-  const d2 = rollDie();
-  return [d1, d2];
+  return [rollDie(), rollDie()];
 }
 
 function expandDice([d1, d2]) {
@@ -641,15 +639,22 @@ export const BackgammonEngine = {
       };
     }
 
-    const viewSeat = mySeat === 1 ? 1 : 0;
-    const posSig = `${board.pts.join(',')}|${board.bar.join(',')}|${board.off.join(',')}|${board.turn}|${board.phase}|${(board.left || []).join(',')}|${viewSeat}`;
+    // `viewSeat` anchors which player sits on the bottom-right quadrant (0 = Boxwood, 1 = Ebony).
+    // `actSeat` is the seat currently allowed to roll/move (`mySeat` in both P2P and Pass & Play).
+    const viewSeat = opts.viewSeat === 0 || opts.viewSeat === 1
+      ? opts.viewSeat
+      : (mySeat === 1 ? 1 : 0);
+    const topSeat = 1 - viewSeat;
+    const actSeat = mySeat === 1 ? 1 : 0;
+
+    const posSig = `${board.pts.join(',')}|${board.bar.join(',')}|${board.off.join(',')}|${board.turn}|${board.phase}|${(board.left || []).join(',')}|${viewSeat}|${actSeat}`;
 
     if (!canAct || BackgammonEngine._ui.lastSig !== posSig) {
       BackgammonEngine._ui.lastSig = posSig;
       BackgammonEngine._ui.selectedFrom = null;
     }
 
-    const legalSteps = canAct && board.phase === 'move' ? getLegalSteps(board, mySeat) : [];
+    const legalSteps = canAct && board.phase === 'move' ? getLegalSteps(board, actSeat) : [];
     const playableSources = new Set(legalSteps.map(s => s.from));
 
     // Auto-select the bar whenever the player is forced to enter from the bar,
@@ -710,10 +715,11 @@ export const BackgammonEngine = {
           barCol.className = 'bg-bar';
           barCol.innerHTML =
             '<span class="bg-hinge bg-hinge-top" aria-hidden="true"></span>' +
-            '<button type="button" class="bg-bar-slot bg-bar-opp" data-bar-role="opp"><span class="bg-stack"></span></button>' +
-            '<button type="button" class="bg-bar-slot bg-bar-self" data-bar-role="self"><span class="bg-stack"></span></button>' +
+            '<button type="button" class="bg-bar-slot bg-bar-top"><span class="bg-stack"></span></button>' +
+            '<button type="button" class="bg-bar-slot bg-bar-bot"><span class="bg-stack"></span></button>' +
             '<span class="bg-hinge bg-hinge-bot" aria-hidden="true"></span>';
-          barCol.querySelector('.bg-bar-self').addEventListener('click', () => BackgammonEngine._ui.handler?.('bar'));
+          barCol.querySelector('.bg-bar-top').addEventListener('click', () => BackgammonEngine._ui.handler?.('bar-top'));
+          barCol.querySelector('.bg-bar-bot').addEventListener('click', () => BackgammonEngine._ui.handler?.('bar-bot'));
           caseEl.appendChild(barCol);
         } else {
           caseEl.appendChild(well);
@@ -724,10 +730,11 @@ export const BackgammonEngine = {
       const trayCol = document.createElement('div');
       trayCol.className = 'bg-tray';
       trayCol.innerHTML =
-        '<div class="bg-off-box bg-off-opp"><span class="bg-off-count" aria-hidden="true">0</span><div class="bg-off-stack"></div></div>' +
+        '<button type="button" class="bg-off-box bg-off-top"><span class="bg-off-count" aria-hidden="true">0</span><div class="bg-off-stack"></div></button>' +
         '<div class="bg-tray-divider" aria-hidden="true"></div>' +
-        '<button type="button" class="bg-off-box bg-off-self"><div class="bg-off-stack"></div><span class="bg-off-count" aria-hidden="true">0</span></button>';
-      trayCol.querySelector('.bg-off-self').addEventListener('click', () => BackgammonEngine._ui.handler?.('off'));
+        '<button type="button" class="bg-off-box bg-off-bot"><div class="bg-off-stack"></div><span class="bg-off-count" aria-hidden="true">0</span></button>';
+      trayCol.querySelector('.bg-off-top').addEventListener('click', () => BackgammonEngine._ui.handler?.('off-top'));
+      trayCol.querySelector('.bg-off-bot').addEventListener('click', () => BackgammonEngine._ui.handler?.('off-bot'));
       caseEl.appendChild(trayCol);
 
       containerEl.appendChild(caseEl);
@@ -741,7 +748,7 @@ export const BackgammonEngine = {
     //   Top row (L -> R):    11, 10,  9,  8,  7,  6 | BAR |  5,  4,  3,  2,  1,  0
     //   Bottom row (L -> R): 12, 13, 14, 15, 16, 17 | BAR | 18, 19, 20, 21, 22, 23 -> TRAY
     const pointIndexAt = (half, row, col) => {
-      const c = half === 'left' ? col : col + 6; // 0..11 left-to-right
+      const c = half === 'left' ? col : col + 6;
       if (viewSeat === 0) {
         return row === 'top' ? 12 + c : 11 - c;
       }
@@ -757,6 +764,8 @@ export const BackgammonEngine = {
       }
 
       const lastStep = board.lastAction?.kind === 'step' ? board.lastAction : null;
+      // Show point numbers from the active mover's perspective when acting, else `viewSeat`
+      const labelSeat = canAct ? actSeat : viewSeat;
 
       // Paint 24 marquetry points
       for (const btn of containerEl.querySelectorAll('.bg-pt')) {
@@ -769,7 +778,7 @@ export const BackgammonEngine = {
         btn.classList.toggle('spear-satin', !isOxblood);
 
         const numEl = btn.querySelector('.bg-pt-num');
-        const lbl = String(pointLabelForSeat(idx, viewSeat));
+        const lbl = String(pointLabelForSeat(idx, labelSeat));
         if (numEl.textContent !== lbl) numEl.textContent = lbl;
 
         const raw = board.pts[idx];
@@ -820,12 +829,11 @@ export const BackgammonEngine = {
         );
       }
 
-      // Paint Center Bar (opponent top, self bottom)
-      const oppSeat = 1 - viewSeat;
-      const barSelfBtn = containerEl.querySelector('.bg-bar-self');
-      const barOppBtn = containerEl.querySelector('.bg-bar-opp');
+      // Paint Center Bar (topSeat on top, viewSeat on bottom; whichever equals `actSeat` is interactive!)
+      const barTopBtn = containerEl.querySelector('.bg-bar-top');
+      const barBotBtn = containerEl.querySelector('.bg-bar-bot');
 
-      const paintBarSlot = (slotEl, seatIdx, isSelf) => {
+      const paintBarSlot = (slotEl, seatIdx) => {
         const cnt = board.bar[seatIdx];
         const stackEl = slotEl.querySelector('.bg-stack');
         const justHit = Boolean(opts.animateLast && lastStep?.isCapture && lastStep.seat !== seatIdx && cnt > 0);
@@ -848,25 +856,22 @@ export const BackgammonEngine = {
             stackEl.appendChild(wrap);
           }
         }
-        if (isSelf) {
-          const isSel = sel === 'bar';
-          const canBar = canAct && playableSources.has('bar');
-          slotEl.classList.toggle('selected', isSel);
-          slotEl.classList.toggle('playable-source', canBar && !isSel);
-          slotEl.disabled = !canBar;
-          slotEl.setAttribute('aria-label', `Your bar, ${cnt} checkers`);
-        } else {
-          slotEl.disabled = true;
-          slotEl.setAttribute('aria-label', `Opponent bar, ${cnt} checkers`);
-        }
+        const isActingBar = seatIdx === actSeat;
+        const isSel = isActingBar && sel === 'bar';
+        const canBar = canAct && isActingBar && playableSources.has('bar');
+        slotEl.classList.toggle('selected', isSel);
+        slotEl.classList.toggle('playable-source', canBar && !isSel);
+        slotEl.disabled = !canBar;
+        const who = seatIdx === 0 ? 'Boxwood' : 'Ebony';
+        slotEl.setAttribute('aria-label', `${who} bar, ${cnt} checkers`);
       };
 
-      paintBarSlot(barOppBtn, oppSeat, false);
-      paintBarSlot(barSelfBtn, viewSeat, true);
+      paintBarSlot(barTopBtn, topSeat);
+      paintBarSlot(barBotBtn, viewSeat);
 
-      // Paint Bear-Off Home Trough (opponent top, self bottom)
-      const offOppEl = containerEl.querySelector('.bg-off-opp');
-      const offSelfBtn = containerEl.querySelector('.bg-off-self');
+      // Paint Bear-Off Home Trough (topSeat on top, viewSeat on bottom; active seat can bear off into its own box!)
+      const offTopBtn = containerEl.querySelector('.bg-off-top');
+      const offBotBtn = containerEl.querySelector('.bg-off-bot');
       const offTarget = destMap.get('off') || null;
 
       const paintOffBox = (boxEl, seatIdx) => {
@@ -881,18 +886,19 @@ export const BackgammonEngine = {
             stackEl.appendChild(createSpriteSvg(`bg-edge-${seatIdx}`, 'bg-edge-chk', '0 0 64 18'));
           }
         }
+        const isActingOff = seatIdx === actSeat && Boolean(offTarget);
+        boxEl.classList.toggle('legal-dest', isActingOff);
+        boxEl.classList.toggle('win-cell', board.winner === seatIdx);
+        boxEl.disabled = !(canAct && isActingOff);
+        const who = seatIdx === 0 ? 'Boxwood' : 'Ebony';
+        boxEl.setAttribute(
+          'aria-label',
+          `${who} bear-off tray, ${cnt} of 15 borne off${isActingOff ? `, tap to bear off (${offTarget.die})` : ''}`
+        );
       };
 
-      paintOffBox(offOppEl, oppSeat);
-      paintOffBox(offSelfBtn, viewSeat);
-      offSelfBtn.classList.toggle('legal-dest', Boolean(offTarget));
-      offSelfBtn.classList.toggle('win-cell', board.winner === viewSeat);
-      offOppEl.classList.toggle('win-cell', board.winner === oppSeat);
-      offSelfBtn.disabled = !(canAct && offTarget);
-      offSelfBtn.setAttribute(
-        'aria-label',
-        `Your bear-off tray, ${board.off[viewSeat]} of 15 borne off${offTarget ? `, tap to bear off (${offTarget.die})` : ''}`
-      );
+      paintOffBox(offTopBtn, topSeat);
+      paintOffBox(offBotBtn, viewSeat);
 
       // Paint Center Baize Strips: Left Well = Pip Race / Blocked Notice, Right Well = Shaker Cup or Rolled Dice
       const midLeft = containerEl.querySelector('.bg-mid-left');
@@ -903,7 +909,7 @@ export const BackgammonEngine = {
       const blockedNotice = board.passedRoll
         ? `No moves for ${board.passedRoll.dice[0]}–${board.passedRoll.dice[1]}`
         : '';
-      const leftSig = `${pips[viewSeat]}-${pips[oppSeat]}|${blockedNotice}|${board.winType || ''}|${board.winner}`;
+      const leftSig = `${pips[viewSeat]}-${pips[topSeat]}|${blockedNotice}|${board.winType || ''}|${board.winner}`;
       if (midLeft.dataset.sig !== leftSig) {
         midLeft.dataset.sig = leftSig;
         midLeft.innerHTML = '';
@@ -916,7 +922,7 @@ export const BackgammonEngine = {
           pill.classList.add('bg-info-alert');
           pill.textContent = blockedNotice;
         } else {
-          pill.textContent = `Pips ${pips[viewSeat]} · ${pips[oppSeat]}`;
+          pill.textContent = `Pips ${pips[viewSeat]} · ${pips[topSeat]}`;
         }
         midLeft.appendChild(pill);
       }
@@ -981,16 +987,18 @@ export const BackgammonEngine = {
       if (!canAct || board.phase !== 'move') return;
       const sel = BackgammonEngine._ui.selectedFrom;
 
-      if (kind === 'bar') {
-        if (playableSources.has('bar')) {
+      if (kind === 'bar-top' || kind === 'bar-bot') {
+        const slotSeat = kind === 'bar-top' ? topSeat : viewSeat;
+        if (slotSeat === actSeat && playableSources.has('bar')) {
           BackgammonEngine._ui.selectedFrom = sel === 'bar' ? null : 'bar';
           paintBoard();
         }
         return;
       }
 
-      if (kind === 'off') {
-        if (sel !== null) {
+      if (kind === 'off-top' || kind === 'off-bot') {
+        const boxSeat = kind === 'off-top' ? topSeat : viewSeat;
+        if (boxSeat === actSeat && sel !== null) {
           const step = legalSteps.find(s => s.from === sel && s.to === 'off');
           if (step) {
             BackgammonEngine._ui.selectedFrom = null;
