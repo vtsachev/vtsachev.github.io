@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Two-Player Board Games · tsachev.us</title>
-  <meta name="description" content="Play Tic-Tac-Toe, Connect Four, Chess, and Backgammon live across two phones, iPads, or computers with a single shared link. Free, peer-to-peer, no sign-up.">
+  <meta name="description" content="Play Tic-Tac-Toe, Connect Four, Chess, and Backgammon with a friend on one shared screen or live across two phones, iPads, or computers. Free, no sign-up.">
   <link rel="canonical" href="https://tsachev.us/play/">
   <link rel="stylesheet" href="./style.css">
   <script>
@@ -21,7 +21,9 @@
         <button type="button" class="ghost-btn" id="new-room-btn" title="Start a fresh room">New room</button>
       </div>
       <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="flip-btn" hidden aria-label="Flip board perspective" title="Flip board perspective">⇅</button>
         <button type="button" class="icon-btn" id="mute-btn" aria-label="Toggle sound" title="Toggle sound">🔊</button>
+        <button type="button" class="secondary-btn" id="local-top-btn" title="Share this screen for two players">1 device</button>
         <button type="button" class="primary-btn" id="invite-btn">Invite</button>
       </div>
     </header>
@@ -35,7 +37,7 @@
 
     <div class="score-bar" id="score-bar" aria-live="polite">
       <div class="seat-card" id="seat-0">
-        <span class="seat-marker" id="seat-0-marker">X</span>
+        <span class="seat-marker" id="seat-0-marker">✕</span>
         <span class="seat-label" id="seat-0-label">Player 1</span>
         <span class="seat-edit" aria-hidden="true">✎</span>
         <strong class="seat-score" id="seat-0-score">0</strong>
@@ -45,7 +47,7 @@
         <strong class="seat-score" id="seat-1-score">0</strong>
         <span class="seat-label" id="seat-1-label">Player 2</span>
         <span class="seat-edit" aria-hidden="true">✎</span>
-        <span class="seat-marker" id="seat-1-marker">O</span>
+        <span class="seat-marker" id="seat-1-marker">◯</span>
       </div>
     </div>
 
@@ -65,7 +67,7 @@
     </p>
 
     <form class="name-row" id="name-row" hidden>
-      <label for="name-input">Your name</label>
+      <label for="name-input" id="name-label">Your name</label>
       <input id="name-input" type="text" maxlength="14" placeholder="type a name" autocomplete="nickname" enterkeyhint="done" spellcheck="false">
       <button type="button" class="icon-btn name-roll" id="name-roll" title="Pick another name" aria-label="Pick another name">🎲</button>
       <button type="submit" class="secondary-btn name-save">Save</button>
@@ -77,10 +79,11 @@
 
     <section class="invite-card" id="invite-card" aria-labelledby="invite-title">
       <h2 id="invite-title">Play with a friend</h2>
-      <p>This is a two-player game. Send this link to someone so they can join from their own phone, tablet or computer.</p>
+      <p>Send this link to play across two separate devices, or share this screen right here.</p>
       <button type="button" class="primary-btn invite-share" id="invite-share">Share invite link</button>
       <input class="invite-link" id="invite-link" type="text" readonly aria-label="Invite link">
-      <p class="invite-hint">Pick a game above: it'll be ready when they join.</p>
+      <div class="invite-divider" aria-hidden="true"><span>or sitting together?</span></div>
+      <button type="button" class="secondary-btn invite-local" id="invite-local">Play on this device (Pass &amp; Play)</button>
     </section>
 
     <div class="result-row" id="result-row" hidden>
@@ -97,8 +100,9 @@
         <a href="/games/">Guessing games</a>
       </div>
       <div class="footer-actions">
-        <button type="button" class="secondary-btn" id="takeback-btn" disabled title="Undo your last move before the other player moves">↶ Take back</button>
+        <button type="button" class="secondary-btn" id="takeback-btn" disabled title="Undo the last move">↶ Take back</button>
         <button type="button" class="secondary-btn" id="rematch-btn">Rematch</button>
+        <button type="button" class="ghost-btn" id="local-reset-btn" hidden title="Clear the Pass & Play session score">Reset score</button>
       </div>
       <div class="pair-tools" id="pair-tools" hidden>
         <button type="button" class="link-btn" id="pair-reset">Reset score</button>
@@ -120,37 +124,39 @@
   <details class="about" open>
     <summary><h1>About Two-Player Board Games</h1></summary>
     <p>
-      Play classic turn-based board games with family or friends across two separate devices—iPhone, iPad, Mac, or PC—without accounts, downloads, or ads.
+      Play classic Jaques of London turn-based board games with family or friends—either <strong>sharing a single phone, iPad, or laptop (Pass &amp; Play)</strong> or <strong>live across two separate devices</strong>—without accounts, downloads, or ads.
     </p>
 
     <h2>Games</h2>
     <ul>
-      <li><strong>Tic-Tac-Toe:</strong> Classic 3×3 grid. Line up three X’s or O’s horizontally, vertically, or diagonally.</li>
-      <li><strong>Connect Four:</strong> 7×6 drop grid. Tap any column to drop a disc and connect four in a row in any direction.</li>
-      <li><strong>Chess:</strong> Full rules with castling, en passant, pawn promotion and checkmate. Tap a piece to see its legal moves, then tap where to go. Players swap colors on each rematch.</li>
-      <li><strong>Backgammon:</strong> Full tournament rules including doubles, hitting blots onto the bar, forced maximum/higher-die moves, bearing off, Gammons (2 pts), and Backgammons (3 pts). Tap the leather shaker cup to roll, then tap a checker stack and highlighted point to move.</li>
+      <li><strong>Tic-Tac-Toe:</strong> Inlaid 3×3 Noughts &amp; Crosses baize cabinet. Line up three Crosses or Noughts horizontally, vertically, or diagonally.</li>
+      <li><strong>Connect Four:</strong> 7×6 upright mahogany &amp; brass rack. Tap any column to drop a turned counter and connect four in any direction.</li>
+      <li><strong>Chess:</strong> 1849 Jaques Staunton set with full rules—castling, en passant, pawn promotion, checkmate, and tournament thinking clocks. Players swap colors on each rematch.</li>
+      <li><strong>Backgammon:</strong> Inlaid mahogany attaché set with full tournament rules—doubles, hitting blots onto the bar, forced maximum/higher-die moves, bearing off, Gammons (2 pts), and Backgammons (3 pts).</li>
     </ul>
     <p>
-      Tapped the wrong square or point? <strong>Take back</strong> undoes your last checker or chess move (dice rolls cannot be undone), as long as the other player hasn't acted yet.
+      Tapped the wrong square or point? <strong>Take back</strong> undoes the last checker or chess move (dice rolls cannot be undone).
     </p>
 
     <h2>Questions</h2>
-    <h3>How do you play?</h3>
+    <h3>How do two people play on the same device?</h3>
     <p>
-      Tap <strong>Invite</strong> and send the link by iMessage, WhatsApp, or email. As soon as the other person opens that link in their browser, both screens connect and you can play—and tap your own player card anytime to set your name.
+      Tap <strong>Play on this device</strong> (or <strong>1 device</strong> in the top bar). Both seats unlock immediately on one screen—works offline on airplanes and road trips! Tap either player card anytime to customize both names, or tap <strong>⇅</strong> in Chess and Backgammon to flip the board orientation.
+    </p>
+
+    <h3>How do you play across two separate devices?</h3>
+    <p>
+      Tap <strong>Invite</strong> and send the link by iMessage, WhatsApp, or email. As soon as the other person opens that link in their browser, both screens connect peer-to-peer.
     </p>
 
     <h3>What if someone refreshes the page?</h3>
     <p>
-      Your seat, current board, and session score stay intact if you accidentally reload Safari or briefly switch apps to reply to a message.
+      Your seat, current board, and session score stay intact if you accidentally reload Safari or briefly switch apps.
     </p>
 
     <h3>Is it free and private?</h3>
     <p>
-      Yes. Everything is free, with no sign-up, no tracking, and no central game server storing your moves. Devices introduce each other using encrypted public relays and communicate directly peer-to-peer.
-    </p>
-    <p>
-      If two devices can't reach each other directly (for example on the same home router, or on cellular data), moves are passed through a Cloudflare relay instead. A quick, automatic Cloudflare Turnstile check confirms a real browser is asking before the relay is used.
+      Yes. Everything is free, with no sign-up, no tracking, and no central game server storing your moves. Same-device games never touch the network at all, and two-device games communicate directly peer-to-peer (using a Turnstile-guarded Cloudflare relay only when direct NAT traversal isn't possible).
     </p>
   </details>
 

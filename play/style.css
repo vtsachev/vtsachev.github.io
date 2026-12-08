@@ -127,6 +127,10 @@ button:disabled {
   cursor: default;
 }
 
+button[hidden] {
+  display: none !important;
+}
+
 /* First-fold game viewport */
 .arena {
   min-height: 100dvh;
@@ -179,11 +183,15 @@ button:disabled {
 
 .room-code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+body.local-mode .room-code {
+  font-family: inherit;
 }
 
 .ghost-btn {
@@ -218,6 +226,13 @@ button:disabled {
   justify-content: center;
   font-size: 0.95rem;
   padding: 0;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.icon-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
 }
 
 .primary-btn {
@@ -225,8 +240,8 @@ button:disabled {
   color: var(--accent-contrast);
   border: none;
   border-radius: 999px;
-  padding: 8px 16px;
-  font-size: 0.88rem;
+  padding: 8px 15px;
+  font-size: 0.86rem;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -236,9 +251,10 @@ button:disabled {
   color: var(--text);
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 7px 15px;
-  font-size: 0.85rem;
+  padding: 7px 13px;
+  font-size: 0.84rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .secondary-btn:disabled {
@@ -301,7 +317,7 @@ button:disabled {
   border-radius: 10px;
   border: 2px solid transparent;
   min-width: 0;
-  transition: border-color 0.18s ease, background-color 0.18s ease;
+  transition: border-color 0.18s ease, background-color 0.18s ease, opacity 0.18s ease, transform 0.18s ease;
 }
 
 .seat-card.is-me {
@@ -311,8 +327,6 @@ button:disabled {
 .seat-card.is-me .seat-label {
   color: var(--text);
   font-weight: 700;
-  text-decoration: underline dotted var(--border-strong);
-  text-underline-offset: 3px;
 }
 
 #seat-0.active-turn {
@@ -353,7 +367,7 @@ button:disabled {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 112px;
+  max-width: 116px;
 }
 
 .seat-score {
@@ -389,10 +403,6 @@ button:disabled {
   display: grid;
   position: relative;
   transition: opacity 0.2s ease;
-}
-
-#board.waiting-turn {
-  opacity: 0.86;
 }
 
 /* ============================================================================
@@ -1232,7 +1242,7 @@ button:disabled {
   overflow: hidden;
 }
 
-.bg-off-self .bg-off-stack {
+.bg-off-bot .bg-off-stack {
   justify-content: flex-end;
 }
 
@@ -1371,8 +1381,9 @@ button:disabled {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   padding-top: 4px;
+  flex-wrap: wrap;
 }
 
 .footer-links {
@@ -1508,7 +1519,8 @@ button:disabled {
 }
 
 /* Footer Rematch steps aside while the big one is showing */
-#rematch-btn.hidden-for-result {
+#rematch-btn.hidden-for-result,
+#takeback-btn.hidden-for-result {
   visibility: hidden;
 }
 
@@ -1595,43 +1607,63 @@ button:disabled {
 .footer-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   flex-shrink: 0;
 }
 
-#takeback-btn.hidden-for-result {
-  visibility: hidden;
-}
-
-/* ---- Waiting for a friend ---- */
+/* ---- Waiting for a friend + Same-Device Pass & Play Entry ---- */
 .invite-card {
   margin: 4px auto 2px;
   width: min(100%, 440px);
-  padding: 16px 18px;
+  padding: 15px 18px;
   border: 1.5px solid var(--accent);
   border-radius: var(--radius);
   background: var(--surface);
   text-align: center;
   box-shadow: 0 6px 24px rgba(31, 94, 255, 0.12);
 }
-.invite-card h2 { margin: 0 0 6px; font-size: 1.15rem; }
-.invite-card p { margin: 0 0 12px; color: var(--text-muted); font-size: 0.95rem; line-height: 1.4; }
-.invite-card .invite-share { width: 100%; padding: 12px 16px; font-size: 1.05rem; }
+.invite-card h2 { margin: 0 0 5px; font-size: 1.12rem; }
+.invite-card p { margin: 0 0 11px; color: var(--text-muted); font-size: 0.92rem; line-height: 1.38; }
+.invite-card .invite-share { width: 100%; padding: 11px 16px; font-size: 1rem; }
 .invite-link {
   display: block;
   width: 100%;
   box-sizing: border-box;
-  margin: 10px 0 8px;
-  padding: 8px 10px;
+  margin: 9px 0 0;
+  padding: 7px 10px;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--surface-muted);
   color: var(--text);
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   text-align: center;
 }
-.invite-card .invite-hint { margin: 0; font-size: 0.85rem; }
+.invite-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 11px 0 9px;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.invite-divider::before,
+.invite-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.invite-local {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  border-color: var(--border-strong);
+}
+.invite-local:hover {
+  border-color: var(--text-muted);
+}
 .invite-card[hidden], .retry-btn[hidden] { display: none !important; }
 .retry-btn { align-self: center; margin: 2px auto; }
 #board.preview { opacity: 0.76; pointer-events: none; filter: saturate(0.9); }
@@ -1689,7 +1721,6 @@ button:disabled {
 @keyframes turn-pop { 0% { transform: scale(0.9); } 60% { transform: scale(1.07); } 100% { transform: scale(1); } }
 
 /* Seat cards: the player to move stands out, the other steps back. */
-.seat-card { transition: border-color 0.18s ease, background-color 0.18s ease, opacity 0.18s ease, transform 0.18s ease; }
 .score-bar:has(.active-turn) .seat-card:not(.active-turn) { opacity: 0.55; }
 .seat-card.active-turn { transform: scale(1.05); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
 
@@ -1713,6 +1744,7 @@ button:disabled {
   #board.board-ttt { width: min(calc(100vw - 40px), calc(100dvh - 300px), 560px); gap: 10px; padding: 18px; }
   #board.board-c4 { width: min(calc(100vw - 40px), calc((100dvh - 300px) * 7 / 6), 840px); padding: 16px; }
   .seat-card { font-size: 1rem; }
+  .seat-label { max-width: 160px; }
   .status-banner { font-size: 1.05rem; }
   .chess-rank, .chess-file { font-size: 0.85rem; }
   .seg-btn { font-size: 0.88rem; }
@@ -1743,7 +1775,7 @@ button:disabled {
   #board.board-ttt { width: min(calc(100dvh - 48px), calc(100vw - 470px), 620px); }
   #board.board-c4 { width: min(calc((100dvh - 48px) * 7 / 6), calc(100vw - 470px), 920px); }
   .arena-footer { margin-top: 8px; flex-direction: column-reverse; align-items: stretch; }
-  .footer-actions { display: flex; gap: 10px; }
+  .footer-actions { display: flex; flex-wrap: wrap; gap: 8px; }
   .footer-actions > * { flex: 1; }
   .footer-links { justify-content: center; }
 }
@@ -1844,6 +1876,7 @@ button:disabled {
 
 /* ---- Private pair mode (family links /p8, /p23 and /p7) ---- */
 body.pair-mode #new-room-btn,
+body.pair-mode #local-top-btn,
 body.pair-mode #invite-btn,
 body.pair-mode #invite-card,
 body.pair-mode #name-row,
