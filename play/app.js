@@ -210,6 +210,11 @@ function isValidMatch(next) {
     if (typeof t !== 'object' || (t.seat !== 0 && t.seat !== 1) || !Number.isInteger(t.moveCount) || !Number.isFinite(t.at)) return false;
   }
   // Bounded, so a huge version can't stop later changes from counting as newer.
+  if (next.draw != null) {
+    const d = next.draw;
+    if (typeof d !== 'object' || (d.seat !== 0 && d.seat !== 1) || !Number.isInteger(d.moveCount) ||
+      (d.state !== 'offered' && d.state !== 'declined') || !Number.isFinite(d.at)) return false;
+  }
   if (next.v != null && !(Number.isInteger(next.v) && next.v >= 0 && next.v <= 1e9)) return false;
   if (next.at != null && !(Number.isFinite(next.at) && next.at >= 0 && next.at <= Date.now() + 86400000)) return false;
   // A private pair's seats only ever hold its two people.
@@ -317,6 +322,11 @@ const localResetBtn = document.getElementById('local-reset-btn');
 const resultRow = document.getElementById('result-row');
 const takebackBtn = document.getElementById('takeback-btn');
 const resignBtn = document.getElementById('resign-btn');
+const drawBtn = document.getElementById('draw-btn');
+const drawRow = document.getElementById('draw-row');
+const drawText = document.getElementById('draw-text');
+const drawAcceptBtn = document.getElementById('draw-accept');
+const drawDeclineBtn = document.getElementById('draw-decline');
 const resultRematchBtn = document.getElementById('result-rematch');
 const resultHint = document.getElementById('result-hint');
 const nameRow = document.getElementById('name-row');
@@ -905,7 +915,7 @@ selectorEl.addEventListener('click', e => {
       turnChain: 0,
       board: GAMES[targetGame].initialState(0),
       undo: null,
-      takeback: null,
+      takeback: null, draw: null,
       clock: null
     });
     return;
@@ -953,7 +963,7 @@ selectorEl.addEventListener('click', e => {
     turnChain: 0,
     board: GAMES[targetGame].initialState(0),
     undo: null,
-    takeback: null,
+    takeback: null, draw: null,
     clock: null
   });
 });
@@ -970,6 +980,7 @@ let lastObservedGameId = null;
 let lastObservedMoveCount = 0;
 let lastObservedTurnSeat = -1;
 let lastObservedOver = false;
+let lastObservedOfferKey = '';
 const SYNC_GRACE_MS = 4000;
 let peerSince = 0;
 let trackedConnect = false;
@@ -1162,7 +1173,7 @@ function applyLobbyGame() {
   if (!m.seats.includes(myId) || !joinedFirst()) return;
   match.set(prev => {
     if (prev.moveCount !== 0 || prev.board.winner !== null || prev.gameId === lobbyGame) return prev;
-    return { ...prev, gameId: lobbyGame, startingSeat: 0, turnChain: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, clock: null };
+    return { ...prev, gameId: lobbyGame, startingSeat: 0, turnChain: 0, board: GAMES[lobbyGame].initialState(0), undo: null, takeback: null, draw: null, clock: null };
   });
 }
 // Don't write the shared match until it has synced: either a real copy exists
@@ -1371,7 +1382,7 @@ function handleMove(moveInput) {
           turnChain: prevChain
         }
       : null,
-    takeback: null
+    takeback: null, draw: null
   });
   // Counted by the player who made the move, so each game is counted once.
 
@@ -1448,9 +1459,69 @@ function resign() {
     const scores = [...prev.scores];
     scores[1 - s] += 1;
     resigned = true;
-    return { ...prev, board, scores, clock: { spent }, undo: null, takeback: null };
+    return { ...prev, board, scores, clock: { spent }, undo: null, takeback: null, draw: null };
   });
   if (resigned) track(`${LOCAL_MODE ? 'local/' : ''}finished/${current.gameId}/resign`);
+}
+
+// Draw by agreement (chess): one player offers a draw and the other accepts or declines. An offer
+// stands only for the current position: any move, take-back or new game cancels it, and after a
+// decline the same player can't offer again until a move has been made. Nobody gets a point.
+// In Pass & Play both players are at the same screen, so one confirmation settles it.
+const DRAW_NOTE_MS = 6000;
+function liveDraw(m) {
+  const d = m.draw;
+  return d && m.gameId === 'chess' && m.board.winner === null && d.moveCount === m.moveCount ? d : null;
+}
+function agreedDraw(prev) {
+  const board = GAMES[prev.gameId].agreeDraw(prev.board);
+  if (!board) return prev;
+  const spent = [...(prev.clock?.spent || [0, 0])];
+  if (turnSince.key === turnKey(prev)) spent[prev.board.turn] += Math.max(0, turnElapsed());
+  return { ...prev, board, clock: { spent }, undo: null, takeback: null, draw: null };
+}
+function oppIsOnline(m, seat) {
+  return LOCAL_MODE || Boolean(m.seats[1 - seat] && presence.getAll()[m.seats[1 - seat]]?.online);
+}
+
+function offerDraw() {
+  if (!myId || roomFullBlocked || !stateSettled()) return;
+  const current = match.get();
+  const seat = LOCAL_MODE ? current.board.turn : getMySeat(current.seats);
+  if (!canResignIn(current, seat)) return;
+  if (LOCAL_MODE) {
+    if (!confirm('Agree a draw? Both players need to agree. Nobody gets a point.')) return;
+    let done = false;
+    match.set(prev => {
+      if (!canResignIn(prev, prev.board.turn)) return prev;
+      done = true;
+      return agreedDraw(prev);
+    });
+    if (done) track('local/finished/chess/draw-agreed');
+    return;
+  }
+  // The other player has to be here to answer.
+  if (!oppIsOnline(current, seat) || liveDraw(current)) return;
+  match.set(prev => {
+    const s = getMySeat(prev.seats);
+    if (s !== seat || !canResignIn(prev, s) || liveDraw(prev)) return prev;
+    return { ...prev, draw: { seat: s, moveCount: prev.moveCount, state: 'offered', at: Date.now() } };
+  });
+  track('draw/offer');
+}
+
+function answerDraw(accept) {
+  if (LOCAL_MODE || !myId || roomFullBlocked || !stateSettled()) return;
+  let agreed = false;
+  match.set(prev => {
+    const s = getMySeat(prev.seats);
+    const d = liveDraw(prev);
+    if ((s !== 0 && s !== 1) || !d || d.state !== 'offered' || d.seat === s) return prev;
+    if (!accept) return { ...prev, draw: { ...d, state: 'declined', at: Date.now() } };
+    agreed = true;
+    return agreedDraw(prev);
+  });
+  track(agreed ? 'finished/chess/draw-agreed' : 'draw/decline');
 }
 
 // Names: supports editing your own card in P2P, or editing EITHER player card in Same-Device Pass & Play.
@@ -1674,6 +1745,13 @@ function renderUI() {
     current.moveCount === lastObservedMoveCount - 1;
   // A resignation ends the game without a move, so it is noticed by the game turning over in place.
   const resignedSeat = current.board.resigned ?? null;
+  const wasOver = lastObservedOver;
+  const prevMoveCount = lastObservedMoveCount;
+  // A draw offer from the other player: a soft sound the first time it shows up.
+  const offer = liveDraw(current);
+  const offerKey = offer && offer.state === 'offered' ? `${offer.seat}|${offer.moveCount}|${offer.at}` : '';
+  const offerArrived = !LOCAL_MODE && lastObservedGameId !== null && offerKey && offerKey !== lastObservedOfferKey && offer.seat !== mySeat;
+  if (myId && !lobby) lastObservedOfferKey = offerKey;
   const resignArrived = lastObservedGameId !== null && !gameChanged && resignedSeat !== null &&
     !lastObservedOver && current.moveCount === lastObservedMoveCount;
   if (myId && !lobby) {
@@ -1683,6 +1761,10 @@ function renderUI() {
     lastObservedOver = current.board.winner !== null;
   }
   if (tookBack) playUndoSound();
+  if (lastObservedGameId !== null && !gameChanged && current.board.agreed && !wasOver && current.moveCount === prevMoveCount) {
+    playDrawSound();
+  }
+  if (offerArrived) playUndoSound();
   if (resignArrived) {
     // The winner gets the fanfare and confetti; the player who resigned hears a soft close.
     if (LOCAL_MODE || current.board.winner === mySeat) {
@@ -1816,7 +1898,8 @@ function renderUI() {
     if (activeFlash()) {
       statusEl.textContent = activeFlash();
     } else if (current.board.winner === 'draw') {
-      const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
+      const why = current.board.agreed ? 'Agreed by both players'
+        : { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
       statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
     } else if (current.board.winner === 0 || current.board.winner === 1) {
       const winName = seatDisplayName(current, current.board.winner, onlineMap);
@@ -1888,7 +1971,8 @@ function renderUI() {
       statusEl.textContent = `${oppDisplay} stepped away — waiting for them to reopen the link…`;
       statusEl.classList.add('muted');
     } else if (current.board.winner === 'draw') {
-      const why = { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
+      const why = current.board.agreed ? 'Agreed by both players'
+        : { stalemate: 'Stalemate', insufficient: 'Not enough pieces left to checkmate', 'fifty-move': '50 moves without a capture or pawn move' }[current.board.drawReason];
       statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
     } else if (current.board.winner === mySeat) {
       const bgWinPrefix = isBg && current.board.winType === 'backgammon'
@@ -2041,6 +2125,31 @@ function renderUI() {
       ? `Needs ${pairName(current.seats[opponentSeat]) || 'the other player'} here too`
       : current.moveCount === 0 && current.board.winner === null ? 'You can resign once the game has started' : 'Give up this game';
   }
+  // Draw: the button offers; the row under the status shows the offer and, for the player asked, the answer buttons.
+  const oppName = LOCAL_MODE ? '' : (seatDisplayName(current, opponentSeat, onlineMap) || 'your opponent');
+  const canDraw = !lobby && canResignIn(current, mySeat) &&
+    (LOCAL_MODE || (!isBlocked && stateSettled() && opponentOnline && !offer));
+  drawBtn.hidden = current.gameId !== 'chess';
+  drawBtn.classList.toggle('hidden-for-result', gameOver);
+  drawBtn.disabled = !canDraw;
+  drawBtn.title = LOCAL_MODE ? 'End the game as a draw if you both agree'
+    : offer ? (offer.seat === mySeat ? 'You can offer again after the next move' : 'Answer the draw offer above')
+    : !opponentOnline && current.moveCount > 0 ? `${oppName} needs to be here to answer` : `Offer ${oppName} a draw`;
+  const offerMine = offer && offer.seat === mySeat;
+  const offerToMe = !LOCAL_MODE && offer && offer.state === 'offered' && !offerMine && (mySeat === 0 || mySeat === 1) && !isBlocked;
+  const declinedNote = offerMine && offer.state === 'declined' && Date.now() - offer.at < DRAW_NOTE_MS;
+  const showDrawRow = !LOCAL_MODE && !lobby && (offerToMe || (offerMine && offer.state === 'offered') || declinedNote);
+  drawRow.hidden = !showDrawRow;
+  if (showDrawRow) {
+    drawText.textContent = offerToMe ? `${oppName} offers a draw`
+      : declinedNote ? `${oppName} declined the draw`
+      : `Draw offered — waiting for ${oppName}…`;
+    drawAcceptBtn.hidden = drawDeclineBtn.hidden = !offerToMe;
+    if (declinedNote) {
+      clearTimeout(renderUI._drawTimer);
+      renderUI._drawTimer = setTimeout(renderUI, DRAW_NOTE_MS - (Date.now() - offer.at) + 50);
+    }
+  }
   if (gameOver) {
     if (LOCAL_MODE) {
       if (isChess || isBg) {
@@ -2131,7 +2240,7 @@ function startRematch() {
       turnChain: 0,
       board: engine.initialState(0),
       undo: null,
-      takeback: null,
+      takeback: null, draw: null,
       clock: null
     });
     return;
@@ -2145,7 +2254,7 @@ function startRematch() {
     turnChain: 0,
     board: engine.initialState(nextStarter),
     undo: null,
-    takeback: null,
+    takeback: null, draw: null,
     clock: null
   });
 }
@@ -2153,6 +2262,9 @@ function startRematch() {
 rematchBtn.addEventListener('click', startRematch);
 takebackBtn.addEventListener('click', takeBack);
 resignBtn.addEventListener('click', resign);
+drawBtn.addEventListener('click', offerDraw);
+drawAcceptBtn.addEventListener('click', () => answerDraw(true));
+drawDeclineBtn.addEventListener('click', () => answerDraw(false));
 resultRematchBtn.addEventListener('click', startRematch);
 
 // ---- Pair mode tools: reset the score, back up / restore the game ----
@@ -2168,7 +2280,7 @@ if (PAIR) {
     const [a, b] = [pairName(current.seats[0]), pairName(current.seats[1])];
     if (!confirm(`Start over? This clears the score (${a} ${current.scores[0]} – ${b} ${current.scores[1]}) and starts a new game for both of you.`)) return;
     track('pair/reset');
-    match.set(prev => ({ ...createInitialMatch(prev.gameId, [...PAIR.userIds]), clock: null, undo: null, takeback: null }));
+    match.set(prev => ({ ...createInitialMatch(prev.gameId, [...PAIR.userIds]), clock: null, undo: null, takeback: null, draw: null }));
   });
 
   document.getElementById('pair-backup').addEventListener('click', async () => {

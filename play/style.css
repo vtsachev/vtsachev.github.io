@@ -1492,6 +1492,26 @@ body.local-mode .room-code {
   z-index: 10;
 }
 
+/* Draw offer: who offered, and Accept / Decline for the player being asked */
+.draw-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.draw-row[hidden] { display: none; }
+.draw-text { font-weight: 600; font-size: 0.92rem; text-align: center; }
+@media (max-width: 480px) {
+  /* Keep Accept and Decline side by side under the text. */
+  .draw-text { flex-basis: 100%; }
+}
+.draw-answer { padding: 7px 14px; font-size: 0.86rem; }
+
 /* Game-over prompt: a big Rematch button right under the result */
 .result-row {
   display: flex;
@@ -1546,7 +1566,8 @@ body.local-mode .room-code {
 /* Footer Rematch steps aside while the big one is showing */
 #rematch-btn.hidden-for-result,
 #takeback-btn.hidden-for-result,
-#resign-btn.hidden-for-result {
+#resign-btn.hidden-for-result,
+#draw-btn.hidden-for-result {
   visibility: hidden;
 }
 
@@ -1638,6 +1659,12 @@ body.local-mode .room-code {
   /* Up to four buttons (Take back, Resign, Rematch, Reset score): wrap on narrow phones, never overflow. */
   flex-wrap: wrap;
   max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  /* Chess has four game buttons, too many for one row on a phone: lay them out two by two. */
+  .footer-actions { width: 100%; }
+  .footer-actions > .secondary-btn { flex: 1 1 40%; }
 }
 
 /* ---- Waiting for a friend + Same-Device Pass & Play Entry ---- */
@@ -1806,6 +1833,8 @@ body.local-mode .room-code {
   .arena-footer { margin-top: 8px; flex-direction: column-reverse; align-items: stretch; }
   .footer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
   .footer-actions > * { flex: 1; }
+  /* The side panel is narrow: Chess's four game buttons sit two by two. */
+  .footer-actions > .secondary-btn { flex: 1 1 40%; }
   /* Reset score drops to its own line next to three game buttons: keep it a small pill, not a full-width bar. */
   .footer-actions > #local-reset-btn { flex: 0 0 auto; }
   .footer-links { justify-content: center; }
