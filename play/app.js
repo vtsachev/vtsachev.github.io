@@ -1203,6 +1203,78 @@ function notePeers() {
   }
 }
 
+// ---- Connection check ----
+// A direct link between two devices can die quietly (a phone that slept, Wi-Fi swapped for mobile
+// data), and the library takes several seconds to notice. A small ping every few seconds measures
+// the link and says "reconnecting" as soon as it stops answering, instead of the other player
+// just seeming to think.
+const LINK_PING_MS = 2500;
+const LINK_TIMEOUT_MS = 2000;
+const link = { ms: null, misses: 0, busy: false };
+const linkWeak = () => link.misses >= 2;
+function paintLink() {
+  const hasPeer = Boolean(room) && Object.keys(room.getPeers()).length > 0;
+  connDotEl.classList.toggle('weak', hasPeer && linkWeak());
+  connDotEl.parentElement.title = LOCAL_MODE || !hasPeer ? ''
+    : linkWeak() ? 'Reconnecting to the other device…'
+    : link.ms !== null ? `Connected · ${link.ms} ms` : 'Connected';
+}
+async function checkLink() {
+  if (LOCAL_MODE || !room || !roomReady || document.hidden || link.busy) return;
+  const wasWeak = linkWeak();
+  const peerId = Object.keys(room.getPeers())[0];
+  if (!peerId) {
+    link.ms = null;
+    link.misses = 0;
+  } else {
+    link.busy = true;
+    let ms = null;
+    try {
+      const ping = room.ping(peerId);
+      ping.catch(() => {});
+      ms = await Promise.race([ping, new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), LINK_TIMEOUT_MS))]);
+    } catch { /* no answer in time */ }
+    link.busy = false;
+    if (Number.isFinite(ms)) {
+      link.ms = Math.round(ms);
+      link.misses = 0;
+    } else {
+      link.misses += 1;
+      if (link.misses === 2) track('link/lost');
+    }
+  }
+  if (linkWeak() !== wasWeak) renderUI(); else paintLink();
+}
+if (!LOCAL_MODE) {
+  setInterval(checkLink, LINK_PING_MS);
+  // Timers freeze while the page is hidden, so start counting afresh on return.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { link.misses = 0; checkLink(); } });
+}
+
+// ---- Screen wake lock ----
+// Chess turns are long: without this a phone dims and locks while the other player thinks, the
+// link between the devices drops, and the next move arrives late. Held only while a game is on
+// and the page is showing; the browser releases it by itself when the page is hidden.
+let wakeLock = null;
+let wakeWanted = false;
+let wakePending = false;
+function syncWakeLock(want) {
+  wakeWanted = want;
+  if (!('wakeLock' in navigator)) return;
+  if (want && !wakeLock && !wakePending && !document.hidden) {
+    wakePending = true;
+    navigator.wakeLock.request('screen').then(lock => {
+      wakeLock = lock;
+      lock.addEventListener('release', () => { if (wakeLock === lock) wakeLock = null; });
+      if (!wakeWanted) syncWakeLock(false);
+    }).catch(() => { /* low battery or not allowed: the game still works */ }).finally(() => { wakePending = false; });
+  } else if (!want && wakeLock) {
+    const lock = wakeLock;
+    wakeLock = null;
+    lock.release().catch(() => {});
+  }
+}
+
 function getMySeat(seats) {
   if (LOCAL_MODE) return matchRef?.get()?.board?.turn ?? 0;
   if (!myId) return -1;
@@ -1657,7 +1729,8 @@ function renderUI() {
   // Connection dot & room-full button highlight
   // Until this device knows its own id (just after joining), it can't tell whether it holds a seat.
   const isBlocked = !LOCAL_MODE && (roomFullBlocked || (Boolean(myId) && bothSeated && mySeat === -1));
-  connDotEl.classList.toggle('online', LOCAL_MODE || (bothSeated && opponentOnline));
+  connDotEl.classList.toggle('online', LOCAL_MODE || (bothSeated && opponentOnline && !linkWeak()));
+  paintLink();
   newRoomBtn.classList.toggle('attention', isBlocked);
 
   // Game selector buttons
@@ -1797,6 +1870,9 @@ function renderUI() {
     } else if (!bothSeated) {
       statusEl.textContent = 'Waiting for a friend to open your link…';
       statusEl.classList.add('muted');
+    } else if (opponentOnline && linkWeak() && current.board.winner === null) {
+      statusEl.textContent = `Reconnecting to ${oppDisplay}…`;
+      statusEl.classList.add('muted');
     } else if (opponentOnline && Date.now() < connectedFlashUntil && current.moveCount === 0 && current.board.winner === null) {
       statusEl.textContent = `Connected with ${oppDisplay}! ` + (current.board.turn === mySeat ? 'Your move.' : `${oppDisplay} moves first.`);
       clearTimeout(renderUI._cfTimer);
@@ -1863,6 +1939,7 @@ function renderUI() {
   // Turn arrival: a short buzz on phones that support it, and the tab title when in the background.
   const playing = bothSeated && opponentOnline && current.board.winner === null && (mySeat === 0 || mySeat === 1);
   const myTurnNow = playing && current.board.turn === mySeat;
+  syncWakeLock(!lobby && playing && (!LOCAL_MODE || current.moveCount > 0));
   if (myTurnNow && moveAdvanced && turnSeatChanged) {
     if (!LOCAL_MODE) {
       try { navigator.vibrate?.(40); } catch { /* not supported */ }

@@ -181,6 +181,15 @@ button[hidden] {
   background: var(--online);
 }
 
+/* The other device stopped answering: amber and pulsing until the link is back. */
+.room-dot.weak {
+  background: #e8a13a;
+  animation: think-dot 1.2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .room-dot.weak { animation: none; }
+}
+
 .room-code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.82rem;
