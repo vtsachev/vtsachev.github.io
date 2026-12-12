@@ -236,6 +236,8 @@ export const ChessEngine = {
     if (b.drawReason != null && !DRAW_REASONS.includes(b.drawReason)) return false;
     // A resignation names the side that gave up, and the other side must be the winner.
     if (b.resigned != null && !((b.resigned === 0 || b.resigned === 1) && b.winner === 1 - b.resigned)) return false;
+    // A draw by agreement is marked on a drawn board only.
+    if (b.agreed != null && !(b.agreed === true && b.winner === 'draw')) return false;
     try {
       const game = new Chess(b.fen);
       // While the game runs, whose turn it is must match the position, or no move would ever be accepted.
@@ -313,6 +315,12 @@ export const ChessEngine = {
       winLine: null,
       drawReason: null
     };
+  },
+
+  // Both players agreed a draw: the game ends on the current position with no winner.
+  agreeDraw(board) {
+    if (board.winner !== null) return null;
+    return { ...board, winner: 'draw', agreed: true, inCheck: false, checkSquare: null, winLine: null, drawReason: null };
   },
 
   render(containerEl, board, mySeat, canAct, onMove, opts = {}) {
