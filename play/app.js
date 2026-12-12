@@ -316,6 +316,7 @@ const rematchBtn = document.getElementById('rematch-btn');
 const localResetBtn = document.getElementById('local-reset-btn');
 const resultRow = document.getElementById('result-row');
 const takebackBtn = document.getElementById('takeback-btn');
+const resignBtn = document.getElementById('resign-btn');
 const resultRematchBtn = document.getElementById('result-rematch');
 const resultHint = document.getElementById('result-hint');
 const nameRow = document.getElementById('name-row');
@@ -968,6 +969,7 @@ let slowConnect = false;
 let lastObservedGameId = null;
 let lastObservedMoveCount = 0;
 let lastObservedTurnSeat = -1;
+let lastObservedOver = false;
 const SYNC_GRACE_MS = 4000;
 let peerSince = 0;
 let trackedConnect = false;
@@ -1337,6 +1339,48 @@ function takeBack() {
   });
 }
 
+// Resign (chess): a seated player gives up the game in progress, and the other player wins and gets
+// the point. Allowed on either player's turn, as over a real board. In Pass & Play it is the player
+// whose turn it is who resigns. Not undoable: the game is over, and Rematch starts the next one.
+function canResignIn(m, seat) {
+  return m.gameId === 'chess' && m.board.winner === null && m.moveCount > 0 &&
+    Boolean(m.seats[0] && m.seats[1]) && (seat === 0 || seat === 1);
+}
+
+function resign() {
+  if (!myId || roomFullBlocked || !stateSettled()) return;
+  // Family games only change while both are here (moves and new games too), so the two copies can't drift.
+  if (PAIR && !otherOnline()) return;
+  const current = match.get();
+  const seat = LOCAL_MODE ? current.board.turn : getMySeat(current.seats);
+  if (!canResignIn(current, seat)) return;
+  const onlineMap = presence.getAll();
+  const winnerName = seatDisplayName(current, 1 - seat, onlineMap) || 'Your opponent';
+  const engine = GAMES[current.gameId];
+  const question = LOCAL_MODE
+    ? `Resign for ${seatDisplayName(current, seat, onlineMap)} (${engine.seatLabels[seat]})? ${winnerName} wins this game.`
+    : `Resign this game? ${winnerName} wins and gets the point.`;
+  if (!confirm(question)) return;
+
+  let resigned = false;
+  match.set(prev => {
+    // Re-checked against the latest state: while the dialog was open the game may have ended,
+    // or a rematch may have swapped colours.
+    const s = LOCAL_MODE ? seat : getMySeat(prev.seats);
+    if (s !== seat || !canResignIn(prev, s)) return prev;
+    const board = engine.resign(prev.board, s);
+    if (!board) return prev;
+    // The clock of whoever was on turn keeps the time spent on the unfinished turn.
+    const spent = [...(prev.clock?.spent || [0, 0])];
+    if (turnSince.key === turnKey(prev)) spent[prev.board.turn] += Math.max(0, turnElapsed());
+    const scores = [...prev.scores];
+    scores[1 - s] += 1;
+    resigned = true;
+    return { ...prev, board, scores, clock: { spent }, undo: null, takeback: null };
+  });
+  if (resigned) track(`${LOCAL_MODE ? 'local/' : ''}finished/${current.gameId}/resign`);
+}
+
 // Names: supports editing your own card in P2P, or editing EITHER player card in Same-Device Pass & Play.
 let nameFormOpen = false;
 let nameSkipped = false;
@@ -1556,12 +1600,26 @@ function renderUI() {
   const tb = current.takeback;
   const tookBack = lastObservedGameId !== null && !gameChanged && tb && tb.moveCount === current.moveCount &&
     current.moveCount === lastObservedMoveCount - 1;
+  // A resignation ends the game without a move, so it is noticed by the game turning over in place.
+  const resignedSeat = current.board.resigned ?? null;
+  const resignArrived = lastObservedGameId !== null && !gameChanged && resignedSeat !== null &&
+    !lastObservedOver && current.moveCount === lastObservedMoveCount;
   if (myId && !lobby) {
     lastObservedGameId = current.gameId;
     lastObservedMoveCount = current.moveCount;
     lastObservedTurnSeat = current.board.turn;
+    lastObservedOver = current.board.winner !== null;
   }
   if (tookBack) playUndoSound();
+  if (resignArrived) {
+    // The winner gets the fanfare and confetti; the player who resigned hears a soft close.
+    if (LOCAL_MODE || current.board.winner === mySeat) {
+      playWinSound();
+      celebrateWin(boardEl);
+    } else {
+      playDrawSound();
+    }
+  }
 
   if (moveAdvanced) {
     if (current.gameId === 'backgammon') {
@@ -1689,12 +1747,15 @@ function renderUI() {
       statusEl.textContent = why ? `It's a draw! ${why}.` : "It's a draw!";
     } else if (current.board.winner === 0 || current.board.winner === 1) {
       const winName = seatDisplayName(current, current.board.winner, onlineMap);
+      const resignName = resignedSeat !== null ? seatDisplayName(current, resignedSeat, onlineMap) : '';
       const bgWinPrefix = isBg && current.board.winType === 'backgammon'
         ? 'Backgammon (+3) — '
         : isBg && current.board.winType === 'gammon'
           ? 'Gammon (+2) — '
           : '';
-      statusEl.textContent = isChess ? `Checkmate — ${winName} wins! 🎉` : `${bgWinPrefix}${winName} wins! 🎉`;
+      statusEl.textContent = resignName
+        ? `${resignName} resigned — ${winName} wins! 🎉`
+        : isChess ? `Checkmate — ${winName} wins! 🎉` : `${bgWinPrefix}${winName} wins! 🎉`;
     } else if (tb && Date.now() - tb.at < 5000 && tb.moveCount === current.moveCount) {
       const tbName = seatDisplayName(current, tb.seat, onlineMap);
       statusEl.textContent = `${tbName} took back a move — ${activeName}'s turn`;
@@ -1759,14 +1820,18 @@ function renderUI() {
         : isBg && current.board.winType === 'gammon'
           ? 'Gammon (+2) — '
           : '';
-      statusEl.textContent = isChess ? 'Checkmate — you win! 🎉' : `${bgWinPrefix}You win! 🎉`;
+      statusEl.textContent = resignedSeat !== null
+        ? `${oppDisplay} resigned — you win! 🎉`
+        : isChess ? 'Checkmate — you win! 🎉' : `${bgWinPrefix}You win! 🎉`;
     } else if (current.board.winner !== null) {
       const bgWinPrefix = isBg && current.board.winType === 'backgammon'
         ? 'Backgammon (+3) — '
         : isBg && current.board.winType === 'gammon'
           ? 'Gammon (+2) — '
           : '';
-      statusEl.textContent = isChess ? `Checkmate — ${oppDisplay} wins!` : `${bgWinPrefix}${oppDisplay} wins!`;
+      statusEl.textContent = resignedSeat === mySeat
+        ? `You resigned — ${oppDisplay} wins.`
+        : isChess ? `Checkmate — ${oppDisplay} wins!` : `${bgWinPrefix}${oppDisplay} wins!`;
     } else if (tb && Date.now() - tb.at < 6000 && tb.moveCount === current.moveCount && current.board.turn === tb.seat) {
       statusEl.textContent = tb.seat === mySeat
         ? 'You took back your move — your turn again'
@@ -1887,6 +1952,18 @@ function renderUI() {
   rematchBtn.classList.toggle('hidden-for-result', gameOver);
   takebackBtn.classList.toggle('hidden-for-result', gameOver);
   takebackBtn.disabled = isBlocked || !opponentOnline || !canTakeBackIn(current, mySeat);
+  // Resign: chess only, while a started game is on. Same conditions as making a move, minus the turn.
+  resignBtn.hidden = current.gameId !== 'chess';
+  resignBtn.classList.toggle('hidden-for-result', gameOver);
+  resignBtn.disabled = lobby || !canResignIn(current, mySeat) ||
+    (!LOCAL_MODE && (isBlocked || !stateSettled() || (PAIR && !opponentOnline)));
+  if (LOCAL_MODE && !resignBtn.disabled) {
+    resignBtn.title = `${seatDisplayName(current, mySeat, onlineMap)} (${engine.seatLabels[mySeat]}) gives up this game`;
+  } else {
+    resignBtn.title = PAIR && !opponentOnline
+      ? `Needs ${pairName(current.seats[opponentSeat]) || 'the other player'} here too`
+      : current.moveCount === 0 && current.board.winner === null ? 'You can resign once the game has started' : 'Give up this game';
+  }
   if (gameOver) {
     if (LOCAL_MODE) {
       if (isChess || isBg) {
@@ -1998,6 +2075,7 @@ function startRematch() {
 
 rematchBtn.addEventListener('click', startRematch);
 takebackBtn.addEventListener('click', takeBack);
+resignBtn.addEventListener('click', resign);
 resultRematchBtn.addEventListener('click', startRematch);
 
 // ---- Pair mode tools: reset the score, back up / restore the game ----

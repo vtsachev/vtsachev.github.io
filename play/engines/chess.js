@@ -234,6 +234,8 @@ export const ChessEngine = {
     if (b.inCheck != null && typeof b.inCheck !== 'boolean') return false;
     if (b.lastMove != null && !(typeof b.lastMove === 'object' && isSq(b.lastMove.from) && isSq(b.lastMove.to))) return false;
     if (b.drawReason != null && !DRAW_REASONS.includes(b.drawReason)) return false;
+    // A resignation names the side that gave up, and the other side must be the winner.
+    if (b.resigned != null && !((b.resigned === 0 || b.resigned === 1) && b.winner === 1 - b.resigned)) return false;
     try {
       const game = new Chess(b.fen);
       // While the game runs, whose turn it is must match the position, or no move would ever be accepted.
@@ -297,6 +299,22 @@ export const ChessEngine = {
     };
   },
 
+  // A player gives up: the other side wins on the current position. The position and last move stay
+  // as they were, so both players see where the game ended; check markers are cleared so the final
+  // board doesn't keep pulsing, and the resigning king is drawn tipped over.
+  resign(board, seat) {
+    if (board.winner !== null || (seat !== 0 && seat !== 1)) return null;
+    return {
+      ...board,
+      winner: 1 - seat,
+      resigned: seat,
+      inCheck: false,
+      checkSquare: null,
+      winLine: null,
+      drawReason: null
+    };
+  },
+
   render(containerEl, board, mySeat, canAct, onMove, opts = {}) {
     containerEl.classList.remove('board-ttt', 'board-c4', 'board-bg');
     containerEl.dataset.engine = containerEl.dataset.engine || '';
@@ -338,6 +356,7 @@ export const ChessEngine = {
     }
 
     const winSet = new Set(board.winLine || []);
+    const resignedColor = board.resigned === 0 ? 'w' : board.resigned === 1 ? 'b' : null;
     const lastFrom = board.lastMove?.from || null;
     const lastTo = board.lastMove?.to || null;
     const lastWasCapture = Boolean(board.lastMove?.isCapture);
@@ -444,6 +463,7 @@ export const ChessEngine = {
         btn.classList.toggle('last-move', sq === lastFrom || sq === lastTo);
         btn.classList.toggle('check-king', board.checkSquare === sq);
         btn.classList.toggle('win-cell', winSet.has(sq));
+        btn.classList.toggle('resigned-king', Boolean(resignedColor && piece && piece.type === 'k' && piece.color === resignedColor));
 
         const isLegalTarget = currentLegal.has(sq);
         const isCaptureTarget = currentCaptures.has(sq);

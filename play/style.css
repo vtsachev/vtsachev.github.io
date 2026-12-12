@@ -732,6 +732,22 @@ body.local-mode .room-code {
   animation: piece-hop 180ms cubic-bezier(0.22, 1.15, 0.36, 1) both;
 }
 
+/* Resignation: the king that gave up is tipped over on its square, as over a real board. */
+.chess-sq .chess-piece {
+  transition: transform 520ms cubic-bezier(0.34, 1.4, 0.5, 1);
+}
+.chess-sq.resigned-king .chess-piece {
+  transform: rotate(-90deg) translateX(-12%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chess-sq .chess-piece { transition: none; }
+}
+
+.resign-btn:not(:disabled) {
+  color: var(--chess-check, #b3261e);
+}
+
 .chess-sq.capture-hit {
   animation: capture-nudge 200ms ease-out both;
 }
@@ -1520,7 +1536,8 @@ body.local-mode .room-code {
 
 /* Footer Rematch steps aside while the big one is showing */
 #rematch-btn.hidden-for-result,
-#takeback-btn.hidden-for-result {
+#takeback-btn.hidden-for-result,
+#resign-btn.hidden-for-result {
   visibility: hidden;
 }
 
@@ -1609,6 +1626,9 @@ body.local-mode .room-code {
   align-items: center;
   gap: 7px;
   flex-shrink: 0;
+  /* Up to four buttons (Take back, Resign, Rematch, Reset score): wrap on narrow phones, never overflow. */
+  flex-wrap: wrap;
+  max-width: 100%;
 }
 
 /* ---- Waiting for a friend + Same-Device Pass & Play Entry ---- */
@@ -1775,8 +1795,10 @@ body.local-mode .room-code {
   #board.board-ttt { width: min(calc(100dvh - 48px), calc(100vw - 470px), 620px); }
   #board.board-c4 { width: min(calc((100dvh - 48px) * 7 / 6), calc(100vw - 470px), 920px); }
   .arena-footer { margin-top: 8px; flex-direction: column-reverse; align-items: stretch; }
-  .footer-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .footer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
   .footer-actions > * { flex: 1; }
+  /* Reset score drops to its own line next to three game buttons: keep it a small pill, not a full-width bar. */
+  .footer-actions > #local-reset-btn { flex: 0 0 auto; }
   .footer-links { justify-content: center; }
 }
 
